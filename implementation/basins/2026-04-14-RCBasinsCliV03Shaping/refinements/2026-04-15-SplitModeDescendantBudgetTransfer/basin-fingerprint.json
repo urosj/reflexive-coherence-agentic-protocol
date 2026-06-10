@@ -1,0 +1,75 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "2026-04-15-SplitModeDescendantBudgetTransfer"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the split-mode descendant transfer refinement, focused on whether basin-to-basin transfer should survive in `0.3-basin-budget-artifact-weight`.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 8,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "split-mode-local-weights-vs-basin-transfer-continuity"
+  ],
+  "active_tension_basins": [
+    {
+      "name": "parent-ledger-transfer-vs-child-ledger-initialization",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The landed implementation now supports split-mode root-basin <-> child-basin transfer while preserving artifact-local weight semantics and basin-only tracked totals.",
+    "stopping_reason": "The bounded repair is locally supported. The remaining open issue is smaller and separate: parent-ledger transfer and child-ledger initialization are still distinct operator actions.",
+    "next_move_if_reopened": "Reopen only if live experiments need a bounded bridge between parent-ledger child transfer and child basin initialization."
+  },
+  "simple_reasoning_entries": [
+    "The accepted split proposal says basin budgets should carry existence and transfer while artifact-local attention moves to weight.",
+    "A real experiment now shows the cost of the missing transfer path: a repaired split-mode descendant can still sit at zero local basin budget.",
+    "That suggests an implementation gap, but the change still needed a bounded validation line before code was widened.",
+    "That first validation line now converges on the same result: the change is acceptable if it remains strict parent-child basin transfer and leaves artifact-weight semantics untouched.",
+    "The landed repair and focused implementation validation now support that bounded transfer path locally without reopening artifact-budget semantics."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-split-mode-descendant-transfer-engineering-engineer.md",
+      "artifact-space/validation-split-mode-descendant-transfer-conservation-mathematician.md",
+      "artifact-space/validation-split-mode-descendant-transfer-currency-mechanism-design-critic.md",
+      "artifact-space/validation-split-mode-descendant-transfer-legibility-ux-engineer.md",
+      "artifact-space/validation-split-mode-descendant-transfer-implementation-engineering-engineer.md",
+      "artifact-space/validation-split-mode-descendant-transfer-implementation-conservation-mathematician.md",
+      "artifact-space/validation-split-mode-descendant-transfer-implementation-currency-mechanism-design-critic.md",
+      "artifact-space/validation-split-mode-descendant-transfer-implementation-legibility-ux-engineer.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "actor": "We Can Probably Build That",
+  "identity": "We Can Probably Build That",
+  "date": "2026-03-10",
+  "aspect": "implementation",
+  "tension_basin": "json-agentic-communication",
+  "target_artifacts": [
+    "communication-envelope.schema.json",
+    "../bootstrap-a1.md"
+  ],
+  "summary": "Implemented a compact JSON envelope pattern while leaving markdown responsible for derivation.",
+  "action_request": "Future agents may reuse this shape for routing-friendly local communication.",
+  "related_reasoning_artifact": "implementation-json-agentic-envelopes-we-can-build.md"
+}

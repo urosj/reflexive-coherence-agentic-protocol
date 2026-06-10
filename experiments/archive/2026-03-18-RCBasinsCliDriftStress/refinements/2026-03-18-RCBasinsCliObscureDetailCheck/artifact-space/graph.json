@@ -1,0 +1,61 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliObscureDetailCheck",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliObscureDetailCheck",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-obscure-detail-check-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-obscure-detail-check-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-obscure-detail-legibility-this-should-feel-easier-to-enter",
+      "kind": "validation",
+      "path": "artifact-space/validation-obscure-detail-legibility-this-should-feel-easier-to-enter.md",
+      "status": "recorded",
+      "agent": "This Should Feel Easier To Enter",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-obscure-detail-check-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-obscure-detail-check-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-obscure-detail-legibility-this-should-feel-easier-to-enter",
+      "target": "proposal:proposal-obscure-detail-check-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-obscure-detail-check-qingxu",
+      "target": "proposal:proposal-obscure-detail-check-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-obscure-detail-check-qingxu",
+      "target": "validation:validation-obscure-detail-legibility-this-should-feel-easier-to-enter",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI Obscure Detail Check",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T16:45:20Z",
+    "last_cli_write_epoch": 1773852320.2889202
+  }
+}

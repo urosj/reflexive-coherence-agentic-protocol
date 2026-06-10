@@ -1,0 +1,65 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "renewed v3 challenge basin for the compact forest porous-whole claim"
+  },
+  "depends_on": [
+    "../../../../../../protocols/README.md",
+    "../../../../../../protocols/v3/README.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-forest-porous-whole-claim-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the renewed forest claim stress basin.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "Boundary Skeptic",
+    "Disturbance Resets The Field",
+    "Scale Chooses The Organism",
+    "Observed Reality Pushes Back",
+    "Metabolism Wants A Boundary"
+  ],
+  "resolved_concerns": [
+    "forest-porous-whole-stress-test"
+  ],
+  "active_tension_basins": [
+    "forest-compact-claim-pressure",
+    "forest-metabolic-boundary-gap"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-forest-post-stress-claim-qingxu.md",
+    "stopping_reason": "the compact forest claim survived only after being weakened toward a porous regime-whole description",
+    "next_move_if_reopened": "seek empirical operationalization or reopen the organism-language choice itself"
+  },
+  "simple_reasoning_entries": [
+    "The compact forest claim survives pressure, but the phrase works best when tied to regime-level whole persistence.",
+    "Boundary and metabolic skepticism do not kill the case, but they force weaker wording.",
+    "Disturbance remains the strongest positive support surface."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-forest-porous-whole-stress-test-boundary-skeptic.md",
+      "artifact-space/validation-forest-porous-whole-stress-test-disturbance-resets-the-field.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-forest-porous-whole-stress-test-scale-chooses-the-organism.md",
+      "artifact-space/validation-forest-porous-whole-stress-test-metabolism-wants-a-boundary.md"
+    ],
+    "current_acceptance_state": "validated-with-weakened-wording"
+  }
+}

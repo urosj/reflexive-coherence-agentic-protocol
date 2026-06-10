@@ -1,0 +1,333 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-15-ResearchOperationalReplay",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-ResearchOperationalReplay",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.75
+    },
+    {
+      "id": "proposal:proposal-research-operational-replay-test-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-research-operational-replay-test-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.05,
+      "last_weight_update_at": "2026-04-15T14:51:08Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-collaboration-research-operations-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-collaboration-research-operations-critic.md",
+      "status": "recorded",
+      "agent": "Research-Operations-Critic",
+      "date": "2026-04-15",
+      "weight": 0.08,
+      "last_weight_update_at": "2026-04-15T14:51:15Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-reproducibility-meta-science-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-reproducibility-meta-science-critic.md",
+      "status": "recorded",
+      "agent": "Meta-Science-Critic",
+      "date": "2026-04-15",
+      "weight": 0.08,
+      "last_weight_update_at": "2026-04-15T14:51:19Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-research-operational-replay-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "interpretation:interpretation-research-operational-replay-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-operational-replay-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-04-15T14:51:25Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-simulated-second-actor-reentry-packet.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-04-15T14:51:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-null-result-retention-probe",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-null-result-retention-probe.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.4,
+      "last_weight_update_at": "2026-04-15T14:51:36Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-operational-replay-sequence-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.65,
+      "last_weight_update_at": "2026-04-15T14:51:41Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-implementation-collaboration-research-operations-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-implementation-collaboration-research-operations-critic.md",
+      "status": "recorded",
+      "agent": "Research-Operations-Critic",
+      "date": "2026-04-15",
+      "weight": 0.15,
+      "last_weight_update_at": "2026-04-15T14:51:46Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-implementation-reproducibility-meta-science-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-implementation-reproducibility-meta-science-critic.md",
+      "status": "recorded",
+      "agent": "Meta-Science-Critic",
+      "date": "2026-04-15",
+      "weight": 0.18,
+      "last_weight_update_at": "2026-04-15T14:51:50Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.12,
+      "last_weight_update_at": "2026-04-15T14:51:55Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-operational-replay-implementation-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-operational-replay-implementation-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.12,
+      "last_weight_update_at": "2026-04-15T14:51:59Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-research-operational-replay-implementation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-operational-replay-implementation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-04-15T14:52:05Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-research-operational-replay-collaboration-research-operations-critic",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-reproducibility-meta-science-critic",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-auditability-ux-auditability-reviewer",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-incentives-mechanism-design-critic",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-collaboration-research-operations-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-reproducibility-meta-science-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-auditability-ux-auditability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-incentives-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-null-result-retention-probe",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "target": "proposal:proposal-research-operational-replay-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "target": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "target": "artifact:artifact-null-result-retention-probe",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-collaboration-research-operations-critic",
+      "target": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-collaboration-research-operations-critic",
+      "target": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-collaboration-research-operations-critic",
+      "target": "artifact:artifact-null-result-retention-probe",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-reproducibility-meta-science-critic",
+      "target": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-reproducibility-meta-science-critic",
+      "target": "artifact:artifact-null-result-retention-probe",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-reproducibility-meta-science-critic",
+      "target": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer",
+      "target": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer",
+      "target": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer",
+      "target": "artifact:artifact-null-result-retention-probe",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-incentives-mechanism-design-critic",
+      "target": "implementation:implementation-research-operational-replay-sequence-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-incentives-mechanism-design-critic",
+      "target": "artifact:artifact-simulated-second-actor-reentry-packet",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-operational-replay-implementation-incentives-mechanism-design-critic",
+      "target": "artifact:artifact-null-result-retention-probe",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-implementation-collaboration-research-operations-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-implementation-reproducibility-meta-science-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-operational-replay-implementation-incentives-mechanism-design-critic",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Research Operational Replay",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T15:43:38Z",
+    "last_cli_write_epoch": 1776267818.0279186,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-04-15T14:49:19Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "artifact_weight_mode": "basin-local-guidance",
+      "initial_budget": 0.75
+    }
+  }
+}

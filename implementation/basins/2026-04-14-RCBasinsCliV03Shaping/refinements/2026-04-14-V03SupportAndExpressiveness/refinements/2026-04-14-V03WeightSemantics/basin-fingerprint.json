@@ -1,0 +1,71 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-14",
+    "status": "in-use",
+    "scope": "V0.3 Weight Semantics"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the narrow semantic-tightening continuation on divergent `weight` in the `v0.3` support-and-expressiveness line.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu",
+    "UX Engineer",
+    "Engineer"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    {
+      "name": "descriptive-weight-vs-hidden-reinforcement",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The semantic-tightening proposal is now supported locally: divergent `weight` should be read as an edge-local budget trace, that phrase is propagated into the live `v0.3` spec and CLI surfaces, and focused UX and engineer validation say the propagation is sufficient for local use.",
+    "stopping_reason": "This basin has a clean local stop because the canonical phrase is now validated in theory, propagated in implementation, and revalidated at the live operator and implementation surfaces without justifying any new behavior or wider dynamic layer.",
+    "next_move_if_reopened": "Only reopen this basin if later use shows real confusion around the phrase `edge-local budget trace`, or if a future version explicitly considers renaming the field or adding a new semantics-bearing mutation path."
+  },
+  "simple_reasoning_entries": [
+    "The parent child already supports the implementation locally and explicitly blocks dynamic widening.",
+    "The remaining active issue is semantic ambiguity around divergent `weight`.",
+    "This basin exists to reduce that ambiguity before any later behavior is added.",
+    "The three focused validators support the tightening move, but all keep the same caution active around soft-importance drift.",
+    "The added UX and engineer wording validators converge on `edge-local budget trace` as the best canonical phrase.",
+    "That phrase has now been propagated into the live `v0.3` spec and CLI wording.",
+    "The added UX and engineer propagation validations both pass and close the local implementation-facing ambiguity."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-weight-semantics-boundary-currency-mechanism-design-critic.md",
+      "artifact-space/validation-weight-semantics-propagation-engineer-engineer.md",
+      "artifact-space/validation-weight-semantics-propagation-ux-ux-engineer.md",
+      "artifact-space/validation-weight-semantics-scale-stability-complex-systems-theorist.md",
+      "artifact-space/validation-weight-semantics-stability-incentives-game-theorist.md",
+      "artifact-space/validation-weight-semantics-wording-engineer-engineer.md",
+      "artifact-space/validation-weight-semantics-wording-ux-ux-engineer.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  }
+}

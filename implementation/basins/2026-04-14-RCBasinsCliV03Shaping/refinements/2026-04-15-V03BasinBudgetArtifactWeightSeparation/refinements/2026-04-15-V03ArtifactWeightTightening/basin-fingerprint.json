@@ -1,0 +1,69 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "V0.3 Artifact Weight Tightening"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the semantic-tightening basin that tests which artifact-weight semantics can survive PH-3 pressure well enough to become implementation candidates.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 9,
+  "counts": {
+    "iterations": 9,
+    "proposals": 3,
+    "implementations": 0,
+    "validations": 16,
+    "interpretations": 4
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "The hybrid proposal survived the second PH-3 line on locality, non-comparability, archived zero-state semantics, and owner-as-executor as a temporary simplification.",
+    "The remaining five blockers have now been collapsed into a narrower executable-semantics proposal evolution.",
+    "The executable-semantics proposal survived focused PH-3 validation strongly enough to become a bounded implementation candidate.",
+    "This branch now demonstrates a real protocol contribution: structure prevented premature implementation closure twice and forced the semantics into an executable line before code.",
+    "The semantic gap inherited from the parent basin is resolved locally and can now return upward for implementation."
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The third proposal evolution is supported locally: direct owner-set local guidance, proportional normalization on explicit request, last-updated tie handling, and zero preservation are accepted as a bounded first-stage artifact-weight model.",
+    "stopping_reason": "The semantic branch is complete locally. Implementation belongs back in the parent refinement basin that originally opened the split.",
+    "next_move_if_reopened": "Only reopen locally for later governance widening. The immediate next move is parent-basin implementation."
+  },
+  "simple_reasoning_entries": [
+    "The parent refinement established that the basin-budget / artifact-weight split is real, but blocked implementation because artifact weight was still too loose.",
+    "This grandchild exists to test a stricter line: local-only, non-comparable, relative-share semantics with owner-only updating in the first stage.",
+    "The earlier PH-3 line kept locality and owner-only updates, but still blocked implementation on exact share form and zero-state precision.",
+    "A second proposal evolved the earlier one with a hybrid ranked-share model, closure-time partitioning, and an explicit archived zero state.",
+    "The second PH-3 pass accepted the hybrid shape but still blocked implementation on the exact open-phase update rule and normalization semantics.",
+    "A third proposal now turns those blockers into an executable-semantics line: direct owner-set exploratory guidance, proportional normalization on demand, preserved last-updated tie ordering, and zero preservation.",
+    "That executable-semantics line is now supported locally and ready to be used by the parent refinement basin for bounded implementation.",
+    "This branch also serves as a concrete worked example of the protocol preventing drift and premature closure."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-executable-semantics-engineering-engineer.md",
+      "artifact-space/validation-executable-semantics-conservation-mathematician.md",
+      "artifact-space/validation-executable-semantics-currency-mechanism-design-critic.md",
+      "artifact-space/validation-executable-semantics-legibility-ux-engineer.md",
+      "artifact-space/validation-executable-semantics-governance-protocol-governance-critic.md",
+      "artifact-space/validation-structure-pressure-retrospective-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  }
+}

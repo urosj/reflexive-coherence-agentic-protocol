@@ -1,0 +1,74 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Child Ledger Initialization After Transfer"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-04-15-ChildLedgerInitializationAfterTransfer.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 8,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "parent-ledger-transfer-vs-child-ledger-sync"
+  ],
+  "active_tension_basins": [
+    {
+      "name": "parent-ledger-transfer-vs-child-ledger-sync",
+      "status": "resolved-local",
+      "pressure": "resolved"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The landed repair now synchronizes child `0.3` ledgers on real parent-child transfer: inbound transfer seeds or adds to the child ledger, outbound pull reduces it only when the child root balance can cover the move, and basin-local artifact weight semantics remain unchanged.",
+    "stopping_reason": "The bounded child-ledger sync repair is now implemented and locally supported. No broader transfer redesign is needed at this stage.",
+    "next_move_if_reopened": "Apply the repair back to the experimental research branch and decide whether any separate follow-up is still needed after the child ledger auto-seeds there."
+  },
+  "simple_reasoning_entries": [
+    "The earlier split descendant-transfer repair restored the parent ledger but left child-ledger initialization as a separate operator step.",
+    "That remaining mismatch is narrower than a new semantic line and can be treated as a bounded implementation repair if conservation and pull semantics stay explicit.",
+    "The validation line now accepts the repair as implementation-ready, provided outbound pull remains limited by the child root balance rather than draining descendants invisibly.",
+    "The landed implementation and live scratch state now support that narrower rule locally, so this basin can stop without reopening the split transfer model more broadly."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-child-ledger-sync-engineering-engineer.md",
+      "artifact-space/validation-child-ledger-sync-conservation-mathematician.md",
+      "artifact-space/validation-child-ledger-sync-currency-mechanism-design-critic.md",
+      "artifact-space/validation-child-ledger-sync-legibility-ux-engineer.md",
+      "artifact-space/validation-child-ledger-sync-implementation-engineering-engineer.md",
+      "artifact-space/validation-child-ledger-sync-implementation-conservation-mathematician.md",
+      "artifact-space/validation-child-ledger-sync-implementation-legibility-ux-engineer.md",
+      "artifact-space/validation-child-ledger-sync-implementation-currency-mechanism-design-critic.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

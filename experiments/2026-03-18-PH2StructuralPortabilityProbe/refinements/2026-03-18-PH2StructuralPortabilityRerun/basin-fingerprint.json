@@ -1,0 +1,66 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Nested rerun of the PH-2 structural portability probe using locally strengthened compressed PH-3 summary surfaces"
+  },
+  "depends_on": [
+    "../../../../protocols/README.md",
+    "../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../protocols/v3/entry-paths.md",
+    "../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../../2026-03-15-PH3ProtocolConsolidationDecision/basin-fingerprint.json",
+    "../../../2026-03-15-PH3ProtocolConsolidationDecision/artifact-space/index.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-software-architecture-context-packet.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the second PH-2 portability probe. Tests whether stronger compressed PH-3 summary surfaces are enough for a passed five-axis transfer result.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Validator-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-local-strengthened-summary-sufficiency",
+    "ph2-rerun-software-transfer",
+    "ph2-rerun-adversarial-portability-check"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "When the compressed PH-3 summary explicitly defines all five axes and the promotion boundary, the same software-architecture portability probe passes under the same anti-analogy pressure.",
+    "stopping_reason": "The child basin completed the stronger compressed-summary rerun and stopped at a local passed portability result without altering the original PH-3 basins.",
+    "next_move_if_reopened": "A nested minimum-surface study now tests whether the rerun support surface can be thinned further while preserving the same passed portability result."
+  },
+  "simple_reasoning_entries": [
+    "The rerun isolates summary-surface explicitness as the changed variable while keeping the transfer domain and validator pressure constant.",
+    "A pass here means the geometry is portable given an adequate compressed surface, not that the original consolidation surface was already adequate.",
+    "This child basin strengthens PH-2 by separating geometry portability from summary inadequacy."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-structural-portability-rerun-transfer-we-can-build.md",
+      "artifact-space/validation-ph2-structural-portability-rerun-adversarial-if-you-insist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-positive"
+  }
+}

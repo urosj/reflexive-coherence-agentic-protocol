@@ -1,0 +1,118 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliDriftStress",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliDriftStress",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "basin:2026-03-18-RCBasinsCliObscureDetailCheck",
+      "kind": "basin",
+      "path": "refinements/2026-03-18-RCBasinsCliObscureDetailCheck/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-drift-stress-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-drift-stress-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-drift-run-we-can-probably-build-that.md",
+      "status": "recorded",
+      "agent": "We Can Probably Build That",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-drift-structure-check-if-you-insist-on-first-principles",
+      "kind": "validation",
+      "path": "artifact-space/validation-drift-structure-check-if-you-insist-on-first-principles.md",
+      "status": "recorded",
+      "agent": "If You Insist On First Principles",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-drift-legibility-check-this-should-feel-easier-to-enter",
+      "kind": "validation",
+      "path": "artifact-space/validation-drift-legibility-check-this-should-feel-easier-to-enter.md",
+      "status": "recorded",
+      "agent": "This Should Feel Easier To Enter",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-drift-stress-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-drift-stress-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "basin:2026-03-18-RCBasinsCliObscureDetailCheck",
+      "target": "basin:2026-03-18-RCBasinsCliDriftStress",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "target": "proposal:proposal-drift-stress-qingxu",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-drift-structure-check-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-drift-legibility-check-this-should-feel-easier-to-enter",
+      "target": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-drift-structure-check-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-drift-legibility-check-this-should-feel-easier-to-enter",
+      "target": "implementation:implementation-drift-run-we-can-probably-build-that",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-drift-stress-qingxu",
+      "target": "proposal:proposal-drift-stress-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-drift-stress-qingxu",
+      "target": "validation:validation-drift-structure-check-if-you-insist-on-first-principles",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-drift-stress-qingxu",
+      "target": "validation:validation-drift-legibility-check-this-should-feel-easier-to-enter",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI Drift Stress",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T16:45:05Z",
+    "last_cli_write_epoch": 1773852305.524606
+  }
+}

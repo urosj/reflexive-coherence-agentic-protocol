@@ -1,0 +1,82 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "Agent Use Case Scenario Proposals"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-AgentUseCaseScenarioProposals.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 7,
+    "implementations": 1,
+    "validations": 18,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The concrete BDD sidecar scenario set has been implemented and interpreted as locally complete. The nested basin now provides the scenario artifact required by the parent UX gate.",
+    "stopping_reason": "Local work is complete; remaining move is integration back into the parent UX utility basin.",
+    "next_move_if_reopened": "Use implementation-concrete-bdd-sidecar-scenario-set-qingxu.md as the accepted scenario gate for sidecar implementation, after parent UX integration."
+  },
+  "simple_reasoning_entries": [
+    "The proposals cover implementation drift recovery, long-gap re-entry, handoff cost reduction, anti-ranking drift, LGRC boundary audit, and BDD acceptance-gate design.",
+    "Cross-validation accepted implementation drift recovery, long-gap re-entry, and handoff coordination cost as primary utility scenarios.",
+    "Cross-validation accepted anti-ranking drift and LGRC boundary audit as required safety/control scenarios.",
+    "Cross-validation accepted acceptance-gate design as the required BDD meta-gate for pass/fail structure.",
+    "The concrete scenario artifact now exists and includes the accepted primary scenarios, safety controls, BDD meta-gate, and show-budget-wins control.",
+    "The next step is parent UX integration, not more nested proposal work."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/proposal-implementation-drift-recovery-protocol-engineer.md",
+      "artifact-space/proposal-long-gap-reentry-ux-returnability-reviewer.md",
+      "artifact-space/proposal-handoff-coordination-cost-business-organizational-value-reviewer.md",
+      "artifact-space/proposal-anti-ranking-drift-mechanism-design-critic.md",
+      "artifact-space/proposal-lgrc-boundary-audit-grc-lgrc-reader.md",
+      "artifact-space/proposal-acceptance-gate-design-bdd-scenario-reviewer.md",
+      "artifact-space/interpretation-agent-use-case-proposal-synthesis-qingxu.md",
+      "artifact-space/interpretation-cross-validation-consensus-synthesis-qingxu.md",
+      "artifact-space/implementation-concrete-bdd-sidecar-scenario-set-qingxu.md",
+      "artifact-space/interpretation-concrete-scenario-set-implementation-synthesis-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "locally-complete-ready-for-parent-ux-integration"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 0.6,
+    "current_root_budget": 0.6,
+    "child_basin_budget_total": 0,
+    "tracked_total": 0.6,
+    "reserves_enabled": false,
+    "artifact_weight_total": 12.15,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

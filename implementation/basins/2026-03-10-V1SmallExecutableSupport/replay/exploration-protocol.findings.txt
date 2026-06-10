@@ -1,0 +1,51 @@
+R1_FILENAME_INTEGRITY (8 findings)
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/open-question-uros.md: unknown aspect prefix 'open'
+  suggested_action: Rename file to start with a supported aspect prefix.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-implementation-experiment-basin-refinement-topology-uros.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-basin-fingerprint-json-nofixedpoint.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-basin-fingerprint-nofixedpoint.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-experiment-basin-refinement-topology-uros-nofixedpoint.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-file-lock-sidecar-nofixedpoint.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-open-artifact-topology-uros.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-validation-proposal-open-artifact-topology-uros-nofixedpoint.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+
+R3_FINGERPRINT_RECONCILIATION (5 findings)
+- [error] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: counts.proposals=7 does not match actual 5
+  suggested_action: Update counts.proposals to 5.
+- [error] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: counts.implementations=7 does not match actual 3
+  suggested_action: Update counts.implementations to 3.
+- [error] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: counts.validations=12 does not match actual 7
+  suggested_action: Update counts.validations to 7.
+- [error] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: counts.interpretations=None does not match actual 0
+  suggested_action: Update counts.interpretations to 0.
+- [error] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: iterations_run=None does not match actual 3
+  suggested_action: Update iterations_run to 3.
+
+R4_FINGERPRINT_JSON_MINIMAL (3 findings)
+- [warning] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: missing optional expected key: active_identities
+  suggested_action: Consider adding optional key 'active_identities' for fuller re-entry context.
+- [warning] experiments/2026-03-10-ExplorationProtocol/basin-fingerprint.json: missing optional expected key: resolved_concerns
+  suggested_action: Consider adding optional key 'resolved_concerns' for fuller re-entry context.
+- [warning] protocols/v3/schemas/basin-fingerprint.schema.json: jsonschema dependency is missing, so schema validation could not run
+  suggested_action: Install jsonschema (pip install jsonschema) to enable schema checks.
+
+R6_RESPONSE_MAINTENANCE_BASICS (5 findings)
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-experiment-basin-refinement-topology-uros.md: target proposal does not link validation validation-implementation-experiment-basin-refinement-topology-uros.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-basin-fingerprint-nofixedpoint.md: target proposal does not link validation validation-proposal-basin-fingerprint-json-nofixedpoint.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-experiment-basin-refinement-topology-uros.md: target proposal does not link validation validation-proposal-basin-fingerprint-nofixedpoint.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-open-artifact-topology.md: target proposal does not link validation validation-validation-proposal-open-artifact-topology-uros-nofixedpoint.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-experiment-basin-refinement-topology-uros.md: target proposal does not link validation validation-validation-proposal-open-artifact-topology-uros-nofixedpoint.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+
+Summary: errors=11, warnings=10, notes=0

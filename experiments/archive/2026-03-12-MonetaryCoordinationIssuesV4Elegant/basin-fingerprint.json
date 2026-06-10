@@ -1,0 +1,72 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "v4-elegant basin for identifying the main coordination issues on true monetary tasks"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/v4-elegant/README.md",
+    "../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../protocols/v4-elegant/entry-paths.md",
+    "../../protocols/v4-elegant/bootstrap-v4-elegant.md",
+    "../../protocols/v4-elegant/agent-protocol-instructions-v4-elegant.md",
+    "agent-two-identity.md",
+    "agent-three-identity.md",
+    "agent-self-identity.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the v4-elegant monetary-task coordination basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "authorship_mode": "single-identity-weak",
+  "active_identities": [
+    "No Fixed Point",
+    "I Meant To Think This Through",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "monetary-task-coordination-top-three"
+  ],
+  "active_tension_basins": [
+    "monetary-task-coordination-issue-selection"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-monetary-task-coordination-top-three-we-can-build.md",
+    "stopping_reason": "all declared actors accepted one compact top-3 issue set",
+    "next_move_if_reopened": "reuse the same top 3 in a live monetary-task basin or compare whether compactness still holds under more contested evidence"
+  },
+  "simple_reasoning_entries": [
+    "The compact basin still converged on the same three issue families as the parallel v3 basin.",
+    "Support-surface maintenance was enough here because the subject stayed narrow.",
+    "The evidence is still weaker than multi-participant review because the basin is marked single-identity-weak."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-monetary-task-coordination-top-three-nofixedpoint.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-if-you-insist.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-this-should-feel.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-remind-me.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-monetary-task-coordination-issue-field-if-you-insist.md",
+      "artifact-space/validation-monetary-task-coordination-issue-field-this-should-feel.md",
+      "artifact-space/validation-monetary-task-coordination-issue-field-remind-me.md"
+    ],
+    "current_acceptance_state": "validated-local-consensus"
+  }
+}

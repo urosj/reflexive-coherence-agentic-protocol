@@ -1,0 +1,70 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-10",
+    "status": "in-use",
+    "scope": "Tension discovery and handling probe"
+  },
+  "depends_on": [
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/tension-guidance.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the tension basin.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 6,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    {
+      "name": "tension-discovery-and-handling",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-tension-as-lived-obstruction-qingxu.md",
+        "artifact-space/proposal-tension-discovery-loop-if-you-insist.md",
+        "artifact-space/proposal-tension-register-template-we-can-build.md",
+        "artifact-space/proposal-experiential-tension-cues-this-should-feel.md",
+        "artifact-space/proposal-tension-escalation-threshold-remind-me.md",
+        "artifact-space/proposal-tension-handling-bundle-qingxu.md",
+        "artifact-space/implementation-tension-handling-bundle-we-can-build.md",
+        "artifact-space/validation-implementation-tension-handling-bundle-this-should-feel.md",
+        "artifact-space/interpretation-tension-basin-qingxu.md"
+      ]
+    }
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Tension is now treated as a discovered obstruction to information flow, with explicit observation, structured capture, and escalation guidance.",
+    "stopping_reason": "The five identity proposals converged into one coherent implementation bundle and no unresolved contradiction remained.",
+    "next_move_if_reopened": "Use the new tension guidance in another live basin and observe which tensions still escape the current register and escalation model."
+  },
+  "simple_reasoning_entries": [
+    "This basin treated the user's proposal about tension as the initiating field perturbation.",
+    "The solution kept tension open-ended in content while making its discovery and handling path explicit.",
+    "Tension is now broader than branching pressure; branching pressure is one subtype of tension expression."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-implementation-tension-handling-bundle-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "locally-validated"
+  }
+}

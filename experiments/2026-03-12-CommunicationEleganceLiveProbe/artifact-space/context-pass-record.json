@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-CommunicationEleganceLiveProbe",
+  "date": "2026-03-12",
+  "agent": "No Fixed Point",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "the basin touches a live existing implementation basin",
+    "multiple identities are used for comparative pressure",
+    "the cleanup may look smaller than it is because it affects basin trust directly"
+  ],
+  "named_tension": "live-r8-stale-state-cleanup",
+  "budget_grounding": [
+    "cleanup must stay narrow even though other warnings remain visible",
+    "the basin needs enough room to distinguish hard contradictions from open-but-acceptable warnings"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The compact communication style can be used locally while the target basin still follows the existing protocol and linter."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

@@ -1,0 +1,65 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Design and evaluation basin for graph-driven structure in large protocol basins"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/ProtocolGuide.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/machine-readable-boundary.md",
+    "../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../theory/2025-12-GRC-V2.md",
+    "../../theory/2026-01-RC-Distance-v4.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the graph-structure protocol probe. Evaluates whether a graph layer should drive global structure for large basins while markdown remains the semantic layer.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "graph-vs-markdown-authority-split",
+    "graph-structure-maintenance-value",
+    "graph-extension-large-basin-boundary"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "A graph layer looks justified as the dominant global structure driver for large basins if markdown remains the authoritative carrier of local meaning. A nested implementation example demonstrated this over the PH-2 portability line, and a nested decision basin then stored the next move: prototype CLI and graph-registry support before any protocol write-back.",
+    "stopping_reason": "The parent basin completed the design evaluation, validated one implementation example, and then stored the next-step tooling decision without claiming protocol integration.",
+    "next_move_if_reopened": "Prototype a structural CLI and local graph registry for large basins, then evaluate the tooling on this graph line or a second basin family."
+  },
+  "simple_reasoning_entries": [
+    "The theory papers support graph-derived geometry more naturally than scattered manual backlinks alone.",
+    "The right split is local semantic authority in markdown and global structural authority in graph form.",
+    "This extension should remain restricted to large basins until a second implementation example confirms it.",
+    "The next operational bottleneck is manual structure maintenance, so the next step is tooling rather than another unstored decision."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-graph-structure-protocol-extension-if-you-insist.md",
+      "artifact-space/validation-graph-structure-protocol-extension-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-not-promoted"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-15-SplitModeDescendantBudgetTransfer",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-SplitModeDescendantBudgetTransfer",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-split-mode-descendant-budget-transfer-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX-Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-split-mode-descendant-transfer-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-split-mode-descendant-transfer-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-split-mode-descendant-budget-transfer-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-implementation-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-implementation-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-implementation-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-implementation-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX-Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-implementation-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-implementation-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-split-mode-descendant-transfer-implementation-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-mode-descendant-transfer-implementation-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-split-mode-descendant-transfer-implementation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-split-mode-descendant-transfer-implementation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-conservation-mathematician",
+      "target": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-engineering-engineer",
+      "target": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-currency-mechanism-design-critic",
+      "target": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-legibility-ux-engineer",
+      "target": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-split-mode-descendant-transfer-validation-synthesis-qingxu",
+      "target": "validation:validation-split-mode-descendant-transfer-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "target": "proposal:proposal-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-implementation-conservation-mathematician",
+      "target": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-implementation-legibility-ux-engineer",
+      "target": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-implementation-engineering-engineer",
+      "target": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-mode-descendant-transfer-implementation-currency-mechanism-design-critic",
+      "target": "implementation:implementation-split-mode-descendant-budget-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-split-mode-descendant-transfer-implementation-synthesis-qingxu",
+      "target": "validation:validation-split-mode-descendant-transfer-implementation-legibility-ux-engineer",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "2026-04-15-SplitModeDescendantBudgetTransfer",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T15:14:31Z",
+    "last_cli_write_epoch": 1776266071.7581992,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

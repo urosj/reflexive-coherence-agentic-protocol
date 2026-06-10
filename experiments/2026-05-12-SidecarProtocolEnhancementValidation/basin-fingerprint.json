@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "Sidecar Protocol Enhancement Validation"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-SidecarProtocolEnhancementValidation.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 7,
+  "counts": {
+    "iterations": 7,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "bounded-positive-protocol-enhancement: sidecar replay improves returnability for complex basin histories when kept optional, source-backed, subordinate, diagnostic-only for budget/weight language, and non-runtime.",
+    "stopping_reason": "Five-validator synthesis supports the local claim with constraints; copied full-file tooling is evidence only, not a promotion path.",
+    "next_move_if_reopened": "Open a separate refinement to extract a minimal canonical add-sidecar command and focused sidecar lint rule with negative tests, or integrate this verdict into the parent GRC activity-representation basin."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-sidecar-protocol-enhancement-protocol-coherence-critic.md",
+      "artifact-space/validation-sidecar-protocol-enhancement-returnability-ux-reviewer.md",
+      "artifact-space/validation-sidecar-protocol-enhancement-mechanism-design-critic.md",
+      "artifact-space/validation-sidecar-protocol-enhancement-tooling-implementation-engineer.md",
+      "artifact-space/validation-sidecar-protocol-enhancement-grc-lgrc-boundary-reviewer.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "bounded-positive-protocol-enhancement"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 2.0,
+    "current_root_budget": 2.0,
+    "child_basin_budget_total": 0,
+    "tracked_total": 2.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 8.9,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

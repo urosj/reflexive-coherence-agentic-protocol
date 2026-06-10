@@ -1,0 +1,322 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-15-V03DomainFitBudgetProbe",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-V03DomainFitBudgetProbe",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 2.0
+    },
+    {
+      "id": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v0-3-domain-fit-budget-test-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.190972222,
+      "last_weight_update_at": "2026-04-15T17:42:36Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-04-15-MultiAuthorCrossDisciplineTheory",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-MultiAuthorCrossDisciplineTheory/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 3.0
+    },
+    {
+      "id": "validation:validation-root-budget-activation-boundary-qingxu-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-budget-activation-boundary-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.017361111,
+      "last_weight_update_at": "2026-04-15T17:42:50Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-root-budget-activation-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-root-budget-activation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.0625,
+      "last_budget_allocation_at": "2026-04-15T09:51:46Z",
+      "last_budget_allocation_by": "Qingxu",
+      "last_weight_update_at": "2026-04-15T17:42:43Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-04-15-ScientificResearchCollaboration",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-ScientificResearchCollaboration/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 3.0
+    },
+    {
+      "id": "basin:2026-04-15-MultiStakeholderNegotiation",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-MultiStakeholderNegotiation/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 2.0
+    },
+    {
+      "id": "validation:validation-root-comparison-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:42:53Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX-Engineer",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:42:58Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:43:02Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-analogy-physicist",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-analogy-physicist.md",
+      "status": "recorded",
+      "agent": "Physicist",
+      "date": "2026-04-15",
+      "weight": 0.020833333,
+      "last_weight_update_at": "2026-04-15T17:43:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-incentives-game-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-incentives-game-theorist.md",
+      "status": "recorded",
+      "agent": "Game-Theorist",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:43:12Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-graph-differentiation-graph-science-expert",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-graph-differentiation-graph-science-expert.md",
+      "status": "recorded",
+      "agent": "Graph-Science-Expert",
+      "date": "2026-04-15",
+      "weight": 0.024305556,
+      "last_weight_update_at": "2026-04-15T17:43:16Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex-Systems-Theorist",
+      "date": "2026-04-15",
+      "weight": 0.024305556,
+      "last_weight_update_at": "2026-04-15T17:43:22Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:43:25Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-comparison-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-comparison-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol-Governance-Critic",
+      "date": "2026-04-15",
+      "weight": 0.027777778,
+      "last_weight_update_at": "2026-04-15T17:43:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-root-comparison-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-root-comparison-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.347222222,
+      "last_weight_update_at": "2026-04-15T17:42:33Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-root-show-budget-operator-usability-smith",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-show-budget-operator-usability-smith.md",
+      "status": "recorded",
+      "agent": "Smith",
+      "date": "2026-04-15",
+      "weight": 0.145833333,
+      "last_weight_update_at": "2026-04-15T17:42:40Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "basin:2026-04-15-MultiAuthorCrossDisciplineTheory",
+      "target": "basin:2026-04-15-V03DomainFitBudgetProbe",
+      "type": "refines",
+      "weight": 3.0,
+      "current_budget_transfer": 3.0,
+      "accumulated_budget_transfer": 3.0,
+      "transfer_count": 1,
+      "last_budget_transfer_at": "2026-04-15T09:51:50Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "validation:validation-root-budget-activation-boundary-qingxu-qingxu",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "implementation:implementation-root-budget-activation-qingxu",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-04-15-ScientificResearchCollaboration",
+      "target": "basin:2026-04-15-V03DomainFitBudgetProbe",
+      "type": "refines",
+      "weight": 3.0,
+      "current_budget_transfer": 3.0,
+      "accumulated_budget_transfer": 3.0,
+      "transfer_count": 1,
+      "last_budget_transfer_at": "2026-04-15T12:31:29Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "basin:2026-04-15-MultiStakeholderNegotiation",
+      "target": "basin:2026-04-15-V03DomainFitBudgetProbe",
+      "type": "refines",
+      "weight": 2.0,
+      "current_budget_transfer": 2.0,
+      "accumulated_budget_transfer": 2.0,
+      "transfer_count": 1,
+      "last_budget_transfer_at": "2026-04-15T15:51:13Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "validation:validation-root-comparison-engineering-engineer",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-legibility-ux-engineer",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-conservation-mathematician",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-analogy-physicist",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-incentives-game-theorist",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-graph-differentiation-graph-science-expert",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-currency-mechanism-design-critic",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-comparison-governance-protocol-governance-critic",
+      "target": "proposal:proposal-v0-3-domain-fit-budget-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-root-comparison-validation-synthesis-qingxu",
+      "target": "validation:validation-root-comparison-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-show-budget-operator-usability-smith",
+      "target": "interpretation:interpretation-root-comparison-validation-synthesis-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V0.3 Domain Fit Budget Probe",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T17:45:08Z",
+    "last_cli_write_epoch": 1776275108.778262,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-04-15T09:51:34Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 10.0,
+      "artifact_weight_mode": "basin-local-guidance",
+      "last_artifact_weight_normalization_at": "2026-04-15T17:45:08Z",
+      "last_artifact_weight_normalization_by": "Qingxu"
+    }
+  }
+}

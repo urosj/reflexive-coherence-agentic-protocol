@@ -1,0 +1,63 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Nested minimum-surface study for PH-2 portability using one explicit five-axis definition surface"
+  },
+  "depends_on": [
+    "../../../../../../protocols/README.md",
+    "../../../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../../../protocols/v3/entry-paths.md",
+    "../../../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-five-axis-minimal-surface-qingxu.md",
+    "../../../../artifact-space/artifact-software-architecture-context-packet.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-2 minimum-surface study. Tests whether one explicit five-axis definition surface is enough for a passed portability rerun.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-single-surface-recovery-sufficiency",
+    "ph2-evidence-bridge-necessity",
+    "ph2-current-minimum-surface-candidate"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "A single compressed surface that explicitly names and operationally defines all five PH-3 axes is sufficient for the current software-domain portability pass; the separate evidence bridge is helpful but not necessary.",
+    "stopping_reason": "The study isolated the evidence bridge as the removed variable and found that portability still passed under the same transfer and adversarial conditions.",
+    "next_move_if_reopened": "A nested boundary-note ablation now tests whether the current one-surface candidate can be thinned further while preserving the same pass."
+  },
+  "simple_reasoning_entries": [
+    "The parent probe supplied the lower bound: the original consolidation surface was too thin.",
+    "The successful rerun supplied the upper bound: explicit definitions plus an evidence bridge were sufficient.",
+    "This child basin shows the evidence bridge is not currently required for a passed software-domain portability result."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-minimal-surface-transfer-we-can-build.md",
+      "artifact-space/validation-ph2-minimal-surface-adversarial-if-you-insist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-positive"
+  }
+}

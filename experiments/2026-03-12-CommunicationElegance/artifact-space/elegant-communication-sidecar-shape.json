@@ -1,0 +1,21 @@
+{
+  "artifact_file": "artifact-communication-elegance-proposal-example.md",
+  "aspect": "proposal",
+  "responds_to": [],
+  "responded_by": [
+    "artifact-communication-elegance-validation-example.md"
+  ],
+  "status": "validated-local-prototype",
+  "validation_links": [
+    "artifact-communication-elegance-validation-example.md"
+  ],
+  "implementation_links": [],
+  "iteration_links": [
+    "../iteration-17.md",
+    "../iteration-18.md"
+  ],
+  "notes": [
+    "This support surface is intentionally machine-oriented and relation-heavy.",
+    "The experiment claim is that this kind of content should not dominate the human-authored body."
+  ]
+}

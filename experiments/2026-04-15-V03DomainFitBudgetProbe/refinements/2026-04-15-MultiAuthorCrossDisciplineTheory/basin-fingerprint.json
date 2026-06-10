@@ -1,0 +1,88 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Multi-Author Cross-Discipline Theory"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the first domain-local `v0.3` test basin, focused on whether bounded budget geometry improves multi-author cross-discipline theory work over established non-budgeted methods.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 2,
+    "validations": 10,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    {
+      "name": "theory-geometry-vs-budget-decoration",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "descriptive-budget-vs-theory-prestige-drift",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "This first domain child now supports `v0.3` locally as a bounded theory-domain example: the branch moved from activation-only use into a real comparison pass with non-flat local allocation and a five-validator post-implementation check.",
+    "stopping_reason": "The first theory-domain comparison pass survives, but only as a prestige-drift-sensitive local result rather than a general theory-domain proof.",
+    "next_move_if_reopened": "Leave the branch closed locally unless prestige drift appears under deeper live use, allocations flatten into decorative trace, or a harder theory case is needed."
+  },
+  "simple_reasoning_entries": [
+    "Multi-author cross-discipline theory was identified in the domain-fit paper as one of the strongest expected fits.",
+    "That makes it the right first child basin because failure here would materially weaken the broader applicability claim.",
+    "Theory work also exposes exactly the pressures `v0.3` is supposed to help: authority drift, incompatible assumptions, and weak long-gap returnability.",
+    "The first five validators all converged on proceed-as-bounded-test rather than stop or rewrite.",
+    "The post-implementation validator line also converged on proceed, with prestige drift as the active boundary.",
+    "The branch now contains a real comparison pass with non-flat local allocation, not only activated ledger state.",
+    "That is enough for a first local support result, but not enough for a general claim about theory work as a whole."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-theory-domain-analogy-physicist-physicist.md",
+      "artifact-space/validation-theory-domain-consistency-mathematician-mathematician.md",
+      "artifact-space/validation-theory-domain-epistemology-philosopher-philosopher.md",
+      "artifact-space/validation-theory-domain-first-comparison-analogy-physicist.md",
+      "artifact-space/validation-theory-domain-first-comparison-consistency-mathematician.md",
+      "artifact-space/validation-theory-domain-first-comparison-epistemology-philosopher.md",
+      "artifact-space/validation-theory-domain-first-comparison-prestige-drift-mechanism-design-critic.md",
+      "artifact-space/validation-theory-domain-first-comparison-social-dynamics-sociologist.md",
+      "artifact-space/validation-theory-domain-prestige-drift-mechanism-design-critic-mechanism-design-critic.md",
+      "artifact-space/validation-theory-domain-social-dynamics-sociologist-sociologist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-first-slice",
+    "initial_budget": 3.0,
+    "current_root_budget": 1.0,
+    "artifact_budget_total": 2.0,
+    "child_basin_budget_total": 0,
+    "tracked_total": 3.0,
+    "reserves_enabled": false
+  }
+}

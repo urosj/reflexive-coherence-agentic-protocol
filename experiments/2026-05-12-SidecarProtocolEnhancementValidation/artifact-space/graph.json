@@ -1,0 +1,230 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-SidecarProtocolEnhancementValidation",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-SidecarProtocolEnhancementValidation",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 2.0
+    },
+    {
+      "id": "artifact:artifact-sidecar-domain-fit-budget-probe-returnability",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-sidecar-domain-fit-budget-probe-returnability.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "artifact_subtype": "sidecar",
+      "source_basin": "experiments/2026-04-15-V03DomainFitBudgetProbe",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T15:46:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-sidecar-prototype-lint-output",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-sidecar-prototype-lint-output.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.6,
+      "last_weight_update_at": "2026-05-12T15:46:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-sidecar-protocol-enhancement-validation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.2,
+      "last_weight_update_at": "2026-05-12T15:46:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-protocol-enhancement-protocol-coherence-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-protocol-enhancement-protocol-coherence-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Coherence Critic",
+      "date": "2026-05-12",
+      "weight": 0.95,
+      "last_weight_update_at": "2026-05-12T15:59:15Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-protocol-enhancement-returnability-ux-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-protocol-enhancement-returnability-ux-reviewer.md",
+      "status": "recorded",
+      "agent": "Returnability UX Reviewer",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T15:59:07Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-protocol-enhancement-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-protocol-enhancement-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T15:59:21Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-protocol-enhancement-tooling-implementation-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-protocol-enhancement-tooling-implementation-engineer.md",
+      "status": "recorded",
+      "agent": "Tooling Implementation Engineer",
+      "date": "2026-05-12",
+      "weight": 0.85,
+      "last_weight_update_at": "2026-05-12T15:59:33Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-protocol-enhancement-grc-lgrc-boundary-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-protocol-enhancement-grc-lgrc-boundary-reviewer.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Boundary Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T15:59:27Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.4,
+      "last_weight_update_at": "2026-05-12T16:01:42Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-protocol-build-retrospective",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-protocol-build-retrospective.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.1,
+      "last_weight_update_at": "2026-05-12T17:05:40Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "target": "artifact:artifact-sidecar-prototype-lint-output",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "target": "artifact:artifact-sidecar-domain-fit-budget-probe-returnability",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-protocol-enhancement-protocol-coherence-critic",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-protocol-enhancement-returnability-ux-reviewer",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-protocol-enhancement-mechanism-design-critic",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-protocol-enhancement-tooling-implementation-engineer",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-protocol-enhancement-grc-lgrc-boundary-reviewer",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "proposal:proposal-sidecar-protocol-enhancement-validation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-protocol-enhancement-protocol-coherence-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-protocol-enhancement-returnability-ux-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-protocol-enhancement-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-protocol-enhancement-tooling-implementation-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-protocol-enhancement-grc-lgrc-boundary-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "artifact:artifact-sidecar-domain-fit-budget-probe-returnability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "target": "artifact:artifact-sidecar-prototype-lint-output",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-protocol-build-retrospective",
+      "target": "interpretation:interpretation-sidecar-protocol-enhancement-validation-synthesis-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Sidecar Protocol Enhancement Validation",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T17:05:40Z",
+    "last_cli_write_epoch": 1778605540.325018,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-05-12T15:36:43Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 2.0,
+      "artifact_weight_mode": "basin-local-guidance"
+    }
+  }
+}

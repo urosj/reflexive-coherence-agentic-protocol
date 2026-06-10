@@ -1,0 +1,625 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-AgentUseCaseScenarioProposals",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-AgentUseCaseScenarioProposals",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 0.6
+    },
+    {
+      "id": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-agent-use-case-scenario-exercise-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.8,
+      "last_weight_update_at": "2026-05-12T11:51:45Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-implementation-drift-recovery-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:51:53Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-long-gap-reentry-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:52:03Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-handoff-coordination-cost-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:52:13Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-anti-ranking-drift-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:52:21Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-lgrc-boundary-audit-grc-lgrc-reader.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Reader",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:52:28Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-acceptance-gate-design-bdd-scenario-reviewer.md",
+      "status": "recorded",
+      "agent": "BDD Scenario Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T11:52:35Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-agent-use-case-proposal-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T11:53:43Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-drift-recovery-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-drift-recovery-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:04Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-drift-recovery-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-drift-recovery-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:04Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-drift-recovery-bdd-fit-bdd-scenario-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-drift-recovery-bdd-fit-bdd-scenario-reviewer.md",
+      "status": "recorded",
+      "agent": "BDD Scenario Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:04Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-long-gap-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-long-gap-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-long-gap-business-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-long-gap-business-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-long-gap-bdd-fit-bdd-scenario-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-long-gap-bdd-fit-bdd-scenario-reviewer.md",
+      "status": "recorded",
+      "agent": "BDD Scenario Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-handoff-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-handoff-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-handoff-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-handoff-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-handoff-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-handoff-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-anti-ranking-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-anti-ranking-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-anti-ranking-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-anti-ranking-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-anti-ranking-business-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-anti-ranking-business-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-boundary-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-boundary-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-boundary-bdd-fit-bdd-scenario-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-bdd-fit-bdd-scenario-reviewer.md",
+      "status": "recorded",
+      "agent": "BDD Scenario Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-acceptance-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-acceptance-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-acceptance-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-acceptance-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-acceptance-business-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-acceptance-business-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-05-12T12:09:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-cross-validation-consensus-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T12:10:37Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-concrete-bdd-sidecar-scenario-set-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-concrete-bdd-sidecar-scenario-set-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T12:16:26Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-concrete-scenario-set-implementation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-concrete-scenario-set-implementation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.95,
+      "last_weight_update_at": "2026-05-12T12:17:28Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-agent-use-case-scenario-exercise-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "target": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-drift-recovery-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-drift-recovery-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-drift-recovery-bdd-fit-bdd-scenario-reviewer",
+      "target": "proposal:proposal-implementation-drift-recovery-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-long-gap-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-long-gap-business-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-long-gap-bdd-fit-bdd-scenario-reviewer",
+      "target": "proposal:proposal-long-gap-reentry-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-handoff-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-handoff-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-handoff-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-handoff-coordination-cost-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-anti-ranking-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-anti-ranking-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-anti-ranking-business-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-anti-ranking-drift-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-bdd-fit-bdd-scenario-reviewer",
+      "target": "proposal:proposal-lgrc-boundary-audit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-acceptance-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-acceptance-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-acceptance-business-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-acceptance-gate-design-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "interpretation:interpretation-agent-use-case-proposal-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-drift-recovery-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-drift-recovery-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-drift-recovery-bdd-fit-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-long-gap-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-long-gap-business-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-long-gap-bdd-fit-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-handoff-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-handoff-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-handoff-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-anti-ranking-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-anti-ranking-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-anti-ranking-business-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-boundary-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-boundary-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-boundary-bdd-fit-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-acceptance-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-acceptance-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "target": "validation:validation-acceptance-business-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-concrete-bdd-sidecar-scenario-set-qingxu",
+      "target": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-concrete-scenario-set-implementation-synthesis-qingxu",
+      "target": "implementation:implementation-concrete-bdd-sidecar-scenario-set-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-concrete-scenario-set-implementation-synthesis-qingxu",
+      "target": "interpretation:interpretation-cross-validation-consensus-synthesis-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Agent Use Case Scenario Proposals",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T12:17:28Z",
+    "last_cli_write_epoch": 1778588248.54331,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 0.6,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

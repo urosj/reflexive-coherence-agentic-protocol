@@ -1,0 +1,108 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-14",
+    "status": "in-use",
+    "scope": "V0.3 Support And Expressiveness"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the support-and-expressiveness refinement opened from the interpreted first `v0.3` slice.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 10,
+  "counts": {
+    "iterations": 10,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 14,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu",
+    "Engineer",
+    "UX Engineer",
+    "Mathematician",
+    "Physicist",
+    "Game Theorist",
+    "Graph Science Expert",
+    "Complex Systems Theorist",
+    "Mechanism Design Critic",
+    "Protocol Governance Critic",
+    "Smith"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    {
+      "name": "support-surface-clarity-vs-surface-duplication",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "edge-semantics-expressiveness-vs-scope-creep",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "next-slice-helpfulness-vs-premature-dynamic-widening",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The implemented support-and-expressiveness slice now survives focused revalidation and its follow-on semantic-tightening refinement has closed locally: `show-budget` is accepted as a diagnostic legibility gain and divergent `weight` is now named explicitly as an edge-local budget trace rather than left semantically compressed.",
+    "stopping_reason": "The slice now has a clean local stop because the implementation is supported, the remaining naming ambiguity was resolved in a child refinement, and no wider dynamic behavior is justified from this basin state.",
+    "next_move_if_reopened": "Only reopen this basin if later use shows renewed confusion around the phrase `edge-local budget trace`, if the legacy field name itself becomes the next real limit, or if a distinctly new dynamic-geometry proposal is opened; do not reopen reserves, reinforcement, or independent weight mutation from this basin state."
+  },
+  "simple_reasoning_entries": [
+    "The parent basin already supports the first `v0.3` slice locally and explicitly blocks immediate widening.",
+    "The next clearest limit is operator legibility plus semantic compression in `weight = accumulated transfer`.",
+    "This child exists to test that narrower continuation before any reserve work.",
+    "The quick PH-3 validation pass supported implementation, but mixed results on incentives and scale/stability kept the boundary intentionally tight.",
+    "The landed implementation responds directly to those limits without adding reserves, sibling transfer, or generic reinforcement commands.",
+    "The focused post-implementation validators supported keeping the slice, but also forced a narrower semantic clarification around divergent weight.",
+    "That narrower semantic clarification is now completed in the child-of-child refinement and propagated into the live `v0.3` spec and CLI wording.",
+    "The remaining live caution is scoreboard drift under later operator prompting, not missing local semantics."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-next-slice-boundary-conservation-mathematician.md",
+      "artifact-space/validation-next-slice-boundary-currency-mechanism-design-critic.md",
+      "artifact-space/validation-next-slice-boundary-flow-engineer.md",
+      "artifact-space/validation-next-slice-boundary-flow-smith.md",
+      "artifact-space/validation-next-slice-flow-analogy-physicist.md",
+      "artifact-space/validation-next-slice-flow-topology-graph-science-expert.md",
+      "artifact-space/validation-next-slice-phase-auditability-protocol-governance-critic.md",
+      "artifact-space/validation-next-slice-phase-usability-ux-engineer.md",
+      "artifact-space/validation-next-slice-scale-stability-complex-systems-theorist.md",
+      "artifact-space/validation-next-slice-stability-incentives-game-theorist.md",
+      "artifact-space/validation-post-implementation-boundary-currency-mechanism-design-critic.md",
+      "artifact-space/validation-post-implementation-scale-stability-complex-systems-theorist.md",
+      "artifact-space/validation-post-implementation-stability-incentives-game-theorist.md",
+      "artifact-space/validation-process-retrospective-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-first-slice",
+    "initial_budget": null,
+    "current_root_budget": 0.0,
+    "artifact_budget_total": 0.0,
+    "child_basin_budget_total": 0.0,
+    "tracked_total": 0.0,
+    "reserves_enabled": false
+  }
+}

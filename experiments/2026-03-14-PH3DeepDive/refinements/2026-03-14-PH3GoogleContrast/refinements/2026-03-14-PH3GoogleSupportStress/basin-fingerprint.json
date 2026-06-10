@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "What Is Moving",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 Google support stress child basin"
+  },
+  "depends_on": [
+    "../../../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/proposal-ph3-google-contrast-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 Google support stress child basin.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 3,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "What Is Moving",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "If You Insist On First Principles",
+    "No Fixed Point"
+  ],
+  "resolved_concerns": [
+    "ph3-google-support-real-or-overread"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "the only retained lesson is changed-interaction pressure as a useful stress on flow and phase, but only after translation into structurally relevant perturbation",
+    "stopping_reason": "support child stress complete; result handed back to parent comparison basin",
+    "next_move_if_reopened": "test the translated lesson on a live non-protocol claim"
+  },
+  "simple_reasoning_entries": [
+    "The external framing usefully pressures anti-rigidity and changed-context transfer, but only after RC translation."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-google-support-if-you-insist.md",
+      "artifact-space/validation-ph3-google-support-we-can-build.md",
+      "artifact-space/validation-ph3-google-support-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "child-result-validated"
+  }
+}

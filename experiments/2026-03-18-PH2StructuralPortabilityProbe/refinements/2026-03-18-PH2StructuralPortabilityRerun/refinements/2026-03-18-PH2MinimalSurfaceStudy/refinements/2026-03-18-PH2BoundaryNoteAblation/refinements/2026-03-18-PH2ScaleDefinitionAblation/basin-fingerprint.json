@@ -1,0 +1,63 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Nested PH-2 ablation testing whether the Scale definition is load-bearing for the current portability pass"
+  },
+  "depends_on": [
+    "../../../../../../../../../../protocols/README.md",
+    "../../../../../../../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../../../../../../../protocols/v3/entry-paths.md",
+    "../../../../../../../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../../../../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../../../../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-five-axis-definition-no-boundary-note-qingxu.md",
+    "../../../../../../../../artifact-space/artifact-software-architecture-context-packet.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the Scale-definition ablation. Tests whether a thinner Scale definition breaks the current software-domain portability pass.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-scale-definition-necessity",
+    "ph2-scale-definition-transfer",
+    "ph2-scale-definition-adversarial-check"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Shortening the Scale definition breaks the current portability pass because Scale collapses back into underconstrained size and boundary language.",
+    "stopping_reason": "The ablation completed under fixed transfer conditions and the adversarial validator reopened decisive ambiguity around Scale.",
+    "next_move_if_reopened": "Restore the stronger Scale definition or test an intermediate wording between the strong and weak forms."
+  },
+  "simple_reasoning_entries": [
+    "The shortened wording removed compatibility-range and novelty-load structure.",
+    "The software transfer no longer stays strictly source-constrained once Scale is thinned this far."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-scale-definition-ablation-transfer-we-can-build.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-ph2-scale-definition-ablation-adversarial-if-you-insist.md"
+    ],
+    "current_acceptance_state": "validated-negative"
+  }
+}

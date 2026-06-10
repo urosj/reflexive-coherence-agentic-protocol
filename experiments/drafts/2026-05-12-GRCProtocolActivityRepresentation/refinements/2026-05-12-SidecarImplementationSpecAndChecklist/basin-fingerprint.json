@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "Sidecar Implementation Spec and Checklist"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-SidecarImplementationSpecAndChecklist.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "",
+    "stopping_reason": "",
+    "next_move_if_reopened": ""
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "open"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 1.25,
+    "current_root_budget": 1.25,
+    "child_basin_budget_total": 0,
+    "tracked_total": 1.25,
+    "reserves_enabled": false,
+    "artifact_weight_total": 5.25,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

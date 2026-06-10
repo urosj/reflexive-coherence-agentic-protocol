@@ -1,0 +1,37 @@
+R1_FILENAME_INTEGRITY (5 findings)
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/pce-log.md: unknown aspect prefix 'pce'
+  suggested_action: Rename file to start with a supported aspect prefix.
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/procedure-gap-note-qingxu.md: unknown aspect prefix 'procedure'
+  suggested_action: Rename file to start with a supported aspect prefix.
+- [warning] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-if-you-insist.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-remind-me.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+- [warning] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-this-should-feel.md: subject slug appears to embed another aspect marker
+  suggested_action: Prefer a subject slug without nested aspect naming.
+
+R2_REFERENCED_FILE_EXISTENCE (3 findings)
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md: neighboring surface path does not exist: ../../protocols/v3/tension-guidance.md
+  suggested_action: Fix the neighboring-surface reference or create the file.
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md: neighboring surface path does not exist: ../../protocols/v3/divergence-budget-guidance.md
+  suggested_action: Fix the neighboring-surface reference or create the file.
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md: neighboring surface path does not exist: ../../protocols/v3/rule-registry.json
+  suggested_action: Fix the neighboring-surface reference or create the file.
+
+R3_FINGERPRINT_RECONCILIATION (1 findings)
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/basin-fingerprint.json: counts.interpretations=1 does not match actual 0
+  suggested_action: Update counts.interpretations to 0.
+
+R4_FINGERPRINT_JSON_MINIMAL (1 findings)
+- [warning] protocols/v3/schemas/basin-fingerprint.schema.json: jsonschema dependency is missing, so schema validation could not run
+  suggested_action: Install jsonschema (pip install jsonschema) to enable schema checks.
+
+R6_RESPONSE_MAINTENANCE_BASICS (3 findings)
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md: target proposal does not link validation validation-proposal-pce-process-if-you-insist.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md: target proposal does not link validation validation-proposal-pce-process-remind-me.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+- [error] experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md: target proposal does not link validation validation-proposal-pce-process-this-should-feel.md
+  suggested_action: Add the validation filename to the proposal Validation state section.
+
+Summary: errors=9, warnings=4, notes=0

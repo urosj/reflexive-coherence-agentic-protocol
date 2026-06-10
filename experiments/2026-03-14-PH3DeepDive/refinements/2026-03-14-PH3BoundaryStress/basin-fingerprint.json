@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Where It Ends",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 boundary stress child basin"
+  },
+  "depends_on": [
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-axis-rubric-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 boundary child basin.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 3,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Where It Ends",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter",
+    "We Can Probably Build That",
+    "No Fixed Point"
+  ],
+  "resolved_concerns": [
+    "ph3-boundary-real-or-cosmetic"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "boundary is a real axis only when it names the closure condition separating structurally relevant pressure from irrelevant challenge noise",
+    "stopping_reason": "local child stress complete; result handed back to parent",
+    "next_move_if_reopened": "test boundary against a non-protocol empirical subject"
+  },
+  "simple_reasoning_entries": [
+    "Boundary survived as a real axis, but only in the stronger sense of closure condition rather than generic scope edge."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-boundary-axis-if-you-insist.md",
+      "artifact-space/validation-ph3-boundary-axis-this-should-feel.md",
+      "artifact-space/validation-ph3-boundary-axis-we-can-build.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "child-result-validated"
+  }
+}

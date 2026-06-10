@@ -1,0 +1,271 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-15-V03BasinBudgetArtifactWeightSeparation",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-V03BasinBudgetArtifactWeightSeparation",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-basin-budget-artifact-weight-separation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-basin-budget-artifact-weight-separation-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-basin-budget-artifact-weight-separation-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-basin-budget-artifact-weight-separation-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-basin-budget-artifact-weight-separation-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-basin-budget-artifact-weight-separation-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-basin-budget-artifact-weight-separation-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-basin-budget-artifact-weight-separation-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-basin-budget-artifact-weight-separation-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-basin-budget-artifact-weight-separation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-basin-budget-artifact-weight-separation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "basin:2026-04-15-V03ArtifactWeightTightening",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-V03ArtifactWeightTightening/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-descendant-resolution-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-descendant-resolution-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-basin-budget-artifact-weight-split-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-implementation-split-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-implementation-split-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-implementation-split-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-implementation-split-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-implementation-split-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-implementation-split-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-implementation-split-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-implementation-split-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-implementation-split-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-implementation-split-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-implementation-validation-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-implementation-validation-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-basin-budget-artifact-weight-separation-engineering-engineer",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-basin-budget-artifact-weight-separation-conservation-mathematician",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-basin-budget-artifact-weight-separation-currency-mechanism-design-critic",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-basin-budget-artifact-weight-separation-legibility-ux-engineer",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-basin-budget-artifact-weight-separation-validation-synthesis-qingxu",
+      "target": "validation:validation-basin-budget-artifact-weight-separation-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-04-15-V03ArtifactWeightTightening",
+      "target": "basin:2026-04-15-V03BasinBudgetArtifactWeightSeparation",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-descendant-resolution-synthesis-qingxu",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-descendant-resolution-synthesis-qingxu",
+      "target": "interpretation:interpretation-basin-budget-artifact-weight-separation-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-descendant-resolution-synthesis-qingxu",
+      "target": "basin:2026-04-15-V03ArtifactWeightTightening",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "target": "proposal:proposal-basin-budget-artifact-weight-separation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "target": "interpretation:interpretation-descendant-resolution-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-implementation-split-engineering-engineer",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-implementation-split-conservation-mathematician",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-implementation-split-currency-mechanism-design-critic",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-implementation-split-legibility-ux-engineer",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-implementation-split-validation-synthesis-qingxu",
+      "target": "validation:validation-implementation-split-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-implementation-split-validation-synthesis-qingxu",
+      "target": "validation:validation-implementation-split-conservation-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-implementation-split-validation-synthesis-qingxu",
+      "target": "validation:validation-implementation-split-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-implementation-split-validation-synthesis-qingxu",
+      "target": "validation:validation-implementation-split-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-implementation-split-engineering-engineer",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-implementation-split-conservation-mathematician",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-implementation-split-currency-mechanism-design-critic",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-implementation-split-legibility-ux-engineer",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-implementation-validation-retrospective-qingxu",
+      "target": "implementation:implementation-basin-budget-artifact-weight-split-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V0.3 Basin Budget Artifact Weight Separation",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T12:23:51Z",
+    "last_cli_write_epoch": 1776255831.6538956
+  }
+}

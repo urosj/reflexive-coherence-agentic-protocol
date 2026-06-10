@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-ProtocolEvolutionChoiceV3",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "five declared identity pressures are expected early",
+    "the basin is protocol-shaping work, so missing nuance would distort later protocol choice",
+    "the basin is expected to run beyond three iterations because both candidate directions already have real evidence behind them"
+  ],
+  "named_tension": "Should the repository prefer the hybrid v3-to-v4-elegant model or expand v4-elegant alone?",
+  "budget_grounding": [
+    "protocol-pocket confusion would spread into later basins, so speculative branching should stay bounded",
+    "one narrow comparison field can still stay coherent with two open proposals and two unresolved counter-paths"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin uses current v3 chain grammar, cites current v4-elegant evidence, and marks weaker authorship explicitly."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

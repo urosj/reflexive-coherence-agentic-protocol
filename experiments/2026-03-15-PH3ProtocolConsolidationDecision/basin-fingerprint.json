@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "If You Insist On First Principles",
+    "date": "2026-03-15",
+    "status": "completed-validation",
+    "scope": "PH-3 protocol consolidation decision after farming and healthcare live proof basins"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/Protocol-Hardening.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../2026-03-15-PH3LiveFarmingProof/basin-fingerprint.json",
+    "../2026-03-15-PH3LiveHealthcareProof/basin-fingerprint.json",
+    "bootstrap-a1.md"
+  ],
+  "purpose": "Review the farming and healthcare PH-3 evidence field, separate universal findings from domain-bound evidence, and record a local consolidation decision about what appears ready for PH-3 hardening write-back.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "If You Insist On First Principles"
+  ],
+  "resolved_concerns": [
+    "ph3-universal-vs-domain-bound-classification",
+    "ph3-promotion-decision-threshold",
+    "ph3-hardening-update-draft-readiness"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Boundary, Flow, Phase, Scale, and Stability appear strong enough for local PH-3 write-back consideration, but this basin records a consolidation decision rather than applying protocol promotion directly.",
+    "stopping_reason": "Local consolidation decision reached and validated against farming and healthcare evidence without promoting directly into protocols.",
+    "next_move_if_reopened": "Recheck this decision against any newer PH-3 evidence basins before editing the hardening record."
+  },
+  "simple_reasoning_entries": [
+    "The basin consolidates evidence rather than generating new domain simulations.",
+    "Universal structural claims should be separated from farming- and healthcare-specific instantiations.",
+    "The basin stops at a local promotion recommendation, not protocol write-back."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-protocol-universal-vs-domain-bound.md",
+      "artifact-space/validation-ph3-protocol-promotion-decisions.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-not-promoted"
+  }
+}

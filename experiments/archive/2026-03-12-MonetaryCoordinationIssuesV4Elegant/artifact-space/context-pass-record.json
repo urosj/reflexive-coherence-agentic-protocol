@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "name": "context-pass-record",
+    "file": "context-pass-record.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "recorded",
+    "scope": "startup context pass for the basin"
+  },
+  "purpose": "Record the startup context pass before the first proposal.",
+  "tension": "Which coordination issues stay top-level when agents can commit real money?",
+  "mode": "full",
+  "grounded_budgets": {
+    "open_proposals_per_tension": 2,
+    "open_counter_paths_per_tension": 2
+  },
+  "rule_conflicts_checked": [
+    "none-found; the basin stays local, keeps required compact sections, and marks single-identity-weak explicitly"
+  ],
+  "result": "proceed"
+}

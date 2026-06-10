@@ -1,0 +1,346 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-10-ResonanceQualityEvolution",
+  "nodes": [
+    {
+      "id": "basin:2026-04-10-ResonanceQualityEvolution",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "validation:validation-resonance-critique-explorer",
+      "kind": "validation",
+      "path": "artifact-space/validation-resonance-critique-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "validation:validation-resonance-quality-critique-v2-explorer",
+      "kind": "validation",
+      "path": "artifact-space/validation-resonance-quality-critique-v2-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "proposal:proposal-quality-centered-validation-explorer",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-quality-centered-validation-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "implementation:implementation-practitioner-guide-explorer-v2",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-practitioner-guide-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "implementation:implementation-resonance-checker-explorer-v2",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-resonance-checker-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "implementation:implementation-workshop-facilitator-guide-explorer-v2",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-workshop-facilitator-guide-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "implementation:implementation-ph3-hardening-explorer",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-ph3-hardening-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "implementation:implementation-ph3-testing-protocol-explorer",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-ph3-testing-protocol-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "artifact:artifact-community-organizer-perspective-explorer-v2",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-community-organizer-perspective-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "artifact:artifact-developer-perspective-explorer-v2",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-developer-perspective-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "artifact:artifact-educator-perspective-explorer-v2",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-educator-perspective-explorer-v2.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-7-ph3-hardening-explorer",
+      "kind": "iteration",
+      "path": "iteration-7.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-8-phase-testing-explorer",
+      "kind": "iteration",
+      "path": "iteration-8.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-9-scale-testing-explorer",
+      "kind": "iteration",
+      "path": "iteration-9.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-10-stability-testing-explorer",
+      "kind": "iteration",
+      "path": "iteration-10.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-ph3-hardening-results-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-ph3-hardening-results-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-basin-evolution-complete-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-basin-evolution-complete-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-1-v2-explorer",
+      "kind": "iteration",
+      "path": "iteration-1.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-2-foundational-explorer",
+      "kind": "iteration",
+      "path": "iteration-2.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-3-community-organizer-explorer",
+      "kind": "iteration",
+      "path": "iteration-3.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-4-educator-explorer",
+      "kind": "iteration",
+      "path": "iteration-4.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-5-practitioner-guide-explorer",
+      "kind": "iteration",
+      "path": "iteration-5.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "iteration:iteration-6-workshop-facilitator-explorer",
+      "kind": "iteration",
+      "path": "iteration-6.md",
+      "status": "recorded",
+      "agent": "Basin Evolution Architect",
+      "date": "2026-04-10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-resonance-critique-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.5
+    },
+    {
+      "source": "validation:validation-resonance-quality-critique-v2-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.5
+    },
+    {
+      "source": "validation:validation-resonance-quality-critique-v2-explorer",
+      "target": "proposal:proposal-quality-centered-validation-explorer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-resonance-quality-critique-v2-explorer",
+      "target": "implementation:implementation-practitioner-guide-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-resonance-quality-critique-v2-explorer",
+      "target": "implementation:implementation-resonance-checker-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-resonance-quality-critique-v2-explorer",
+      "target": "implementation:implementation-workshop-facilitator-guide-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-quality-centered-validation-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports"
+    },
+    {
+      "source": "implementation:implementation-ph3-hardening-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.8
+    },
+    {
+      "source": "implementation:implementation-ph3-testing-protocol-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.8
+    },
+    {
+      "source": "artifact:artifact-community-organizer-perspective-explorer-v2",
+      "target": "implementation:implementation-practitioner-guide-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-developer-perspective-explorer-v2",
+      "target": "implementation:implementation-practitioner-guide-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-educator-perspective-explorer-v2",
+      "target": "implementation:implementation-practitioner-guide-explorer-v2",
+      "type": "depends-on"
+    },
+    {
+      "source": "iteration:iteration-7-ph3-hardening-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-8-phase-testing-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-9-scale-testing-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-10-stability-testing-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "interpretation:interpretation-ph3-hardening-results-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.95
+    },
+    {
+      "source": "interpretation:interpretation-basin-evolution-complete-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.95
+    },
+    {
+      "source": "iteration:iteration-1-v2-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-2-foundational-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-3-community-organizer-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-4-educator-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-5-practitioner-guide-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "iteration:iteration-6-workshop-facilitator-explorer",
+      "target": "basin:2026-04-10-ResonanceQualityEvolution",
+      "type": "supports",
+      "weight": 0.9
+    }
+  ],
+  "metadata": {
+    "title": "2026-04-10-ResonanceQualityEvolution",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-10T17:55:00Z",
+    "last_cli_write_epoch": 1775826900.0
+  }
+}

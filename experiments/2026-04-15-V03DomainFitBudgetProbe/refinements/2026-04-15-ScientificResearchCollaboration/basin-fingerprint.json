@@ -1,0 +1,109 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Scientific Research Collaboration"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the second funded domain-local `v0.3` comparison branch, focused on whether the improved split-mode ledger helps scientific research collaboration more than established document-first coordination methods.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 17,
+  "counts": {
+    "iterations": 17,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 13,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "semantic-replay-vs-operational-handoff-proof",
+    "intended-v0.3-replay-vs-lightweight-child-regime"
+  ],
+  "active_tension_basins": [
+    {
+      "name": "research-returnability-vs-structure-overhead",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "descriptive-weight-vs-publication-prestige-drift",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "parent-ledger-descendant-transfer-vs-child-ledger-initialization",
+      "status": "resolved-local",
+      "pressure": "resolved"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The research-domain child now supports split-mode `v0.3` locally as a bounded domain example: the replay refinement closes locally with simulated second-actor replay evidence, an explicit retained null result, a repaired `v0.3` descendant regime, a repaired live weight surface, a real parent-ledger transfer into the replay child, and a matching reconciled child-local ledger at `0.75`.",
+    "stopping_reason": "The earlier operational blocker, the later regime-mismatch blocker, the split-mode descendant transfer gap, and the historical child-ledger initialization gap are all now resolved locally for this branch.",
+    "next_move_if_reopened": "Do not reopen the research branch for more replay semantics first. Reopen only if the program wants real external replay or wants to compare this branch against additional domains at the root."
+  },
+  "simple_reasoning_entries": [
+    "Scientific research collaboration was selected as the next domain because it is a strong expected fit with a different failure structure than theory work.",
+    "The improved split mode should be tested directly here rather than routing a second domain through the older artifact-budget first slice.",
+    "The root-to-child transfer should be explicit before local artifact weighting starts so the branch keeps the intended v0.3 activity discipline.",
+    "The baseline bundle is explicit so the branch can compare against ordinary document-first research coordination instead of only demonstrating the CLI.",
+    "The first local comparison pass emphasizes the split-mode implementation over the baseline without turning artifact-local attention back into conserved budget.",
+    "The next legitimate question is not more setup but whether domain-specific validators think the split helped more than it burdened the branch.",
+    "Because implementation was activated before proposal validation, the current comparison pass should be treated as pilot evidence rather than as semantically accepted branch closure.",
+    "The domain validators now support the proposal locally, but they converge on the same boundary: keep the implementation pilot-evidence-only until a focused implementation-validation line is complete.",
+    "The implementation-validation line strengthens the branch as a replayable pilot, but it does not yet erase the need for operational replay and evidence-retention proof.",
+    "That unresolved pressure is now opened explicitly as a child refinement rather than kept only as a future note.",
+    "The replay refinement has now passed proposal validation locally, so the next step is implementation inside that child rather than more continuation planning.",
+    "That replay implementation is now recorded, so the next step shifts again to focused validation rather than further setup.",
+    "That focused validation now supports the replay refinement locally, so the parent research branch no longer lacks bounded operational replay evidence.",
+    "A later retrospective exposed a structural miss: the replay child was left on the default lightweight regime even though its stated purpose was returnability and replay proof, so the next repair belonged in the implementation line before this branch could count as full v0.3 structural evidence.",
+    "That implementation-side repair is now landed and applied: the replay child has been migrated into v0.3 split mode and its live weight surface has been restored, removing the old regime mismatch from this branch.",
+    "The later split-mode descendant transfer repair has now also been applied here, so the parent ledger records a real replay-child commitment.",
+    "That earlier historical mismatch has now been reconciled too: the replay child was initialized to the already-recorded `0.75` transfer, so parent and child now expose the same live funded state."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-activation-order-retrospective-qingxu.md",
+      "artifact-space/validation-research-domain-methodology-statistician.md",
+      "artifact-space/validation-research-domain-reproducibility-meta-science-critic.md",
+      "artifact-space/validation-research-domain-operations-research-operations-critic.md",
+      "artifact-space/validation-research-domain-incentives-mechanism-design-critic.md",
+      "artifact-space/validation-research-domain-auditability-ux-auditability-reviewer.md",
+      "artifact-space/validation-research-domain-implementation-methodology-statistician.md",
+      "artifact-space/validation-research-domain-implementation-incentives-mechanism-design-critic.md",
+      "artifact-space/validation-research-domain-implementation-auditability-ux-auditability-reviewer.md",
+      "artifact-space/validation-research-domain-implementation-collaboration-research-operations-critic.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-research-domain-implementation-reproducibility-meta-science-critic.md"
+    ],
+    "current_acceptance_state": "supported-local"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 3.0,
+    "current_root_budget": 2.25,
+    "child_basin_budget_total": 0.75,
+    "tracked_total": 3.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 3.57,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

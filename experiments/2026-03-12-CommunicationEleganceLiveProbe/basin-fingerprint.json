@@ -1,0 +1,73 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "compact communication live probe against the V1 implementation basin"
+  },
+  "depends_on": [
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../implementation/src/protocol_lint.py",
+    "../2026-03-12-CommunicationElegance/basin-fingerprint.json",
+    "../2026-03-12-CommunicationElegance/artifact-space/artifact-communication-elegance-core-shape.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json",
+    "artifact-space/proposal-live-cleanup-consolidation-nofixedpoint.md",
+    "artifact-space/implementation-live-cleanup-consolidation-we-can-build.md",
+    "artifact-space/interpretation-live-cleanup-outcome-remind-me.md",
+    "../../implementation/basins/2026-03-10-V1SmallExecutableSupport/basin-fingerprint.json"
+  ],
+  "purpose": "Primary re-entry surface for the compact live-cleanup probe.",
+  "iterations_run": 24,
+  "counts": {
+    "iterations": 24,
+    "proposals": 6,
+    "implementations": 1,
+    "validations": 10,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "I Meant To Think This Through",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "live-count-drift",
+    "live-r8-stale-state-cleanup",
+    "compact-communication-can-survive-bounded-live-maintenance"
+  ],
+  "active_tension_basins": [
+    "compact-artifacts-under-pressure",
+    "engine-readiness-without-bureaucracy"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Compact communication survived a bounded live cleanup by keeping experiment artifacts lean while the target basin carried the actual maintenance trace.",
+    "stopping_reason": "The selected cleanup was applied, verified, and interpreted; remaining warnings were intentionally left for future basins.",
+    "next_move_if_reopened": "Test compact communication on larger or more contested live work rather than reopening this narrow cleanup."
+  },
+  "simple_reasoning_entries": [
+    "This basin used a real live maintenance problem as the test for compact communication.",
+    "The selected cleanup corrected hard contradictions while leaving unrelated warning families untouched.",
+    "The target basin carried the real repair trace; this experiment carried the compact reasoning trace.",
+    "Compact communication was strong enough for bounded maintenance but is still unproven for larger contested redesign."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-live-cleanup-consolidation-if-you-insist.md",
+      "artifact-space/validation-live-cleanup-consolidation-we-can-build.md",
+      "artifact-space/validation-live-cleanup-consolidation-this-should-feel.md",
+      "artifact-space/validation-live-cleanup-consolidation-nofixedpoint.md",
+      "artifact-space/validation-live-cleanup-consolidation-i-meant-to-think-this-through.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "experiment-local-live-probe-validated-not-promoted"
+  }
+}

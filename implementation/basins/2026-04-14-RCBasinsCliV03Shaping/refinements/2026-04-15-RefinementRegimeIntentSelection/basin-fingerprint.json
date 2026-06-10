@@ -1,0 +1,78 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Refinement Regime Intent Selection"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the bounded refinement that shapes explicit refinement-regime choice, regime justification, and intent-sensitive mismatch detection for child basins under the v0.3 line.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 2,
+    "implementations": 1,
+    "validations": 12,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    {
+      "name": "explicit-choice-vs-convenience-drift",
+      "status": "active",
+      "pressure": "high"
+    },
+    {
+      "name": "parent-inheritance-vs-intent-sensitive-selection",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The inheritance-and-exception implementation is now landed and locally supported: `v0.3` parents create `v0.3` children by default, and `0.1` descendants under that tree require explicit structured exceptions.",
+    "stopping_reason": "The bounded implementation is complete for the current pressure. What remains is not more shaping inside this child, but repair of older experimental descendants that predate the rule.",
+    "next_move_if_reopened": "Use the landed rule to repair the research replay branch and any other silent v0.3 parent -> 0.1 child mismatches, rather than reopening this design child for more abstraction."
+  },
+  "simple_reasoning_entries": [
+    "The research replay experiment exposed a real gap: a child whose purpose was replay and returnability stayed on the lightweight default regime.",
+    "Always inheriting the parent regime would be too blunt because some refinement basins are only semantic narrowing.",
+    "The right next move is an explicit regime choice with a short reason, plus mismatch detection against stated basin purpose.",
+    "The first validation line supported that direction but showed that free-form reasons and under-specified mismatch handling are still too weak to prevent convenience drift.",
+    "The refined inheritance proposal resolved that problem by making v0.3 a subtree default and narrowing lightweight descendants to explicit exceptions."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-regime-intent-selection-engineering-engineer.md",
+      "artifact-space/validation-regime-intent-selection-governance-protocol-governance-critic.md",
+      "artifact-space/validation-regime-intent-selection-legibility-ux-engineer.md",
+      "artifact-space/validation-regime-inheritance-engineering-engineer.md",
+      "artifact-space/validation-regime-inheritance-currency-mechanism-design-critic.md",
+      "artifact-space/validation-regime-inheritance-governance-protocol-governance-critic.md",
+      "artifact-space/validation-regime-inheritance-legibility-ux-engineer.md",
+      "artifact-space/validation-regime-inheritance-implementation-engineering-engineer.md",
+      "artifact-space/validation-regime-inheritance-implementation-currency-mechanism-design-critic.md",
+      "artifact-space/validation-regime-inheritance-implementation-governance-protocol-governance-critic.md",
+      "artifact-space/validation-regime-inheritance-implementation-legibility-ux-engineer.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-regime-intent-selection-currency-mechanism-design-critic.md"
+    ],
+    "current_acceptance_state": "supported-local"
+  }
+}

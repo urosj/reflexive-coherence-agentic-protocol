@@ -1,0 +1,256 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-GRCActivityRepresentationUXUtilityScenarios",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-GRCActivityRepresentationUXUtilityScenarios",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 0.15
+    },
+    {
+      "id": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T11:28:44Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:37:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:37:43Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-organizational-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-organizational-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:37:43Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:38:03Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-grc-lgrc-fit-grc-lgrc-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-grc-lgrc-fit-grc-lgrc-reader.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Reader",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:38:11Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-ux-utility-scenarios-bdd-fit-bdd-scenario-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-ux-utility-scenarios-bdd-fit-bdd-scenario-reviewer.md",
+      "status": "recorded",
+      "agent": "BDD Scenario Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T11:38:18Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-ux-utility-scenarios-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T11:39:28Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-05-12-AgentUseCaseScenarioProposals",
+      "kind": "basin",
+      "path": "refinements/2026-05-12-AgentUseCaseScenarioProposals/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 0.6
+    },
+    {
+      "id": "interpretation:interpretation-ux-scenario-artifact-integration-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-ux-scenario-artifact-integration-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T12:19:42Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-ux-utility-final-closure-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-ux-utility-final-closure-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.1,
+      "last_weight_update_at": "2026-05-12T12:33:17Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-ux-utility-scenarios-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-ux-utility-scenarios-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-ux-utility-scenarios-organizational-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-ux-utility-scenarios-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-ux-utility-scenarios-grc-lgrc-fit-grc-lgrc-reader",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-ux-utility-scenarios-bdd-fit-bdd-scenario-reviewer",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-organizational-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-grc-lgrc-fit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "target": "validation:validation-ux-utility-scenarios-bdd-fit-bdd-scenario-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-05-12-AgentUseCaseScenarioProposals",
+      "target": "basin:2026-05-12-GRCActivityRepresentationUXUtilityScenarios",
+      "type": "refines",
+      "weight": 0.6,
+      "current_budget_transfer": 0.6,
+      "accumulated_budget_transfer": 0.6,
+      "transfer_count": 1,
+      "last_budget_transfer_at": "2026-05-12T11:43:43Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "interpretation:interpretation-ux-scenario-artifact-integration-synthesis-qingxu",
+      "target": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-final-closure-synthesis-qingxu",
+      "target": "proposal:proposal-ux-utility-scenarios-before-sidecar-implementation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-final-closure-synthesis-qingxu",
+      "target": "interpretation:interpretation-ux-utility-scenarios-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-ux-utility-final-closure-synthesis-qingxu",
+      "target": "interpretation:interpretation-ux-scenario-artifact-integration-synthesis-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "GRC Activity Representation UX Utility Scenarios",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T14:55:16Z",
+    "last_cli_write_epoch": 1778597716.0774896,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 0.75,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

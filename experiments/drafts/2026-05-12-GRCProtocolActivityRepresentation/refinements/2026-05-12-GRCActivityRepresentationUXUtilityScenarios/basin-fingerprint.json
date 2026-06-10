@@ -1,0 +1,80 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "GRC Activity Representation UX Utility Scenarios"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-GRCActivityRepresentationUXUtilityScenarios.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 6,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The UX/BDD scenario gate is satisfied. The nested AgentUseCaseScenarioProposals basin produced and interpreted a concrete BDD sidecar scenario set.",
+    "stopping_reason": "UX gate work is complete at the design level; remaining work belongs to sidecar implementation in the mapping-design child basin.",
+    "next_move_if_reopened": "Use refinements/2026-05-12-AgentUseCaseScenarioProposals/artifact-space/implementation-concrete-bdd-sidecar-scenario-set-qingxu.md as the sidecar acceptance scenario set."
+  },
+  "simple_reasoning_entries": [
+    "Validators agreed that the sidecar's remaining value claim is behavioral: what can a returning agent or coordinator do better than with current v0.3 surfaces?",
+    "The strongest scenario families are long-gap re-entry, repair recovery, closure audit, and handoff compression.",
+    "The scenario set must include cases where existing v0.3 surfaces, especially show-budget, remain the better tool.",
+    "The concrete scenario artifact now exists and includes long-gap re-entry, implementation drift recovery, handoff coordination cost, anti-ranking drift, LGRC boundary audit, show-budget-wins control, and a common BDD meta-gate.",
+    "Sidecar implementation may proceed only against that scenario gate."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ux-utility-scenarios-protocol-fit-protocol-engineer.md",
+      "artifact-space/validation-ux-utility-scenarios-returnability-fit-ux-returnability-reviewer.md",
+      "artifact-space/validation-ux-utility-scenarios-organizational-value-business-organizational-value-reviewer.md",
+      "artifact-space/validation-ux-utility-scenarios-mechanism-risk-mechanism-design-critic.md",
+      "artifact-space/validation-ux-utility-scenarios-grc-lgrc-fit-grc-lgrc-reader.md",
+      "artifact-space/validation-ux-utility-scenarios-bdd-fit-bdd-scenario-reviewer.md",
+      "artifact-space/interpretation-ux-utility-scenarios-validation-synthesis-qingxu.md",
+      "artifact-space/interpretation-ux-scenario-artifact-integration-synthesis-qingxu.md",
+      "artifact-space/interpretation-ux-utility-final-closure-synthesis-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "scenario-gate-satisfied-ready-for-sidecar-implementation"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 0.75,
+    "current_root_budget": 0.15,
+    "child_basin_budget_total": 0.6,
+    "tracked_total": 0.75,
+    "reserves_enabled": false,
+    "artifact_weight_total": 6.7,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

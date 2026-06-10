@@ -1,0 +1,61 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "v3 comparison basin for identifying the main issues of agentic development"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/context-pass-record.json",
+    "artifact-space/index.md",
+    "side-by-side-comparison.md"
+  ],
+  "purpose": "Primary re-entry surface for the v3 basin.",
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "agentic-development-main-issues"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Rank the main issues of agentic development as unclear task contracts, weak evaluation and observability, and fragile context-memory-coordination continuity.",
+    "stopping_reason": "Local multi-identity consensus reached and compared against the paired v4-elegant basin.",
+    "next_move_if_reopened": "Test whether domain-specific agent settings reorder the second and third issues."
+  },
+  "simple_reasoning_entries": [
+    "The basin kept one stable concern chain and used explicit confrontation before synthesis.",
+    "Deployment reliability was not kept as a separate top-three issue because the basin treated it as evidence inside observability and continuity pressures.",
+    "The final list prioritizes upstream failure causes over surface inconvenience."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-agentic-development-main-issues-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-agentic-development-main-issues-remind-me.md"
+    ],
+    "current_acceptance_state": "interpreted"
+  }
+}

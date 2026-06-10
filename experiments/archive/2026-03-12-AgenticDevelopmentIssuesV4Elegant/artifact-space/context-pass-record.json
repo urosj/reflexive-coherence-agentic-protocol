@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "name": "context-pass-record",
+    "file": "context-pass-record.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "recorded",
+    "scope": "startup context pass for the basin"
+  },
+  "purpose": "Record the startup context pass before the first proposal.",
+  "tension": "agentic-development-main-issues",
+  "mode": "full",
+  "grounded_budgets": {
+    "open_proposals_per_tension": 1,
+    "open_counter_paths_per_tension": 1
+  },
+  "rule_conflicts_checked": [
+    "none found; compact bodies remain plausible and the basin still uses multi-identity evidence without protocol write-back"
+  ],
+  "result": "proceed"
+}

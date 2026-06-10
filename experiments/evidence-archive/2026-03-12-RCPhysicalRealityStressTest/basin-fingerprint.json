@@ -1,0 +1,87 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "v3 exploration basin for stress-testing what physical claim the RC theory paper can support"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/ProtocolGuide.md",
+    "../../protocols/Protocol-Experiments.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "../../theory/README.md",
+    "../../theory/2025-11-RC-IdentityChoiceAbundance.md",
+    "../2026-03-12-DeepExplorationResolutionSplit/basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the RC physical-reality exploration basin.",
+  "iterations_run": 10,
+  "counts": {
+    "iterations": 10,
+    "proposals": 4,
+    "implementations": 1,
+    "validations": 14,
+    "interpretations": 1
+  },
+  "authorship_mode": "single-identity-weak",
+  "divergence_budget": {
+    "open_proposals_per_tension": 4,
+    "open_counter_paths_per_tension": 4,
+    "grounding": [
+      "the basin explicitly compares three rival claim levels before narrowing",
+      "the subject is theory-wide and needs stronger pressure before a compact claim is honest"
+    ]
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Observed Reality Pushes Back",
+    "Mathematics Does Not Forgive",
+    "Living Matter Is Already Doing It"
+  ],
+  "resolved_concerns": [
+    "rc-physical-reality-exploration-consolidation"
+  ],
+  "active_tension_basins": [
+    "rc-reality-correspondence",
+    "rc-scope-overreach",
+    "rc-measurement-gap"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-rc-physical-reality-exploration-consolidation-we-can-build.md",
+    "stopping_reason": "the basin narrowed the live claim to an effective physical-descriptor reading and prepared a bounded handoff into a compact resolution basin",
+    "next_move_if_reopened": "run a live empirical or case-study basin that tests the bounded claim against concrete biological or self-organizing systems"
+  },
+  "simple_reasoning_entries": [
+    "The paper is too strong to treat as mere metaphor and too underdetermined to treat as full fundamental physics.",
+    "Its strongest surviving reading is that it describes known physical reality at the level of conserved, self-organizing, attractor-forming systems, especially living or agent-like ones.",
+    "The compact claim should now move into a bounded v4-elegant continuation basin."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-rc-physical-reality-exploration-consolidation-qingxu.md",
+      "artifact-space/validation-rc-physical-reality-exploration-consolidation-observed-reality.md",
+      "artifact-space/validation-rc-physical-reality-exploration-consolidation-math-does-not-forgive.md",
+      "artifact-space/validation-rc-physical-reality-exploration-consolidation-living-matter.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-rc-fundamental-physics-claim-observed-reality.md",
+      "artifact-space/validation-rc-fundamental-physics-claim-math-does-not-forgive.md",
+      "artifact-space/validation-rc-metaphor-only-claim-if-you-insist.md",
+      "artifact-space/validation-rc-metaphor-only-claim-living-matter.md"
+    ],
+    "current_acceptance_state": "validated-local-handoff-ready"
+  }
+}

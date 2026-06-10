@@ -1,0 +1,67 @@
+{
+  "artifact": {
+    "name": "protocol-fingerprint",
+    "file": "protocol-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "draft",
+    "scope": "compact communication fork of the reusable protocol"
+  },
+  "depends_on": [
+    "README.md",
+    "entry-paths.md",
+    "v4-elegant-derivation.md",
+    "v4-elegant-evidence-map.md",
+    "rule-registry.json",
+    "bootstrap-v4-elegant.md",
+    "agent-protocol-instructions-v4-elegant.md",
+    "experiment-start-guide.md",
+    "templates/experiment-readme.template.md",
+    "templates/experiment-bootstrap.template.md",
+    "templates/basin-fingerprint.template.json",
+    "templates/local-index.template.md",
+    "templates/iteration.template.md",
+    "templates/agent-two-identity.template.md",
+    "templates/agent-three-identity.template.md",
+    "templates/agent-self-identity.template.md",
+    "templates/context-pass-record.template.json",
+    "templates/proposal.template.md",
+    "templates/implementation.template.md",
+    "templates/validation.template.md",
+    "templates/interpretation.template.md",
+    "../../experiments/2026-03-12-CommunicationElegance/artifact-space/artifact-communication-elegance-core-shape.md",
+    "../../experiments/2026-03-12-CommunicationEleganceLiveProbe/artifact-space/interpretation-live-cleanup-outcome-remind-me.md",
+    "../../experiments/2026-03-12-CommunicationEleganceStressProbe/artifact-space/interpretation-elegance-stress-basin-remind-me.md"
+  ],
+  "purpose": "Primary machine-readable pickup surface for protocol v4-elegant.",
+  "optimized_for": [
+    "compact communication",
+    "lower artifact noise",
+    "context sharing through local meaning rather than full inline maintenance"
+  ],
+  "core_changes_from_v3": [
+    "artifact bodies keep only local meaning and bounded visible context",
+    "balanced compact validation replaces heavier inline validation by default",
+    "support surfaces carry relation maintenance and state reconciliation",
+    "per-artifact sidecars are rare and bounded rather than default"
+  ],
+  "entry_order": [
+    "README.md",
+    "protocol-fingerprint.json",
+    "entry-paths.md",
+    "v4-elegant-derivation.md",
+    "v4-elegant-evidence-map.md",
+    "rule-registry.json",
+    "bootstrap-v4-elegant.md",
+    "agent-protocol-instructions-v4-elegant.md",
+    "experiment-start-guide.md"
+  ],
+  "validation_state": {
+    "evidence_basins": [
+      "../../experiments/2026-03-12-CommunicationElegance/",
+      "../../experiments/2026-03-12-CommunicationEleganceLiveProbe/",
+      "../../experiments/2026-03-12-CommunicationEleganceStressProbe/"
+    ],
+    "current_acceptance_state": "derived-local-protocol-draft"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-TemnothoraxRelocationV4Elegant",
+  "date": "2026-03-12",
+  "agent": "No Fixed Point",
+  "context_pass_mode_used": "compact",
+  "gating_factors": [
+    "the ant post-stress wording already exists and is now the comparison target",
+    "the measured case is bounded to one empirical process and one explicit competitor",
+    "the basin is meant to test wording fit rather than reopen the full ant branch"
+  ],
+  "named_tension": "Does the Temnothorax relocation process fit RC phase-conditioned colony-whole wording better than an individual-scout competitor?",
+  "budget_grounding": [
+    "one compact proposal and one comparison package are enough because the branch wording is already narrowed",
+    "four validations are enough because one of them is an explicit competing non-whole framing"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "This basin is a bounded measured continuation of the ant stress basin."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

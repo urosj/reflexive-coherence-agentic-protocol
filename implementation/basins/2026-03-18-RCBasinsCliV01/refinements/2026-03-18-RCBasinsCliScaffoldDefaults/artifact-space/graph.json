@@ -1,0 +1,85 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliScaffoldDefaults",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliScaffoldDefaults",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "implementation:implementation-scaffold-defaults-we-can-probably-build-that",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-scaffold-defaults-we-can-probably-build-that.md",
+      "status": "recorded",
+      "agent": "We Can Probably Build That",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-scaffold-defaults-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-scaffold-defaults-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-scaffold-defaults-structure-if-you-insist-on-first-principles",
+      "kind": "validation",
+      "path": "artifact-space/validation-scaffold-defaults-structure-if-you-insist-on-first-principles.md",
+      "status": "recorded",
+      "agent": "If You Insist On First Principles",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-scaffold-defaults-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-scaffold-defaults-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-scaffold-defaults-we-can-probably-build-that",
+      "target": "proposal:proposal-scaffold-defaults-qingxu",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-scaffold-defaults-structure-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-scaffold-defaults-we-can-probably-build-that",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-scaffold-defaults-structure-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-scaffold-defaults-we-can-probably-build-that",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-scaffold-defaults-qingxu",
+      "target": "proposal:proposal-scaffold-defaults-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-scaffold-defaults-qingxu",
+      "target": "validation:validation-scaffold-defaults-structure-if-you-insist-on-first-principles",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-scaffold-defaults-qingxu",
+      "target": "implementation:implementation-scaffold-defaults-we-can-probably-build-that",
+      "type": "interprets"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI Scaffold Defaults",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T16:51:51Z",
+    "last_cli_write_epoch": 1773852711.219577
+  }
+}

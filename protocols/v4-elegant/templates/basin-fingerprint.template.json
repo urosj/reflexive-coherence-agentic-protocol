@@ -1,0 +1,65 @@
+{
+  "_note": "Replace <PROTOCOL_ROOT_REL> with the correct relative path from this basin root to protocols/. For bounded continuation, keep the continuation block and parent fingerprint dependency; remove them only for a truly top-level basin.",
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "YYYY-MM-DD",
+    "status": "in-use",
+    "scope": "v4-elegant experiment basin"
+  },
+  "depends_on": [
+    "<PROTOCOL_ROOT_REL>/v4-elegant/README.md",
+    "<PROTOCOL_ROOT_REL>/v4-elegant/protocol-fingerprint.json",
+    "<PROTOCOL_ROOT_REL>/v4-elegant/entry-paths.md",
+    "<PROTOCOL_ROOT_REL>/v4-elegant/bootstrap-v4-elegant.md",
+    "<PROTOCOL_ROOT_REL>/v4-elegant/agent-protocol-instructions-v4-elegant.md",
+    "<PARENT_BASIN_REL>/basin-fingerprint.json",
+    "agent-two-identity.md",
+    "agent-three-identity.md",
+    "agent-self-identity.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the v4-elegant basin. Record parent continuation here when the basin is nested.",
+  "iterations_run": 1,
+  "counts": {
+    "iterations": 1,
+    "proposals": 0,
+    "implementations": 0,
+    "validations": 0,
+    "interpretations": 0
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "[agent-two local identity if used]",
+    "I Meant To Think This Through",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    "[initial-tension]"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "basin initialized",
+    "stopping_reason": "",
+    "next_move_if_reopened": "open the first proposal chain"
+  },
+  "continuation": {
+    "parent_basin": "<PARENT_BASIN_REL>/",
+    "handoff_artifact": "<PARENT_BASIN_REL>/artifact-space/[handoff-artifact].md",
+    "nested_default": true
+  },
+  "simple_reasoning_entries": [
+    "This basin starts from v4-elegant and tests compact communication rather than the heavier v3 regime."
+  ],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "initialized"
+  }
+}

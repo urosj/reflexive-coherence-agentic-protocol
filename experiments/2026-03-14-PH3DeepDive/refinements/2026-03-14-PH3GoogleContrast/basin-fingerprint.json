@@ -1,0 +1,60 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 Google contrast child basin"
+  },
+  "depends_on": [
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-ph3-nested-axis-deep-dive-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 Google contrast child basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 3,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Where It Ends",
+    "What Is Moving",
+    "When It Flips",
+    "Does Scale Hold",
+    "What Keeps It Intact"
+  ],
+  "resolved_concerns": [
+    "ph3-google-contrast-useful-or-misframed",
+    "ph3-google-translation-rule"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "the Google/RL framing remains useful only as contrastive input; any retained lesson must be translated into RC terms as structurally relevant perturbation, not diversity for its own sake",
+    "stopping_reason": "support and counter child basins were compared and consolidated",
+    "next_move_if_reopened": "test the translation rule in a live non-protocol basin where changing counterpart conditions are mapped explicitly to boundary, flow, and phase"
+  },
+  "simple_reasoning_entries": [
+    "The external Google/RL framing is not a governing validity frame for PH-3, but it usefully pressures anti-rigidity and changing-context stress once translated into RC terms."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-google-contrast-if-you-insist.md",
+      "artifact-space/validation-ph3-google-contrast-we-can-build.md",
+      "artifact-space/validation-ph3-google-contrast-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "child-result-validated"
+  }
+}

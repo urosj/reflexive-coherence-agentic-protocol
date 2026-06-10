@@ -1,0 +1,19 @@
+{
+  "artifact": "tension-register-entry",
+  "tension_name": "",
+  "basin": "",
+  "observed_by": "",
+  "date": "",
+  "discovered_through": [
+    "usage"
+  ],
+  "blocked_flow": "",
+  "symptoms": [],
+  "experiential_cues": [],
+  "severity": "low",
+  "persistence": "unknown",
+  "reversibility": "unknown",
+  "evidence_links": [],
+  "current_response": "observe",
+  "reasoning_artifact": ""
+}

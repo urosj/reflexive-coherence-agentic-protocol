@@ -1,0 +1,150 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliV01",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliV01",
+      "kind": "basin",
+      "path": ".",
+      "status": "completed-validation",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-rc-basins-cli-v0-1-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-rc-basins-cli-v0-1-qingxu.md",
+      "status": "implemented",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-rc-basins-cli-v0-1-we-can-build.md",
+      "status": "recorded",
+      "agent": "We Can Probably Build That",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-rc-basins-cli-v0-1-if-you-insist",
+      "kind": "validation",
+      "path": "artifact-space/validation-rc-basins-cli-v0-1-if-you-insist.md",
+      "status": "recorded",
+      "agent": "If You Insist On First Principles",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-rc-basins-cli-v0-1-this-should-feel",
+      "kind": "validation",
+      "path": "artifact-space/validation-rc-basins-cli-v0-1-this-should-feel.md",
+      "status": "recorded",
+      "agent": "This Should Feel Easier To Enter",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-rc-basins-cli-v0-1-live-replay",
+      "kind": "validation",
+      "path": "artifact-space/validation-rc-basins-cli-v0-1-live-replay.md",
+      "status": "recorded",
+      "agent": "We Should Probably Break This First",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-rc-basins-cli-v0-1-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-rc-basins-cli-v0-1-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "basin:2026-03-18-RCBasinsCliNextStepHints",
+      "kind": "basin",
+      "path": "refinements/2026-03-18-RCBasinsCliNextStepHints/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "basin:2026-03-18-RCBasinsCliScaffoldDefaults",
+      "kind": "basin",
+      "path": "refinements/2026-03-18-RCBasinsCliScaffoldDefaults/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-independent-review-current-state-independent-review",
+      "kind": "validation",
+      "path": "artifact-space/validation-independent-review-current-state-independent-review.md",
+      "status": "recorded",
+      "agent": "Independent Review",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "target": "proposal:proposal-rc-basins-cli-v0-1-qingxu",
+      "type": "implements",
+      "weight": 1.0
+    },
+    {
+      "source": "validation:validation-rc-basins-cli-v0-1-if-you-insist",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "validates",
+      "polarity": "positive",
+      "weight": 1.0
+    },
+    {
+      "source": "validation:validation-rc-basins-cli-v0-1-this-should-feel",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "validates",
+      "polarity": "positive",
+      "weight": 1.0
+    },
+    {
+      "source": "validation:validation-rc-basins-cli-v0-1-live-replay",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "validates",
+      "polarity": "positive",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-rc-basins-cli-v0-1-qingxu",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "interprets",
+      "weight": 0.8
+    },
+    {
+      "source": "basin:2026-03-18-RCBasinsCliNextStepHints",
+      "target": "basin:2026-03-18-RCBasinsCliV01",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "basin:2026-03-18-RCBasinsCliScaffoldDefaults",
+      "target": "basin:2026-03-18-RCBasinsCliV01",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "validation:validation-independent-review-current-state-independent-review",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-independent-review-current-state-independent-review",
+      "target": "implementation:implementation-rc-basins-cli-v0-1-we-can-build",
+      "type": "validates",
+      "polarity": "positive"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI V0.1",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T17:26:58Z",
+    "last_cli_write_epoch": 1773854818.8355284
+  }
+}

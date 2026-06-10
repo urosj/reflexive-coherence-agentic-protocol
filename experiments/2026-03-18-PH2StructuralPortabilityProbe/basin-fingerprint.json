@@ -1,0 +1,67 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "PH-2 structural portability probe from compressed PH-3 consolidation surfaces into software architecture"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../2026-03-15-PH3ProtocolConsolidationDecision/basin-fingerprint.json",
+    "../2026-03-15-PH3ProtocolConsolidationDecision/artifact-space/index.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-2 portability probe. Tests whether compressed PH-3 geometry can be recovered and transferred without hidden source access.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Validator-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-minimal-surface-sufficiency",
+    "ph2-software-transfer-application",
+    "ph2-anti-analogy-validation"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The consolidation fingerprint plus index are sufficient to recover the five axis names and promotion boundary, but not sufficient to recover full axis definitions cleanly enough for a passed portability claim without additional explicit summary structure.",
+    "stopping_reason": "The basin completed recovery, transfer, and adversarial checks, then stopped at a diagnostic PH-2 result: compressed-surface insufficiency rather than structural-portability-probe-passed.",
+    "next_move_if_reopened": "Two nested continuations now exist under refinements/: one rerun line for minimum-surface tightening and one urban-planning branch testing repeated-domain portability on the current lower-bound source."
+  },
+  "simple_reasoning_entries": [
+    "This basin treats portability as recoverable structural constraint rather than simple re-readability.",
+    "The decisive bottleneck was not transfer imagination but summary-surface sufficiency.",
+    "A failed strict portability probe still counts as useful PH-2 evidence if it isolates where compression erased recoverable structure."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-structural-portability-transfer-we-can-build.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-ph2-structural-portability-adversarial-if-you-insist.md"
+    ],
+    "current_acceptance_state": "validated-negative"
+  }
+}

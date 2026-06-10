@@ -1,0 +1,55 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "If You Insist On First Principles",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "PH-2 protocol consolidation decision after the structural portability probe line"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/Protocol-Hardening.md",
+    "../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../2026-03-18-PH2StructuralPortabilityProbe/basin-fingerprint.json",
+    "../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/basin-fingerprint.json",
+    "../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2UrbanPlanningPortabilityProbe/basin-fingerprint.json",
+    "bootstrap-a1.md"
+  ],
+  "purpose": "Review the PH-2 portability evidence field, separate stable write-back claims from still-open hardening work, and record a local consolidation decision about PH-2 update readiness.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "If You Insist On First Principles"
+  ],
+  "resolved_concerns": [
+    "ph2-repeated-domain-vs-local-portability",
+    "ph2-write-back-scope-boundary",
+    "ph2-hardening-update-draft-readiness"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Repeated-domain structural portability and the current five-definition lower bound are strong enough for PH-2 write-back consideration, but PH-2 as a whole should remain Active because outsider readability, long-gap robustness, and broader evidence-strength questions remain open.",
+    "stopping_reason": "Local consolidation decision reached and validated against the PH-2 portability evidence field without editing the hardening record directly.",
+    "next_move_if_reopened": "Apply an explicit PH-2 hardening update step that writes back repeated-domain structural portability while keeping the remaining hardening pressures active."
+  },
+  "simple_reasoning_entries": [
+    "This basin consolidates evidence rather than opening another portability probe.",
+    "Repeated-domain portability should be separated from larger PH-2 claims about outsider readability or long-gap robustness.",
+    "The basin stops at a local write-back recommendation, not hardening-record promotion."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-protocol-repeated-domain-vs-broader-claims.md",
+      "artifact-space/validation-ph2-protocol-write-back-boundary.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-not-promoted"
+  }
+}

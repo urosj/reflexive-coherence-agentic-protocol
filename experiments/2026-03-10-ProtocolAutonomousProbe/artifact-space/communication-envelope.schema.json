@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agentic Communication Envelope",
+  "type": "object",
+  "required": [
+    "actor",
+    "identity",
+    "date",
+    "aspect",
+    "tension_basin",
+    "summary",
+    "related_reasoning_artifact"
+  ],
+  "properties": {
+    "actor": { "type": "string" },
+    "identity": { "type": "string" },
+    "date": { "type": "string" },
+    "aspect": {
+      "type": "string",
+      "enum": ["proposal", "implementation", "validation", "mixed"]
+    },
+    "tension_basin": { "type": "string" },
+    "target_artifacts": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "summary": { "type": "string" },
+    "action_request": { "type": "string" },
+    "related_reasoning_artifact": { "type": "string" }
+  }
+}

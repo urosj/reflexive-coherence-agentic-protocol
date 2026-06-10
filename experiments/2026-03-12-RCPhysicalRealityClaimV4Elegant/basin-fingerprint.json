@@ -1,0 +1,68 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "compact continuation basin for the bounded RC physical-reality claim"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v4-elegant/README.md",
+    "../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../protocols/v4-elegant/bootstrap-v4-elegant.md",
+    "../2026-03-12-RCPhysicalRealityStressTest/basin-fingerprint.json",
+    "../2026-03-12-RCPhysicalRealityStressTest/artifact-space/interpretation-rc-physical-reality-v4-handoff-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the compact RC reality-claim continuation basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Observed Reality Pushes Back",
+    "Mathematics Does Not Forgive",
+    "Living Matter Is Already Doing It"
+  ],
+  "resolved_concerns": [
+    "rc-bounded-physical-reality-claim"
+  ],
+  "active_tension_basins": [
+    "compact-proof-boundary"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-rc-bounded-physical-reality-proof-package-we-can-build.md",
+    "stopping_reason": "the bounded claim was stated compactly, validated from multiple angles, and interpreted without reopening the exploration basin",
+    "next_move_if_reopened": "test the bounded claim against a concrete biological or self-organizing case study rather than rearguing claim level"
+  },
+  "simple_reasoning_entries": [
+    "The theory can describe known physical reality as an effective geometric account of conserved, self-organizing, attractor-forming systems.",
+    "The strongest current scope is living or agent-like physical systems and related self-organizing matter.",
+    "The open empirical boundary remains explicit: the theory is not yet universal complete physics."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-rc-bounded-physical-reality-proof-package-if-you-insist.md",
+      "artifact-space/validation-rc-bounded-physical-reality-proof-package-observed-reality.md",
+      "artifact-space/validation-rc-bounded-physical-reality-proof-package-math-does-not-forgive.md",
+      "artifact-space/validation-rc-bounded-physical-reality-proof-package-living-matter.md",
+      "artifact-space/validation-rc-bounded-physical-reality-proof-package-remind-me.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local-compact-claim"
+  }
+}

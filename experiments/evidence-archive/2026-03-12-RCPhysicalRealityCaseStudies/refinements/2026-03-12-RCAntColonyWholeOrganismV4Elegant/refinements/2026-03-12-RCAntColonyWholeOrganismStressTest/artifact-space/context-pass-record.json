@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-RCAntColonyWholeOrganismStressTest",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "the compact ant claim already exists and is now the direct target",
+    "the basin uses materially different pressure from phase, reproduction, boundary, and scale angles",
+    "the output may phase-condition wording rather than reject the whole case"
+  ],
+  "named_tension": "Does the compact ant superorganism claim survive renewed challenge, or does it need stronger phase-conditioning?",
+  "budget_grounding": [
+    "one renewed proposal plus four validations is enough because the parent and child basins already exist",
+    "the basin needs both positive and contradictory pressure before it closes"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin reopens a compact claim under v3 as allowed by the nested continuation rules."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

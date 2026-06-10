@@ -1,0 +1,281 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-15-MultiAuthorCrossDisciplineTheory",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-MultiAuthorCrossDisciplineTheory",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 1.0
+    },
+    {
+      "id": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v0-3-theory-domain-test-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "validation:validation-theory-domain-consistency-mathematician-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-consistency-mathematician-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "validation:validation-theory-domain-analogy-physicist-physicist",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-analogy-physicist-physicist.md",
+      "status": "recorded",
+      "agent": "Physicist",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "validation:validation-theory-domain-epistemology-philosopher-philosopher",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-epistemology-philosopher-philosopher.md",
+      "status": "recorded",
+      "agent": "Philosopher",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "validation:validation-theory-domain-social-dynamics-sociologist-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-social-dynamics-sociologist-sociologist.md",
+      "status": "recorded",
+      "agent": "Sociologist",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "validation:validation-theory-domain-prestige-drift-mechanism-design-critic-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-prestige-drift-mechanism-design-critic-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-theory-domain-validation-synthesis-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.0
+    },
+    {
+      "id": "implementation:implementation-theory-domain-v0-3-activation-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-theory-domain-v0-3-activation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 1.0,
+      "last_budget_allocation_at": "2026-04-15T09:52:12Z",
+      "last_budget_allocation_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-established-theory-method-baseline",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-established-theory-method-baseline.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.25,
+      "last_budget_allocation_at": "2026-04-15T09:58:59Z",
+      "last_budget_allocation_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-theory-domain-first-comparison-pass-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.75,
+      "last_budget_allocation_at": "2026-04-15T09:59:03Z",
+      "last_budget_allocation_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-theory-domain-first-comparison-consistency-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-first-comparison-consistency-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-theory-domain-first-comparison-analogy-physicist",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-first-comparison-analogy-physicist.md",
+      "status": "recorded",
+      "agent": "Physicist",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-theory-domain-first-comparison-epistemology-philosopher",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-first-comparison-epistemology-philosopher.md",
+      "status": "recorded",
+      "agent": "Philosopher",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-theory-domain-first-comparison-social-dynamics-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-first-comparison-social-dynamics-sociologist.md",
+      "status": "recorded",
+      "agent": "Sociologist",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-theory-domain-first-comparison-prestige-drift-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-theory-domain-first-comparison-prestige-drift-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-theory-domain-first-comparison-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-theory-domain-first-comparison-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-theory-domain-consistency-mathematician-mathematician",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-theory-domain-analogy-physicist-physicist",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-theory-domain-epistemology-philosopher-philosopher",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-theory-domain-social-dynamics-sociologist-sociologist",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-theory-domain-prestige-drift-mechanism-design-critic-mechanism-design-critic",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-theory-domain-consistency-mathematician-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-theory-domain-analogy-physicist-physicist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-theory-domain-epistemology-philosopher-philosopher",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-theory-domain-social-dynamics-sociologist-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-validation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-theory-domain-prestige-drift-mechanism-design-critic-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-theory-domain-v0-3-activation-qingxu",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "target": "proposal:proposal-v0-3-theory-domain-test-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "target": "artifact:artifact-established-theory-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-theory-domain-first-comparison-consistency-mathematician",
+      "target": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-theory-domain-first-comparison-analogy-physicist",
+      "target": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-theory-domain-first-comparison-epistemology-philosopher",
+      "target": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-theory-domain-first-comparison-social-dynamics-sociologist",
+      "target": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-theory-domain-first-comparison-prestige-drift-mechanism-design-critic",
+      "target": "implementation:implementation-theory-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-theory-domain-first-comparison-validation-synthesis-qingxu",
+      "target": "validation:validation-theory-domain-first-comparison-prestige-drift-mechanism-design-critic",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Multi-Author Cross-Discipline Theory",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T10:01:51Z",
+    "last_cli_write_epoch": 1776247311.7594125,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-04-15T09:51:57Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-first-slice",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "subtract-from-basin-balance",
+      "initial_budget": 3.0
+    }
+  }
+}

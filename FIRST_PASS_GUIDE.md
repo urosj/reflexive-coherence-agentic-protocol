@@ -1,0 +1,125 @@
+# First Pass Guide
+
+This guide is for a reader encountering the agentic protocol repository for the
+first time. It gives one coherent path without requiring every experiment or
+theory file up front.
+
+## 1. Understand The Problem
+
+Start with [README.md](README.md).
+
+The central problem is how multiple agents can explore a problem space,
+disagree, branch, validate, and still leave behind work that remains coherent
+after the original author or agent is gone.
+
+Track these terms:
+
+- `basin`: a bounded inquiry field with artifacts, relations, and continuation
+  state;
+- `artifact`: a proposal, implementation, validation, interpretation, or related
+  record;
+- `returnability`: the ability for a later participant to re-enter the work;
+- `promotion`: movement from local basin result into a stable protocol or guide;
+- `tension`: a meaningful obstruction to coherence, claim strength, or
+  continuation.
+
+## 2. Use The Protocol Selector
+
+Read [protocols/README.md](protocols/README.md).
+
+That file is the current selector layer. It explains when to use the compact
+`v4-elegant` path, when to use the heavier explicit `v3` path, and how the
+hardening frontier relates to both.
+
+For most new bounded protocol runs, continue to:
+
+- [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
+- [protocols/v4-elegant/experiment-start-guide.md](protocols/v4-elegant/experiment-start-guide.md)
+
+Use the `v3` materials when the basin needs more explicit machinery:
+
+- [protocols/v3/README.md](protocols/v3/README.md)
+- [protocols/v3/experiment-start-guide.md](protocols/v3/experiment-start-guide.md)
+
+## 3. Learn The Artifact Loop
+
+Read the relevant artifact templates under:
+
+- [protocols/v4-elegant/templates/](protocols/v4-elegant/templates/)
+- [protocols/v3/templates/](protocols/v3/templates/)
+
+The main loop is:
+
+```text
+proposal -> implementation -> validation -> interpretation
+```
+
+The important distinction is that validation is not a decorative sign-off. It is
+where the protocol records what did or did not hold under pressure.
+
+## 4. See How Structure Is Maintained
+
+Read the implementation specifications in order:
+
+1. [implementation/specifications/rc-basins-cli-v0.1.md](implementation/specifications/rc-basins-cli-v0.1.md)
+2. [implementation/specifications/rc-basins-cli-v0.2.md](implementation/specifications/rc-basins-cli-v0.2.md)
+3. [implementation/specifications/rc-basins-cli-v0.3.md](implementation/specifications/rc-basins-cli-v0.3.md)
+
+Then inspect:
+
+- [implementation/src/rc_basins_cli.py](implementation/src/rc_basins_cli.py)
+- [implementation/src/protocol_lint.py](implementation/src/protocol_lint.py)
+- [implementation/specifications/protocol-lint-v2.md](implementation/specifications/protocol-lint-v2.md)
+
+The authority split matters:
+
+- markdown carries local semantic meaning;
+- `graph.json` carries global artifact and relation structure;
+- the CLI mutates structural support surfaces;
+- humans and agents still own interpretation and claim strength.
+
+## 5. Read A Live Evidence Path
+
+Use these basins to see how the protocol changed under use:
+
+1. [experiments/2026-03-10-ProtocolAutonomousProbe/README.md](experiments/2026-03-10-ProtocolAutonomousProbe/README.md)
+2. [experiments/2026-03-12-RCPhysicalRealityClaimV4Elegant/README.md](experiments/2026-03-12-RCPhysicalRealityClaimV4Elegant/README.md)
+3. [implementation/basins/2026-03-18-RCBasinsCliV01/README.md](implementation/basins/2026-03-18-RCBasinsCliV01/README.md)
+4. [implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md](implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md)
+5. [experiments/2026-04-15-V03DomainFitBudgetProbe/README.md](experiments/2026-04-15-V03DomainFitBudgetProbe/README.md)
+
+Do not try to read every iteration first. Start with each basin README, then
+open the artifact index or the latest interpretation when you need detail.
+
+## 6. Add The Theory Layer
+
+Read:
+
+- [theory/README.md](theory/README.md)
+- [theory/2026-02-CoherenceEngineering-v1.md](theory/2026-02-CoherenceEngineering-v1.md)
+- [theory/2026-01-LanguageOfBecoming.md](theory/2026-01-LanguageOfBecoming.md)
+- [theory/2026-01-LoB-Reinforcement.md](theory/2026-01-LoB-Reinforcement.md)
+
+The theory layer explains why the repository treats structure, continuation,
+validation, and returnability as part of the work rather than as after-the-fact
+documentation.
+
+For a speculative orientation after the core path, read
+[VISION-Qingxu.md](VISION-Qingxu.md). It is not a solved-system claim; it shows
+how the protocol, Arc of Becoming, and graph-based basin infrastructure could
+be used in broader domains.
+
+## 7. What To Do After The First Pass
+
+If you are protocol-oriented, compare `v3`, `v4-elegant`, and the hardening
+files.
+
+If you are implementation-oriented, run the CLI on a temporary basin and inspect
+the graph, fingerprint, and generated artifact index.
+
+If you are research-oriented, follow one experiment basin from proposal through
+validation and interpretation, then check whether the promoted README summary is
+as strong as the evidence permits.
+
+If you want to contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md) and
+keep claim limits visible.

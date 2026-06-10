@@ -1,0 +1,300 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-15-RefinementRegimeIntentSelection",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-RefinementRegimeIntentSelection",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-refinement-regime-intent-selection-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-refinement-regime-intent-selection-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-intent-selection-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-intent-selection-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-intent-selection-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-intent-selection-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-intent-selection-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-intent-selection-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-intent-selection-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-intent-selection-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-regime-intent-selection-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-regime-inheritance-exception-evolution-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-regime-inheritance-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-regime-inheritance-default-and-exception-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-implementation-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-implementation-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-implementation-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-implementation-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-implementation-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-implementation-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-regime-inheritance-implementation-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-inheritance-implementation-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-regime-inheritance-implementation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-regime-inheritance-implementation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-regime-intent-selection-engineering-engineer",
+      "target": "proposal:proposal-refinement-regime-intent-selection-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-intent-selection-currency-mechanism-design-critic",
+      "target": "proposal:proposal-refinement-regime-intent-selection-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-intent-selection-governance-protocol-governance-critic",
+      "target": "proposal:proposal-refinement-regime-intent-selection-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-intent-selection-legibility-ux-engineer",
+      "target": "proposal:proposal-refinement-regime-intent-selection-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-intent-selection-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-intent-selection-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-intent-selection-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-intent-selection-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "target": "interpretation:interpretation-regime-intent-selection-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-currency-mechanism-design-critic",
+      "target": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-legibility-ux-engineer",
+      "target": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-governance-protocol-governance-critic",
+      "target": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-engineering-engineer",
+      "target": "proposal:proposal-regime-inheritance-exception-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "target": "interpretation:interpretation-regime-inheritance-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-implementation-legibility-ux-engineer",
+      "target": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-implementation-currency-mechanism-design-critic",
+      "target": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-implementation-engineering-engineer",
+      "target": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-inheritance-implementation-governance-protocol-governance-critic",
+      "target": "implementation:implementation-regime-inheritance-default-and-exception-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-implementation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-implementation-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-implementation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-implementation-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-implementation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-implementation-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-regime-inheritance-implementation-synthesis-qingxu",
+      "target": "validation:validation-regime-inheritance-implementation-legibility-ux-engineer",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Refinement Regime Intent Selection",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T14:37:18Z",
+    "last_cli_write_epoch": 1776263838.833903
+  }
+}

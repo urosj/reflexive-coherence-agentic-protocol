@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "v4-elegant comparison basin for identifying the main issues of agentic development"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/v4-elegant/README.md",
+    "../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../protocols/v4-elegant/entry-paths.md",
+    "../../protocols/v4-elegant/bootstrap-v4-elegant.md",
+    "../../protocols/v4-elegant/agent-protocol-instructions-v4-elegant.md",
+    "agent-two-identity.md",
+    "agent-three-identity.md",
+    "agent-self-identity.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the v4-elegant basin.",
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "I Meant To Think This Through",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "agentic-development-main-issues"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Use the same top-three ranking as the paired v3 basin: task contracts, evaluation and observability, then continuity of context-memory-coordination.",
+    "stopping_reason": "Compact basin reached local consensus without needing heavier inline explanation.",
+    "next_move_if_reopened": "Re-test compactness on a more contested or domain-specific agent-development question."
+  },
+  "simple_reasoning_entries": [
+    "This basin kept the same stable subject slug as the paired v3 basin so the comparison stays honest.",
+    "Compact bodies were sufficient because the disagreement stayed narrow and support surfaces stayed synchronized.",
+    "The final top three matched the v3 basin even though the artifact grammar was lighter."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-agentic-development-main-issues-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-agentic-development-main-issues-remind-me.md"
+    ],
+    "current_acceptance_state": "interpreted"
+  }
+}

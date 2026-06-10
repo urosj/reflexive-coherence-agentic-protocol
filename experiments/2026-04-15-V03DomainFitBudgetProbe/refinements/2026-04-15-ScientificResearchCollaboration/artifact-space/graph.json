@@ -1,0 +1,493 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-15-ScientificResearchCollaboration",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-ScientificResearchCollaboration",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 2.25
+    },
+    {
+      "id": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v0-3-research-domain-test-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.0,
+      "last_weight_update_at": "2026-04-15T12:43:03Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-established-research-method-baseline",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-established-research-method-baseline.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.2,
+      "last_weight_update_at": "2026-04-15T13:29:28Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-domain-first-comparison-pass-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-04-15T13:29:25Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-activation-order-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-activation-order-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.05,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-methodology-statistician",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-methodology-statistician.md",
+      "status": "recorded",
+      "agent": "Statistician",
+      "date": "2026-04-15",
+      "weight": 0.12,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-reproducibility-meta-science-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-reproducibility-meta-science-critic.md",
+      "status": "recorded",
+      "agent": "Meta-Science-Critic",
+      "date": "2026-04-15",
+      "weight": 0.12,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-operations-research-operations-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-operations-research-operations-critic.md",
+      "status": "recorded",
+      "agent": "Research-Operations-Critic",
+      "date": "2026-04-15",
+      "weight": 0.1,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.12,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.1,
+      "last_weight_update_at": "2026-04-15T13:13:31Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-domain-proposal-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-04-15T13:29:21Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-split-weight-surface-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-split-weight-surface-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.05,
+      "last_weight_update_at": "2026-04-15T13:13:32Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-implementation-methodology-statistician",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-implementation-methodology-statistician.md",
+      "status": "recorded",
+      "agent": "Statistician",
+      "date": "2026-04-15",
+      "weight": 0.15,
+      "last_weight_update_at": "2026-04-15T13:29:48Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-implementation-reproducibility-meta-science-critic.md",
+      "status": "recorded",
+      "agent": "Meta-Science-Critic",
+      "date": "2026-04-15",
+      "weight": 0.25,
+      "last_weight_update_at": "2026-04-15T13:29:33Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-implementation-collaboration-research-operations-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-implementation-collaboration-research-operations-critic.md",
+      "status": "recorded",
+      "agent": "Research-Operations-Critic",
+      "date": "2026-04-15",
+      "weight": 0.23,
+      "last_weight_update_at": "2026-04-15T13:29:37Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-implementation-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.15,
+      "last_weight_update_at": "2026-04-15T13:29:45Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-research-domain-implementation-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-domain-implementation-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.18,
+      "last_weight_update_at": "2026-04-15T13:29:41Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-domain-implementation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.95,
+      "last_weight_update_at": "2026-04-15T13:29:18Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-04-15-ResearchOperationalReplay",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-ResearchOperationalReplay/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 0.75
+    },
+    {
+      "id": "interpretation:interpretation-research-operational-replay-descendant-resolution-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-operational-replay-descendant-resolution-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-regime-intent-selection-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-regime-intent-selection-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "target": "artifact:artifact-established-research-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-activation-order-retrospective-qingxu",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-methodology-statistician",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-reproducibility-meta-science-critic",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-operations-research-operations-critic",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-incentives-mechanism-design-critic",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-auditability-ux-auditability-reviewer",
+      "target": "proposal:proposal-v0-3-research-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-activation-order-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-split-weight-surface-retrospective-qingxu",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-methodology-statistician",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-methodology-statistician",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-methodology-statistician",
+      "target": "artifact:artifact-established-research-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "target": "artifact:artifact-established-research-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "target": "validation:validation-activation-order-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "target": "validation:validation-split-weight-surface-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-collaboration-research-operations-critic",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-collaboration-research-operations-critic",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-collaboration-research-operations-critic",
+      "target": "artifact:artifact-established-research-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-research-domain-methodology-statistician",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-research-domain-reproducibility-meta-science-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-research-domain-incentives-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-research-domain-operations-research-operations-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-research-domain-auditability-ux-auditability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-activation-order-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "target": "validation:validation-split-weight-surface-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-auditability-ux-auditability-reviewer",
+      "target": "implementation:implementation-research-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-auditability-ux-auditability-reviewer",
+      "target": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-domain-implementation-auditability-ux-auditability-reviewer",
+      "target": "artifact:artifact-established-research-method-baseline",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-implementation-methodology-statistician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-implementation-reproducibility-meta-science-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-implementation-collaboration-research-operations-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-implementation-incentives-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-implementation-auditability-ux-auditability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-methodology-statistician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-reproducibility-meta-science-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-operations-research-operations-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-incentives-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-research-domain-auditability-ux-auditability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-04-15-ResearchOperationalReplay",
+      "target": "basin:2026-04-15-ScientificResearchCollaboration",
+      "type": "refines",
+      "weight": 0.75,
+      "current_budget_transfer": 0.75,
+      "accumulated_budget_transfer": 0.75,
+      "transfer_count": 1,
+      "last_budget_transfer_at": "2026-04-15T15:21:15Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-descendant-resolution-qingxu",
+      "target": "interpretation:interpretation-research-domain-implementation-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-operational-replay-descendant-resolution-qingxu",
+      "target": "basin:2026-04-15-ResearchOperationalReplay",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-regime-intent-selection-retrospective-qingxu",
+      "target": "interpretation:interpretation-research-operational-replay-descendant-resolution-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Scientific Research Collaboration",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T15:21:15Z",
+    "last_cli_write_epoch": 1776266475.4752233,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-04-15T12:31:29Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "artifact_weight_mode": "basin-local-guidance",
+      "initial_budget": 3.0
+    }
+  }
+}

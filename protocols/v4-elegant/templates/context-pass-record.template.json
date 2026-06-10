@@ -1,0 +1,21 @@
+{
+  "artifact": {
+    "name": "context-pass-record",
+    "file": "context-pass-record.json",
+    "agent": "No Fixed Point",
+    "date": "YYYY-MM-DD",
+    "status": "recorded",
+    "scope": "startup context pass for the basin"
+  },
+  "purpose": "Record the startup context pass before the first proposal.",
+  "tension": "[startup tension]",
+  "mode": "lightweight",
+  "grounded_budgets": {
+    "open_proposals_per_tension": 3,
+    "open_counter_paths_per_tension": 2
+  },
+  "rule_conflicts_checked": [
+    "[conflict check result]"
+  ],
+  "result": "proceed"
+}

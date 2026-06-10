@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-RCPhysicalRealityStressTest",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "eight declared identities are expected to contribute pressure",
+    "the basin compares several rival readings of the same theory claim",
+    "the basin is explicitly preparing a later v4-elegant continuation rather than closing on first local confidence"
+  ],
+  "named_tension": "What kind of physical-reality claim can the RC identity-choice-abundance paper actually support?",
+  "budget_grounding": [
+    "the basin needs enough room to compare universal, effective, and metaphor-only readings under pressure",
+    "one diagnosis chain, three rival proposals, and one consolidation chain are sufficient for local narrowing"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin stays local, uses current v3 chain grammar, and explicitly defers compact continuation until after the deep reduction gate."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

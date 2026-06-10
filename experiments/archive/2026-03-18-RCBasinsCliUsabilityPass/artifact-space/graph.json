@@ -1,0 +1,69 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliUsabilityPass",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliUsabilityPass",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "implementation:implementation-usability-pass-we-can-probably-build-that",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-usability-pass-we-can-probably-build-that.md",
+      "status": "recorded",
+      "agent": "We Can Probably Build That",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-usability-pass-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-usability-pass-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-usability-pass-structure-if-you-insist-on-first-principles",
+      "kind": "validation",
+      "path": "artifact-space/validation-usability-pass-structure-if-you-insist-on-first-principles.md",
+      "status": "recorded",
+      "agent": "If You Insist On First Principles",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-usability-pass-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-usability-pass-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-usability-pass-structure-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-usability-pass-we-can-probably-build-that",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-usability-pass-qingxu",
+      "target": "proposal:proposal-usability-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-usability-pass-qingxu",
+      "target": "validation:validation-usability-pass-structure-if-you-insist-on-first-principles",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI Usability Pass",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T16:45:40Z",
+    "last_cli_write_epoch": 1773852340.6749332
+  }
+}

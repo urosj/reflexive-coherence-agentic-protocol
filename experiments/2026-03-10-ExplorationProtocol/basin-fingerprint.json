@@ -1,0 +1,146 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-10",
+    "status": "proposed",
+    "aspect": "implementation",
+    "scope": "Experiment-level geometric summary for 2026-03-10-ExplorationProtocol",
+    "format": "json-metrics"
+  },
+  "depends_on": [
+    "artifact-space/proposal-experiment-basin-refinement-topology-uros.md",
+    "artifact-space/validation-proposal-experiment-basin-refinement-topology-uros-nofixedpoint.md",
+    "artifact-space/implementation-experiment-basin-refinement-topology-nofixedpoint.md",
+    "artifact-space/validation-implementation-experiment-basin-refinement-topology-uros.md",
+    "artifact-space/proposal-basin-fingerprint-nofixedpoint.md",
+    "artifact-space/validation-proposal-basin-fingerprint-nofixedpoint.md",
+    "artifact-space/proposal-basin-fingerprint-json-uros.md",
+    "artifact-space/validation-proposal-basin-fingerprint-json-nofixedpoint.md",
+    "artifact-space/implementation-basin-fingerprint-json-nofixedpoint.md",
+    "bootstrap-a2.md"
+  ],
+  "purpose": "Primary experiment re-entry surface. Metrics-dominant, chain-first, with short reasoning entries.",
+  "orientation_policy": {
+    "primary_entry_surface": true,
+    "machine_readable": true,
+    "chain_first": true,
+    "simple_reasoning_entries_allowed": true,
+    "deprecated_markdown_redirect": "basin-fingerprint.md",
+    "historical_markdown_archive": "basin-fingerprint-markdown-legacy.md"
+  },
+  "current_phase": "Topology resolved for this experiment. The lock-sidecar and JSON-fingerprint proposals are validated, their implementations are live, and the experiment now has simulated identity notes plus a self-driven agent operating guide ahead of field validation.",
+  "counts": {
+    "iterations": 3,
+    "proposals": 7,
+    "implementations": 7,
+    "validations": 12,
+    "mixed": 1
+  },
+  "artifact_states": {
+    "open": [
+      "bootstrap-a2.md",
+      "artifact-ecology.md",
+      "artifact-space/index.md",
+      "artifact-space/implementation-file-lock-sidecar-nofixedpoint.md",
+      "artifact-space/implementation-basin-fingerprint-json-nofixedpoint.md",
+      "agent-protocol-instructions.md",
+      "basin-fingerprint.json"
+    ],
+    "resolved": [
+      "artifact-space/open-question-uros.md"
+    ],
+    "contested": [
+      "artifact-space/proposal-open-artifact-topology.md"
+    ],
+    "deprecated": [
+      "basin-fingerprint.md",
+      "basin-fingerprint-markdown-legacy.md"
+    ],
+    "saturated": []
+  },
+  "active_tension_basins": [
+    {
+      "name": "artifact-locking",
+      "local_basin": "artifact-space/",
+      "state": "implementation-phase",
+      "open_proposals": 0,
+      "open_counter_paths": 0,
+      "pressure_status": "low",
+      "active_artifacts": [
+        "artifact-space/proposal-file-lock-sidecar-uros.md",
+        "artifact-space/validation-proposal-file-lock-sidecar-nofixedpoint.md",
+        "artifact-space/implementation-file-lock-sidecar-nofixedpoint.md"
+      ],
+      "current_direction": "Use `[filename].lock` sidecars during active edits and validate the convention in practice."
+    },
+    {
+      "name": "basin-fingerprint-format",
+      "local_basin": "experiment root plus artifact-space/",
+      "state": "implementation-phase",
+      "open_proposals": 0,
+      "open_counter_paths": 0,
+      "pressure_status": "low",
+      "active_artifacts": [
+        "artifact-space/proposal-basin-fingerprint-json-uros.md",
+        "artifact-space/validation-proposal-basin-fingerprint-json-nofixedpoint.md",
+        "artifact-space/implementation-basin-fingerprint-json-nofixedpoint.md",
+        "basin-fingerprint.json"
+      ],
+      "current_direction": "Use JSON as the primary fingerprint while keeping linked markdown artifacts for fuller reasoning."
+    }
+  ],
+  "resolved_tension_basins": [
+    {
+      "name": "artifact-space-topology",
+      "local_basin": "artifact-space/",
+      "resolution_path": [
+        "artifact-space/open-question-uros.md",
+        "artifact-space/proposal-experiment-basin-refinement-topology-uros.md",
+        "artifact-space/validation-proposal-experiment-basin-refinement-topology-uros-nofixedpoint.md",
+        "artifact-space/implementation-experiment-basin-refinement-topology-nofixedpoint.md",
+        "artifact-space/validation-implementation-experiment-basin-refinement-topology-uros.md"
+      ],
+      "historical_counter_path": [
+        "artifact-space/proposal-open-artifact-topology.md",
+        "artifact-space/validation-proposal-open-artifact-topology-uros.md"
+      ],
+      "resolution_note": "Resolved in favor of experiment-first topology for this experiment."
+    }
+  ],
+  "refinement_basins": [
+    {
+      "path": "artifact-space/",
+      "purpose": "topology, fingerprint-format, and artifact-coordination thread",
+      "artifact_count": 17,
+      "entry_surface": "artifact-space/index.md",
+      "pressure_note": "This remains the densest local basin in the experiment."
+    }
+  ],
+  "directional_summary": {
+    "highest_pressure_basin": "artifact-locking",
+    "highest_pressure_note": "Pressure is still low; the basin is active mainly because implementation now needs field validation.",
+    "most_recent_validated_direction": "experiment-first topology accepted in implementation form; JSON validated as the better primary fingerprint format; sidecar locks validated as the first editing convention",
+    "most_recent_contradictory_direction": "artifact-space/validation-proposal-open-artifact-topology-uros.md",
+    "next_moves": [
+      "validate basin-fingerprint.json, artifact-space/index.md, and agent-protocol-instructions.md in simulated re-entry use",
+      "validate implementation-file-lock-sidecar-nofixedpoint.md during an actual shared edit",
+      "run simulated multi-identity agents using agent-one-identity.md and agent-two-identity.md",
+      "refine stale-lock and schema-variation rules only if live use shows friction"
+    ]
+  },
+  "simple_reasoning_entries": [
+    "The topology question is resolved for this experiment.",
+    "The active open issues are now operational rather than structural.",
+    "The lock-sidecar and JSON-fingerprint directions have positive proposal-level validation and live implementation artifacts.",
+    "The experiment now also has explicit simulated identity notes and a self-driven operating guide for agents.",
+    "The fingerprint is primarily metrics and state, so JSON is a better primary form than markdown.",
+    "The JSON file does not replace the reasoning chain; it points back into it."
+  ],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "open"
+  }
+}

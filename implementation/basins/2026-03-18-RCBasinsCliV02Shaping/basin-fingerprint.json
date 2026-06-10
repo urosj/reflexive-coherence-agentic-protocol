@@ -1,0 +1,74 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "RC Basins CLI V0.2 Shaping"
+  },
+  "depends_on": [
+    "../../specifications/rc-basins-cli-v0.1.md",
+    "../../specifications/rc-basins-cli-v0.2.md",
+    "../2026-03-18-RCBasinsCliV01/basin-fingerprint.json",
+    "../../../theory/2025-12-GRC-V2.md",
+    "../../../theory/2026-01-RC-Distance-v4.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the first shaping basin of rc-basins-cli v0.2.",
+  "iterations_run": 8,
+  "counts": {
+    "iterations": 8,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter",
+    "We Can Probably Build That",
+    "We Should Probably Break This First"
+  ],
+  "resolved_concerns": [
+    "same-cli-vs-forked-cli",
+    "capability-negotiation-vs-command-flags",
+    "budgets-and-flows-deferred-to-v0-3",
+    "v0-2-not-a-solution-to-delegated-obedience"
+  ],
+  "active_tension_basins": [
+    "current-agents-operationalize-structure-under-delegation"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Rc-basins-cli v0.2 now has a landed capability-negotiation and explicit-upgrade foundation, which is the correct structural base before budgets and flows are introduced.",
+    "stopping_reason": "The capability foundation is implemented locally and validated on the shaping basin itself. Live delegation failure now indicates the next limit is current-agent behavior under delegated execution, not a missing v0.2 tooling feature, and the dynamic weighting layer is separately deferred to v0.3.",
+    "next_move_if_reopened": "Only reopen v0.2 if future live usage exposes a bounded tooling weakness in capability negotiation, explicit upgrades, or capability-aware support surfaces rather than another delegation-obedience failure."
+  },
+  "simple_reasoning_entries": [
+    "Per-command version flags would make documentation and help surfaces drift.",
+    "A second binary would fork the interaction model too early.",
+    "The same CLI should inspect basin-declared capabilities and expose upgrades explicitly.",
+    "The first useful v0.2 landing is explicit structural regime state, not dynamic weighting.",
+    "Current agents can still understand the protocol intellectually while failing to operationalize structural constraints during delegation."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-versioning-boundary-if-you-insist-on-first-principles.md",
+      "artifact-space/validation-operator-legibility-this-should-feel-easier-to-enter.md",
+      "artifact-space/validation-upgrade-path-we-should-probably-break-this-first.md",
+      "artifact-space/validation-delegation-boundary-we-should-probably-break-this-first.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "v0.2-complete-local"
+  },
+  "structural_regime": {
+    "schema_version": "0.2",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation"
+    ]
+  }
+}

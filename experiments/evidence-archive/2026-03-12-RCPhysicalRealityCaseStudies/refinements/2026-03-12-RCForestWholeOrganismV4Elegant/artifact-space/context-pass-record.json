@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-RCForestWholeOrganismV4Elegant",
+  "date": "2026-03-12",
+  "agent": "No Fixed Point",
+  "context_pass_mode_used": "compact",
+  "gating_factors": [
+    "the parent basin already separated the forest case from the ant-colony case",
+    "the open boundary is known and must be preserved, not rediscovered",
+    "the compact claim is expected to hand off to a nested stress basin afterward"
+  ],
+  "named_tension": "Can the forest whole-organism claim stay compact without losing its porous-boundary truth conditions?",
+  "budget_grounding": [
+    "one compact proposal and one proof package are enough because the forest case was already explored in the parent basin",
+    "five validations are enough to keep the compact claim honest before renewed nested challenge"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "This basin is a bounded continuation of the parent v3 basin and keeps the open boundary visible before renewed pressure."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

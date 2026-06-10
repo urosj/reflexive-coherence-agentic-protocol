@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Nested implementation example for graph-driven structure over the PH-2 portability line"
+  },
+  "depends_on": [
+    "../../../../protocols/README.md",
+    "../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../protocols/v3/machine-readable-boundary.md",
+    "../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/proposal-graph-structure-protocol-extension-qingxu.md",
+    "../../../2026-03-18-PH2StructuralPortabilityProbe/basin-fingerprint.json",
+    "../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/basin-fingerprint.json",
+    "../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2UrbanPlanningPortabilityProbe/basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the graph implementation example. Tests whether a graph sidecar over the PH-2 portability line improves global structure handling without replacing markdown semantics.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "We Can Probably Build That",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter"
+  ],
+  "resolved_concerns": [
+    "graph-sidecar-feasibility",
+    "spider-walk-usability",
+    "graph-markdown-authority-split"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "A graph sidecar over the PH-2 portability line is feasible and gives a cleaner spider walk over basin-family structure, provided markdown keeps authority over local semantic meaning.",
+    "stopping_reason": "The child basin completed a concrete graph example, validated it structurally and for traversal, and stopped at implementation-evidence strength only.",
+    "next_move_if_reopened": "Test the same graph layer over a second large basin family or move from example graph to reusable graph registry design."
+  },
+  "simple_reasoning_entries": [
+    "The graph example is strongest when it encodes cross-basin relations and weighted traversal, not local prose meaning.",
+    "The PH-2 portability line is large enough to expose maintenance pressure and spider-walk value.",
+    "The result supports more testing, not protocol integration yet."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-graph-structure-implementation-example-if-you-insist.md",
+      "artifact-space/validation-graph-structure-implementation-example-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-positive"
+  }
+}

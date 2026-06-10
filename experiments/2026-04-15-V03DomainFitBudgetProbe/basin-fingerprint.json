@@ -1,0 +1,94 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "V0.3 Domain Fit Budget Probe"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for a real `v0.3` test basin built around the domain-fit comparison paper and the question of whether bounded budget geometry improves comparative inquiry.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 18,
+  "counts": {
+    "iterations": 18,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 11,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "root-comparison-proposal-now-supported-locally",
+    "show-budget-operator-navigation-evidence-recorded",
+    "root-operator-surface-strengthened-by-split-migration"
+  ],
+  "active_tension_basins": [
+    {
+      "name": "comparative-clarity-vs-budget-decoration",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "descriptive-budget-vs-scoreboard-drift",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The root proposal now passes locally: the current three-domain set is enough to show that `v0.3` added real parent-level comparative geometry here, the repaired tooling line supports repeated startup and bounded closure without fresh structural drift, live Smith feedback confirms that `show-budget` changes operator investigation behavior in practice, and the root itself now has a usable split-mode artifact surface.",
+    "stopping_reason": "The basin now has three supported domain examples, a non-flat and conserved parent distribution, an explicit root-local weight surface, and no root ambiguity strong enough to require a fourth domain by default.",
+    "next_move_if_reopened": "Open a fourth domain only for a specific unresolved contrast, not by inertia."
+  },
+  "simple_reasoning_entries": [
+    "A synthetic budget demo would prove command execution but not real comparative value.",
+    "The domain-fit paper already contains multiple candidate domains with uneven strength and real comparative pressure.",
+    "That makes it a better first `v0.3` test because the ledger has a real differentiation problem to face.",
+    "Opening one child basin per candidate domain gives the parent ledger a real redistribution problem rather than a decorative ranking surface.",
+    "The current exploratory setup still began from a `v0.1`-style stance before budget was active, but the root basin is now in a real budgeted phase rather than only a planned one.",
+    "The first child domain now supports `v0.3` locally, giving the root basin a real bounded example rather than only an opened branch.",
+    "The second child should test the improved split-mode line directly so the root can compare not only domains but also internal v0.3 semantics under live use.",
+    "That second branch was activated too early, so the current research-domain implementation should be read as pilot evidence until domain-local validation catches up.",
+    "The repaired proposal-validation line now supports the research domain locally without over-claiming that the current implementation pass is already an accepted second example.",
+    "The focused implementation-validation line strengthened the research branch as a replayable pilot and opened a real operational refinement gap before the root could treat it as a finished second supported example.",
+    "That replay refinement has now been repaired under the new regime-inheritance tooling, so the root comparison now holds two supported domain examples rather than one example and one open pilot.",
+    "The later split-mode descendant transfer repair has now also been applied inside the research branch, so the comparison now shows both a repaired descendant regime and a real replay-child budget commitment at the parent ledger.",
+    "That historical replay-child mismatch has now been reconciled too, so the second domain example no longer depends on a parent-funded / child-empty interpretation gap.",
+    "A third negotiation-domain branch was opened under the repaired path specifically to test whether the latest tooling line now supports smooth new-domain startup without fresh structural drift.",
+    "That third branch now supports `v0.3` locally as well, so the current comparison holds three supported examples rather than two examples and one fresh startup probe.",
+    "The root proposal now passes locally on that evidence: the parent layer gained real comparative value rather than merely echoing judgments already visible in the prose.",
+    "A later Smith readback confirmed that `show-budget` changed the investigation path directly by exposing allocation pattern, conservation, and likely starting points without manual graph reconstruction.",
+    "The root itself was then migrated into split mode as a recovery move so that parent-level artifacts, not only child budgets, would become an explicit re-entry surface."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-root-budget-activation-boundary-qingxu-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 10.0,
+    "current_root_budget": 2.0,
+    "child_basin_budget_total": 8.0,
+    "tracked_total": 10.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 1.000000001,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

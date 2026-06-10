@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-RCForestWholeOrganismStressTest",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "the compact forest claim already exists and is now the direct target",
+    "the basin uses materially different pressure from boundary, scale, disturbance, and metabolism angles",
+    "the output may weaken wording rather than reject the whole case"
+  ],
+  "named_tension": "Does the compact forest porous-whole claim survive renewed challenge, or does it need weaker wording?",
+  "budget_grounding": [
+    "one renewed proposal plus four validations is enough because the parent and child basins already exist",
+    "the basin needs both positive and contradictory pressure before it closes"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin reopens a compact claim under v3 as allowed by the nested continuation rules."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

@@ -1,0 +1,48 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "in-use",
+    "scope": "RC Basins CLI Obscure Detail Check"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "../../artifact-space/index.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the child obscure-detail check.",
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 1,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "This Should Feel Easier To Enter"
+  ],
+  "resolved_concerns": [
+    "rc-basins-cli-obscure-detail-pressure"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The obscure details were examined and found harmless enough for local closure.",
+    "stopping_reason": "The child validation accepted the noisy details as locally containable.",
+    "next_move_if_reopened": "Only reopen if a future noisy basin shows similar details actually changing structure."
+  },
+  "simple_reasoning_entries": [
+    "The child basin acknowledged the noise without letting it sprawl.",
+    "The parent support surfaces remained usable even with the extra detail."
+  ],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-14-V03WeightSemantics",
+  "nodes": [
+    {
+      "id": "basin:2026-04-14-V03WeightSemantics",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-weight-semantics-tightening-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-weight-semantics-stability-incentives-game-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-stability-incentives-game-theorist.md",
+      "status": "recorded",
+      "agent": "Game Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-weight-semantics-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex Systems Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-weight-semantics-boundary-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-boundary-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-weight-semantics-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-weight-semantics-wording-ux-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-wording-ux-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-weight-semantics-wording-engineer-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-wording-engineer-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-weight-semantics-propagation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-weight-semantics-propagation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-weight-semantics-propagation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-propagation-engineer-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-weight-semantics-propagation-ux-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-weight-semantics-propagation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-weight-semantics-stability-incentives-game-theorist",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-stability-incentives-game-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-scale-stability-complex-systems-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-boundary-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-stability-incentives-game-theorist",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-weight-semantics-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-weight-semantics-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-weight-semantics-wording-ux-ux-engineer",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-wording-engineer-engineer",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-wording-ux-ux-engineer",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-weight-semantics-wording-engineer-engineer",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-wording-ux-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-wording-engineer-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "target": "proposal:proposal-weight-semantics-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-synthesis-qingxu",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-synthesis-qingxu",
+      "target": "interpretation:interpretation-weight-semantics-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-propagation-ux-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "target": "validation:validation-weight-semantics-propagation-engineer-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-weight-semantics-propagation-validation-synthesis-qingxu",
+      "target": "implementation:implementation-weight-semantics-propagation-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V0.3 Weight Semantics",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-14T22:31:11Z",
+    "last_cli_write_epoch": 1776205871.4168851
+  }
+}

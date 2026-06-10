@@ -1,0 +1,85 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-03-18-RCBasinsCliNextStepHints",
+  "nodes": [
+    {
+      "id": "basin:2026-03-18-RCBasinsCliNextStepHints",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "proposal:proposal-next-step-hints-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-next-step-hints-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "implementation:implementation-next-step-hints-we-can-probably-build-that",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-next-step-hints-we-can-probably-build-that.md",
+      "status": "recorded",
+      "agent": "We Can Probably Build That",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "validation:validation-next-step-hints-structure-if-you-insist-on-first-principles",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-step-hints-structure-if-you-insist-on-first-principles.md",
+      "status": "recorded",
+      "agent": "If You Insist On First Principles",
+      "date": "2026-03-18"
+    },
+    {
+      "id": "interpretation:interpretation-next-step-hints-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-next-step-hints-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-03-18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-next-step-hints-we-can-probably-build-that",
+      "target": "proposal:proposal-next-step-hints-qingxu",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-next-step-hints-structure-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-next-step-hints-we-can-probably-build-that",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-step-hints-structure-if-you-insist-on-first-principles",
+      "target": "implementation:implementation-next-step-hints-we-can-probably-build-that",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-next-step-hints-qingxu",
+      "target": "proposal:proposal-next-step-hints-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-next-step-hints-qingxu",
+      "target": "validation:validation-next-step-hints-structure-if-you-insist-on-first-principles",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-next-step-hints-qingxu",
+      "target": "implementation:implementation-next-step-hints-we-can-probably-build-that",
+      "type": "interprets"
+    }
+  ],
+  "metadata": {
+    "title": "RC Basins CLI Next Step Hints",
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-03-18T16:32:40Z",
+    "last_cli_write_epoch": 1773851560.8601015
+  }
+}

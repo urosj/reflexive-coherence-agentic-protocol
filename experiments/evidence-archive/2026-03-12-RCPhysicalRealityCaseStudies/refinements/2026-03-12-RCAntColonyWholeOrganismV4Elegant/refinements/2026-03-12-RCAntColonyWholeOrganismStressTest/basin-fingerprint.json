@@ -1,0 +1,65 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "renewed v3 challenge basin for the compact ant superorganism claim"
+  },
+  "depends_on": [
+    "../../../../../../protocols/README.md",
+    "../../../../../../protocols/v3/README.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-ant-superorganism-claim-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the renewed ant claim stress basin.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "Boundary Skeptic",
+    "Phase Change Is The Real Test",
+    "Scale Chooses The Organism",
+    "Observed Reality Pushes Back",
+    "Reproduction Picks The Whole"
+  ],
+  "resolved_concerns": [
+    "ant-superorganism-stress-test"
+  ],
+  "active_tension_basins": [
+    "ant-compact-claim-pressure",
+    "ant-phase-reproduction-gap"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-ant-post-stress-claim-qingxu.md",
+    "stopping_reason": "the compact ant claim survived renewed pressure with stronger phase-conditioning but without losing its leading-case status",
+    "next_move_if_reopened": "seek empirical operationalization or compare across ant social forms"
+  },
+  "simple_reasoning_entries": [
+    "The compact ant claim survives renewed stress more strongly than the forest claim.",
+    "Phase and reproduction pressure do not kill the case, but they require explicit conditioning.",
+    "The colony remains the leading whole-organism support case."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ant-superorganism-stress-test-boundary-skeptic.md",
+      "artifact-space/validation-ant-superorganism-stress-test-phase-change-is-the-real-test.md",
+      "artifact-space/validation-ant-superorganism-stress-test-reproduction-picks-the-whole.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-ant-superorganism-stress-test-scale-chooses-the-organism.md"
+    ],
+    "current_acceptance_state": "validated-with-phase-conditioning"
+  }
+}

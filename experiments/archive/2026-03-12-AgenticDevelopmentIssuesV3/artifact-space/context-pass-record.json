@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-AgenticDevelopmentIssuesV3",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "Four operational identities are active at startup.",
+    "The ranking tension is strategically important and ambiguous enough to need explicit criteria.",
+    "The basin is expected to run multiple iterations and feed a side-by-side protocol comparison."
+  ],
+  "named_tension": "agentic-development-main-issues",
+  "budget_grounding": [
+    "Keep one stable concern chain and at most one explicit counter-path so the comparison stays readable.",
+    "Treat the top-three output as a bounded ranking problem rather than an open taxonomy of all agentic failures."
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin uses normal multi-identity evidence, keeps filenames stable, and explicitly avoids protocol promotion."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

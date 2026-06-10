@@ -1,0 +1,468 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-14-RCBasinsCliV03Shaping",
+  "nodes": [
+    {
+      "id": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-budget-reserve-flow-geometry-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-boundary-flow-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-flow-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-phase-usability-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-phase-usability-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-boundary-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-flow-reserve-analogy-physicist",
+      "kind": "validation",
+      "path": "artifact-space/validation-flow-reserve-analogy-physicist.md",
+      "status": "recorded",
+      "agent": "Physicist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-stability-incentives-game-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-stability-incentives-game-theorist.md",
+      "status": "recorded",
+      "agent": "Game Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-flow-topology-graph-science-expert",
+      "kind": "validation",
+      "path": "artifact-space/validation-flow-topology-graph-science-expert.md",
+      "status": "recorded",
+      "agent": "Graph Science Expert",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex Systems Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-boundary-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-boundary-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-phase-auditability-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-phase-auditability-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-process-retrospective-qingxu-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-process-retrospective-qingxu-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-first-slice-local-conservation-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-first-slice-local-conservation-smith",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-slice-local-conservation-smith.md",
+      "status": "recorded",
+      "agent": "Smith",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-first-slice-boundary-flow-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-slice-boundary-flow-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-first-slice-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-slice-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex Systems Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-first-slice-phase-auditability-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-slice-phase-auditability-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-first-slice-focused-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "basin:2026-04-14-V03SupportAndExpressiveness",
+      "kind": "basin",
+      "path": "refinements/2026-04-14-V03SupportAndExpressiveness/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "basin:2026-04-15-V03BasinBudgetArtifactWeightSeparation",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-V03BasinBudgetArtifactWeightSeparation/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "basin:2026-04-15-RefinementRegimeIntentSelection",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-RefinementRegimeIntentSelection/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "basin:2026-04-15-SplitModeDescendantBudgetTransfer",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-SplitModeDescendantBudgetTransfer/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "basin:2026-04-15-ChildLedgerInitializationAfterTransfer",
+      "kind": "basin",
+      "path": "refinements/2026-04-15-ChildLedgerInitializationAfterTransfer/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-v0-3-development-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-v0-3-development-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-boundary-flow-engineer",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-phase-usability-ux-engineer",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-conservation-mathematician",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-flow-reserve-analogy-physicist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-stability-incentives-game-theorist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-flow-topology-graph-science-expert",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-phase-auditability-protocol-governance-critic",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-boundary-flow-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-phase-usability-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-boundary-conservation-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-flow-reserve-analogy-physicist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-stability-incentives-game-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-flow-topology-graph-science-expert",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-scale-stability-complex-systems-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-boundary-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v0-3-multi-agent-evaluation-synthesis-qingxu-qingxu",
+      "target": "validation:validation-phase-auditability-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-boundary-flow-engineer",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-phase-usability-ux-engineer",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-boundary-conservation-mathematician",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-flow-reserve-analogy-physicist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-stability-incentives-game-theorist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-flow-topology-graph-science-expert",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-phase-auditability-protocol-governance-critic",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-process-retrospective-qingxu-qingxu",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-process-retrospective-qingxu-qingxu",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "target": "proposal:proposal-budget-reserve-flow-geometry-qingxu-qingxu",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-first-slice-local-conservation-smith",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-slice-local-conservation-smith",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-first-slice-boundary-flow-engineer",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-slice-boundary-flow-engineer",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-first-slice-phase-auditability-ux-engineer",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-slice-phase-auditability-ux-engineer",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-first-slice-scale-stability-complex-systems-theorist",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-slice-scale-stability-complex-systems-theorist",
+      "target": "implementation:implementation-first-slice-local-conservation-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-first-slice-local-conservation-smith",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-first-slice-boundary-flow-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-first-slice-phase-auditability-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-first-slice-scale-stability-complex-systems-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-04-14-V03SupportAndExpressiveness",
+      "target": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "basin:2026-04-15-V03BasinBudgetArtifactWeightSeparation",
+      "target": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "basin:2026-04-15-RefinementRegimeIntentSelection",
+      "target": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "basin:2026-04-15-SplitModeDescendantBudgetTransfer",
+      "target": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "basin:2026-04-15-ChildLedgerInitializationAfterTransfer",
+      "target": "basin:2026-04-14-RCBasinsCliV03Shaping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "validation:validation-v0-3-development-retrospective-qingxu",
+      "target": "interpretation:interpretation-first-slice-focused-validation-synthesis-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "2026-04-14-RCBasinsCliV03Shaping",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T16:37:26Z",
+    "last_cli_write_epoch": 1776271046.220194
+  }
+}

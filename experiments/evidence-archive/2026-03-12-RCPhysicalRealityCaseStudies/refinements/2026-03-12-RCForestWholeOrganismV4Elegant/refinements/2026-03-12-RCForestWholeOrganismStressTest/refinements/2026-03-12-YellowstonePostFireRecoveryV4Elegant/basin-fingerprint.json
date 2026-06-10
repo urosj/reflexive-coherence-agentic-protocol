@@ -1,0 +1,67 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "measured Yellowstone reburn continuation for the forest post-stress claim"
+  },
+  "depends_on": [
+    "../../../../../../../../protocols/README.md",
+    "../../../../../../../../protocols/V3-to-V4-Transition.md",
+    "../../../../../../../../protocols/v4-elegant/README.md",
+    "../../../../../../../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-forest-post-stress-claim-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the measured Yellowstone reburn sub-case basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "We Can Probably Build That",
+    "Observed Reality Pushes Back",
+    "Disturbance Resets The Field",
+    "Patch Dynamics Says Not Organism",
+    "Carbon Recovery Measures The Whole",
+    "Boundary Skeptic"
+  ],
+  "resolved_concerns": [
+    "yellowstone-reburn-fit"
+  ],
+  "active_tension_basins": [
+    "yellowstone-reburn-fit",
+    "forest-nonwhole-competitor"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-yellowstone-reburn-fit-we-can-build.md",
+    "stopping_reason": "the measured Yellowstone case fits the forest post-stress wording better than the non-whole competitor, but only at regime-whole scale",
+    "next_move_if_reopened": "add another measured fire-recovery case or compare against a non-fire forest transition"
+  },
+  "simple_reasoning_entries": [
+    "The Yellowstone reburn case is measured at stand and carbon-recovery scale, not just individual-tree scale.",
+    "RC regime-whole wording fits the observed process better than a strictly local-unit framing.",
+    "The case does not restore strong literal organism language for forests."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-yellowstone-reburn-fit-observed-reality.md",
+      "artifact-space/validation-yellowstone-reburn-fit-disturbance-resets-the-field.md",
+      "artifact-space/validation-yellowstone-reburn-fit-carbon-recovery-measures-the-whole.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-yellowstone-reburn-fit-patch-dynamics-says-not-organism.md"
+    ],
+    "current_acceptance_state": "validated-local-measured-comparison"
+  }
+}

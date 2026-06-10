@@ -1,0 +1,77 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "v3 case-study basin for testing bounded RC reality claims on forest and ant-colony wholes"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../theory/2025-11-RC-IdentityChoiceAbundance.md",
+    "../2026-03-12-RCPhysicalRealityStressTest/basin-fingerprint.json",
+    "../2026-03-12-RCPhysicalRealityClaimV4Elegant/artifact-space/interpretation-rc-bounded-physical-reality-claim-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the shared forest and ant-colony case-study basin.",
+  "iterations_run": 10,
+  "counts": {
+    "iterations": 10,
+    "proposals": 3,
+    "implementations": 1,
+    "validations": 14,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Observed Reality Pushes Back",
+    "Mathematics Does Not Forgive",
+    "Living Matter Is Already Doing It",
+    "Boundary Skeptic",
+    "Ecology Sees Networks",
+    "Superorganism Is Not A Metaphor",
+    "Disturbance Resets The Field",
+    "Scale Chooses The Organism",
+    "Phase Change Is The Real Test"
+  ],
+  "resolved_concerns": [
+    "rc-case-proof-criteria",
+    "forest-whole-organism-claim",
+    "ant-colony-whole-organism-claim"
+  ],
+  "active_tension_basins": [
+    "rc-case-reality-fit",
+    "whole-organism-boundary",
+    "scale-identity-selection"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-rc-case-study-consolidation-we-can-build.md",
+    "stopping_reason": "the shared case framing narrowed into two case-specific bounded claims and each case is now ready for its own nested refinement basin",
+    "next_move_if_reopened": "add another concrete case or reopen one child case when new contradictory pressure appears"
+  },
+  "simple_reasoning_entries": [
+    "RC should fit whole-system cases only when conserved flows, persistent attractors, disturbance response, and boundary logic are all visible.",
+    "The ant-colony case survives the whole-organism reading more strongly than the forest case.",
+    "The forest case remains viable only with a more porous boundary and longer-timescale interpretation."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-rc-case-study-consolidation-qingxu.md",
+      "artifact-space/validation-rc-case-study-consolidation-mathematics-does-not-forgive.md",
+      "artifact-space/validation-rc-case-study-consolidation-ecology-sees-networks.md",
+      "artifact-space/validation-rc-case-study-consolidation-superorganism-is-not-a-metaphor.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local-handoff-ready"
+  }
+}

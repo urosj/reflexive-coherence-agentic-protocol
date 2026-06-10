@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "When It Flips",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 phase stress child basin"
+  },
+  "depends_on": [
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-axis-rubric-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 phase child basin.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 3,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "When It Flips",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "Remind Me What Problem We Are Solving",
+    "No Fixed Point"
+  ],
+  "resolved_concerns": [
+    "ph3-phase-real-or-descriptive"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "phase is a first-class axis because the same claim can strengthen, weaken, or invert across exploration, reduction, and renewed challenge stages",
+    "stopping_reason": "local child stress complete; result handed back to parent",
+    "next_move_if_reopened": "test phase in a multi-stage empirical basin"
+  },
+  "simple_reasoning_entries": [
+    "Phase survived as a real axis because the same claim can change validity across basin stages."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-phase-axis-if-you-insist.md",
+      "artifact-space/validation-ph3-phase-axis-we-can-build.md",
+      "artifact-space/validation-ph3-phase-axis-remind-me.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "child-result-validated"
+  }
+}

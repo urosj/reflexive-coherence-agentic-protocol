@@ -1,0 +1,103 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-10",
+    "status": "in-use",
+    "scope": "Fresh basin for continued protocol v3 refinement"
+  },
+  "depends_on": [
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/rule-registry.json",
+    "../../protocols/v3/divergence-budget-guidance.md",
+    "../../protocols/v3/interpretation-guidance.md",
+    "../../protocols/v3/identity-profiles.md",
+    "../../protocols/v3/machine-readable-boundary.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the protocol v3 deep probe basin.",
+  "iterations_run": 10,
+  "counts": {
+    "iterations": 10,
+    "proposals": 4,
+    "implementations": 4,
+    "validations": 8,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    {
+      "name": "divergence-budget-grounding",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-grounded-divergence-budget-if-you-insist.md",
+        "artifact-space/validation-proposal-grounded-divergence-budget-remind-me.md",
+        "artifact-space/implementation-grounded-divergence-budget-we-can-build.md",
+        "artifact-space/validation-implementation-grounded-divergence-budget-this-should-feel.md"
+      ]
+    },
+    {
+      "name": "interpretation-species",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-interpretation-placement-qingxu.md",
+        "artifact-space/validation-proposal-interpretation-placement-if-you-insist.md",
+        "artifact-space/implementation-interpretation-placement-we-can-build.md",
+        "artifact-space/validation-implementation-interpretation-placement-remind-me.md"
+      ]
+    },
+    {
+      "name": "identity-standardization",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-identity-profiles-this-should-feel.md",
+        "artifact-space/validation-proposal-identity-profiles-qingxu.md",
+        "artifact-space/implementation-identity-profiles-we-can-build.md",
+        "artifact-space/validation-implementation-identity-profiles-remind-me.md"
+      ]
+    },
+    {
+      "name": "machine-readable-boundary",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-machine-readable-boundary-remind-me.md",
+        "artifact-space/validation-proposal-machine-readable-boundary-if-you-insist.md",
+        "artifact-space/implementation-machine-readable-boundary-we-can-build.md",
+        "artifact-space/validation-implementation-machine-readable-boundary-this-should-feel.md"
+      ]
+    }
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Protocol v3 now has grounded divergence-budget guidance, explicit interpretation placement, optional identity profiles, and a declared machine-readable boundary.",
+    "stopping_reason": "All four starting tensions reached positive local validation and coherent write-back into the reusable protocol layer.",
+    "next_move_if_reopened": "Run another live basin from the updated protocol surfaces and test whether these refinements survive practical use."
+  },
+  "simple_reasoning_entries": [
+    "The next protocol refinements should happen in a new basin so accumulated trace stays easier to follow.",
+    "This basin starts from the reusable protocol layer rather than from an older experiment root.",
+    "Four open protocol questions were turned into local proposal, validation, and implementation chains.",
+    "The protocol now has more explicit meta-guidance about how its own rules should be grounded and applied."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-implementation-grounded-divergence-budget-this-should-feel.md",
+      "artifact-space/validation-implementation-interpretation-placement-remind-me.md",
+      "artifact-space/validation-implementation-identity-profiles-remind-me.md",
+      "artifact-space/validation-implementation-machine-readable-boundary-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "locally-validated"
+  }
+}

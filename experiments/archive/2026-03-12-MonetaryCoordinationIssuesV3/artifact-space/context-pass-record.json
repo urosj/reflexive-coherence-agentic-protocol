@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-MonetaryCoordinationIssuesV3",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "five declared identity pressures are expected early",
+    "the topic has high severity because mistakes can commit or lose real money",
+    "the basin is expected to run beyond three iterations before consensus"
+  ],
+  "named_tension": "Which coordination issues remain top-level once agents can trigger true monetary consequences?",
+  "budget_grounding": [
+    "irreversible financial actions make speculative branching expensive",
+    "one narrow issue-selection basin can still stay coherent with two open proposals and two unresolved counter-paths"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin stays local, uses the current v3 chain grammar, and marks weaker authorship explicitly."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

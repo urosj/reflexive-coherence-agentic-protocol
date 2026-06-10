@@ -1,0 +1,52 @@
+{
+  "artifact": {
+    "name": "rule-registry",
+    "file": "rule-registry.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "draft",
+    "scope": "v4-elegant rule surface"
+  },
+  "rules": [
+    {
+      "id": "V4_BODY_LOCAL_MEANING_ONLY",
+      "status": "draft",
+      "summary": "Keep only purpose, move, reasoning, and open boundary in the body by default.",
+      "evidence": [
+        "../../experiments/2026-03-12-CommunicationElegance/artifact-space/artifact-communication-elegance-core-shape.md"
+      ]
+    },
+    {
+      "id": "V4_COMPACT_VALIDATION_FLOOR",
+      "status": "draft",
+      "summary": "Compact validation must still carry checked, verdict, decisive evidence, and remaining uncertainty.",
+      "evidence": [
+        "../../experiments/2026-03-12-CommunicationEleganceStressProbe/artifact-space/proposal-compact-validation-consolidation-nofixedpoint.md"
+      ]
+    },
+    {
+      "id": "V4_VISIBLE_RELATION_BOUNDARY",
+      "status": "draft",
+      "summary": "Keep direct dependency and one local-state line visible in the body; move reconciliation out.",
+      "evidence": [
+        "../../experiments/2026-03-12-CommunicationEleganceStressProbe/artifact-space/proposal-relation-context-consolidation-nofixedpoint.md"
+      ]
+    },
+    {
+      "id": "V4_BASIN_LEVEL_SUPPORT_DEFAULT",
+      "status": "draft",
+      "summary": "Use basin-level support surfaces by default rather than per-artifact sidecars.",
+      "evidence": [
+        "../../experiments/2026-03-12-CommunicationEleganceStressProbe/artifact-space/proposal-sidecar-consolidation-nofixedpoint.md"
+      ]
+    },
+    {
+      "id": "V4_NO_PROMOTION_WITHOUT_LARGER_LIVE_TEST",
+      "status": "draft",
+      "summary": "Treat v4-elegant as a reusable draft until a larger contested live basin validates it.",
+      "evidence": [
+        "../../experiments/2026-03-12-CommunicationEleganceStressProbe/artifact-space/interpretation-elegance-stress-basin-remind-me.md"
+      ]
+    }
+  ]
+}

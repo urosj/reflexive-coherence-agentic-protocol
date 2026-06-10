@@ -1,0 +1,530 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-GRCProtocolActivityRepresentation",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-GRCProtocolActivityRepresentation",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.0
+    },
+    {
+      "id": "artifact:artifact-source-surfaces-for-grc-protocol-representation",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-source-surfaces-for-grc-protocol-representation.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.7,
+      "last_weight_update_at": "2026-05-12T10:00:35Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-grc-protocol-activity-representation-test-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T10:00:27Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:14:56Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-grc-lgrc-fit-grc-lgrc-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-grc-lgrc-fit-grc-lgrc-reader.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Reader",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:15:13Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-phenomenology-fit-phenomenology-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-phenomenology-fit-phenomenology-reader.md",
+      "status": "recorded",
+      "agent": "Phenomenology Reader",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:15:19Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:15:26Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:15:36Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-protocol-activity-representation-organizational-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-protocol-activity-representation-organizational-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T10:15:44Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.8,
+      "last_weight_update_at": "2026-05-12T10:39:55Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-05-12-LGRCProtocolActivityMappingDesign",
+      "kind": "basin",
+      "path": "refinements/2026-05-12-LGRCProtocolActivityMappingDesign/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.0
+    },
+    {
+      "id": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T11:09:55Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:24Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-grc-lgrc-fit-grc-lgrc-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-grc-lgrc-fit-grc-lgrc-reader.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Reader",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:24Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-phenomenology-fit-phenomenology-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-phenomenology-fit-phenomenology-reader.md",
+      "status": "recorded",
+      "agent": "Phenomenology Reader",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-grc-integration-organizational-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-grc-integration-organizational-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.35,
+      "last_weight_update_at": "2026-05-12T11:14:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T11:14:24Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-05-12-GRCActivityRepresentationUXUtilityScenarios",
+      "kind": "basin",
+      "path": "refinements/2026-05-12-GRCActivityRepresentationUXUtilityScenarios/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 0.75
+    },
+    {
+      "id": "interpretation:interpretation-grc-activity-ux-gate-integration-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-grc-activity-ux-gate-integration-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.1,
+      "last_weight_update_at": "2026-05-12T12:24:33Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-grc-activity-ux-final-closure-integration-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-grc-activity-ux-final-closure-integration-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.2,
+      "last_weight_update_at": "2026-05-12T12:34:32Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-lgrc-style-domain-fit-sidecar-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-lgrc-style-domain-fit-sidecar-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.3,
+      "last_weight_update_at": "2026-05-12T12:50:11Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-05-12-SidecarImplementationSpecAndChecklist",
+      "kind": "basin",
+      "path": "refinements/2026-05-12-SidecarImplementationSpecAndChecklist/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.25
+    },
+    {
+      "id": "interpretation:interpretation-sidecar-spec-checklist-parent-integration-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-sidecar-spec-checklist-parent-integration-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.35,
+      "last_weight_update_at": "2026-05-12T13:48:12Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "basin:2026-05-12-SidecarScaffoldAndLintTooling",
+      "kind": "basin",
+      "path": "refinements/2026-05-12-SidecarScaffoldAndLintTooling/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.0
+    },
+    {
+      "id": "artifact:artifact-protocol-build-retrospective",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-protocol-build-retrospective.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.25,
+      "last_weight_update_at": "2026-05-12T17:05:40Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "target": "artifact:artifact-source-surfaces-for-grc-protocol-representation",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-grc-lgrc-fit-grc-lgrc-reader",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-phenomenology-fit-phenomenology-reader",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-protocol-activity-representation-organizational-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-grc-lgrc-fit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-phenomenology-fit-phenomenology-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "target": "validation:validation-grc-protocol-activity-representation-organizational-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-05-12-LGRCProtocolActivityMappingDesign",
+      "target": "basin:2026-05-12-GRCProtocolActivityRepresentation",
+      "type": "refines",
+      "weight": 2.0,
+      "current_budget_transfer": 1.0,
+      "accumulated_budget_transfer": 2.0,
+      "transfer_count": 2,
+      "last_budget_transfer_at": "2026-05-12T14:55:06Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "target": "proposal:proposal-grc-protocol-activity-representation-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "target": "interpretation:interpretation-grc-protocol-activity-representation-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-grc-lgrc-fit-grc-lgrc-reader",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-phenomenology-fit-phenomenology-reader",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-grc-integration-organizational-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "proposal:proposal-grc-protocol-activity-representation-child-refinement-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-grc-lgrc-fit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-phenomenology-fit-phenomenology-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "target": "validation:validation-grc-integration-organizational-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-05-12-GRCActivityRepresentationUXUtilityScenarios",
+      "target": "basin:2026-05-12-GRCProtocolActivityRepresentation",
+      "type": "refines",
+      "weight": 1.25,
+      "current_budget_transfer": 0.75,
+      "accumulated_budget_transfer": 1.25,
+      "transfer_count": 2,
+      "last_budget_transfer_at": "2026-05-12T14:55:16Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "interpretation:interpretation-grc-activity-ux-gate-integration-synthesis-qingxu",
+      "target": "interpretation:interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-grc-activity-ux-final-closure-integration-qingxu",
+      "target": "interpretation:interpretation-grc-activity-ux-gate-integration-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-lgrc-style-domain-fit-sidecar-qingxu",
+      "target": "interpretation:interpretation-grc-activity-ux-final-closure-integration-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-05-12-SidecarImplementationSpecAndChecklist",
+      "target": "basin:2026-05-12-GRCProtocolActivityRepresentation",
+      "type": "refines",
+      "weight": 1.25,
+      "current_budget_transfer": 1.25,
+      "accumulated_budget_transfer": 1.25,
+      "transfer_count": 2,
+      "last_budget_transfer_at": "2026-05-12T14:55:22Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-checklist-parent-integration-qingxu",
+      "target": "implementation:implementation-lgrc-style-domain-fit-sidecar-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-05-12-SidecarScaffoldAndLintTooling",
+      "target": "basin:2026-05-12-GRCProtocolActivityRepresentation",
+      "type": "refines",
+      "weight": 1.0,
+      "current_budget_transfer": 1.0,
+      "accumulated_budget_transfer": 1.0,
+      "transfer_count": 2,
+      "last_budget_transfer_at": "2026-05-12T14:55:29Z",
+      "last_budget_transfer_by": "Qingxu"
+    },
+    {
+      "source": "artifact:artifact-protocol-build-retrospective",
+      "target": "interpretation:interpretation-sidecar-spec-checklist-parent-integration-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "GRC Protocol Activity Representation",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T17:05:40Z",
+    "last_cli_write_epoch": 1778605540.354697,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-05-12T09:59:48Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 5.0,
+      "artifact_weight_mode": "basin-local-guidance"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "YYYY-MM-DD",
+    "status": "in-use",
+    "scope": "[short experiment scope]"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/protocol-fingerprint.json",
+    "../../protocols/entry-paths.md",
+    "../../protocols/bootstrap-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the basin.",
+  "iterations_run": 1,
+  "counts": {
+    "iterations": 1,
+    "proposals": 0,
+    "implementations": 0,
+    "validations": 0,
+    "interpretations": 0
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    "[tension-name]"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "",
+    "stopping_reason": "",
+    "next_move_if_reopened": "[next likely move]"
+  },
+  "simple_reasoning_entries": [
+    "[short local reasoning note]"
+  ],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "open"
+  }
+}

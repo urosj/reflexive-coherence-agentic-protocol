@@ -1,0 +1,182 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-15-ChildLedgerInitializationAfterTransfer",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-ChildLedgerInitializationAfterTransfer",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-child-ledger-initialization-after-transfer-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-child-ledger-initialization-after-transfer-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX-Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-child-ledger-sync-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-child-ledger-sync-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-child-ledger-sync-transfer-path-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-implementation-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-implementation-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-implementation-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-implementation-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-implementation-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-implementation-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX-Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-child-ledger-sync-implementation-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-child-ledger-sync-implementation-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-child-ledger-sync-implementation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-child-ledger-sync-implementation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-child-ledger-sync-conservation-mathematician",
+      "target": "proposal:proposal-child-ledger-initialization-after-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-legibility-ux-engineer",
+      "target": "proposal:proposal-child-ledger-initialization-after-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-engineering-engineer",
+      "target": "proposal:proposal-child-ledger-initialization-after-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-currency-mechanism-design-critic",
+      "target": "proposal:proposal-child-ledger-initialization-after-transfer-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-child-ledger-sync-validation-synthesis-qingxu",
+      "target": "validation:validation-child-ledger-sync-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "target": "interpretation:interpretation-child-ledger-sync-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-implementation-conservation-mathematician",
+      "target": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-implementation-engineering-engineer",
+      "target": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-implementation-legibility-ux-engineer",
+      "target": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-child-ledger-sync-implementation-currency-mechanism-design-critic",
+      "target": "implementation:implementation-child-ledger-sync-transfer-path-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-child-ledger-sync-implementation-synthesis-qingxu",
+      "target": "validation:validation-child-ledger-sync-implementation-engineering-engineer",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Child Ledger Initialization After Transfer",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T15:39:38Z",
+    "last_cli_write_epoch": 1776267578.2562711,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

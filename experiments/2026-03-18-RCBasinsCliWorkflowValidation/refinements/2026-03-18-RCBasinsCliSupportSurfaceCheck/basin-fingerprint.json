@@ -1,0 +1,50 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "in-use",
+    "scope": "RC Basins CLI Support Surface Check"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "../../artifact-space/index.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the child support-surface legibility check.",
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 1,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "This Should Feel Easier To Enter"
+  ],
+  "resolved_concerns": [
+    "rc-basins-cli-support-surface-legibility"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The parent workflow basin remains readable enough at medium size when the generated index is treated as structural routing rather than semantic narration.",
+    "stopping_reason": "The child validation accepted the current support-surface stack as workable for re-entry.",
+    "next_move_if_reopened": "Recheck the same entry pattern on a larger family or after more repeated structural mutations."
+  },
+  "simple_reasoning_entries": [
+    "The generated index is useful as a route map, not as a semantic summary.",
+    "The semantic README, bootstrap, and interpretation remain necessary parts of entry."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-support-surface-legibility-this-should-feel-easier-to-enter.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local"
+  }
+}

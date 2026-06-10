@@ -1,0 +1,76 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "explicit v3 basin for identifying the main coordination issues on true monetary tasks"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the v3 monetary-task coordination basin.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 2
+  },
+  "authorship_mode": "single-identity-weak",
+  "divergence_budget": {
+    "open_proposals_per_tension": 2,
+    "open_counter_paths_per_tension": 2,
+    "grounding": [
+      "money-moving errors are severe and often irreversible",
+      "five declared identity pressures are active, but the basin is intentionally narrow"
+    ]
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "monetary-task-coordination-top-three",
+    "monetary-task-coordination-protocol-comparison"
+  ],
+  "active_tension_basins": [
+    "monetary-task-coordination-issue-selection"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-monetary-task-coordination-top-three-we-can-build.md",
+    "stopping_reason": "all declared actors accepted one shared top-3 issue set and the local comparison against v4-elegant was recorded",
+    "next_move_if_reopened": "test the shared top 3 against a live basin that actually coordinates approvals, ledger updates, and escalation around money"
+  },
+  "simple_reasoning_entries": [
+    "The basin converged on three top-level issues rather than a longer symptom list.",
+    "Authority semantics, shared monetary state coherence, and risk-bounded escalation survived every confronting view.",
+    "This run is useful but still weaker evidence because one real participant instantiated every protocol identity."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-monetary-task-coordination-top-three-qingxu.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-if-you-insist.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-this-should-feel.md",
+      "artifact-space/validation-monetary-task-coordination-top-three-remind-me.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-monetary-task-coordination-issue-field-if-you-insist.md",
+      "artifact-space/validation-monetary-task-coordination-issue-field-this-should-feel.md",
+      "artifact-space/validation-monetary-task-coordination-issue-field-remind-me.md"
+    ],
+    "current_acceptance_state": "validated-local-consensus"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "in-use",
+    "scope": "RC Basins CLI Drift Stress"
+  },
+  "depends_on": [
+    "../../implementation/specifications/rc-basins-cli-v0.1.md",
+    "../../implementation/src/rc_basins_cli.py",
+    "../../implementation/basins/2026-03-18-RCBasinsCliV01/basin-fingerprint.json",
+    "../../implementation/basins/2026-03-18-RCBasinsCliV01/refinements/2026-03-18-RCBasinsCliNextStepHints/basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the rc-basins-cli drift stress basin.",
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "We Can Probably Build That",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter"
+  ],
+  "resolved_concerns": [
+    "rc-basins-cli-drift-stress",
+    "rc-basins-cli-obscure-detail-pressure"
+  ],
+  "active_tension_basins": [
+    "rc-basins-cli-drift-stress"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The graph-backed structure and advisory hints resisted structural drift from noisy semantic detail in this parent-plus-child basin family.",
+    "stopping_reason": "The parent validations accepted structural coherence and legibility, and the child obscure-detail check isolated the noise question cleanly.",
+    "next_move_if_reopened": "Repeat the same stress on another noisy family or with more artifacts."
+  },
+  "simple_reasoning_entries": [
+    "The basin intentionally included irrelevant local detail but the graph surfaces stayed clean.",
+    "The hints kept pointing toward missing structural steps instead of amplifying the noise.",
+    "The child basin gave the noise question a bounded place instead of letting it sprawl."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-drift-legibility-check-this-should-feel-easier-to-enter.md",
+      "artifact-space/validation-drift-structure-check-if-you-insist-on-first-principles.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local"
+  }
+}

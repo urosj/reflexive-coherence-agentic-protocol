@@ -1,0 +1,93 @@
+[
+  {
+    "severity": "error",
+    "rule_id": "R1_FILENAME_INTEGRITY",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/pce-log.md",
+    "message": "unknown aspect prefix 'pce'",
+    "suggested_action": "Rename file to start with a supported aspect prefix."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R1_FILENAME_INTEGRITY",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/procedure-gap-note-qingxu.md",
+    "message": "unknown aspect prefix 'procedure'",
+    "suggested_action": "Rename file to start with a supported aspect prefix."
+  },
+  {
+    "severity": "warning",
+    "rule_id": "R1_FILENAME_INTEGRITY",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-if-you-insist.md",
+    "message": "subject slug appears to embed another aspect marker",
+    "suggested_action": "Prefer a subject slug without nested aspect naming."
+  },
+  {
+    "severity": "warning",
+    "rule_id": "R1_FILENAME_INTEGRITY",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-remind-me.md",
+    "message": "subject slug appears to embed another aspect marker",
+    "suggested_action": "Prefer a subject slug without nested aspect naming."
+  },
+  {
+    "severity": "warning",
+    "rule_id": "R1_FILENAME_INTEGRITY",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-proposal-pce-process-this-should-feel.md",
+    "message": "subject slug appears to embed another aspect marker",
+    "suggested_action": "Prefer a subject slug without nested aspect naming."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R2_REFERENCED_FILE_EXISTENCE",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md",
+    "message": "neighboring surface path does not exist: ../../protocols/v3/tension-guidance.md",
+    "suggested_action": "Fix the neighboring-surface reference or create the file."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R2_REFERENCED_FILE_EXISTENCE",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md",
+    "message": "neighboring surface path does not exist: ../../protocols/v3/divergence-budget-guidance.md",
+    "suggested_action": "Fix the neighboring-surface reference or create the file."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R2_REFERENCED_FILE_EXISTENCE",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/index.md",
+    "message": "neighboring surface path does not exist: ../../protocols/v3/rule-registry.json",
+    "suggested_action": "Fix the neighboring-surface reference or create the file."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R3_FINGERPRINT_RECONCILIATION",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/basin-fingerprint.json",
+    "message": "counts.interpretations=1 does not match actual 0",
+    "suggested_action": "Update counts.interpretations to 0."
+  },
+  {
+    "severity": "warning",
+    "rule_id": "R4_FINGERPRINT_JSON_MINIMAL",
+    "file": "protocols/v3/schemas/basin-fingerprint.schema.json",
+    "message": "jsonschema dependency is missing, so schema validation could not run",
+    "suggested_action": "Install jsonschema (pip install jsonschema) to enable schema checks."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R6_RESPONSE_MAINTENANCE_BASICS",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md",
+    "message": "target proposal does not link validation validation-proposal-pce-process-if-you-insist.md",
+    "suggested_action": "Add the validation filename to the proposal Validation state section."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R6_RESPONSE_MAINTENANCE_BASICS",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md",
+    "message": "target proposal does not link validation validation-proposal-pce-process-remind-me.md",
+    "suggested_action": "Add the validation filename to the proposal Validation state section."
+  },
+  {
+    "severity": "error",
+    "rule_id": "R6_RESPONSE_MAINTENANCE_BASICS",
+    "file": "experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-protocol-context-engine-process.md",
+    "message": "target proposal does not link validation validation-proposal-pce-process-this-should-feel.md",
+    "suggested_action": "Add the validation filename to the proposal Validation state section."
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "Sidecar Scaffold and Lint Tooling"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-SidecarScaffoldAndLintTooling.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Sidecar scaffold/lint tooling is supported locally as a basin-local prototype copy, not as live protocol-tool implementation.",
+    "stopping_reason": "Prototype copies and smoke test are enough for this experimental basin slice; live protocol tools remain unchanged.",
+    "next_move_if_reopened": "Validate whether the basin-local prototype should graduate into the actual protocol implementation basin."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-tooling-proposal-protocol-fit-protocolengineer.md",
+      "artifact-space/validation-tooling-proposal-returnability-fit-uxreturnabilityreviewer.md",
+      "artifact-space/validation-tooling-proposal-mechanism-risk-mechanismdesigncritic.md",
+      "artifact-space/validation-tooling-proposal-implementation-feasibility-implementationtoolingengineer.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local-prototype-copied"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 1.0,
+    "current_root_budget": 1.0,
+    "child_basin_budget_total": 0,
+    "tracked_total": 1.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 6.85,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "in-use",
+    "scope": "RC Basins CLI Workflow Validation"
+  },
+  "depends_on": [
+    "../../implementation/specifications/rc-basins-cli-v0.1.md",
+    "../../implementation/src/rc_basins_cli.py",
+    "../2026-03-18-GraphStructureProtocolProbe/basin-fingerprint.json",
+    "../2026-03-18-GraphStructureProtocolProbe/refinements/2026-03-18-GraphStructureToolingDecision/basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the live rc-basins-cli workflow-validation basin.",
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "We Can Probably Build That",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter",
+    "We Should Probably Break This First"
+  ],
+  "resolved_concerns": [
+    "rc-basins-cli-live-workflow",
+    "rc-basins-cli-support-surface-legibility"
+  ],
+  "active_tension_basins": [
+    "rc-basins-cli-live-workflow"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The graph-structure probe prediction now has live workflow support: rc-basins-cli carried a parent basin and one child refinement structurally while markdown remained the semantic layer.",
+    "stopping_reason": "The medium-size workflow completed, both validations accepted it locally, and the child support-surface check stayed legible enough for re-entry.",
+    "next_move_if_reopened": "Run one additional real basin family through rc-basins-cli before widening the command set."
+  },
+  "simple_reasoning_entries": [
+    "The workflow basin was created and wired structurally through rc-basins-cli rather than manual relation editing.",
+    "The child support-surface basin was enough to test whether the generated structural surfaces stayed readable.",
+    "One live-use issue surfaced and was fixed: missing parent basin roots now fail as a clean CLI error."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-workflow-legibility-check-this-should-feel-easier-to-enter.md",
+      "artifact-space/validation-workflow-structure-fit-if-you-insist-on-first-principles.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local"
+  }
+}

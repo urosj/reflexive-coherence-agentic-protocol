@@ -1,0 +1,93 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "experiment-local stress probe for elegant communication"
+  },
+  "depends_on": [
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "../../implementation/specifications/v1-small-executable-support.md",
+    "../../implementation/src/v1-lint-rules.md",
+    "../../implementation/src/protocol_lint.py",
+    "../2026-03-12-CommunicationElegance/README.md",
+    "../2026-03-12-CommunicationEleganceLiveProbe/README.md",
+    "agent-two-identity.md",
+    "agent-self-identity.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json",
+    "artifact-space/artifact-compact-validation-comparison.md",
+    "artifact-space/artifact-relation-context-body-example.md",
+    "artifact-space/artifact-sidecar-hybrid-example.json",
+    "artifact-space/artifact-elegance-stress-prototype.md",
+    "artifact-space/artifact-elegance-stress-verify.md"
+  ],
+  "purpose": "Primary re-entry surface for the elegant-communication stress probe.",
+  "iterations_run": 23,
+  "counts": {
+    "iterations": 23,
+    "proposals": 16,
+    "implementations": 4,
+    "validations": 13,
+    "interpretations": 4
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "I Meant To Think This Through",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "validation-compression-floor",
+    "relation-context-body-boundary",
+    "sidecar-elegance-boundary"
+  ],
+  "active_tension_basins": [
+    "elegant-communication-under-contestation",
+    "validation-diagnostic-floor",
+    "relation-context-visible-boundary",
+    "sidecar-vs-generated-maintenance",
+    "prototype-without-promotion"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The basin selected a balanced compact validation shape, a bounded visible relation core in the body, and a hybrid basin-level sidecar support surface rather than per-artifact sidecars.",
+    "stopping_reason": "The integrated local prototype was implemented, validated, and structurally verified without promoting anything into protocols.",
+    "next_move_if_reopened": "Test the selected compact style against a larger live basin with multiple concurrent open chains rather than another local comparison-only probe."
+  },
+  "simple_reasoning_entries": [
+    "The earlier cleanup probe showed compact artifacts can survive bounded maintenance but did not test contested redesign.",
+    "This basin separated validation compression, visible relation context, and sidecar elegance before recombining them.",
+    "Micro-validation lost too much diagnostic value when it removed evidence and open-boundary cues.",
+    "Fully self-describing artifact bodies reintroduced the same narrative noise this experiment was trying to remove.",
+    "Per-artifact sidecars looked clean locally but became noisy at basin scale.",
+    "The selected local prototype keeps direct dependency and current local state visible in the body while moving reconciliation and backlink maintenance to basin-level support surfaces."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-compact-validation-field-nofixedpoint.md",
+      "artifact-space/validation-compact-validation-consolidation-i-meant-to-think-this-through.md",
+      "artifact-space/validation-compact-validation-package-if-you-insist.md",
+      "artifact-space/validation-relation-context-field-nofixedpoint.md",
+      "artifact-space/validation-relation-context-consolidation-i-meant-to-think-this-through.md",
+      "artifact-space/validation-relation-context-package-this-should-feel.md",
+      "artifact-space/validation-sidecar-field-nofixedpoint.md",
+      "artifact-space/validation-sidecar-consolidation-i-meant-to-think-this-through.md",
+      "artifact-space/validation-sidecar-package-if-you-insist.md",
+      "artifact-space/validation-elegance-stress-consolidation-if-you-insist.md",
+      "artifact-space/validation-elegance-stress-consolidation-this-should-feel.md",
+      "artifact-space/validation-elegance-stress-consolidation-remind-me.md",
+      "artifact-space/validation-elegance-stress-prototype-i-meant-to-think-this-through.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "experiment-local-prototype-validated-not-promoted"
+  }
+}

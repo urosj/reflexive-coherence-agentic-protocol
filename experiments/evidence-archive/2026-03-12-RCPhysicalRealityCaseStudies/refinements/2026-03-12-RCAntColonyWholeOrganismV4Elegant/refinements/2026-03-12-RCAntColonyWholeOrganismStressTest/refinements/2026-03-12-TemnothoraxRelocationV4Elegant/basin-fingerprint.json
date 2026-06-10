@@ -1,0 +1,67 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "measured Temnothorax relocation continuation for the ant post-stress claim"
+  },
+  "depends_on": [
+    "../../../../../../../../protocols/README.md",
+    "../../../../../../../../protocols/V3-to-V4-Transition.md",
+    "../../../../../../../../protocols/v4-elegant/README.md",
+    "../../../../../../../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-ant-post-stress-claim-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the measured Temnothorax relocation sub-case basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "We Can Probably Build That",
+    "Observed Reality Pushes Back",
+    "Phase Change Is The Real Test",
+    "Individual Scouts Explain Enough",
+    "Quorum Is A Colony Variable",
+    "Boundary Skeptic"
+  ],
+  "resolved_concerns": [
+    "temnothorax-relocation-fit"
+  ],
+  "active_tension_basins": [
+    "temnothorax-relocation-fit",
+    "ant-nonwhole-competitor"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-temnothorax-relocation-fit-we-can-build.md",
+    "stopping_reason": "the measured relocation case fits the ant post-stress wording better than the individual-scout competitor, but with explicit phase-conditioning",
+    "next_move_if_reopened": "add a second measured colony transition case or compare across weaker social forms"
+  },
+  "simple_reasoning_entries": [
+    "The Temnothorax relocation study measures colony-level tuning, not only scout-level choices.",
+    "RC phase-conditioned colony-whole wording fits the observed process better than a strictly individual-scout framing.",
+    "The case strengthens the ant branch without removing phase limits."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-temnothorax-relocation-fit-observed-reality.md",
+      "artifact-space/validation-temnothorax-relocation-fit-phase-change-is-the-real-test.md",
+      "artifact-space/validation-temnothorax-relocation-fit-quorum-is-a-colony-variable.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-temnothorax-relocation-fit-individual-scouts-explain-enough.md"
+    ],
+    "current_acceptance_state": "validated-local-measured-comparison"
+  }
+}

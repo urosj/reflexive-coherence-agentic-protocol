@@ -1,0 +1,78 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "V0.3 Basin Budget Artifact Weight Separation"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for a narrowed `v0.3` refinement asking whether basin budget and artifact weight should be separated more cleanly after the first real domain run.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 7,
+  "counts": {
+    "iterations": 7,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 9,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "The descendant artifact-weight-tightening basin resolved the parent\u2019s semantic blocker and returned a supported executable artifact-weight line.",
+    "The parent refinement now has a landed bounded implementation of the basin-budget / artifact-weight split without breaking the older 0.3-first-slice path.",
+    "Focused implementation validation now supports the landed split locally for guided use.",
+    "A local retrospective now records the implementation-validation miss around split-mode artifact budgets and ties it directly to protocol additions for negative invariants and live produced-state inspection."
+  ],
+  "active_tension_basins": [
+    {
+      "name": "operator-legend-and-owner-provenance",
+      "status": "active",
+      "pressure": "low"
+    },
+    {
+      "name": "live-example-pressure-for-split-mode",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The parent split implementation is now supported locally: engineering, conservation, mechanism-design, and UX validation all accept the bounded split while keeping explanatory and governance cautions explicit.",
+    "stopping_reason": "The bounded implementation survived focused validation. The remaining pressure is explanatory clarity and broader live-use evidence, not another immediate code change.",
+    "next_move_if_reopened": "Keep the split implementation and test it on additional live basins before widening governance or deprecating the older 0.3-first-slice path."
+  },
+  "simple_reasoning_entries": [
+    "The first live theory-domain run showed that the current first slice works, but it also exposed that artifact budget may be carrying more semantic burden than needed.",
+    "If basin budget already carries existence and parent-child transfer, then artifact-local quantities may be better treated as local relative weight rather than conserved budget.",
+    "This refinement exists to test that simplification directly rather than smuggling it into the existing first-slice interpretation.",
+    "The focused validator line converged that the simplification is real, but the artifact layer was initially too loose to implement safely.",
+    "The descendant basin resolved that semantic looseness and returned a supported executable artifact-weight line to this parent.",
+    "That supported semantic line is now implemented here as a bounded second 0.3 ledger mode.",
+    "Focused implementation validation then confirmed the split is locally supportable for guided use, while leaving operator legend and owner provenance as bounded cautions.",
+    "The first implementation-validation pass still missed one exclusivity drift, which is now recorded locally and written back into protocol guidance as a requirement for negative invariants and live produced-state checks."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-implementation-split-conservation-mathematician.md",
+      "artifact-space/validation-implementation-split-currency-mechanism-design-critic.md",
+      "artifact-space/validation-implementation-split-engineering-engineer.md",
+      "artifact-space/validation-implementation-split-legibility-ux-engineer.md",
+      "artifact-space/validation-implementation-validation-retrospective-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  }
+}

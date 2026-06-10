@@ -1,0 +1,145 @@
+{
+  "graph_id": "ph2-portability-line-example",
+  "version": "0.1",
+  "scope": "Graph sidecar over the PH-2 portability line",
+  "authority_boundary": {
+    "graph_authority": [
+      "cross-basin relations",
+      "response direction",
+      "refinement topology",
+      "validation polarity",
+      "weighted traversal hints"
+    ],
+    "markdown_authority": [
+      "local purpose",
+      "proposal and validation reasoning",
+      "interpretation meaning",
+      "what changed",
+      "what remains unproven"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "record:ph2",
+      "kind": "hardening-record",
+      "path": "../../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md"
+    },
+    {
+      "id": "basin:ph2-probe",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/"
+    },
+    {
+      "id": "basin:ph2-rerun",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/"
+    },
+    {
+      "id": "artifact:five-axis-surface",
+      "kind": "artifact",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/refinements/2026-03-18-PH2BoundaryNoteAblation/artifact-space/artifact-ph3-five-axis-definition-no-boundary-note-qingxu.md"
+    },
+    {
+      "id": "basin:ph2-minimal-surface",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/"
+    },
+    {
+      "id": "basin:ph2-boundary-note",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/refinements/2026-03-18-PH2BoundaryNoteAblation/"
+    },
+    {
+      "id": "basin:ph2-scale-ablation",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/refinements/2026-03-18-PH2BoundaryNoteAblation/refinements/2026-03-18-PH2ScaleDefinitionAblation/"
+    },
+    {
+      "id": "basin:ph2-stability-ablation",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/refinements/2026-03-18-PH2BoundaryNoteAblation/refinements/2026-03-18-PH2StabilityDefinitionAblation/"
+    },
+    {
+      "id": "basin:ph2-urban",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2StructuralPortabilityProbe/refinements/2026-03-18-PH2UrbanPlanningPortabilityProbe/"
+    },
+    {
+      "id": "basin:ph2-consolidation",
+      "kind": "basin",
+      "path": "../../../../2026-03-18-PH2ProtocolConsolidationDecision/"
+    }
+  ],
+  "edges": [
+    {
+      "source": "record:ph2",
+      "target": "basin:ph2-probe",
+      "type": "addressed-by",
+      "weight": 0.7,
+      "polarity": "mixed"
+    },
+    {
+      "source": "basin:ph2-probe",
+      "target": "basin:ph2-rerun",
+      "type": "refined-by",
+      "weight": 1.0,
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:ph2-rerun",
+      "target": "artifact:five-axis-surface",
+      "type": "produces-source-surface",
+      "weight": 1.0,
+      "polarity": "positive"
+    },
+    {
+      "source": "artifact:five-axis-surface",
+      "target": "basin:ph2-minimal-surface",
+      "type": "tested-by",
+      "weight": 0.9,
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:ph2-minimal-surface",
+      "target": "basin:ph2-boundary-note",
+      "type": "refined-by",
+      "weight": 0.8,
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:ph2-boundary-note",
+      "target": "basin:ph2-scale-ablation",
+      "type": "ablation-child",
+      "weight": 0.9,
+      "polarity": "contradictory"
+    },
+    {
+      "source": "basin:ph2-boundary-note",
+      "target": "basin:ph2-stability-ablation",
+      "type": "ablation-child",
+      "weight": 0.9,
+      "polarity": "contradictory"
+    },
+    {
+      "source": "artifact:five-axis-surface",
+      "target": "basin:ph2-urban",
+      "type": "supports-portability",
+      "weight": 1.0,
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:ph2-probe",
+      "target": "basin:ph2-consolidation",
+      "type": "consolidated-by",
+      "weight": 0.7,
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:ph2-urban",
+      "target": "basin:ph2-consolidation",
+      "type": "consolidated-by",
+      "weight": 0.9,
+      "polarity": "positive"
+    }
+  ]
+}

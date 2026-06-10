@@ -1,0 +1,179 @@
+{
+  "artifact": "rule-registry",
+  "version": "v3",
+  "date": "2026-03-10",
+  "rules": [
+    {
+      "id": "chain-first",
+      "statement": "Follow the relevant context chain before choosing the next move.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/bootstrap-a1.md"
+      ]
+    },
+    {
+      "id": "bidirectional-relations",
+      "statement": "Artifacts should record both what they respond to and what responds to them.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/artifact-space/open-question-uros.md",
+        "../../experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-open-artifact-topology.md"
+      ]
+    },
+    {
+      "id": "aspect-distinction",
+      "statement": "Proposal, implementation, validation, and interpretation are distinct aspects when the distinction matters for returnability.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/interpretation-autonomous-probe-results-if-you-insist.md"
+      ]
+    },
+    {
+      "id": "interpretation-completion",
+      "statement": "Resolved concerns and stopped basins should leave interpretation artifacts, not validation alone.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ProtocolAutonomousProbe/bootstrap-a1.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/proposal-explicit-interpretation-layer-if-you-insist.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/implementation-explicit-interpretation-layer-we-can-build.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/interpretation-interpretation-layer-probe-qingxu.md",
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/implementation-interpretation-placement-we-can-build.md"
+      ]
+    },
+    {
+      "id": "summary-synchronization",
+      "statement": "When geometry changes materially, update the relevant summary surfaces or record why not.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-ProtocolAutonomousProbe/bootstrap-a1.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/proposal-summary-sync-loop-qingxu.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/implementation-summary-sync-loop-we-can-build.md"
+      ]
+    },
+    {
+      "id": "relation-reconciliation",
+      "statement": "Meaningful chain changes should update backlinks or be recorded in a visible audit artifact.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-ProtocolAutonomousProbe/bootstrap-a1.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/proposal-chain-relation-audit-if-you-insist.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/implementation-chain-relation-audit-we-can-build.md"
+      ]
+    },
+    {
+      "id": "hybrid-json-markdown",
+      "statement": "Use JSON for compact structured communication and markdown for reasoning-heavy artifacts.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-ProtocolAutonomousProbe/bootstrap-a1.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/proposal-json-agentic-envelopes-if-you-insist.md",
+        "../../experiments/2026-03-10-ProtocolAutonomousProbe/artifact-space/implementation-json-agentic-envelopes-we-can-build.md"
+      ]
+    },
+    {
+      "id": "edit-lock",
+      "statement": "Use temporary sidecar lock files when concurrent editing risk is real.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/artifact-space/proposal-file-lock-sidecar-uros.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/artifact-space/validation-proposal-file-lock-sidecar-nofixedpoint.md",
+        "../../experiments/2026-03-10-ExplorationProtocol/artifact-space/implementation-file-lock-sidecar-nofixedpoint.md"
+      ]
+    },
+    {
+      "id": "divergence-budget",
+      "statement": "Each named tension should declare a locally grounded branching budget; 3 / 2 remains only a starter fallback.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/implementation-grounded-divergence-budget-we-can-build.md"
+      ]
+    },
+    {
+      "id": "spark-closure",
+      "statement": "When a basin saturates, close it, harvest evidence, and start fresh ideas rather than forcing late consensus.",
+      "status": "reusable",
+      "origin": "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ExplorationProtocol/bootstrap-a2.md",
+        "../../experiments/2026-03-10-ExplorationProtocol/artifact-ecology.md"
+      ]
+    },
+    {
+      "id": "interpretation-aspect-default",
+      "statement": "Interpretation remains an aspect by default and should only become a fuller species if density and reuse justify it.",
+      "status": "validated-local",
+      "origin": "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/proposal-interpretation-placement-qingxu.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/validation-proposal-interpretation-placement-if-you-insist.md",
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/implementation-interpretation-placement-we-can-build.md"
+      ]
+    },
+    {
+      "id": "identity-profiles-optional",
+      "statement": "Identity profiles are optional, non-binding tendency descriptions that improve returnability without forcing role behavior.",
+      "status": "validated-local",
+      "origin": "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/proposal-identity-profiles-this-should-feel.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/validation-proposal-identity-profiles-qingxu.md",
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/implementation-identity-profiles-we-can-build.md"
+      ]
+    },
+    {
+      "id": "machine-readable-boundary",
+      "statement": "Machine-readable protocol surfaces should stay concentrated in fingerprints, registries, audits, schemas, and compact envelopes, while derivation and interpretation stay markdown-first.",
+      "status": "validated-local",
+      "origin": "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/proposal-machine-readable-boundary-remind-me.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/validation-proposal-machine-readable-boundary-if-you-insist.md",
+        "../../experiments/2026-03-10-ProtocolV3DeepProbe/artifact-space/implementation-machine-readable-boundary-we-can-build.md"
+      ]
+    },
+    {
+      "id": "tension-discovery",
+      "statement": "Tension should be treated as a discovered obstruction to information flow and observed through use, experience, and retrospective rather than fully predicted in advance.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-Tension/artifact-space/proposal-tension-as-lived-obstruction-qingxu.md",
+      "evidence": [
+        "../../experiments/2026-03-10-Tension/artifact-space/validation-proposal-tension-as-lived-obstruction-if-you-insist.md",
+        "../../experiments/2026-03-10-Tension/artifact-space/implementation-tension-handling-bundle-we-can-build.md"
+      ]
+    },
+    {
+      "id": "tension-escalation",
+      "statement": "Discovered tensions should be escalated into protocol work only when they are persistent, strategically important, recurring across basins, or severe enough to threaten coherence or returnability.",
+      "status": "probe-proven",
+      "origin": "../../experiments/2026-03-10-Tension/artifact-space/proposal-tension-escalation-threshold-remind-me.md",
+      "evidence": [
+        "../../experiments/2026-03-10-Tension/artifact-space/validation-proposal-tension-escalation-threshold-we-can-build.md",
+        "../../experiments/2026-03-10-Tension/artifact-space/implementation-tension-handling-bundle-we-can-build.md"
+      ]
+    },
+    {
+      "id": "startup-context-pass",
+      "statement": "Before the first proposal in a new basin, choose and record a lightweight or full startup context pass, using explicit gating criteria rather than intuition alone.",
+      "status": "validated-local",
+      "origin": "../../experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/proposal-pce-implementation-bundle-nofixedpoint.md",
+      "evidence": [
+        "../../experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/validation-pce-implementation-bundle-qingxu.md",
+        "../../experiments/2026-03-10-ProtocolContextEngineProbe/artifact-space/implementation-pce-implementation-bundle-nofixedpoint.md"
+      ]
+    },
+    {
+      "id": "authorship-separation-default",
+      "statement": "Unless a basin explicitly declares weaker single-identity mode, proposal, implementation, and validation for one concern should not collapse into one real participant, and no participant should author artifacts in another participant's name.",
+      "status": "reusable",
+      "origin": "../../implementation/basins/2026-03-10-V1SmallExecutableSupport/",
+      "evidence": [
+        "../../implementation/basins/2026-03-10-V1SmallExecutableSupport/artifact-space/implementation-v1-protocol-lint-calibration-consolidation-bundle-carefully-making-it-look-easy.md",
+        "../../implementation/basins/2026-03-10-V1SmallExecutableSupport/artifact-space/validation-v1-protocol-lint-calibration-consolidation-bundle-carefully-making-it-look-easy.md"
+      ]
+    }
+  ]
+}

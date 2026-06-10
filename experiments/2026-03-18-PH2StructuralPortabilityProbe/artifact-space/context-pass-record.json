@@ -1,0 +1,21 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-18-PH2StructuralPortabilityProbe",
+  "date": "2026-03-18",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "4 or more active identities contribute early",
+    "the startup tension directly concerns protocol-level write-back and returnability evidence",
+    "the basin is likely to run beyond 3 iterations and includes multiple validation roles"
+  ],
+  "named_tension": "ph2-structural-portability-probe",
+  "budget_grounding": [
+    "The probe is bounded to one compressed source surface and one novel transfer domain."
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin uses standard v3 chain structure while adding only stricter source-exclusion and anti-analogy rules."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

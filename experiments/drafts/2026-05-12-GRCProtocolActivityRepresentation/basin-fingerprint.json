@@ -1,0 +1,83 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "GRC Protocol Activity Representation"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-GRCProtocolActivityRepresentation.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 15,
+  "counts": {
+    "iterations": 15,
+    "proposals": 2,
+    "implementations": 1,
+    "validations": 12,
+    "interpretations": 5
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Coherence repair complete: the UX parent now has final closure, and the root integrates that final UX-parent result. The root state is ready-for-scenario-bound-sidecar-implementation.",
+    "stopping_reason": "Pre-implementation design gaps are closed in proper parent-before-grandparent order; the sidecar itself has not yet been implemented or validated.",
+    "next_move_if_reopened": "Continue in refinements/2026-05-12-LGRCProtocolActivityMappingDesign by implementing the read-only LGRC-style sidecar for V03DomainFitBudgetProbe against the concrete BDD scenario set and final UX closure."
+  },
+  "simple_reasoning_entries": [
+    "All six parent validator perspectives returned mixed or mixed-positive readings rather than rejection.",
+    "The parent interpretation converted those mixed signals into a child refinement requirement rather than direct implementation.",
+    "The child refinement validated LGRC9V3 as causal-history vocabulary and deferred direct PyGRC runtime integration.",
+    "The second parent validation round confirmed the child refinement resolves the original mixed state enough for implementation.",
+    "The UX utility branch then closed the remaining practical-value gap by producing a concrete BDD scenario gate.",
+    "The accepted scenarios are long-gap re-entry, implementation drift recovery, handoff coordination cost, anti-ranking drift control, LGRC boundary audit control, show-budget-wins control, and a common BDD meta-gate.",
+    "A premature root integration was repaired by adding the missing final UX-parent closure and then a superseding root integration.",
+    "The live boundary is avoiding graph-authority replacement, activity-as-merit drift, status/scoring drift, and representation overhead that does not improve re-entry behavior."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-grc-protocol-activity-representation-protocol-fit-protocol-engineer.md",
+      "artifact-space/validation-grc-protocol-activity-representation-grc-lgrc-fit-grc-lgrc-reader.md",
+      "artifact-space/validation-grc-protocol-activity-representation-phenomenology-fit-phenomenology-reader.md",
+      "artifact-space/validation-grc-protocol-activity-representation-returnability-fit-ux-returnability-reviewer.md",
+      "artifact-space/validation-grc-protocol-activity-representation-mechanism-risk-mechanism-design-critic.md",
+      "artifact-space/validation-grc-protocol-activity-representation-organizational-value-business-organizational-value-reviewer.md",
+      "artifact-space/validation-grc-integration-protocol-fit-protocol-engineer.md",
+      "artifact-space/validation-grc-integration-grc-lgrc-fit-grc-lgrc-reader.md",
+      "artifact-space/validation-grc-integration-phenomenology-fit-phenomenology-reader.md",
+      "artifact-space/validation-grc-integration-returnability-fit-ux-returnability-reviewer.md",
+      "artifact-space/validation-grc-integration-mechanism-risk-mechanism-design-critic.md",
+      "artifact-space/validation-grc-integration-organizational-value-business-organizational-value-reviewer.md",
+      "artifact-space/interpretation-grc-protocol-activity-representation-integration-synthesis-qingxu.md",
+      "artifact-space/interpretation-grc-activity-ux-gate-integration-synthesis-qingxu.md",
+      "artifact-space/interpretation-grc-activity-ux-final-closure-integration-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "ready-for-scenario-bound-sidecar-implementation"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 5.0,
+    "current_root_budget": 1.0,
+    "child_basin_budget_total": 4.0,
+    "tracked_total": 5.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 14.8,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 deep-dive basin"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/Protocol-Hardening.md",
+    "../../protocols/hardening/README.md",
+    "../../protocols/hardening/2026-03-12-PH-1-epistemic-hardening.md",
+    "../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 deep-dive basin.",
+  "iterations_run": 9,
+  "counts": {
+    "iterations": 9,
+    "proposals": 4,
+    "implementations": 3,
+    "validations": 9,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Where It Ends",
+    "What Is Moving",
+    "When It Flips",
+    "Does Scale Hold",
+    "What Keeps It Intact"
+  ],
+  "resolved_concerns": [
+    "ph3-axis-definition",
+    "ph3-development-sequencing",
+    "ph3-boundary-real-or-cosmetic",
+    "ph3-flow-real-or-generic",
+    "ph3-phase-real-or-descriptive",
+    "ph3-google-contrast-not-yet-tested"
+  ],
+  "active_tension_basins": [
+    "ph3-scale-still-untested",
+    "ph3-stability-still-untested"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "deepen PH-3 by nested axis proof and external contrast; boundary, flow, and phase now have stronger local meanings, and external-source lessons may be kept only after RC translation into structurally relevant perturbation",
+    "stopping_reason": "nested deep dive and Google contrast round completed; live non-protocol proof remains open",
+    "next_move_if_reopened": "open a live contested basin that explicitly tracks boundary, flow, and phase while testing changed interaction conditions as structurally relevant perturbations rather than generic diversity"
+  },
+  "simple_reasoning_entries": [
+    "PH-3 should be developed by mapping structural axes explicitly and proving them through nested axis stress before any protocol patching.",
+    "External-source lessons may contribute only after translation into RC terms; diversity or robustness language cannot govern closure by itself."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-axis-grammar-if-you-insist.md",
+      "artifact-space/validation-ph3-axis-grammar-we-can-build.md",
+      "artifact-space/validation-ph3-axis-grammar-this-should-feel.md",
+      "artifact-space/validation-ph3-axis-grammar-remind-me.md",
+      "artifact-space/validation-ph3-axis-consolidation-if-you-insist.md",
+      "artifact-space/validation-ph3-nested-axis-deep-dive-if-you-insist.md",
+      "artifact-space/validation-ph3-nested-axis-deep-dive-remind-me.md",
+      "artifact-space/validation-ph3-google-contrast-round-if-you-insist.md",
+      "artifact-space/validation-ph3-google-contrast-round-we-can-build.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "deep-dive-validated-not-promoted"
+  }
+}

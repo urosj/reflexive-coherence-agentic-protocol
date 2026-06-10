@@ -1,0 +1,370 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-15-V03ArtifactWeightTightening",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-V03ArtifactWeightTightening",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-artifact-weight-tightening-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-artifact-weight-tightening-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-artifact-weight-tightening-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-artifact-weight-tightening-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-artifact-weight-tightening-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-artifact-weight-tightening-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-artifact-weight-tightening-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-artifact-weight-tightening-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-artifact-weight-tightening-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-artifact-weight-tightening-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-artifact-weight-tightening-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-artifact-weight-tightening-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-artifact-weight-tightening-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-artifact-weight-tightening-hybrid-evolution-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-hybrid-evolution-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-hybrid-evolution-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-hybrid-evolution-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-hybrid-evolution-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-hybrid-evolution-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-hybrid-evolution-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-hybrid-evolution-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-hybrid-evolution-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-hybrid-evolution-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-hybrid-evolution-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-hybrid-evolution-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-hybrid-weight-executable-semantics-evolution-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-executable-semantics-engineering-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-executable-semantics-engineering-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-executable-semantics-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-executable-semantics-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-executable-semantics-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-executable-semantics-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-executable-semantics-legibility-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-executable-semantics-legibility-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-executable-semantics-governance-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-executable-semantics-governance-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-executable-semantics-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "validation:validation-structure-pressure-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-structure-pressure-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "interpretation:interpretation-semantic-closure-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-semantic-closure-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-artifact-weight-tightening-engineering-engineer",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-artifact-weight-tightening-conservation-mathematician",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-artifact-weight-tightening-currency-mechanism-design-critic",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-artifact-weight-tightening-legibility-ux-engineer",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-artifact-weight-tightening-governance-protocol-governance-critic",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-artifact-weight-tightening-validation-synthesis-qingxu",
+      "target": "validation:validation-artifact-weight-tightening-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "target": "proposal:proposal-artifact-weight-tightening-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hybrid-evolution-engineering-engineer",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hybrid-evolution-currency-mechanism-design-critic",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hybrid-evolution-legibility-ux-engineer",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hybrid-evolution-conservation-mathematician",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hybrid-evolution-governance-protocol-governance-critic",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "target": "validation:validation-hybrid-evolution-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "target": "validation:validation-hybrid-evolution-conservation-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "target": "validation:validation-hybrid-evolution-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "target": "validation:validation-hybrid-evolution-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "target": "validation:validation-hybrid-evolution-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "target": "proposal:proposal-artifact-weight-tightening-hybrid-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "target": "interpretation:interpretation-hybrid-evolution-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-executable-semantics-engineering-engineer",
+      "target": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-executable-semantics-conservation-mathematician",
+      "target": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-executable-semantics-currency-mechanism-design-critic",
+      "target": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-executable-semantics-legibility-ux-engineer",
+      "target": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-executable-semantics-governance-protocol-governance-critic",
+      "target": "proposal:proposal-hybrid-weight-executable-semantics-evolution-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-executable-semantics-engineering-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-executable-semantics-conservation-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-executable-semantics-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-executable-semantics-legibility-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "target": "validation:validation-executable-semantics-governance-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-structure-pressure-retrospective-qingxu",
+      "target": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-semantic-closure-synthesis-qingxu",
+      "target": "interpretation:interpretation-executable-semantics-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-semantic-closure-synthesis-qingxu",
+      "target": "validation:validation-structure-pressure-retrospective-qingxu",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V0.3 Artifact Weight Tightening",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T11:32:56Z",
+    "last_cli_write_epoch": 1776252776.8374896
+  }
+}

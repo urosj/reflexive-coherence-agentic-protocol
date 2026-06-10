@@ -1,0 +1,69 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "compact continuation basin for the forest whole-organism RC case"
+  },
+  "depends_on": [
+    "../../../../protocols/README.md",
+    "../../../../protocols/V3-to-V4-Transition.md",
+    "../../../../protocols/v4-elegant/README.md",
+    "../../../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-rc-case-study-v4-handoff-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the compact forest case continuation basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "Boundary Skeptic",
+    "Observed Reality Pushes Back",
+    "Ecology Sees Networks",
+    "Disturbance Resets The Field",
+    "Scale Chooses The Organism",
+    "Metabolism Wants A Boundary"
+  ],
+  "resolved_concerns": [
+    "forest-porous-whole-claim"
+  ],
+  "active_tension_basins": [
+    "forest-porous-whole",
+    "forest-disturbance-basin"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-forest-porous-whole-proof-package-we-can-build.md",
+    "stopping_reason": "the forest case was stated compactly with its open boundary preserved and is ready for renewed nested challenge",
+    "next_move_if_reopened": "test the compact forest claim in the nested forest stress basin"
+  },
+  "simple_reasoning_entries": [
+    "The forest case survives only as a porous, regime-level, long-timescale whole.",
+    "Disturbance and recovery are central to the forest RC mapping.",
+    "The compact claim must be challenged again before anyone treats it as settled."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-forest-porous-whole-proof-package-if-you-insist.md",
+      "artifact-space/validation-forest-porous-whole-proof-package-boundary-skeptic.md",
+      "artifact-space/validation-forest-porous-whole-proof-package-ecology-sees-networks.md",
+      "artifact-space/validation-forest-porous-whole-proof-package-disturbance-resets-the-field.md",
+      "artifact-space/validation-forest-porous-whole-proof-package-metabolism-wants-a-boundary.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local-compact-claim"
+  }
+}

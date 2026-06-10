@@ -1,0 +1,209 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-SidecarImplementationSpecAndChecklist",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-SidecarImplementationSpecAndChecklist",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.25
+    },
+    {
+      "id": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-sidecar-implementation-spec-plan-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T12:56:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-sidecar-implementation-checklist",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-sidecar-implementation-checklist.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.85,
+      "last_weight_update_at": "2026-05-12T12:56:12Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-spec-protocol-fit-protocolengineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-spec-protocol-fit-protocolengineer.md",
+      "status": "recorded",
+      "agent": "ProtocolEngineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T13:13:39Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-spec-returnability-fit-uxreturnabilityreviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-spec-returnability-fit-uxreturnabilityreviewer.md",
+      "status": "recorded",
+      "agent": "UXReturnabilityReviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T13:13:46Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-spec-grc-lgrc-boundary-grclgrcreader",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-spec-grc-lgrc-boundary-grclgrcreader.md",
+      "status": "recorded",
+      "agent": "GRCLGRCReader",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T13:13:53Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-spec-mechanism-risk-mechanismdesigncritic",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-spec-mechanism-risk-mechanismdesigncritic.md",
+      "status": "recorded",
+      "agent": "MechanismDesignCritic",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T13:14:00Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-sidecar-spec-tooling-feasibility-implementationtoolingengineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-sidecar-spec-tooling-feasibility-implementationtoolingengineer.md",
+      "status": "recorded",
+      "agent": "ImplementationToolingEngineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T13:14:07Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-sidecar-spec-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.1,
+      "last_weight_update_at": "2026-05-12T13:18:09Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "artifact:artifact-sidecar-implementation-checklist",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-protocol-fit-protocolengineer",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-protocol-fit-protocolengineer",
+      "target": "artifact:artifact-sidecar-implementation-checklist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-returnability-fit-uxreturnabilityreviewer",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-returnability-fit-uxreturnabilityreviewer",
+      "target": "artifact:artifact-sidecar-implementation-checklist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-grc-lgrc-boundary-grclgrcreader",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-grc-lgrc-boundary-grclgrcreader",
+      "target": "artifact:artifact-sidecar-implementation-checklist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-mechanism-risk-mechanismdesigncritic",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-mechanism-risk-mechanismdesigncritic",
+      "target": "artifact:artifact-sidecar-implementation-checklist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-tooling-feasibility-implementationtoolingengineer",
+      "target": "proposal:proposal-sidecar-implementation-spec-plan-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-sidecar-spec-tooling-feasibility-implementationtoolingengineer",
+      "target": "artifact:artifact-sidecar-implementation-checklist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-spec-protocol-fit-protocolengineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-spec-returnability-fit-uxreturnabilityreviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-spec-grc-lgrc-boundary-grclgrcreader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-spec-mechanism-risk-mechanismdesigncritic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-spec-validation-synthesis-qingxu",
+      "target": "validation:validation-sidecar-spec-tooling-feasibility-implementationtoolingengineer",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Sidecar Implementation Spec and Checklist",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T14:55:22Z",
+    "last_cli_write_epoch": 1778597722.6156228,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 1.25,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

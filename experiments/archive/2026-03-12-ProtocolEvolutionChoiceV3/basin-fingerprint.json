@@ -1,0 +1,75 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "explicit v3 basin for choosing between the hybrid v3-v4 model and expanding v4-elegant alone"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/ProtocolGuide.md",
+    "../../protocols/Protocol-Experiments.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v4-elegant/README.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the v3 protocol-evolution choice basin.",
+  "iterations_run": 6,
+  "counts": {
+    "iterations": 6,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "authorship_mode": "single-identity-weak",
+  "divergence_budget": {
+    "open_proposals_per_tension": 2,
+    "open_counter_paths_per_tension": 2,
+    "grounding": [
+      "protocol-architecture mistakes would distort later basins, so the comparison needs explicit pressure",
+      "the subject is narrow enough that one decision field and one recommendation chain should be sufficient"
+    ]
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "protocol-evolution-decision"
+  ],
+  "active_tension_basins": [
+    "protocol-evolution-choice"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-protocol-evolution-decision-we-can-build.md",
+    "stopping_reason": "all declared actors accepted keeping the hybrid v3-to-v4 model as the current strategy while limiting future v4 expansion to bounded elegance-preserving refinements",
+    "next_move_if_reopened": "reopen only after a later basin proves that v4-elegant survives a noisier contested field without recreating v3-level inline weight"
+  },
+  "simple_reasoning_entries": [
+    "Current evidence already supports explicit regime separation better than a universal v4 replacement.",
+    "Expanding v4-elegant alone would improve selector simplicity, but the evidence does not yet justify removing v3 as the safer shaping regime.",
+    "The stable compromise is hybrid now, bounded v4 refinement later."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-protocol-evolution-decision-qingxu.md",
+      "artifact-space/validation-protocol-evolution-decision-if-you-insist.md",
+      "artifact-space/validation-protocol-evolution-decision-this-should-feel.md",
+      "artifact-space/validation-protocol-evolution-decision-remind-me.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-protocol-evolution-choice-if-you-insist.md",
+      "artifact-space/validation-protocol-evolution-choice-this-should-feel.md",
+      "artifact-space/validation-protocol-evolution-choice-remind-me.md"
+    ],
+    "current_acceptance_state": "validated-local-consensus"
+  }
+}

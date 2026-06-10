@@ -1,0 +1,24 @@
+{
+  "artifact": {
+    "name": "artifact-sidecar-hybrid-example",
+    "file": "artifact-sidecar-hybrid-example.json",
+    "agent": "We Can Probably Build That",
+    "date": "2026-03-12",
+    "status": "recorded",
+    "scope": "single machine-facing example for the selected hybrid support pattern"
+  },
+  "purpose": "Demonstrate one bounded support layer without normalizing per-artifact sidecars.",
+  "relates_to": [
+    "proposal-sidecar-consolidation-nofixedpoint.md",
+    "proposal-elegance-stress-consolidation-nofixedpoint.md",
+    "artifact-elegance-stress-prototype.md"
+  ],
+  "selected_support_fields": {
+    "direct_dependency_visible_in_body": true,
+    "current_local_state_visible_in_body": true,
+    "backlink_maintenance_externalized": true,
+    "status_reconciliation_externalized": true,
+    "counts_externalized": true
+  },
+  "boundary": "This is a demonstration sidecar only. The selected local direction is basin-level support by default, not one sidecar per artifact."
+}

@@ -1,0 +1,63 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "Nested ablation study for PH-2 portability testing removal of the universal-boundary note"
+  },
+  "depends_on": [
+    "../../../../../../../../protocols/README.md",
+    "../../../../../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../../../../../protocols/v3/entry-paths.md",
+    "../../../../../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-five-axis-definition-only-surface-qingxu.md",
+    "../../../../../../artifact-space/artifact-software-architecture-context-packet.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-2 boundary-note ablation. Tests whether the universal-boundary note is necessary for the current software-domain portability pass.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-boundary-note-necessity",
+    "ph2-ablated-surface-transfer",
+    "ph2-ablated-surface-adversarial-check"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Removing the universal-boundary note does not break the current software-domain portability pass; the axis definitions alone still constrain the transfer strongly enough.",
+    "stopping_reason": "The ablation completed under fixed transfer conditions and the pass survived.",
+    "next_move_if_reopened": "Nested one-axis ablations now test whether Scale and Stability are load-bearing for the current lower bound."
+  },
+  "simple_reasoning_entries": [
+    "The minimum-surface study showed that the evidence bridge was not necessary.",
+    "This child study removes the remaining domain-boundary reminder without touching the axis definitions.",
+    "The pass now depends primarily on the operational axis definitions themselves."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-boundary-note-ablation-transfer-we-can-build.md",
+      "artifact-space/validation-ph2-boundary-note-ablation-adversarial-if-you-insist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-positive"
+  }
+}

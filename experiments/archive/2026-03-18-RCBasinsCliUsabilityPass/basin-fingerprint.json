@@ -1,0 +1,52 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "in-use",
+    "scope": "RC Basins CLI Usability Pass"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-03-18-RCBasinsCliUsabilityPass.",
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 1,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "We Can Probably Build That",
+    "If You Insist On First Principles",
+    "This Should Feel Easier To Enter"
+  ],
+  "resolved_concerns": [
+    "rc-basins-cli-hint-usability"
+  ],
+  "active_tension_basins": [
+    "rc-basins-cli-refinement-or-closure"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The hint layer visibly guided the basin through proposal, validation, and interpretation, and the post-interpretation hint correctly surfaced the refinement-or-closure decision.",
+    "stopping_reason": "The temp basin was enough to show that the hints are readable, but the scaffolded markdown still needs manual semantic fill-in before it feels fresh-agent complete.",
+    "next_move_if_reopened": "Improve scaffold templates or use a richer completion path so fresh agents do not have to repair placeholder text after the hint has already been understood."
+  },
+  "simple_reasoning_entries": [
+    "The CLI made the next structural move visible after each mutation.",
+    "The post-interpretation hint made the refinement-or-closure decision legible."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-usability-pass-structure-if-you-insist-on-first-principles.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local"
+  }
+}

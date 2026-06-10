@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RC Basins Graph Schema V0.3",
+  "type": "object",
+  "required": [
+    "version",
+    "basin_id",
+    "nodes",
+    "edges",
+    "metadata"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "const": "0.3"
+    },
+    "basin_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "path"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string"
+          },
+          "agent": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "budget": {
+            "type": "number",
+            "minimum": 0
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0
+          },
+          "last_budget_allocation_at": {
+            "type": "string"
+          },
+          "last_budget_allocation_by": {
+            "type": "string"
+          },
+          "last_weight_update_at": {
+            "type": "string"
+          },
+          "last_weight_update_by": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "target",
+          "type"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "depends-on",
+              "responds-to",
+              "implements",
+              "validates",
+              "interprets",
+              "refines",
+              "supports",
+              "contradicts"
+            ]
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0
+          },
+          "polarity": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "current_budget_transfer": {
+            "type": "number",
+            "minimum": 0
+          },
+          "accumulated_budget_transfer": {
+            "type": "number",
+            "minimum": 0
+          },
+          "transfer_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "last_budget_transfer_at": {
+            "type": "string"
+          },
+          "last_budget_transfer_by": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "capabilities"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "0.3"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dynamic_geometry": {
+          "type": "object",
+          "required": [
+            "ledger_version",
+            "reserves_enabled",
+            "artifact_allocation_mode"
+          ],
+          "properties": {
+            "ledger_version": {
+              "type": "string",
+              "enum": [
+                "0.3-first-slice",
+                "0.3-basin-budget-artifact-weight"
+              ]
+            },
+            "reserves_enabled": {
+              "type": "boolean",
+              "const": false
+            },
+            "artifact_allocation_mode": {
+              "type": "string",
+              "enum": [
+                "subtract-from-basin-balance",
+                "artifact-weight-guidance"
+              ]
+            },
+            "artifact_weight_mode": {
+              "type": "string",
+              "const": "basin-local-guidance"
+            },
+            "initial_budget": {
+              "type": "number",
+              "minimum": 0
+            },
+            "last_artifact_weight_normalization_at": {
+              "type": "string"
+            },
+            "last_artifact_weight_normalization_by": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

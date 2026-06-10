@@ -1,0 +1,69 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-10",
+    "status": "in-use",
+    "scope": "Protocol v3 pickup consolidation probe"
+  },
+  "depends_on": [
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the v3 pickup probe basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 6,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    {
+      "name": "v3-pickup-transfer",
+      "state": "resolved-locally",
+      "path": [
+        "artifact-space/proposal-protocol-fingerprint-qingxu.md",
+        "artifact-space/proposal-rule-registry-if-you-insist.md",
+        "artifact-space/proposal-protocol-manifest-we-can-build.md",
+        "artifact-space/proposal-entry-paths-this-should-feel.md",
+        "artifact-space/proposal-promotion-criteria-remind-me.md",
+        "artifact-space/proposal-protocol-pickup-bundle-qingxu.md",
+        "artifact-space/implementation-protocol-pickup-bundle-we-can-build.md",
+        "artifact-space/validation-implementation-protocol-pickup-bundle-this-should-feel.md",
+        "artifact-space/interpretation-protocol-v3-pickup-probe-qingxu.md"
+      ]
+    }
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Protocol v3 pickup is stronger when the reusable layer includes one machine-readable fingerprint, one explicit rule registry, one task-based entry map, and one promotion-criteria surface.",
+    "stopping_reason": "The five proposals converged into one implementation bundle and no unresolved contradiction remained.",
+    "next_move_if_reopened": "Use the new pickup surfaces in another live basin and test whether agents can start cleanly without local instructions."
+  },
+  "simple_reasoning_entries": [
+    "This basin intentionally omitted a local instruction artifact to test whether protocol pickup could happen through shared protocol surfaces alone.",
+    "Five identity-specific proposals were useful, but one proposed manifest was merged into the protocol fingerprint rather than implemented separately.",
+    "Consensus formed around reducing pickup cost through clearer orientation, rule status, task-based entry, and promotion criteria."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-implementation-protocol-pickup-bundle-this-should-feel.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "locally-validated"
+  }
+}

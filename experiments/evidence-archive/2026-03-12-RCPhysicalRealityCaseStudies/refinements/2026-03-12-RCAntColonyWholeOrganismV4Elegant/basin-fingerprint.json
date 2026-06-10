@@ -1,0 +1,69 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "compact continuation basin for the ant-colony whole-organism RC case"
+  },
+  "depends_on": [
+    "../../../../protocols/README.md",
+    "../../../../protocols/V3-to-V4-Transition.md",
+    "../../../../protocols/v4-elegant/README.md",
+    "../../../../protocols/v4-elegant/protocol-fingerprint.json",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-rc-case-study-v4-handoff-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/context-pass-record.json"
+  ],
+  "purpose": "Primary re-entry surface for the compact ant-colony case continuation basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "Boundary Skeptic",
+    "Observed Reality Pushes Back",
+    "Superorganism Is Not A Metaphor",
+    "Phase Change Is The Real Test",
+    "Scale Chooses The Organism",
+    "Reproduction Picks The Whole"
+  ],
+  "resolved_concerns": [
+    "ant-superorganism-claim"
+  ],
+  "active_tension_basins": [
+    "ant-superorganism-boundary",
+    "ant-phase-identity"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-ant-superorganism-proof-package-we-can-build.md",
+    "stopping_reason": "the ant-colony case was stated compactly with its phase-boundary limits preserved and is ready for renewed nested challenge",
+    "next_move_if_reopened": "test the compact ant-colony claim in the nested ant stress basin"
+  },
+  "simple_reasoning_entries": [
+    "The ant-colony case survives as the stronger whole-organism support case.",
+    "Colony-level flow, task allocation, and transition logic remain central to the claim.",
+    "The compact claim still needs renewed stress on phase, boundary, and reproduction."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ant-superorganism-proof-package-if-you-insist.md",
+      "artifact-space/validation-ant-superorganism-proof-package-boundary-skeptic.md",
+      "artifact-space/validation-ant-superorganism-proof-package-superorganism-is-not-a-metaphor.md",
+      "artifact-space/validation-ant-superorganism-proof-package-phase-change-is-the-real-test.md",
+      "artifact-space/validation-ant-superorganism-proof-package-reproduction-picks-the-whole.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-local-compact-claim"
+  }
+}

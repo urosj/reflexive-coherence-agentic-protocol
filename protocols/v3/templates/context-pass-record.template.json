@@ -1,0 +1,19 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "YYYY-MM-DD-ShortExperimentName",
+  "date": "YYYY-MM-DD",
+  "agent": "[agent name]",
+  "context_pass_mode_used": "lightweight",
+  "gating_factors": [
+    "[criterion or local reason]"
+  ],
+  "named_tension": "[startup tension or question]",
+  "budget_grounding": [
+    "[grounding factor]"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "[why]"
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

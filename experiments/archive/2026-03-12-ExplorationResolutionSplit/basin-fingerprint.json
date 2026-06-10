@@ -1,0 +1,82 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "explicit v3 basin for separating exploration basins from resolution basins in current protocol work"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/ProtocolGuide.md",
+    "../../protocols/Protocol-Experiments.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "../../protocols/v4-elegant/README.md",
+    "../../protocols/v4-elegant/bootstrap-v4-elegant.md",
+    "../../protocols/v4-elegant/agent-protocol-instructions-v4-elegant.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the exploration-versus-resolution protocol basin.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "authorship_mode": "single-identity-weak",
+  "divergence_budget": {
+    "open_proposals_per_tension": 2,
+    "open_counter_paths_per_tension": 2,
+    "grounding": [
+      "protocol-level changes can overfit too quickly if one basin keeps branching without closure",
+      "five declared identity pressures are active, but this basin is intentionally limited to one diagnosis chain and one resolution chain"
+    ]
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "protocol-exploration-resolution-split"
+  ],
+  "active_tension_basins": [
+    "protocol-premature-resolution",
+    "protocol-reduction-gate-ambiguity"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-protocol-exploration-resolution-split-we-can-build.md",
+    "stopping_reason": "the basin reached a locally validated split between exploration and resolution along with explicit reduction criteria, and the remaining uncertainty now belongs to live follow-up rather than more local theorizing",
+    "next_move_if_reopened": "run a fresh basin on a contested live subject that must pass through the exploration gate before a resolution basin is allowed to open"
+  },
+  "simple_reasoning_entries": [
+    "The current reusable loop names implementation too early unless the basin also records why reduction is justified.",
+    "A startup context pass helps with entry rigor but does not by itself prove that the problem space has been explored broadly enough.",
+    "The local resolution is to require an exploration basin, a reduction gate, and a separate resolution basin once the field is actually narrowed."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-protocol-exploration-resolution-split-qingxu.md",
+      "artifact-space/validation-protocol-exploration-resolution-split-if-you-insist.md",
+      "artifact-space/validation-protocol-exploration-resolution-split-this-should-feel.md",
+      "artifact-space/validation-protocol-exploration-resolution-split-remind-me.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-protocol-exploration-basin-diagnosis-if-you-insist.md",
+      "artifact-space/validation-protocol-exploration-basin-diagnosis-this-should-feel.md",
+      "artifact-space/validation-protocol-exploration-basin-diagnosis-remind-me.md"
+    ],
+    "current_acceptance_state": "validated-local-resolution"
+  }
+}

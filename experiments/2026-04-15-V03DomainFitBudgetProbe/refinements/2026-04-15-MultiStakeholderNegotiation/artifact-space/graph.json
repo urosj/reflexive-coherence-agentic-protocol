@@ -1,0 +1,261 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-15-MultiStakeholderNegotiation",
+  "nodes": [
+    {
+      "id": "basin:2026-04-15-MultiStakeholderNegotiation",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "budget": 2.0
+    },
+    {
+      "id": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v0-3-negotiation-domain-test-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.08,
+      "last_weight_update_at": "2026-04-15T15:59:44Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-established-negotiation-method-baseline",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-established-negotiation-method-baseline.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.3,
+      "last_weight_update_at": "2026-04-15T16:05:57Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-bargaining-bargaining-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-bargaining-bargaining-theorist.md",
+      "status": "recorded",
+      "agent": "Bargaining-Theorist",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-negotiation-domain-process-mediator",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-process-mediator.md",
+      "status": "recorded",
+      "agent": "Mediator",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-negotiation-domain-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-negotiation-domain-coalition-dynamics-political-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-coalition-dynamics-political-sociologist.md",
+      "status": "recorded",
+      "agent": "Political-Sociologist",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "validation:validation-negotiation-domain-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.0
+    },
+    {
+      "id": "interpretation:interpretation-negotiation-domain-proposal-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-negotiation-domain-proposal-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.22,
+      "last_weight_update_at": "2026-04-15T16:06:01Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-negotiation-domain-first-comparison-pass-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.62,
+      "last_weight_update_at": "2026-04-15T16:05:54Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-implementation-bargaining-bargaining-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-implementation-bargaining-bargaining-theorist.md",
+      "status": "recorded",
+      "agent": "Bargaining-Theorist",
+      "date": "2026-04-15",
+      "weight": 0.07,
+      "last_weight_update_at": "2026-04-15T16:06:05Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-implementation-process-mediator",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-implementation-process-mediator.md",
+      "status": "recorded",
+      "agent": "Mediator",
+      "date": "2026-04-15",
+      "weight": 0.07,
+      "last_weight_update_at": "2026-04-15T16:06:08Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-implementation-incentives-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-implementation-incentives-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism-Design-Critic",
+      "date": "2026-04-15",
+      "weight": 0.07,
+      "last_weight_update_at": "2026-04-15T16:06:12Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-implementation-coalition-dynamics-political-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-implementation-coalition-dynamics-political-sociologist.md",
+      "status": "recorded",
+      "agent": "Political-Sociologist",
+      "date": "2026-04-15",
+      "weight": 0.07,
+      "last_weight_update_at": "2026-04-15T16:06:16Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-negotiation-domain-implementation-auditability-ux-auditability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-negotiation-domain-implementation-auditability-ux-auditability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX-Auditability-Reviewer",
+      "date": "2026-04-15",
+      "weight": 0.07,
+      "last_weight_update_at": "2026-04-15T16:06:20Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-negotiation-domain-implementation-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-negotiation-domain-implementation-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-15",
+      "weight": 0.82,
+      "last_weight_update_at": "2026-04-15T16:05:50Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-negotiation-domain-bargaining-bargaining-theorist",
+      "target": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-process-mediator",
+      "target": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-incentives-mechanism-design-critic",
+      "target": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-coalition-dynamics-political-sociologist",
+      "target": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-auditability-ux-auditability-reviewer",
+      "target": "proposal:proposal-v0-3-negotiation-domain-test-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-negotiation-domain-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-negotiation-domain-bargaining-bargaining-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "target": "interpretation:interpretation-negotiation-domain-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-implementation-bargaining-bargaining-theorist",
+      "target": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-implementation-process-mediator",
+      "target": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-implementation-incentives-mechanism-design-critic",
+      "target": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-implementation-coalition-dynamics-political-sociologist",
+      "target": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-negotiation-domain-implementation-auditability-ux-auditability-reviewer",
+      "target": "implementation:implementation-negotiation-domain-first-comparison-pass-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-negotiation-domain-implementation-validation-synthesis-qingxu",
+      "target": "validation:validation-negotiation-domain-implementation-bargaining-bargaining-theorist",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Multi-Stakeholder Negotiation",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-15T16:06:20Z",
+    "last_cli_write_epoch": 1776269180.6578052,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 2.0,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

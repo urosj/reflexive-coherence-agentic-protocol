@@ -1,0 +1,76 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-05-12",
+    "status": "in-use",
+    "scope": "LGRC Protocol Activity Mapping Design"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-05-12-LGRCProtocolActivityMappingDesign.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 6,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Six validators support bounded implementation of a read-only LGRC-style causal-history sidecar for experiments/2026-04-15-V03DomainFitBudgetProbe. LGRC9V3 is accepted as replay vocabulary; GRC9V3 remains a baseline guardrail; direct PyGRC runtime integration remains deferred.",
+    "stopping_reason": "The refinement design is validated, but implementation has not yet been created or compared against existing v0.3 surfaces.",
+    "next_move_if_reopened": "Add an implementation artifact that creates the compact source-backed sidecar, including source links, authority notes, phenomenology rationales, diagnostic-only budget/weight hints, negative controls, and comparison against graph.json/show-budget/artifact weights/interpretations."
+  },
+  "simple_reasoning_entries": [
+    "The refinement resolved the parent mixed signals by replacing direct implementation with an explicit sidecar schema, comparison rubric, negative controls, and stop conditions.",
+    "Validators converged on the same boundary: dynamic replay may help explain how the current state became current, but must not become authority, ranking, reward, or a dashboard.",
+    "The implementation proof obligation is still open: the sidecar must show returnability gain over the existing v0.3 surfaces with bounded maintenance cost."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-lgrc-mapping-design-protocol-fit-protocol-engineer.md",
+      "artifact-space/validation-lgrc-mapping-design-grc-lgrc-fit-grc-lgrc-reader.md",
+      "artifact-space/validation-lgrc-mapping-design-phenomenology-fit-phenomenology-reader.md",
+      "artifact-space/validation-lgrc-mapping-design-returnability-fit-ux-returnability-reviewer.md",
+      "artifact-space/validation-lgrc-mapping-design-mechanism-risk-mechanism-design-critic.md",
+      "artifact-space/validation-lgrc-mapping-design-organizational-value-business-organizational-value-reviewer.md",
+      "artifact-space/interpretation-lgrc-mapping-design-validation-synthesis-qingxu.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "positive-with-implementation-constraints"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 1.0,
+    "current_root_budget": 1.0,
+    "child_basin_budget_total": 0,
+    "tracked_total": 1.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 4.6,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

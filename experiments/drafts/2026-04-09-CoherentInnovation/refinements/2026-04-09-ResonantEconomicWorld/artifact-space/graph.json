@@ -1,0 +1,124 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-04-09-ResonantEconomicWorld",
+  "nodes": [
+    {
+      "id": "basin:2026-04-09-ResonantEconomicWorld",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-developer-perspective-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-developer-perspective-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-community-organizer-perspective-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-community-organizer-perspective-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-educator-perspective-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-educator-perspective-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-visionary-economic-world-design-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-visionary-economic-world-design-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-pattern-catalog-and-transition-pathways-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-pattern-catalog-and-transition-pathways-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-pilot-1-resonant-farm-micro-ecosystem-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-pilot-1-resonant-farm-micro-ecosystem-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    },
+    {
+      "id": "interpretation:interpretation-pilot-2-agentic-swarm-communication-coordination-explorer",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-pilot-2-agentic-swarm-communication-coordination-explorer.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "interpretation:interpretation-developer-perspective-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "synthesizes",
+      "weight": 0.8
+    },
+    {
+      "source": "interpretation:interpretation-community-organizer-perspective-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "synthesizes",
+      "weight": 0.8
+    },
+    {
+      "source": "interpretation:interpretation-educator-perspective-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "synthesizes",
+      "weight": 0.8
+    },
+    {
+      "source": "interpretation:interpretation-visionary-economic-world-design-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "interpretation:interpretation-pattern-catalog-and-transition-pathways-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "supports",
+      "weight": 0.9
+    },
+    {
+      "source": "interpretation:interpretation-pilot-1-resonant-farm-micro-ecosystem-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "supports",
+      "weight": 0.8
+    },
+    {
+      "source": "interpretation:interpretation-pilot-2-agentic-swarm-communication-coordination-explorer",
+      "target": "basin:2026-04-09-ResonantEconomicWorld",
+      "type": "supports",
+      "weight": 0.8
+    }
+  ],
+  "metadata": {
+    "title": "2026-04-09-ResonantEconomicWorld",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-11T12:20:00Z",
+    "last_cli_write_epoch": 1775910000.0
+  }
+}

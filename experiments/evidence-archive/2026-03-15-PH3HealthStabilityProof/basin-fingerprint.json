@@ -1,0 +1,56 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-15",
+    "status": "completed-validation",
+    "scope": "PH-3 stability-axis validation in healthcare with Agentic, Traditional, and Scale comparison"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/Protocol-Hardening.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "refinements/PH3HealthStressAgentic/basin-fingerprint.json",
+    "refinements/PH3HealthStressTraditional/basin-fingerprint.json",
+    "../2026-03-15-PH3HealthScaleProof/basin-fingerprint.json"
+  ],
+  "purpose": "Validate Stability as a PH-3 axis by comparing Agentic and Traditional regime-shift failure patterns and checking whether that geometry coheres with the already validated Scale basin.",
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "validations": 2,
+    "interpretations": 1,
+    "implementations": 0
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That"
+  ],
+  "resolved_concerns": [
+    "ph3-health-stability-agentic-fails",
+    "ph3-health-stability-traditional-fails",
+    "ph3-health-stability-symmetric-comparison"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Stability is validated as a PH-3 write-back axis: Agentic, Traditional, and Scale evidence all show processing-capacity breakdown under changing conditions and converge on explicit hybrid coordination as the recovery condition.",
+    "stopping_reason": "Parent synthesis complete and validated; Stability is strong enough for PH-3 write-back consideration.",
+    "next_move_if_reopened": "Only reopen if a later domain produces a materially different stability geometry rather than a new local instantiation."
+  },
+  "simple_reasoning_entries": [
+    "Stability is distinct from Phase because it concerns processing capacity under shifts, not merely detection of shifts.",
+    "Agentic and Traditional systems fail differently under non-stationary pressure but expose the same structural limit.",
+    "Scale and Stability now complete the local five-axis PH-3 evidence field."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-health-stability-fails-if-you-insist.md",
+      "artifact-space/validation-ph3-health-stability-hybrid-saves-it.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-writeback-grade"
+  }
+}

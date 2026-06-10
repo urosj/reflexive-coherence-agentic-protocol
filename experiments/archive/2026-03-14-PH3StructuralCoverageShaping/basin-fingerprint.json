@@ -1,0 +1,64 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 shaping basin"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/Protocol-Hardening.md",
+    "../../protocols/hardening/README.md",
+    "../../protocols/hardening/2026-03-12-PH-1-epistemic-hardening.md",
+    "../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 shaping basin.",
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 2,
+    "implementations": 1,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "No Fixed Point",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "ph3-axis-definition",
+    "ph3-development-sequencing"
+  ],
+  "active_tension_basins": [
+    "ph3-live-proof-still-missing"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "develop PH-3 first as a v3 shaping basin that leaves a local axis rubric before any protocol patching",
+    "stopping_reason": "local shaping achieved; deeper nested proof continued in a successor basin",
+    "next_move_if_reopened": "continue from ../2026-03-14-PH3DeepDive/ rather than deepening this precursor basin"
+  },
+  "simple_reasoning_entries": [
+    "PH-3 should be developed by mapping structural axes explicitly, not by immediately adding new required protocol fields.",
+    "This basin is the precursor shaping pass. The nested proof line was continued in ../2026-03-14-PH3DeepDive/."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-axis-grammar-if-you-insist.md",
+      "artifact-space/validation-ph3-axis-grammar-we-can-build.md",
+      "artifact-space/validation-ph3-axis-grammar-this-should-feel.md",
+      "artifact-space/validation-ph3-axis-grammar-remind-me.md",
+      "artifact-space/validation-ph3-axis-consolidation-if-you-insist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "local-shaping-validated-not-promoted"
+  }
+}

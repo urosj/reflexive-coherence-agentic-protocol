@@ -1,0 +1,91 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Research Operational Replay"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the bounded operational replay refinement under the scientific research collaboration child.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 8,
+  "counts": {
+    "iterations": 8,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 8,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "lightweight-regime-mismatch"
+  ],
+  "active_tension_basins": [
+    {
+      "name": "live-weighting-vs-null-result-retention",
+      "status": "active",
+      "pressure": "high"
+    },
+    {
+      "name": "incoming-parent-transfer-vs-uninitialized-child-ledger",
+      "status": "resolved-local",
+      "pressure": "resolved"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The replay refinement now supports simulated operational replay locally inside an actual `v0.3` split-mode child: the child contains a concrete replay sequence, a retained null result, a repaired live weight surface, a regime that now matches its replay purpose, an explicit incoming parent-ledger transfer, and a matching local ledger at `0.75`.",
+    "stopping_reason": "The local replay question is now answered strongly enough for this basin program, and the earlier parent-funded / child-empty mismatch has been reconciled.",
+    "next_move_if_reopened": "Do not reopen this child unless the program specifically wants real external multi-actor replay."
+  },
+  "simple_reasoning_entries": [
+    "The parent research child no longer needs broader semantic or split-mode redesign work.",
+    "The remaining unresolved pressure is operational replay under live weighted surfaces.",
+    "A separate refinement is cleaner than reopening the parent child because it preserves the parent as a stable replayable pilot while the unresolved pressure is tested directly.",
+    "The proposal-validation line now confirms that replay, re-entry, and null-result retention are the right next operational pressures to test.",
+    "The first replay implementation now makes those pressures concrete enough for focused validation.",
+    "That focused validation now accepts the replay bundle as sufficient local operational evidence, while still keeping real external replay out of scope.",
+    "The later regime-inheritance repair has now been applied here, so the replay child no longer weakens the parent branch through a lightweight-regime mismatch.",
+    "The later split-mode descendant transfer repair has now also been applied here at the parent ledger.",
+    "That earlier historical mismatch has now been reconciled too by initializing the child ledger to the already-recorded `0.75` transfer, so the child now exposes a fully funded local replay state."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-research-operational-replay-collaboration-research-operations-critic.md",
+      "artifact-space/validation-research-operational-replay-reproducibility-meta-science-critic.md",
+      "artifact-space/validation-research-operational-replay-auditability-ux-auditability-reviewer.md",
+      "artifact-space/validation-research-operational-replay-incentives-mechanism-design-critic.md",
+      "artifact-space/validation-research-operational-replay-implementation-collaboration-research-operations-critic.md",
+      "artifact-space/validation-research-operational-replay-implementation-reproducibility-meta-science-critic.md",
+      "artifact-space/validation-research-operational-replay-implementation-auditability-ux-auditability-reviewer.md",
+      "artifact-space/validation-research-operational-replay-implementation-incentives-mechanism-design-critic.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 0.75,
+    "current_root_budget": 0.75,
+    "child_basin_budget_total": 0,
+    "tracked_total": 0.75,
+    "reserves_enabled": false,
+    "artifact_weight_total": 3.53,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

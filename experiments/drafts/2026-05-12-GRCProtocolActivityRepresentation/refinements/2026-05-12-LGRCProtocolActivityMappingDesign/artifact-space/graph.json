@@ -1,0 +1,194 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-LGRCProtocolActivityMappingDesign",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-LGRCProtocolActivityMappingDesign",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.0
+    },
+    {
+      "id": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-lgrc-protocol-activity-mapping-design-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T10:40:01Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-protocol-fit-protocol-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-protocol-fit-protocol-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Engineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-grc-lgrc-fit-grc-lgrc-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-grc-lgrc-fit-grc-lgrc-reader.md",
+      "status": "recorded",
+      "agent": "GRC LGRC Reader",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-phenomenology-fit-phenomenology-reader",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-phenomenology-fit-phenomenology-reader.md",
+      "status": "recorded",
+      "agent": "Phenomenology Reader",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:06Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-returnability-fit-ux-returnability-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-returnability-fit-ux-returnability-reviewer.md",
+      "status": "recorded",
+      "agent": "UX Returnability Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:24Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-mechanism-risk-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-mechanism-risk-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:32Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-lgrc-mapping-design-organizational-value-business-organizational-value-reviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-lgrc-mapping-design-organizational-value-business-organizational-value-reviewer.md",
+      "status": "recorded",
+      "agent": "Business Organizational Value Reviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T10:46:41Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-lgrc-mapping-design-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T10:49:10Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-lgrc-mapping-design-protocol-fit-protocol-engineer",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-lgrc-mapping-design-grc-lgrc-fit-grc-lgrc-reader",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-lgrc-mapping-design-phenomenology-fit-phenomenology-reader",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-lgrc-mapping-design-returnability-fit-ux-returnability-reviewer",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-lgrc-mapping-design-mechanism-risk-mechanism-design-critic",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-lgrc-mapping-design-organizational-value-business-organizational-value-reviewer",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "proposal:proposal-lgrc-protocol-activity-mapping-design-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-protocol-fit-protocol-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-grc-lgrc-fit-grc-lgrc-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-phenomenology-fit-phenomenology-reader",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-returnability-fit-ux-returnability-reviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-mechanism-risk-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-lgrc-mapping-design-validation-synthesis-qingxu",
+      "target": "validation:validation-lgrc-mapping-design-organizational-value-business-organizational-value-reviewer",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "LGRC Protocol Activity Mapping Design",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T14:55:06Z",
+    "last_cli_write_epoch": 1778597706.2979753,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 1.0,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "artifact": {
+    "name": "context-pass-record",
+    "file": "context-pass-record.json",
+    "agent": "No Fixed Point",
+    "date": "2026-03-12",
+    "status": "recorded",
+    "scope": "startup context pass for the elegance stress probe"
+  },
+  "purpose": "Record the local startup pass before the first proposal field.",
+  "tension": "compact communication may fail under contested redesign even if it worked for bounded cleanup",
+  "mode": "full",
+  "grounded_budgets": {
+    "open_proposals_per_tension": 4,
+    "open_counter_paths_per_tension": 2
+  },
+  "rule_conflicts_checked": [
+    "compact artifacts must still satisfy current linter-facing structural rules",
+    "this basin is not allowed to promote protocol changes",
+    "this basin may use lighter validation forms only if diagnostic reasoning is still present"
+  ],
+  "result": "proceed"
+}

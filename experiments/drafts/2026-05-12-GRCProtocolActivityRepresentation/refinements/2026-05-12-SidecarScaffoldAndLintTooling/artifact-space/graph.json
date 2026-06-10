@@ -1,0 +1,197 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-05-12-SidecarScaffoldAndLintTooling",
+  "nodes": [
+    {
+      "id": "basin:2026-05-12-SidecarScaffoldAndLintTooling",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "budget": 1.0
+    },
+    {
+      "id": "proposal:proposal-sidecar-scaffold-and-lint-tooling-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-sidecar-scaffold-and-lint-tooling-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.0,
+      "last_weight_update_at": "2026-05-12T13:51:20Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-tooling-proposal-protocol-fit-protocolengineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-tooling-proposal-protocol-fit-protocolengineer.md",
+      "status": "recorded",
+      "agent": "ProtocolEngineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T14:11:07Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-tooling-proposal-returnability-fit-uxreturnabilityreviewer",
+      "kind": "validation",
+      "path": "artifact-space/validation-tooling-proposal-returnability-fit-uxreturnabilityreviewer.md",
+      "status": "recorded",
+      "agent": "UXReturnabilityReviewer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T14:11:14Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-tooling-proposal-mechanism-risk-mechanismdesigncritic",
+      "kind": "validation",
+      "path": "artifact-space/validation-tooling-proposal-mechanism-risk-mechanismdesigncritic.md",
+      "status": "recorded",
+      "agent": "MechanismDesignCritic",
+      "date": "2026-05-12",
+      "weight": 0.5,
+      "last_weight_update_at": "2026-05-12T14:11:26Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "validation:validation-tooling-proposal-implementation-feasibility-implementationtoolingengineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-tooling-proposal-implementation-feasibility-implementationtoolingengineer.md",
+      "status": "recorded",
+      "agent": "ImplementationToolingEngineer",
+      "date": "2026-05-12",
+      "weight": 0.45,
+      "last_weight_update_at": "2026-05-12T14:11:34Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-tooling-proposal-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.1,
+      "last_weight_update_at": "2026-05-12T14:12:27Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "implementation:implementation-sidecar-tooling-prototype-copy-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-sidecar-tooling-prototype-copy-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 0.8,
+      "last_weight_update_at": "2026-05-12T14:26:40Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "artifact:artifact-sidecar-grc-activity-representation-evaluation",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-sidecar-grc-activity-representation-evaluation.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "artifact_subtype": "sidecar",
+      "source_basin": "experiments/drafts/2026-05-12-GRCProtocolActivityRepresentation",
+      "weight": 0.9,
+      "last_weight_update_at": "2026-05-12T15:05:55Z",
+      "last_weight_update_by": "Qingxu"
+    },
+    {
+      "id": "interpretation:interpretation-sidecar-bootstrap-evaluation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-sidecar-bootstrap-evaluation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-05-12",
+      "weight": 1.2,
+      "last_weight_update_at": "2026-05-12T15:07:10Z",
+      "last_weight_update_by": "Qingxu"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-tooling-proposal-protocol-fit-protocolengineer",
+      "target": "proposal:proposal-sidecar-scaffold-and-lint-tooling-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-tooling-proposal-returnability-fit-uxreturnabilityreviewer",
+      "target": "proposal:proposal-sidecar-scaffold-and-lint-tooling-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-tooling-proposal-mechanism-risk-mechanismdesigncritic",
+      "target": "proposal:proposal-sidecar-scaffold-and-lint-tooling-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-tooling-proposal-implementation-feasibility-implementationtoolingengineer",
+      "target": "proposal:proposal-sidecar-scaffold-and-lint-tooling-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-tooling-proposal-protocol-fit-protocolengineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-tooling-proposal-returnability-fit-uxreturnabilityreviewer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-tooling-proposal-mechanism-risk-mechanismdesigncritic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "target": "validation:validation-tooling-proposal-implementation-feasibility-implementationtoolingengineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-sidecar-tooling-prototype-copy-qingxu",
+      "target": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-sidecar-grc-activity-representation-evaluation",
+      "target": "interpretation:interpretation-tooling-proposal-validation-synthesis-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-sidecar-bootstrap-evaluation-synthesis-qingxu",
+      "target": "artifact:artifact-sidecar-grc-activity-representation-evaluation",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Sidecar Scaffold and Lint Tooling",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-05-12T15:07:10Z",
+    "last_cli_write_epoch": 1778598430.4135935,
+    "dynamic_geometry": {
+      "ledger_version": "0.3-basin-budget-artifact-weight",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "artifact-weight-guidance",
+      "initial_budget": 1.0,
+      "artifact_weight_mode": "basin-local-guidance"
+    },
+    "refinement_regime_trace": {
+      "parent_regime": "0.3",
+      "child_regime": "0.3",
+      "selection_mode": "inherit"
+    }
+  }
+}

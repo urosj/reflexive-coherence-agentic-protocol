@@ -1,0 +1,86 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-12",
+    "status": "in-use",
+    "scope": "deep v3 stress test of exploration-versus-resolution protocol boundaries"
+  },
+  "depends_on": [
+    "../../protocols/README.md",
+    "../../protocols/ProtocolGuide.md",
+    "../../protocols/Protocol-Experiments.md",
+    "../../protocols/V3-to-V4-Transition.md",
+    "../../protocols/v3/README.md",
+    "../../protocols/v3/protocol-fingerprint.json",
+    "../../protocols/v3/entry-paths.md",
+    "../../protocols/v3/bootstrap-v3.md",
+    "../../protocols/v3/agent-protocol-instructions-v3.md",
+    "../../protocols/v4-elegant/README.md",
+    "../../protocols/v4-elegant/bootstrap-v4-elegant.md",
+    "../2026-03-12-ExplorationResolutionSplit/basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the deep exploration-resolution stress test.",
+  "iterations_run": 11,
+  "counts": {
+    "iterations": 11,
+    "proposals": 4,
+    "implementations": 1,
+    "validations": 13,
+    "interpretations": 1
+  },
+  "authorship_mode": "single-identity-weak",
+  "divergence_budget": {
+    "open_proposals_per_tension": 4,
+    "open_counter_paths_per_tension": 4,
+    "grounding": [
+      "the basin explicitly compares several structurally different answers before consolidation",
+      "the subject is protocol-wide, but the stress test remains local and should still close without branching indefinitely"
+    ]
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving"
+  ],
+  "resolved_concerns": [
+    "deep-protocol-exploration-resolution-consolidation"
+  ],
+  "active_tension_basins": [
+    "protocol-premature-resolution",
+    "protocol-phase-boundary-ambiguity",
+    "protocol-gate-overfitting"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "artifact-space/implementation-deep-exploration-resolution-consolidation-we-can-build.md",
+    "stopping_reason": "the basin forced three alternative answers through repeated counter-pressure and converged on a hybrid split with an explicit reduction gate and bounded same-basin shift exception",
+    "next_move_if_reopened": "run a live contested basin that must satisfy the deep reduction gate before a resolution basin or explicit same-basin regime shift is allowed"
+  },
+  "simple_reasoning_entries": [
+    "The earlier local split was directionally right but not stress-tested enough against rival formulations.",
+    "A hard split, a same-basin regime shift, and a quota-based gate each solve part of the problem but fail when taken alone.",
+    "The local winning answer is a hybrid: default split plus explicit reduction interpretation, bounded same-basin exception, and counter-pressure requirements."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-deep-exploration-resolution-consolidation-qingxu.md",
+      "artifact-space/validation-deep-exploration-resolution-consolidation-if-you-insist.md",
+      "artifact-space/validation-deep-exploration-resolution-consolidation-this-should-feel.md",
+      "artifact-space/validation-deep-exploration-resolution-consolidation-remind-me.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-deep-hard-split-this-should-feel.md",
+      "artifact-space/validation-deep-hard-split-remind-me.md",
+      "artifact-space/validation-deep-regime-shift-if-you-insist.md",
+      "artifact-space/validation-deep-regime-shift-remind-me.md",
+      "artifact-space/validation-deep-quota-gate-if-you-insist.md",
+      "artifact-space/validation-deep-quota-gate-this-should-feel.md"
+    ],
+    "current_acceptance_state": "validated-local-stress-result"
+  }
+}

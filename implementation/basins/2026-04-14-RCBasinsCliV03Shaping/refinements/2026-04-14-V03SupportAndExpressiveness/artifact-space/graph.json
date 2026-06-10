@@ -1,0 +1,421 @@
+{
+  "version": "0.3",
+  "basin_id": "2026-04-14-V03SupportAndExpressiveness",
+  "nodes": [
+    {
+      "id": "basin:2026-04-14-V03SupportAndExpressiveness",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-14",
+      "budget": 0.0
+    },
+    {
+      "id": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-support-and-expressiveness-next-slice-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-boundary-flow-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-boundary-flow-engineer.md",
+      "status": "recorded",
+      "agent": "Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-phase-usability-ux-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-phase-usability-ux-engineer.md",
+      "status": "recorded",
+      "agent": "UX Engineer",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-boundary-conservation-mathematician",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-boundary-conservation-mathematician.md",
+      "status": "recorded",
+      "agent": "Mathematician",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-flow-analogy-physicist",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-flow-analogy-physicist.md",
+      "status": "recorded",
+      "agent": "Physicist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-stability-incentives-game-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-stability-incentives-game-theorist.md",
+      "status": "recorded",
+      "agent": "Game Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-flow-topology-graph-science-expert",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-flow-topology-graph-science-expert.md",
+      "status": "recorded",
+      "agent": "Graph Science Expert",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex Systems Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-boundary-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-boundary-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-phase-auditability-protocol-governance-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-phase-auditability-protocol-governance-critic.md",
+      "status": "recorded",
+      "agent": "Protocol Governance Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-next-slice-boundary-flow-smith",
+      "kind": "validation",
+      "path": "artifact-space/validation-next-slice-boundary-flow-smith.md",
+      "status": "recorded",
+      "agent": "Smith",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-process-retrospective-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-process-retrospective-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-support-and-expressiveness-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-support-and-expressiveness-next-slice-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-post-implementation-scale-stability-complex-systems-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-post-implementation-scale-stability-complex-systems-theorist.md",
+      "status": "recorded",
+      "agent": "Complex Systems Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-post-implementation-stability-incentives-game-theorist",
+      "kind": "validation",
+      "path": "artifact-space/validation-post-implementation-stability-incentives-game-theorist.md",
+      "status": "recorded",
+      "agent": "Game Theorist",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "validation:validation-post-implementation-boundary-currency-mechanism-design-critic",
+      "kind": "validation",
+      "path": "artifact-space/validation-post-implementation-boundary-currency-mechanism-design-critic.md",
+      "status": "recorded",
+      "agent": "Mechanism Design Critic",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "interpretation:interpretation-post-implementation-focused-validation-synthesis-qingxu",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-post-implementation-focused-validation-synthesis-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "basin:2026-04-14-V03WeightSemantics",
+      "kind": "basin",
+      "path": "refinements/2026-04-14-V03WeightSemantics/",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-04-14",
+      "budget": 0.0
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-next-slice-boundary-flow-engineer",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-flow-engineer",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-phase-usability-ux-engineer",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-phase-usability-ux-engineer",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-conservation-mathematician",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-conservation-mathematician",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-flow-analogy-physicist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-flow-analogy-physicist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-stability-incentives-game-theorist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-stability-incentives-game-theorist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-flow-topology-graph-science-expert",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-flow-topology-graph-science-expert",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-scale-stability-complex-systems-theorist",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-currency-mechanism-design-critic",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-phase-auditability-protocol-governance-critic",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-phase-auditability-protocol-governance-critic",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-flow-smith",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-next-slice-boundary-flow-smith",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "validation:validation-process-retrospective-qingxu",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-process-retrospective-qingxu",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-boundary-flow-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-boundary-flow-smith",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-phase-usability-ux-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-boundary-conservation-mathematician",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-flow-analogy-physicist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-stability-incentives-game-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-flow-topology-graph-science-expert",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-scale-stability-complex-systems-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-boundary-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-next-slice-phase-auditability-protocol-governance-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-support-and-expressiveness-validation-synthesis-qingxu",
+      "target": "validation:validation-process-retrospective-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "target": "proposal:proposal-support-and-expressiveness-next-slice-qingxu",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-post-implementation-scale-stability-complex-systems-theorist",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-post-implementation-stability-incentives-game-theorist",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-post-implementation-boundary-currency-mechanism-design-critic",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-post-implementation-stability-incentives-game-theorist",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-post-implementation-scale-stability-complex-systems-theorist",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-post-implementation-boundary-currency-mechanism-design-critic",
+      "target": "implementation:implementation-support-and-expressiveness-next-slice-qingxu",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-post-implementation-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-post-implementation-stability-incentives-game-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-post-implementation-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-post-implementation-scale-stability-complex-systems-theorist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-post-implementation-focused-validation-synthesis-qingxu",
+      "target": "validation:validation-post-implementation-boundary-currency-mechanism-design-critic",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-04-14-V03WeightSemantics",
+      "target": "basin:2026-04-14-V03SupportAndExpressiveness",
+      "type": "refines",
+      "weight": 0.0,
+      "current_budget_transfer": 0.0,
+      "accumulated_budget_transfer": 0.0,
+      "transfer_count": 0
+    }
+  ],
+  "metadata": {
+    "title": "V0.3 Support And Expressiveness",
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-04-14T21:52:43Z",
+    "last_cli_write_epoch": 1776203563.570642,
+    "upgraded_from": "0.1",
+    "upgraded_at": "2026-04-14T20:50:51Z",
+    "dynamic_geometry": {
+      "ledger_version": "0.3-first-slice",
+      "reserves_enabled": false,
+      "artifact_allocation_mode": "subtract-from-basin-balance"
+    }
+  }
+}

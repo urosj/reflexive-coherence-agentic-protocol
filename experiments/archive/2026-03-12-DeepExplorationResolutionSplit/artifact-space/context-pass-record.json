@@ -1,0 +1,22 @@
+{
+  "artifact": "context-pass-record",
+  "basin": "2026-03-12-DeepExplorationResolutionSplit",
+  "date": "2026-03-12",
+  "agent": "Qingxu",
+  "context_pass_mode_used": "full",
+  "gating_factors": [
+    "five declared identity pressures are expected early",
+    "the basin is explicitly comparative and will open several competing proposals",
+    "the basin is expected to run well beyond three iterations before any consolidation is honest"
+  ],
+  "named_tension": "How should protocol work distinguish exploration from resolution strongly enough to block premature implementation without adding fake bureaucracy?",
+  "budget_grounding": [
+    "the basin needs enough space to compare alternatives under pressure but not enough to branch indefinitely",
+    "one diagnosis chain, three competing alternatives, and one consolidation chain are sufficient for a local stress test"
+  ],
+  "rule_conflict_check": {
+    "result": "none-found",
+    "notes": "The basin stays local, uses current v3 chain grammar, and treats the earlier exploration-resolution split as prior experiment evidence rather than protocol authority."
+  },
+  "source_reasoning_artifact": "bootstrap-a1.md"
+}

@@ -1,0 +1,66 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-03-18",
+    "status": "completed-validation",
+    "scope": "PH-2 structural portability probe from the current five-definition lower bound into urban planning"
+  },
+  "depends_on": [
+    "../../../../protocols/README.md",
+    "../../../../protocols/v3/protocol-fingerprint.json",
+    "../../../../protocols/v3/entry-paths.md",
+    "../../../../protocols/v3/bootstrap-v3.md",
+    "../../../../protocols/hardening/2026-03-12-PH-2-returnability-infrastructure.md",
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/interpretation-ph2-structural-portability-probe-qingxu.md",
+    "../2026-03-18-PH2StructuralPortabilityRerun/refinements/2026-03-18-PH2MinimalSurfaceStudy/refinements/2026-03-18-PH2BoundaryNoteAblation/artifact-space/artifact-ph3-five-axis-definition-no-boundary-note-qingxu.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the second PH-2 novel-domain portability probe. Tests whether the current five-definition lower bound transfers into urban planning.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "This Should Feel Easier To Enter",
+    "Remind Me What Problem We Are Solving",
+    "Recovery-Agent",
+    "Application-Agent",
+    "Adversarial-Validator"
+  ],
+  "resolved_concerns": [
+    "ph2-urban-planning-recovery",
+    "ph2-urban-planning-transfer",
+    "ph2-urban-planning-anti-analogy"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The current five-definition lower bound transfers into urban planning strongly enough for a passed structural portability probe. Boundary, Flow, Phase, Scale, and Stability all remain operationally distinct under a second novel domain.",
+    "stopping_reason": "Recovery, urban-planning transfer, and adversarial anti-analogy validation all completed under the same compressed-source restriction and the pass survived.",
+    "next_move_if_reopened": "Consolidate PH-2 around repeated-domain portability or test whether the same lower bound survives a third novel domain."
+  },
+  "simple_reasoning_entries": [
+    "This basin reuses the current lower-bound five-definition surface rather than the thinner failed variants.",
+    "Urban planning is novel enough to test portability without inheriting the software domain's structure.",
+    "A second passed domain strengthens PH-2 from one-domain portability toward repeated-domain portability."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph2-urban-planning-transfer-we-can-build.md",
+      "artifact-space/validation-ph2-urban-planning-adversarial-if-you-insist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "validated-positive"
+  }
+}

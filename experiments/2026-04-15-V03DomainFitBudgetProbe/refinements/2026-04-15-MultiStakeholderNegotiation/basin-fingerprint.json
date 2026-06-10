@@ -1,0 +1,88 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-04-15",
+    "status": "in-use",
+    "scope": "Multi-Stakeholder Negotiation"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-04-15-MultiStakeholderNegotiation.",
+  "structural_regime": {
+    "schema_version": "0.3",
+    "capabilities": [
+      "core-structure",
+      "capability-negotiation",
+      "dynamic-geometry"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 10,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [
+    {
+      "name": "negotiation-memory-vs-meeting-fragility",
+      "status": "active",
+      "pressure": "medium"
+    },
+    {
+      "name": "descriptive-budget-vs-legitimacy-status-drift",
+      "status": "active",
+      "pressure": "medium"
+    }
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The third domain branch now closes locally as a supported example: it started cleanly under the repaired `v0.3` path, recorded a real bounded comparison pass, and the focused implementation-validation line accepted the branch without exposing another tooling-repair need.",
+    "stopping_reason": "The branch now has a supported proposal line, a bounded implementation pass, and a focused implementation interpretation. No local refinement is justified at this stage.",
+    "next_move_if_reopened": "Either widen negotiation deliberately with a new bounded refinement, or stop here and compare the current three supported domains at the root."
+  },
+  "simple_reasoning_entries": [
+    "Multi-stakeholder negotiation was chosen as the third domain because it pressures legitimacy, coalition drift, and compromise memory rather than theory consistency or research replay.",
+    "This is the first new domain opened after the child-ledger sync repair, so smooth setup is itself part of what is being tested.",
+    "The child now starts in the intended order: real root transfer first, local ledger seeded, split mode active, then local semantic weighting.",
+    "The first proposal-validation line now supports the branch locally and identifies legitimacy/status drift as the main live boundary to watch in implementation.",
+    "The focused implementation-validation line then accepted the bounded comparison pass as a real third supported example rather than only a smooth startup probe.",
+    "The third-domain cycle exposed only good friction: slug guardrails and same-basin lock enforcement, not a new tooling gap."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-negotiation-domain-bargaining-bargaining-theorist.md",
+      "artifact-space/validation-negotiation-domain-process-mediator.md",
+      "artifact-space/validation-negotiation-domain-incentives-mechanism-design-critic.md",
+      "artifact-space/validation-negotiation-domain-coalition-dynamics-political-sociologist.md",
+      "artifact-space/validation-negotiation-domain-auditability-ux-auditability-reviewer.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "supported-local"
+  },
+  "regime_trace": {
+    "parent_regime": "0.3",
+    "child_regime": "0.3",
+    "selection_mode": "inherit"
+  },
+  "dynamic_geometry": {
+    "ledger_version": "0.3-basin-budget-artifact-weight",
+    "initial_budget": 2.0,
+    "current_root_budget": 2.0,
+    "child_basin_budget_total": 0,
+    "tracked_total": 2.0,
+    "reserves_enabled": false,
+    "artifact_weight_total": 2.39,
+    "artifact_weight_mode": "basin-local-guidance"
+  }
+}

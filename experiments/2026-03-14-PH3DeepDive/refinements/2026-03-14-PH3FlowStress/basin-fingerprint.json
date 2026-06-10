@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "What Is Moving",
+    "date": "2026-03-14",
+    "status": "in-use",
+    "scope": "PH-3 flow stress child basin"
+  },
+  "depends_on": [
+    "../../../../protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md",
+    "../../basin-fingerprint.json",
+    "../../artifact-space/artifact-ph3-axis-rubric-nofixedpoint.md",
+    "bootstrap-a1.md",
+    "artifact-space/index.md"
+  ],
+  "purpose": "Primary re-entry surface for the PH-3 flow child basin.",
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 3,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "What Is Moving",
+    "If You Insist On First Principles",
+    "We Can Probably Build That",
+    "Remind Me What Problem We Are Solving",
+    "No Fixed Point"
+  ],
+  "resolved_concerns": [
+    "ph3-flow-real-or-generic"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "flow is a real axis only when it names the coherence-preserving transfer path by which a claim survives from one stage or layer to another",
+    "stopping_reason": "local child stress complete; result handed back to parent",
+    "next_move_if_reopened": "test flow against an empirical multi-stage basin"
+  },
+  "simple_reasoning_entries": [
+    "Flow survived as a real axis, but only when tied to coherence-preserving transfer rather than generic movement."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-ph3-flow-axis-if-you-insist.md",
+      "artifact-space/validation-ph3-flow-axis-we-can-build.md",
+      "artifact-space/validation-ph3-flow-axis-remind-me.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "child-result-validated"
+  }
+}
