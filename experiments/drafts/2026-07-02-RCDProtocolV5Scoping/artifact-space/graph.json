@@ -73,6 +73,78 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-lightweight-runner-contract-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -121,6 +193,96 @@
       "source": "implementation:implementation-v5-placement-routing-execution-map-codex",
       "target": "interpretation:interpretation-v5-guided-usability-aspect-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -130,7 +292,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T17:05:33Z",
-    "last_cli_write_epoch": 1783011933.534359
+    "last_cli_write": "2026-07-02T19:05:38Z",
+    "last_cli_write_epoch": 1783019138.4953947
   }
 }

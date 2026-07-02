@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 9
-- graph edges: 9
-- artifact nodes: 7
+- graph nodes: 18
+- graph edges: 27
+- artifact nodes: 16
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 1
@@ -27,20 +27,25 @@ Map the current basin structure from the graph-authoritative registry.
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
+- `interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex` -> `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
 - `proposal:proposal-rcd-protocol-v5-scope-codex` -> `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
 - `proposal:proposal-v5-adoption-friction-and-guidance-codex` -> `artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md`
+- `proposal:proposal-v5-lightweight-runner-contract-codex` -> `artifact-space/proposal-v5-lightweight-runner-contract-codex.md`
 - `validation:validation-rcd-v3-vs-v5-fit-codex` -> `artifact-space/validation-rcd-v3-vs-v5-fit-codex.md`
 - `validation:validation-v5-adoption-friction-and-guidance-fit-codex` -> `artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md`
-
-## Cross-basin handoff surfaces
-
-- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+- `validation:validation-v5-lightweight-runner-contract-basin-engineer` -> `artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md`
+- `validation:validation-v5-lightweight-runner-contract-conversation-ux` -> `artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md`
+- `validation:validation-v5-lightweight-runner-contract-field-sociologist` -> `artifact-space/validation-v5-lightweight-runner-contract-field-sociologist.md`
+- `validation:validation-v5-lightweight-runner-contract-invariant-math` -> `artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md`
+- `validation:validation-v5-lightweight-runner-contract-learning-facilitator` -> `artifact-space/validation-v5-lightweight-runner-contract-learning-facilitator.md`
+- `validation:validation-v5-lightweight-runner-contract-minimum-agent-runner` -> `artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
+- `validation:validation-v5-lightweight-runner-contract-operating-viability` -> `artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md`
 
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-6.md`
+- `../iteration-7.md`
 - `graph.json`
 
 ## Open next steps

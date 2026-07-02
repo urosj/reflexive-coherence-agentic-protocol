@@ -70,6 +70,9 @@ The current best interpretation is:
 - guided usability now carries a tested scoping constraint: refusal, redirect,
   re-entry, and escalation behavior need a lightweight runner contract before
   record or template details are treated as stable;
+- the first root runner-contract proposal is now validated as bounded
+  mixed-positive: right design gate, not yet a canonical `v5` interface or
+  final weak-agent runnable spec;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -81,6 +84,21 @@ The current best interpretation is:
   - connects Arc, RCD, candidate `v5`, and `v3`/`v4`
   - cross-references the runnable guidance scaffold as the active test surface
     for whether this placement/routing layer can actually be used
+
+## Root Runner Contract
+
+- `artifact-space/proposal-v5-lightweight-runner-contract-codex.md`
+  - defines the behavior-before-schema contract for guided `v5` use
+  - keeps the runtime surface compact:
+    `start light -> ask one question -> preserve human/scaffold distinction -> honor redirect/refusal -> record next returnable state -> stop or escalate`
+  - adds mode invariants, transition table, `next_allowed_action`, post-refusal
+    forbidden moves, mode-specific record floors, pressure checks, and handoff
+    floors
+- `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
+  - records seven-role validation
+  - accepts the proposal as a bounded mixed-positive root scoping candidate
+  - does not accept it as final `v5`, final schema, public-evidence machinery,
+    or final weak-agent executable spec
 
 ## Active Refinement
 
@@ -110,3 +128,5 @@ Current guided-usability handoff:
 7. What is the smallest runner contract that preserves refusal, redirect,
    re-entry, and escalation behavior without recreating the weight of `v3` or
    `v4`?
+8. Should the next refinement test only the compact runtime contract before any
+   broader `v5` pocket or template design begins?
