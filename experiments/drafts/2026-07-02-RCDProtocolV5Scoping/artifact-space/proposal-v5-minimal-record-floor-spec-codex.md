@@ -177,7 +177,7 @@ ceiling or a valid `next_allowed_action`.
 
 ## Validation state
 
-- implementation links:
+- implementation links: `implementation-v5-record-floor-replay-findings-codex.md`
 - positive validation links:
 - mixed validation links: `validation-v5-minimal-record-floor-spec-basin-engineer.md`, `validation-v5-minimal-record-floor-spec-conversation-ux.md`, `validation-v5-minimal-record-floor-spec-invariant-math.md`, `validation-v5-minimal-record-floor-spec-field-sociologist.md`, `validation-v5-minimal-record-floor-spec-operating-viability.md`, `validation-v5-minimal-record-floor-spec-learning-facilitator.md`, `validation-v5-minimal-record-floor-spec-minimum-agent-runner.md`
 - interpretation links: `interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`

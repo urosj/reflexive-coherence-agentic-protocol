@@ -46,6 +46,16 @@
     "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
     "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
     "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/implementation-v5-record-floor-replay-findings-codex.md",
+    "artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-basin-engineer.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-conversation-ux.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-invariant-math.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-field-sociologist.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-operating-viability.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-learning-facilitator.md",
+    "artifact-space/validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md",
+    "artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/basin-fingerprint.json",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
@@ -54,6 +64,15 @@
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-codex.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-basin-engineer.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-conversation-ux.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-invariant-math.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-field-sociologist.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-operating-viability.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -64,13 +83,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 17,
+  "iterations_run": 20,
   "counts": {
-    "iterations": 17,
-    "proposals": 5,
-    "implementations": 2,
-    "validations": 23,
-    "interpretations": 5
+    "iterations": 20,
+    "proposals": 6,
+    "implementations": 3,
+    "validations": 30,
+    "interpretations": 6
   },
   "active_identities": [
     "Qingxu",
@@ -100,7 +119,9 @@
     "The compact runtime mixed-results synthesis has extracted parent-facing runner-contract constraints.",
     "The parent scoping basin has incorporated compact-runtime findings without promoting final v5 readiness.",
     "The next_allowed_action enum has seven-role bounded mixed-positive acceptance as a parent continuation guard.",
-    "The minimal record-floor specification has seven-role bounded mixed-positive acceptance as a parent record floor."
+    "The minimal record-floor specification has seven-role bounded mixed-positive acceptance as a parent record floor.",
+    "Record-floor replay over the five compact-runtime cases has bounded mixed-positive acceptance and is incorporated into parent scoping.",
+    "The compact runner guide prototype has seven-role bounded mixed-positive acceptance as prototype guidance only."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -112,12 +133,13 @@
     "placement-routing-vs-execution-replacement",
     "lightweight-runner-contract-vs-protocol-weight",
     "pressure-rights-vs-fast-completion",
-    "minimal-record-floor-vs-full-schema"
+    "minimal-record-floor-vs-full-schema",
+    "compact-guide-usability-vs-runner-weight"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; next_allowed_action and minimal record floors now have bounded mixed-positive parent acceptance.",
-    "stopping_reason": "Minimal record-floor specification recorded and synthesized; replay against compact-runtime cases remains open.",
-    "next_move_if_reopened": "Run a small record-floor replay over the five compact-runtime cases without promoting final v5 schema."
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; next_allowed_action, minimal record floors, and record-floor replay now have bounded mixed-positive parent acceptance.",
+    "stopping_reason": "Compact runner guide prototype validated as bounded mixed-positive; independent low-context guide replay remains open.",
+    "next_move_if_reopened": "Run an independent low-context guide replay before treating the guide as final or deployment-ready."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -132,6 +154,13 @@
       "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
       "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
       "artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-basin-engineer.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-conversation-ux.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-invariant-math.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-field-sociologist.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-operating-viability.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-learning-facilitator.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md",
@@ -165,9 +194,27 @@
       "artifact-space/validation-v5-minimal-record-floor-spec-operating-viability.md",
       "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
       "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
-      "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/implementation-v5-record-floor-replay-findings-codex.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-basin-engineer.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-conversation-ux.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-invariant-math.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-field-sociologist.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-operating-viability.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-learning-facilitator.md",
+      "artifact-space/validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md",
+      "artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-codex.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-basin-engineer.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-conversation-ux.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-invariant-math.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-field-sociologist.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-operating-viability.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, and minimal record-floor specification; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, and compact runner guide prototype; v5 not promoted"
   }
 }

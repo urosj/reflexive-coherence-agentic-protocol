@@ -58,7 +58,16 @@
     "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
     "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
     "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
-    "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md"
+    "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
+    "artifact-space/validation-record-floor-replay-codex.md",
+    "artifact-space/validation-record-floor-replay-review-basin-engineer.md",
+    "artifact-space/validation-record-floor-replay-review-conversation-ux.md",
+    "artifact-space/validation-record-floor-replay-review-invariant-math.md",
+    "artifact-space/validation-record-floor-replay-review-field-sociologist.md",
+    "artifact-space/validation-record-floor-replay-review-operating-viability.md",
+    "artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
+    "artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
+    "artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
   ],
   "purpose": "Re-entry surface for the narrow prototype that tests whether the compact v5 runtime contract can run before broader pocket, schema, or template design.",
   "structural_regime": {
@@ -67,13 +76,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 8,
+  "iterations_run": 9,
   "counts": {
-    "iterations": 8,
+    "iterations": 9,
     "proposals": 1,
     "implementations": 0,
-    "validations": 40,
-    "interpretations": 6
+    "validations": 48,
+    "interpretations": 7
   },
   "active_identities": [
     "Qingxu",
@@ -94,7 +103,8 @@
     "The hard-stop refusal case has seven-role mixed-positive acceptance inside a narrow scripted-terminality ceiling.",
     "The pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling.",
     "The handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling.",
-    "The five-case mixed result has been synthesized into parent-facing v5 runner-contract findings."
+    "The five-case mixed result has been synthesized into parent-facing v5 runner-contract findings.",
+    "The parent minimal record floors have been replayed over all five cases with bounded mixed-positive acceptance."
   ],
   "active_tension_basins": [
     "compact-runtime-vs-protocol-weight",
@@ -103,9 +113,9 @@
     "pressure-check-vs-fast-completion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The compact runtime contract is viable as a parent-facing v5 runner-contract prototype, with required first-contact, pressure-check, mode, refusal, redirect, handoff, escalation, and claim-ceiling constraints.",
-    "stopping_reason": "Cross-case mixed-results synthesis recorded; parent scoping update remains open.",
-    "next_move_if_reopened": "Promote compact runtime findings into the parent RCDProtocolV5Scoping basin as a constrained implementation or proposal update."
+    "most_recent_validated_direction": "The compact runtime contract and parent minimal record floors are viable as bounded scripted mechanics for five cases, with guide clarifications required for state_summary, handoff carrying semantics, and source pointers.",
+    "stopping_reason": "Record-floor replay synthesis recorded and parent guide validation completed; independent low-context guide replay remains open.",
+    "next_move_if_reopened": "Run an independent low-context guide replay; add local cases only if that replay exposes a concrete gap."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -119,7 +129,8 @@
       "artifact-space/validation-hard-stop-refusal-execution-codex.md",
       "artifact-space/validation-hard-stop-refusal-execution-review-learning-facilitator.md",
       "artifact-space/validation-pressure-escalation-execution-codex.md",
-      "artifact-space/validation-handoff-reentry-execution-codex.md"
+      "artifact-space/validation-handoff-reentry-execution-codex.md",
+      "artifact-space/validation-record-floor-replay-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-normal-iteration-execution-review-invariant-math.md",
@@ -160,10 +171,19 @@
       "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
       "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
       "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
-      "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md"
+      "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
+      "artifact-space/validation-record-floor-replay-codex.md",
+      "artifact-space/validation-record-floor-replay-review-basin-engineer.md",
+      "artifact-space/validation-record-floor-replay-review-conversation-ux.md",
+      "artifact-space/validation-record-floor-replay-review-invariant-math.md",
+      "artifact-space/validation-record-floor-replay-review-field-sociologist.md",
+      "artifact-space/validation-record-floor-replay-review-operating-viability.md",
+      "artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
+      "artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
+      "artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "all five planned execution cases mixed-positive inside narrow scripted ceilings and consolidated into parent-facing compact runtime findings; parent scoping update remains next"
+    "current_acceptance_state": "all five planned execution cases and the record-floor replay are mixed-positive inside narrow scripted ceilings; parent compact guide is validated as prototype guidance; independent low-context replay remains next"
   },
   "regime_trace": {
     "parent_regime": "0.1",

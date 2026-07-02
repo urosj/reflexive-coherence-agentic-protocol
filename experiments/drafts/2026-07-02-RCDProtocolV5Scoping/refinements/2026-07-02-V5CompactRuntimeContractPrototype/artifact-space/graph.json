@@ -385,6 +385,78 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-record-floor-replay-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -837,6 +909,106 @@
       "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
       "target": "interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-codex",
+      "target": "interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-codex",
+      "target": "interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-codex",
+      "target": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-codex",
+      "target": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-codex",
+      "target": "interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-basin-engineer",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-conversation-ux",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-invariant-math",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-field-sociologist",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-operating-viability",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-learning-facilitator",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-record-floor-replay-review-minimum-agent-runner",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-record-floor-replay-review-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -846,8 +1018,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T20:17:22Z",
-    "last_cli_write_epoch": 1783023442.1012719,
+    "last_cli_write": "2026-07-02T21:18:07Z",
+    "last_cli_write_epoch": 1783027087.5679038,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

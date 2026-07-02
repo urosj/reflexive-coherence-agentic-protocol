@@ -83,6 +83,13 @@ The current best interpretation is:
   parent floor: every returnable record preserves `mode`, `claim_ceiling`,
   `state_summary`, and `next_allowed_action`, with trigger-only fields for
   source roles, redirects, refusals, pressure, handoff, and escalation;
+- record-floor replay over the five compact-runtime cases is now incorporated
+  as a parent finding: no new global field is justified, but guide wording must
+  clarify `state_summary`, handoff carrying semantics, and source-pointer
+  escalation;
+- the first compact runner guide prototype is now bounded mixed-positive after
+  seven-role validation and accepted as prototype guidance only: guide card
+  first, reference checks only when triggered;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -100,6 +107,12 @@ The current best interpretation is:
     mode/transition, refusal, redirect, handoff, escalation, and claim ceiling
   - names `next_allowed_action` enum and minimal record floors as the next
     smaller design forks
+- `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
+  - incorporates the record-floor replay from the compact-runtime prototype
+  - confirms that the five scripted cases do not require a new global record
+    field
+  - carries guide-level clarifications for `state_summary`, handoff, and source
+    pointers
 
 ## Root Runner Contract
 
@@ -134,6 +147,15 @@ The current best interpretation is:
   - records seven-role bounded mixed-positive validation
   - recommends a small record-floor replay over the compact-runtime cases
     before any final schema, guide, or UI work
+- `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
+  - proposes the first compact runner guide card after record-floor replay
+  - keeps the guide focused on pressure check, one active mode, one useful
+    question or preservation, minimal record floor, and `next_allowed_action`
+- `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
+  - records seven-role bounded mixed-positive validation
+  - accepts the guide only as prototype runner guidance
+  - recommends independent low-context guide replay before final guide, schema,
+    UI, or deployment claims
 
 ## Active Refinement
 
@@ -165,8 +187,9 @@ The current best interpretation is:
     contract constraints
   - parent scoping update has incorporated those findings without `v5`
     readiness promotion
-  - next parent-facing move is a small record-floor replay over the five
-    compact-runtime cases
+  - record-floor replay has seven-role bounded mixed-positive acceptance over
+    the five scripted cases
+  - next parent-facing move is independent low-context guide replay
 
 Current guided-usability handoff:
 
@@ -181,10 +204,14 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md`
 
-Current parent compact-runtime update:
+Current parent updates and guide prototype:
 
 - `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
+- `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
+- `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
+- `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 
@@ -200,3 +227,6 @@ Current parent compact-runtime update:
    `v4`?
 8. Should the next refinement test only the compact runtime contract before any
    broader `v5` pocket or template design begins?
+9. Can an independent low-context runner use the compact guide prototype and a
+   compact record without violating `next_allowed_action` or reopening stopped
+   content?

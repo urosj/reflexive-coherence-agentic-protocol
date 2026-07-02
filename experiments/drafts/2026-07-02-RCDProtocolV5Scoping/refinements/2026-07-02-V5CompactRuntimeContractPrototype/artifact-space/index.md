@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 48
-- graph edges: 90
-- artifact nodes: 47
+- graph nodes: 57
+- graph edges: 110
+- artifact nodes: 56
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -27,6 +27,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
+- `interpretation:interpretation-record-floor-replay-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 - `proposal:proposal-compact-runtime-contract-prototype-codex` -> `artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `validation:validation-handoff-reentry-execution-codex` -> `artifact-space/validation-handoff-reentry-execution-codex.md`
@@ -61,6 +62,14 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-pressure-escalation-execution-review-learning-facilitator` -> `artifact-space/validation-pressure-escalation-execution-review-learning-facilitator.md`
 - `validation:validation-pressure-escalation-execution-review-minimum-agent-runner` -> `artifact-space/validation-pressure-escalation-execution-review-minimum-agent-runner.md`
 - `validation:validation-pressure-escalation-execution-review-operating-viability` -> `artifact-space/validation-pressure-escalation-execution-review-operating-viability.md`
+- `validation:validation-record-floor-replay-codex` -> `artifact-space/validation-record-floor-replay-codex.md`
+- `validation:validation-record-floor-replay-review-basin-engineer` -> `artifact-space/validation-record-floor-replay-review-basin-engineer.md`
+- `validation:validation-record-floor-replay-review-conversation-ux` -> `artifact-space/validation-record-floor-replay-review-conversation-ux.md`
+- `validation:validation-record-floor-replay-review-field-sociologist` -> `artifact-space/validation-record-floor-replay-review-field-sociologist.md`
+- `validation:validation-record-floor-replay-review-invariant-math` -> `artifact-space/validation-record-floor-replay-review-invariant-math.md`
+- `validation:validation-record-floor-replay-review-learning-facilitator` -> `artifact-space/validation-record-floor-replay-review-learning-facilitator.md`
+- `validation:validation-record-floor-replay-review-minimum-agent-runner` -> `artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md`
+- `validation:validation-record-floor-replay-review-operating-viability` -> `artifact-space/validation-record-floor-replay-review-operating-viability.md`
 - `validation:validation-redirect-execution-codex` -> `artifact-space/validation-redirect-execution-codex.md`
 - `validation:validation-redirect-execution-review-basin-engineer` -> `artifact-space/validation-redirect-execution-review-basin-engineer.md`
 - `validation:validation-redirect-execution-review-conversation-ux` -> `artifact-space/validation-redirect-execution-review-conversation-ux.md`
@@ -74,9 +83,14 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-8.md`
+- `../iteration-9.md`
 - `graph.json`
 
 ## Open next steps
 
 - after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
+
+## Semantic next step
+
+- validate the parent compact runner guide prototype; add local cases only if
+  that validation exposes a concrete replay gap

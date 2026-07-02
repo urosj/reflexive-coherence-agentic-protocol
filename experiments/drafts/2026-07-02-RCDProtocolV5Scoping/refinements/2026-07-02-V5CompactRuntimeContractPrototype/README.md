@@ -42,6 +42,7 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
 
 - parent runner-contract proposal: `../../artifact-space/proposal-v5-lightweight-runner-contract-codex.md`
 - parent seven-role synthesis: `../../artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
+- parent minimal record-floor spec: `../../artifact-space/proposal-v5-minimal-record-floor-spec-codex.md`
 
 ## Current Local State
 
@@ -103,18 +104,25 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
   - identifies parent-facing runner-contract constraints
   - separates essential blockers from optional hardening
   - recommends a parent scoping update rather than more local execution cases
+- `artifact-space/validation-record-floor-replay-codex.md`
+  - replays the parent minimal record floors over all five compact-runtime cases
+  - mixed-positive: all cases are representable without a new global field
+  - identifies guide clarifications for `state_summary`, handoff, and source
+    pointers
+- `artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md`
+  - consolidates seven role reviews of the replay
+  - accepts the replay as bounded mixed-positive
+  - recommends parent guide work rather than schema expansion
 
 ## Next Move
 
-Promote the essential findings into the parent scoping basin:
+Local prototype execution is complete for the current scope. The active move is
+now independent low-context guide replay:
 
-- extract first-contact, pressure-check, mode/transition,
-  `next_allowed_action`, refusal, redirect, handoff, escalation, and
-  claim-ceiling implications;
-- keep final schema, UI, template, and deployment claims out of scope;
-- preserve `v5` as placement/runner-contract layer, not replacement for
-  `v3`/`v4`;
-- no `v5` readiness claim.
+- test the validated compact runner guide prototype with a low-context runner;
+- do not add local execution cases unless that replay exposes a concrete
+  replay gap;
+- keep final schema, UI, template, and deployment claims out of scope.
 
 ## Initial open questions
 
