@@ -13,16 +13,17 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 18
-- graph edges: 27
+- graph nodes: 19
+- graph edges: 28
 - artifact nodes: 16
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 1
+- refinement basin nodes: 2
 
 ## Structural nodes
 
 - `basin:2026-07-02-RCDProtocolV5Scoping` -> `.`
+- `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `refinements/2026-07-02-V5CompactRuntimeContractPrototype/`
 - `basin:2026-07-02-V5GuidedUsabilityPrototype` -> `refinements/2026-07-02-V5GuidedUsabilityPrototype/`
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
@@ -41,11 +42,17 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-lightweight-runner-contract-minimum-agent-runner` -> `artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
 - `validation:validation-v5-lightweight-runner-contract-operating-viability` -> `artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md`
 
+## Cross-basin handoff surfaces
+
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
+
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-7.md`
+- `../iteration-10.md`
 - `graph.json`
 
 ## Open next steps

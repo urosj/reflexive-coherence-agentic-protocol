@@ -145,6 +145,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-02-V5CompactRuntimeContractPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -283,6 +291,12 @@
       "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
       "target": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -292,7 +306,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T19:05:38Z",
-    "last_cli_write_epoch": 1783019138.4953947
+    "last_cli_write": "2026-07-02T19:17:19Z",
+    "last_cli_write_epoch": 1783019839.5038683
   }
 }

@@ -27,6 +27,10 @@
     "artifact-space/validation-v5-lightweight-runner-contract-learning-facilitator.md",
     "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md",
     "artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/basin-fingerprint.json",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -37,9 +41,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 7,
+  "iterations_run": 10,
   "counts": {
-    "iterations": 7,
+    "iterations": 10,
     "proposals": 3,
     "implementations": 1,
     "validations": 9,
@@ -63,7 +67,10 @@
     "Guided human-content mode should be conversational-first, with templates used as support surfaces rather than the primary interaction.",
     "Candidate v5 is now framed as a placement, routing, and scaffolding layer around v3/v4 execution rather than a replacement for v3 or v4.",
     "The guided-usability child basin has harvested the essential finding that refusal, redirect, re-entry, and escalation behavior need a lightweight runner contract before records or templates are stabilized.",
-    "A root lightweight runner-contract proposal has seven-role bounded mixed-positive validation after revision around compact runtime, state transitions, pressure checks, record floors, and refusal/re-entry behavior."
+    "A root lightweight runner-contract proposal has seven-role bounded mixed-positive validation after revision around compact runtime, state transitions, pressure checks, record floors, and refusal/re-entry behavior.",
+    "A compact runtime contract prototype refinement has been opened with five narrow execution cases.",
+    "The compact runtime normal-iteration case has seven-role mixed-positive acceptance inside a narrow cooperative-script ceiling.",
+    "The compact runtime redirect case has seven-role mixed-positive acceptance inside a narrow scripted-mechanics ceiling."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -78,8 +85,8 @@
   ],
   "directional_summary": {
     "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; the root runner contract is bounded mixed-positive after seven-role validation.",
-    "stopping_reason": "Root runner-contract proposal and seven-role synthesis recorded; accepted as a design gate, not as final v5 interface, final schema, or weak-agent executable spec.",
-    "next_move_if_reopened": "Open a narrow runnable refinement for the compact runtime contract before any broader v5 pocket, record-schema, or template design begins."
+    "stopping_reason": "Compact runtime redirect case recorded and synthesized; hard-stop refusal, pressure, and handoff/re-entry cases remain open.",
+    "next_move_if_reopened": "Run the hard-stop refusal case in refinements/2026-07-02-V5CompactRuntimeContractPrototype, then validate with the seven established roles."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -93,6 +100,9 @@
       "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
       "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
       "artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
     ],
@@ -104,6 +114,6 @@
       "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map and revised lightweight runner-contract candidate; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, normal-iteration execution, and redirect execution; v5 not promoted"
   }
 }

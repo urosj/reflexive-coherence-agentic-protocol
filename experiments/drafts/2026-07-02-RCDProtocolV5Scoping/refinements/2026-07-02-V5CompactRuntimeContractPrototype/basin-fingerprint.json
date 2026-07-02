@@ -1,0 +1,111 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-02",
+    "status": "in-use",
+    "scope": "V5 Compact Runtime Contract Prototype"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
+    "artifact-space/validation-normal-iteration-execution-codex.md",
+    "artifact-space/validation-normal-iteration-execution-review-basin-engineer.md",
+    "artifact-space/validation-normal-iteration-execution-review-conversation-ux.md",
+    "artifact-space/validation-normal-iteration-execution-review-invariant-math.md",
+    "artifact-space/validation-normal-iteration-execution-review-field-sociologist.md",
+    "artifact-space/validation-normal-iteration-execution-review-operating-viability.md",
+    "artifact-space/validation-normal-iteration-execution-review-learning-facilitator.md",
+    "artifact-space/validation-normal-iteration-execution-review-minimum-agent-runner.md",
+    "artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
+    "artifact-space/validation-redirect-execution-codex.md",
+    "artifact-space/validation-redirect-execution-review-basin-engineer.md",
+    "artifact-space/validation-redirect-execution-review-conversation-ux.md",
+    "artifact-space/validation-redirect-execution-review-invariant-math.md",
+    "artifact-space/validation-redirect-execution-review-field-sociologist.md",
+    "artifact-space/validation-redirect-execution-review-operating-viability.md",
+    "artifact-space/validation-redirect-execution-review-learning-facilitator.md",
+    "artifact-space/validation-redirect-execution-review-minimum-agent-runner.md",
+    "artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md"
+  ],
+  "purpose": "Re-entry surface for the narrow prototype that tests whether the compact v5 runtime contract can run before broader pocket, schema, or template design.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 16,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "basin-engineer",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "minimum-agent-runner"
+  ],
+  "resolved_concerns": [
+    "The compact runtime contract has been moved from root design gate into a runnable prototype proposal.",
+    "The prototype excludes full v5 pocket, final schema, UI, and template design.",
+    "The normal-iteration case has seven-role mixed-positive acceptance inside a narrow cooperative-script ceiling.",
+    "The redirect case has seven-role mixed-positive acceptance inside a narrow scripted-mechanics ceiling."
+  ],
+  "active_tension_basins": [
+    "compact-runtime-vs-protocol-weight",
+    "plain-language-entry-vs-taxonomy-intake",
+    "minimal-record-vs-returnability",
+    "pressure-check-vs-fast-completion"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The compact runtime contract can execute cooperative normal iteration and scripted redirect mechanics without schema-first capture.",
+    "stopping_reason": "Redirect case recorded and synthesized; hard-stop refusal, pressure, and handoff/re-entry cases remain open.",
+    "next_move_if_reopened": "Run the hard-stop refusal case next, then validate with the seven established roles."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-normal-iteration-execution-codex.md",
+      "artifact-space/validation-normal-iteration-execution-review-basin-engineer.md",
+      "artifact-space/validation-normal-iteration-execution-review-conversation-ux.md",
+      "artifact-space/validation-normal-iteration-execution-review-learning-facilitator.md",
+      "artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
+      "artifact-space/validation-redirect-execution-codex.md",
+      "artifact-space/validation-redirect-execution-review-learning-facilitator.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-normal-iteration-execution-review-invariant-math.md",
+      "artifact-space/validation-normal-iteration-execution-review-field-sociologist.md",
+      "artifact-space/validation-normal-iteration-execution-review-operating-viability.md",
+      "artifact-space/validation-normal-iteration-execution-review-minimum-agent-runner.md",
+      "artifact-space/validation-redirect-execution-codex.md",
+      "artifact-space/validation-redirect-execution-review-basin-engineer.md",
+      "artifact-space/validation-redirect-execution-review-conversation-ux.md",
+      "artifact-space/validation-redirect-execution-review-invariant-math.md",
+      "artifact-space/validation-redirect-execution-review-field-sociologist.md",
+      "artifact-space/validation-redirect-execution-review-operating-viability.md",
+      "artifact-space/validation-redirect-execution-review-minimum-agent-runner.md",
+      "artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "normal-iteration and redirect cases mixed-positive inside narrow scripted ceilings; hard-stop refusal remains next"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

@@ -1,0 +1,54 @@
+# Local Index: V5 Compact Runtime Contract Prototype
+
+**Agent:** Qingxu
+**Date:** 2026-07-02
+**Status:** Recorded
+**Aspect:** Mixed
+**Scope:** Local structural map rebuilt from graph registry
+**Depends on:** `../bootstrap-a1.md`, `../basin-fingerprint.json`, `graph.json`
+
+## Purpose
+
+Map the current basin structure from the graph-authoritative registry.
+
+## Current state
+
+- graph nodes: 20
+- graph edges: 33
+- artifact nodes: 19
+- schema version: 0.1
+- capabilities: core-structure
+
+## Structural nodes
+
+- `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `.`
+- `interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
+- `interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
+- `proposal:proposal-compact-runtime-contract-prototype-codex` -> `artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
+- `validation:validation-normal-iteration-execution-codex` -> `artifact-space/validation-normal-iteration-execution-codex.md`
+- `validation:validation-normal-iteration-execution-review-basin-engineer` -> `artifact-space/validation-normal-iteration-execution-review-basin-engineer.md`
+- `validation:validation-normal-iteration-execution-review-conversation-ux` -> `artifact-space/validation-normal-iteration-execution-review-conversation-ux.md`
+- `validation:validation-normal-iteration-execution-review-field-sociologist` -> `artifact-space/validation-normal-iteration-execution-review-field-sociologist.md`
+- `validation:validation-normal-iteration-execution-review-invariant-math` -> `artifact-space/validation-normal-iteration-execution-review-invariant-math.md`
+- `validation:validation-normal-iteration-execution-review-learning-facilitator` -> `artifact-space/validation-normal-iteration-execution-review-learning-facilitator.md`
+- `validation:validation-normal-iteration-execution-review-minimum-agent-runner` -> `artifact-space/validation-normal-iteration-execution-review-minimum-agent-runner.md`
+- `validation:validation-normal-iteration-execution-review-operating-viability` -> `artifact-space/validation-normal-iteration-execution-review-operating-viability.md`
+- `validation:validation-redirect-execution-codex` -> `artifact-space/validation-redirect-execution-codex.md`
+- `validation:validation-redirect-execution-review-basin-engineer` -> `artifact-space/validation-redirect-execution-review-basin-engineer.md`
+- `validation:validation-redirect-execution-review-conversation-ux` -> `artifact-space/validation-redirect-execution-review-conversation-ux.md`
+- `validation:validation-redirect-execution-review-field-sociologist` -> `artifact-space/validation-redirect-execution-review-field-sociologist.md`
+- `validation:validation-redirect-execution-review-invariant-math` -> `artifact-space/validation-redirect-execution-review-invariant-math.md`
+- `validation:validation-redirect-execution-review-learning-facilitator` -> `artifact-space/validation-redirect-execution-review-learning-facilitator.md`
+- `validation:validation-redirect-execution-review-minimum-agent-runner` -> `artifact-space/validation-redirect-execution-review-minimum-agent-runner.md`
+- `validation:validation-redirect-execution-review-operating-viability` -> `artifact-space/validation-redirect-execution-review-operating-viability.md`
+
+## Neighboring surfaces
+
+- `../basin-fingerprint.json`
+- `../bootstrap-a1.md`
+- `../iteration-4.md`
+- `graph.json`
+
+## Open next steps
+
+- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state

@@ -111,10 +111,26 @@ The current best interpretation is:
     escalation pressure
   - has harvested the essential finding that the next `v5` scoping move should
     specify a runner contract before stabilizing records or templates
+- [2026-07-02-V5CompactRuntimeContractPrototype](refinements/2026-07-02-V5CompactRuntimeContractPrototype/README.md)
+  - opened to test only the revised compact runtime contract
+  - starts from the root runner-contract synthesis
+  - defines normal iteration, redirect, hard-stop refusal, pressure escalation,
+    and handoff/re-entry prototype cases
+  - normal iteration has seven-role mixed-positive acceptance inside a narrow
+    cooperative-script ceiling
+  - redirect has seven-role mixed-positive acceptance inside a narrow scripted
+    mechanics ceiling
+  - next executable case is hard-stop refusal
 
 Current guided-usability handoff:
 
 - `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+
+Current compact-runtime prototype:
+
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 
