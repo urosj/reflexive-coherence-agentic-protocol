@@ -99,8 +99,15 @@ The current best interpretation is:
   that combines Arc and RCD as two attention axes, adds pre-execution routing
   beyond `v3`/`v4`, and should first be prototyped through a narrow repair
   refinement;
+- the minimal protocol-pocket prototype refinement is now open and contains a
+  repaired proposal validated as a mixed-positive conditional prototype
+  direction;
+- that repaired proposal is not yet accepted as enum-clean executable prototype
+  text: it needs a small repair pass for a route enum mismatch, two-axis
+  precedence, `escalation_review` versus `v3_full_basin`, and uncovered
+  boundary/social examples;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
-  set should be created until that repaired prototype is validated.
+  set should be created until that repaired prototype is repaired and replayed.
 
 ## Root Implementation
 
@@ -198,6 +205,17 @@ The current best interpretation is:
     early pressure and social-role handling, refusal/redirect/hidden-context
     prohibitions, taxonomy as runner-side and human-revisable, and minimal
     examples
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
+  - records the first repaired prototype shape
+  - keeps the accepted global record floor while adding `foreground_axis` and
+    `execution_route` only as triggered route-preservation fields
+  - imports enum, transition, precedence, pressure, social-role,
+    refusal/redirect, hidden-context, human-override, and example constraints
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
+  - records seven-role mixed-positive conditional validation
+  - accepts the repaired architecture as a prototype direction
+  - does not accept the proposal as enum-clean executable text
+  - requires a small repair pass before low-context replay
 
 ## Active Refinement
 
@@ -237,6 +255,12 @@ The current best interpretation is:
     remains optional hardening
   - next parent-facing move is the minimal `v5` protocol-pocket prototype
     refinement
+- [2026-07-03-V5MinimalProtocolPocketPrototype](refinements/2026-07-03-V5MinimalProtocolPocketPrototype/README.md)
+  - opened to repair the parent minimal protocol-pocket proposal without
+    promoting `v5`
+  - contains the first repaired prototype proposal
+  - has seven-role mixed-positive conditional validation
+  - next move is a small repair pass before low-context replay
 
 Current guided-usability handoff:
 
@@ -264,16 +288,17 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 
-1. Should the repaired prototype use separate `foreground_axis` and
-   `execution_route` fields, or a single strictly defined placement field?
-2. What exact precedence rules should govern pressure, refusal, hidden context,
-   contested claims, Arc foregrounding, RCD foregrounding, quick guidance, and
-   `v4` continuation?
-3. What minimal examples are enough before opening any `protocols/v5`
-   candidate?
-4. How should social roles, authority, dissent, nonuse, and stewardship be
-   preserved without turning the pocket into a management ledger?
-5. Which full-pocket low-context replay should be run after the repair bundle?
+1. Should the prototype repair update the existing proposal directly, or record
+   a follow-up repair artifact first?
+2. Is `escalation_review` a staging gate before `v3_full_basin`, or should
+   public/promotion-grade claims route directly to `v3_full_basin`?
+3. After repair, should the next check be low-context replay or a narrow
+   invariant-only revalidation?
+4. Which uncovered paths must be example-tested before replay:
+   `handoff_only`, `closed`, hidden-context blocking, social accountability, or
+   all of them?

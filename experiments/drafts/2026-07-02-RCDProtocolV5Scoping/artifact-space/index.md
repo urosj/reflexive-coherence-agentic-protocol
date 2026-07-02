@@ -13,18 +13,19 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 60
-- graph edges: 110
+- graph nodes: 61
+- graph edges: 111
 - artifact nodes: 57
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 2
+- refinement basin nodes: 3
 
 ## Structural nodes
 
 - `basin:2026-07-02-RCDProtocolV5Scoping` -> `.`
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `refinements/2026-07-02-V5CompactRuntimeContractPrototype/`
 - `basin:2026-07-02-V5GuidedUsabilityPrototype` -> `refinements/2026-07-02-V5GuidedUsabilityPrototype/`
+- `basin:2026-07-03-V5MinimalProtocolPocketPrototype` -> `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/`
 - `implementation:implementation-v5-compact-runtime-contract-findings-codex` -> `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `implementation:implementation-v5-record-floor-replay-findings-codex` -> `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
@@ -87,13 +88,18 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-22.md`
+- `../iteration-23.md`
 - `graph.json`
 
 ## Open next steps
 
-- open a narrow prototype design refinement for the repaired minimal `v5`
-  protocol-pocket shape
+- run a small repair pass in
+  `refinements/2026-07-03-V5MinimalProtocolPocketPrototype` before low-context
+  replay:
+  - fix the route enum mismatch
+  - clarify `two_axis` precedence
+  - clarify `escalation_review` versus `v3_full_basin`
+  - add boundary/social examples for uncovered paths
 
 ## Cross-basin handoff surfaces
 
@@ -110,6 +116,8 @@ Map the current basin structure from the graph-authoritative registry.
 - `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`

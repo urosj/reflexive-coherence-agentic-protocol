@@ -481,6 +481,14 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5MinimalProtocolPocketPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1035,6 +1043,12 @@
       "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-v5-minimal-protocol-pocket-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5MinimalProtocolPocketPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -1044,7 +1058,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T22:09:40Z",
-    "last_cli_write_epoch": 1783030180.2634125
+    "last_cli_write": "2026-07-02T22:24:58Z",
+    "last_cli_write_epoch": 1783031098.2899098
   }
 }

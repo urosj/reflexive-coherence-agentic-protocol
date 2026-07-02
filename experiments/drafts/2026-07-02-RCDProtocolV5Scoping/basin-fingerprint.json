@@ -85,6 +85,16 @@
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-learning-facilitator.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-minimum-agent-runner.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/basin-fingerprint.json",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -95,9 +105,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 22,
+  "iterations_run": 23,
   "counts": {
-    "iterations": 22,
+    "iterations": 23,
     "proposals": 7,
     "implementations": 3,
     "validations": 38,
@@ -136,7 +146,9 @@
     "The compact runner guide prototype has seven-role bounded mixed-positive acceptance as prototype guidance only.",
     "The compact runner guide prototype has bounded mixed-positive low-context replay evidence for ask_one, preserve_only, and escalate.",
     "The original v5 protocol-shape questions now have a direct bounded mixed-positive proposal answer.",
-    "The minimal v5 protocol pocket is accepted only as a prototype design target with a required repair bundle before any protocols/v5 creation."
+    "The minimal v5 protocol pocket is accepted only as a prototype design target with a required repair bundle before any protocols/v5 creation.",
+    "The V5MinimalProtocolPocketPrototype refinement has been opened with a repaired proposal that separates foreground_axis from execution_route and keeps both as triggered route-preservation fields.",
+    "The repaired minimal protocol-pocket prototype has seven-role mixed-positive conditional validation: the architecture is accepted as a prototype direction, but repair is required before low-context replay."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -150,12 +162,13 @@
     "pressure-rights-vs-fast-completion",
     "minimal-record-floor-vs-full-schema",
     "compact-guide-usability-vs-runner-weight",
-    "minimal-protocol-pocket-vs-premature-v5-promotion"
+    "minimal-protocol-pocket-vs-premature-v5-promotion",
+    "prototype-repair-vs-low-context-replay"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a lightweight placement and cultivation pocket that combines Arc and RCD as two attention axes, adds pre-execution routing beyond v3/v4, and should next be prototyped through a narrow repair refinement; the minimal pocket proposal has seven-role bounded mixed-positive validation as a prototype target only.",
-    "stopping_reason": "The original v5 protocol-shape questions are answered at proposal level and seven-role validated as mixed-positive, but the repair bundle must be addressed before any protocols/v5 folder, selector change, final schema, UI, or template claim.",
-    "next_move_if_reopened": "Open a narrow V5MinimalProtocolPocketPrototype refinement to repair foreground_axis versus execution_route, enum/transition invariants, early pressure and social-role handling, refusal/redirect/hidden-context prohibitions, taxonomy as runner-side and human-revisable, and minimal examples."
+    "most_recent_validated_direction": "Treat candidate v5 as a lightweight placement and cultivation pocket that combines Arc and RCD as two attention axes, adds pre-execution routing beyond v3/v4, and now has a repaired prototype direction conditionally accepted by seven roles.",
+    "stopping_reason": "The repaired minimal pocket prototype has seven-role mixed-positive validation, but small executable repairs are required before low-context replay or any protocols/v5 folder, selector change, final schema, UI, or template claim.",
+    "next_move_if_reopened": "Run a small repair pass in the V5MinimalProtocolPocketPrototype refinement: fix route enum mismatch, two-axis precedence, escalation_review versus v3_full_basin, and uncovered boundary/social examples."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -185,6 +198,9 @@
       "artifact-space/validation-v5-minimal-protocol-pocket-operating-viability.md",
       "artifact-space/validation-v5-minimal-protocol-pocket-learning-facilitator.md",
       "artifact-space/validation-v5-minimal-protocol-pocket-minimum-agent-runner.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md",
@@ -239,6 +255,11 @@
       "artifact-space/validation-v5-minimal-protocol-pocket-learning-facilitator.md",
       "artifact-space/validation-v5-minimal-protocol-pocket-minimum-agent-runner.md",
       "artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-basin-engineer.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-conversation-ux.md",
@@ -250,6 +271,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, and seven-role minimal protocol-pocket validation as a prototype target; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, and seven-role conditional validation of the repaired pocket proposal; repair required before low-context replay; v5 not promoted"
   }
 }
