@@ -75,6 +75,10 @@ The current best interpretation is:
   final weak-agent runnable spec;
 - the compact-runtime prototype findings are now incorporated as parent
   runner-contract constraints, still without promoting final `v5` readiness;
+- the `next_allowed_action` enum is now bounded mixed-positive as a parent
+  continuation guard:
+  `ask_one`, `continue_light`, `preserve_only`, `handoff_only`, `escalate`,
+  `closed`;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -107,6 +111,15 @@ The current best interpretation is:
   - accepts the proposal as a bounded mixed-positive root scoping candidate
   - does not accept it as final `v5`, final schema, public-evidence machinery,
     or final weak-agent executable spec
+- `artifact-space/proposal-v5-next-allowed-action-enum-codex.md`
+  - defines the parent continuation guard as six values:
+    `ask_one`, `continue_light`, `preserve_only`, `handoff_only`, `escalate`,
+    `closed`
+  - separates continuation actions from transition states
+- `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
+  - records seven-role bounded mixed-positive validation
+  - recommends updating the runner contract and then defining minimal record
+    floors against the enum
 
 ## Active Refinement
 

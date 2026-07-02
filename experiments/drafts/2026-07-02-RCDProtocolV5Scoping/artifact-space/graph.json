@@ -161,6 +161,78 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-next-allowed-action-enum-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -320,6 +392,91 @@
       "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
       "target": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
       "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "target": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -329,7 +486,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T20:24:25Z",
-    "last_cli_write_epoch": 1783023865.9992015
+    "last_cli_write": "2026-07-02T20:34:19Z",
+    "last_cli_write_epoch": 1783024459.5400703
   }
 }
