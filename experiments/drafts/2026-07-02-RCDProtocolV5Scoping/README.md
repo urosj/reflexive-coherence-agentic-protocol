@@ -124,7 +124,9 @@ The current best interpretation is:
     scripted terminality ceiling
   - pressure escalation has seven-role mixed-positive acceptance inside a
     narrow scripted-pressure ceiling
-  - next executable case is handoff/re-entry
+  - handoff/re-entry has seven-role mixed-positive acceptance inside a narrow
+    scripted low-context ceiling
+  - next move is cross-case mixed-results synthesis
 
 Current guided-usability handoff:
 
@@ -137,6 +139,7 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 

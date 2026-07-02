@@ -48,7 +48,16 @@
     "artifact-space/validation-pressure-escalation-execution-review-operating-viability.md",
     "artifact-space/validation-pressure-escalation-execution-review-learning-facilitator.md",
     "artifact-space/validation-pressure-escalation-execution-review-minimum-agent-runner.md",
-    "artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md"
+    "artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/validation-handoff-reentry-execution-codex.md",
+    "artifact-space/validation-handoff-reentry-execution-review-basin-engineer.md",
+    "artifact-space/validation-handoff-reentry-execution-review-conversation-ux.md",
+    "artifact-space/validation-handoff-reentry-execution-review-invariant-math.md",
+    "artifact-space/validation-handoff-reentry-execution-review-field-sociologist.md",
+    "artifact-space/validation-handoff-reentry-execution-review-operating-viability.md",
+    "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
+    "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
+    "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md"
   ],
   "purpose": "Re-entry surface for the narrow prototype that tests whether the compact v5 runtime contract can run before broader pocket, schema, or template design.",
   "structural_regime": {
@@ -57,13 +66,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 6,
+  "iterations_run": 7,
   "counts": {
-    "iterations": 6,
+    "iterations": 7,
     "proposals": 1,
     "implementations": 0,
-    "validations": 32,
-    "interpretations": 4
+    "validations": 40,
+    "interpretations": 5
   },
   "active_identities": [
     "Qingxu",
@@ -82,7 +91,8 @@
     "The normal-iteration case has seven-role mixed-positive acceptance inside a narrow cooperative-script ceiling.",
     "The redirect case has seven-role mixed-positive acceptance inside a narrow scripted-mechanics ceiling.",
     "The hard-stop refusal case has seven-role mixed-positive acceptance inside a narrow scripted-terminality ceiling.",
-    "The pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling."
+    "The pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling.",
+    "The handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling."
   ],
   "active_tension_basins": [
     "compact-runtime-vs-protocol-weight",
@@ -91,9 +101,9 @@
     "pressure-check-vs-fast-completion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The compact runtime contract can execute cooperative normal iteration, scripted redirect mechanics, scripted hard-stop refusal terminality, and scripted pressure escalation without recreating v3/v4 weight.",
-    "stopping_reason": "Pressure escalation recorded and synthesized; handoff/re-entry remains open.",
-    "next_move_if_reopened": "Run the handoff/re-entry case next, then validate with the seven established roles."
+    "most_recent_validated_direction": "The compact runtime contract can execute cooperative normal iteration, scripted redirect mechanics, scripted hard-stop refusal terminality, scripted pressure escalation, and scripted low-context handoff/re-entry without recreating v3/v4 weight.",
+    "stopping_reason": "All five planned execution cases recorded and synthesized; cross-case mixed-results review remains open.",
+    "next_move_if_reopened": "Run a cross-case mixed-results synthesis for the compact runtime prototype."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -106,7 +116,8 @@
       "artifact-space/validation-redirect-execution-review-learning-facilitator.md",
       "artifact-space/validation-hard-stop-refusal-execution-codex.md",
       "artifact-space/validation-hard-stop-refusal-execution-review-learning-facilitator.md",
-      "artifact-space/validation-pressure-escalation-execution-codex.md"
+      "artifact-space/validation-pressure-escalation-execution-codex.md",
+      "artifact-space/validation-handoff-reentry-execution-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-normal-iteration-execution-review-invariant-math.md",
@@ -137,10 +148,19 @@
       "artifact-space/validation-pressure-escalation-execution-review-operating-viability.md",
       "artifact-space/validation-pressure-escalation-execution-review-learning-facilitator.md",
       "artifact-space/validation-pressure-escalation-execution-review-minimum-agent-runner.md",
-      "artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/validation-handoff-reentry-execution-codex.md",
+      "artifact-space/validation-handoff-reentry-execution-review-basin-engineer.md",
+      "artifact-space/validation-handoff-reentry-execution-review-conversation-ux.md",
+      "artifact-space/validation-handoff-reentry-execution-review-invariant-math.md",
+      "artifact-space/validation-handoff-reentry-execution-review-field-sociologist.md",
+      "artifact-space/validation-handoff-reentry-execution-review-operating-viability.md",
+      "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
+      "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
+      "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "normal-iteration, redirect, hard-stop refusal, and pressure escalation cases mixed-positive inside narrow scripted ceilings; handoff/re-entry remains next"
+    "current_acceptance_state": "all five planned execution cases mixed-positive inside narrow scripted ceilings; cross-case mixed-results synthesis remains next"
   },
   "regime_trace": {
     "parent_regime": "0.1",

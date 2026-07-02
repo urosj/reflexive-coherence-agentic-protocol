@@ -89,17 +89,26 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
   - consolidates seven role reviews
   - accepts pressure escalation only as scripted mechanics
   - recommends handoff/re-entry as the next execution case
+- `artifact-space/validation-handoff-reentry-execution-codex.md`
+  - runs the scripted low-context handoff/re-entry desk case
+  - mixed-positive: normal handoff permits one question, hard stop blocks
+    re-elicitation, and pressure escalation blocks light continuation
+  - does not prove independent weak-agent execution or final schema readiness
+- `artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
+  - consolidates seven role reviews
+  - accepts handoff/re-entry only as scripted mechanics
+  - recommends cross-case mixed-results synthesis as the next move
 
-## Next Executable Case
+## Next Move
 
-Run the handoff/re-entry case next:
+Run a cross-case mixed-results synthesis next:
 
-- a second runner receives only the handoff floor or compact parked/escalation
-  record;
-- runner resumes within `next_allowed_action`;
-- runner asks at most one permitted re-entry question;
-- runner preserves unresolved state or escalates when resume would require
-  hidden context;
+- compare normal iteration, redirect, hard-stop refusal, pressure escalation,
+  and handoff/re-entry;
+- identify which constraints should feed parent `v5` scoping;
+- identify which mixed results are essential blockers and which are optional
+  hardening;
+- keep final schema, UI, template, and deployment claims out of scope;
 - no `v5` readiness claim.
 
 ## Initial open questions

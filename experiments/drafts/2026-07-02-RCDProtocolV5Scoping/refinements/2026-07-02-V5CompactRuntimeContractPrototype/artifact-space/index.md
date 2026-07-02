@@ -13,20 +13,29 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 38
-- graph edges: 67
-- artifact nodes: 37
+- graph nodes: 47
+- graph edges: 84
+- artifact nodes: 46
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `.`
+- `interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 - `proposal:proposal-compact-runtime-contract-prototype-codex` -> `artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
+- `validation:validation-handoff-reentry-execution-codex` -> `artifact-space/validation-handoff-reentry-execution-codex.md`
+- `validation:validation-handoff-reentry-execution-review-basin-engineer` -> `artifact-space/validation-handoff-reentry-execution-review-basin-engineer.md`
+- `validation:validation-handoff-reentry-execution-review-conversation-ux` -> `artifact-space/validation-handoff-reentry-execution-review-conversation-ux.md`
+- `validation:validation-handoff-reentry-execution-review-field-sociologist` -> `artifact-space/validation-handoff-reentry-execution-review-field-sociologist.md`
+- `validation:validation-handoff-reentry-execution-review-invariant-math` -> `artifact-space/validation-handoff-reentry-execution-review-invariant-math.md`
+- `validation:validation-handoff-reentry-execution-review-learning-facilitator` -> `artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md`
+- `validation:validation-handoff-reentry-execution-review-minimum-agent-runner` -> `artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md`
+- `validation:validation-handoff-reentry-execution-review-operating-viability` -> `artifact-space/validation-handoff-reentry-execution-review-operating-viability.md`
 - `validation:validation-hard-stop-refusal-execution-codex` -> `artifact-space/validation-hard-stop-refusal-execution-codex.md`
 - `validation:validation-hard-stop-refusal-execution-review-basin-engineer` -> `artifact-space/validation-hard-stop-refusal-execution-review-basin-engineer.md`
 - `validation:validation-hard-stop-refusal-execution-review-conversation-ux` -> `artifact-space/validation-hard-stop-refusal-execution-review-conversation-ux.md`
@@ -64,7 +73,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-6.md`
+- `../iteration-7.md`
 - `graph.json`
 
 ## Open next steps
