@@ -90,8 +90,17 @@ The current best interpretation is:
 - the first compact runner guide prototype is now bounded mixed-positive after
   seven-role validation and accepted as prototype guidance only: guide card
   first, reference checks only when triggered;
-- no `v5` pocket should be created until a separate design and validation basin
-  tests the minimal artifact shape.
+- independent low-context guide replay is now bounded mixed-positive for
+  `ask_one`, `preserve_only`, and `escalate`; no guide repair is required for
+  those branches, while enum coverage for `continue_light`, `handoff_only`,
+  and `closed` remains open;
+- the original `v5` protocol-shape questions now have a direct bounded
+  mixed-positive answer: `v5` is a lightweight placement and cultivation pocket
+  that combines Arc and RCD as two attention axes, adds pre-execution routing
+  beyond `v3`/`v4`, and should first be prototyped through a narrow repair
+  refinement;
+- no `protocols/v5` pocket, selector guidance, final schema, UI, or template
+  set should be created until that repaired prototype is validated.
 
 ## Root Implementation
 
@@ -156,6 +165,39 @@ The current best interpretation is:
   - accepts the guide only as prototype runner guidance
   - recommends independent low-context guide replay before final guide, schema,
     UI, or deployment claims
+- `artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md`
+  - records independent low-context replay for `ask_one`, `preserve_only`, and
+    `escalate`
+  - confirms the guide can constrain first action from a compact record in
+    those three branches
+  - leaves `continue_light`, `handoff_only`, and `closed` for enum-coverage
+    replay
+- `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
+  - synthesizes the replay as bounded mixed-positive
+  - does not promote final guide, schema, UI, deployment, or `v5` readiness
+  - records enum-coverage replay as the next likely move
+
+## Root Protocol Pocket Shape
+
+- `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
+  - records that guided-usability hardening has done its job as evidence
+  - moves the main line back to the original `v5` protocol-shape questions
+  - treats enum-coverage replay as optional hardening unless needed by the
+    pocket prototype
+- `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
+  - directly proposes `v5` as a lightweight placement and cultivation pocket
+  - answers how Arc and RCD combine, what `v5` adds beyond `v3`/`v4`, the
+    minimum repository/session artifacts, routing rules, and the first usable
+    five-move draft
+  - remains a proposal for validation, not promoted guidance
+- `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+  - records seven-role mixed-positive validation
+  - accepts the proposal as the next prototype design target only
+  - requires a repair bundle before any `v5` pocket draft:
+    `foreground_axis` versus `execution_route`, enum/transition invariants,
+    early pressure and social-role handling, refusal/redirect/hidden-context
+    prohibitions, taxonomy as runner-side and human-revisable, and minimal
+    examples
 
 ## Active Refinement
 
@@ -189,7 +231,12 @@ The current best interpretation is:
     readiness promotion
   - record-floor replay has seven-role bounded mixed-positive acceptance over
     the five scripted cases
-  - next parent-facing move is independent low-context guide replay
+  - parent low-context guide replay has now run for `ask_one`,
+    `preserve_only`, and `escalate`
+  - enum-coverage replay for `continue_light`, `handoff_only`, and `closed`
+    remains optional hardening
+  - next parent-facing move is the minimal `v5` protocol-pocket prototype
+    refinement
 
 Current guided-usability handoff:
 
@@ -212,21 +259,21 @@ Current parent updates and guide prototype:
 - `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
 - `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
 - `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
+- `artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md`
+- `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
+- `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
+- `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 
-1. What minimum `v5` artifact shape would preserve RCD without turning it into a ledger bureaucracy?
-2. Which existing basins should be replayed as test cases for the development axis?
-3. Does RCD require new protocol surfaces, or can some functions be carried by existing proposal, validation, interpretation, and iteration notes?
-4. What is the smallest guided record that humans and agents will actually use?
-5. When should quick guidance escalate into full basin structure?
-6. How should v5 summarize conversational guidance without losing human
-   redirects, claim ceilings, or source contact?
-7. What is the smallest runner contract that preserves refusal, redirect,
-   re-entry, and escalation behavior without recreating the weight of `v3` or
-   `v4`?
-8. Should the next refinement test only the compact runtime contract before any
-   broader `v5` pocket or template design begins?
-9. Can an independent low-context runner use the compact guide prototype and a
-   compact record without violating `next_allowed_action` or reopening stopped
-   content?
+1. Should the repaired prototype use separate `foreground_axis` and
+   `execution_route` fields, or a single strictly defined placement field?
+2. What exact precedence rules should govern pressure, refusal, hidden context,
+   contested claims, Arc foregrounding, RCD foregrounding, quick guidance, and
+   `v4` continuation?
+3. What minimal examples are enough before opening any `protocols/v5`
+   candidate?
+4. How should social roles, authority, dissent, nonuse, and stewardship be
+   preserved without turning the pocket into a management ledger?
+5. Which full-pocket low-context replay should be run after the repair bundle?

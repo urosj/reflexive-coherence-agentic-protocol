@@ -116,12 +116,17 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
 
 ## Next Move
 
-Local prototype execution is complete for the current scope. The active move is
-now independent low-context guide replay:
+Local prototype execution is complete for the current scope. Parent
+low-context guide replay has now run for `ask_one`, `preserve_only`, and
+`escalate`.
 
-- test the validated compact runner guide prototype with a low-context runner;
-- do not add local execution cases unless that replay exposes a concrete
-  replay gap;
+- the remaining replay gap is enum coverage for `continue_light`,
+  `handoff_only`, and `closed`, now treated as optional hardening unless the
+  parent pocket prototype needs it;
+- the active parent-facing move is the minimal `v5` protocol-pocket prototype
+  refinement;
+- do not add local execution cases unless enum-coverage replay exposes a
+  concrete local gap;
 - keep final schema, UI, template, and deployment claims out of scope.
 
 ## Initial open questions

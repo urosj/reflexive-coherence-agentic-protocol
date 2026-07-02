@@ -1,7 +1,7 @@
 # Local Index: RCD Protocol V5 Scoping
 
 **Agent:** Qingxu
-**Date:** 2026-07-02
+**Date:** 2026-07-03
 **Status:** Recorded
 **Aspect:** Mixed
 **Scope:** Local structural map rebuilt from graph registry
@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 48
-- graph edges: 85
-- artifact nodes: 45
+- graph nodes: 60
+- graph edges: 110
+- artifact nodes: 57
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 2
@@ -32,12 +32,16 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
 - `interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex` -> `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
+- `interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-original-questions-checkpoint-codex` -> `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `proposal:proposal-rcd-protocol-v5-scope-codex` -> `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
 - `proposal:proposal-v5-adoption-friction-and-guidance-codex` -> `artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md`
 - `proposal:proposal-v5-compact-runner-guide-prototype-codex` -> `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
 - `proposal:proposal-v5-lightweight-runner-contract-codex` -> `artifact-space/proposal-v5-lightweight-runner-contract-codex.md`
+- `proposal:proposal-v5-minimal-protocol-pocket-codex` -> `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
 - `proposal:proposal-v5-minimal-record-floor-spec-codex` -> `artifact-space/proposal-v5-minimal-record-floor-spec-codex.md`
 - `proposal:proposal-v5-next-allowed-action-enum-codex` -> `artifact-space/proposal-v5-next-allowed-action-enum-codex.md`
 - `validation:validation-rcd-v3-vs-v5-fit-codex` -> `artifact-space/validation-rcd-v3-vs-v5-fit-codex.md`
@@ -56,6 +60,14 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-lightweight-runner-contract-learning-facilitator` -> `artifact-space/validation-v5-lightweight-runner-contract-learning-facilitator.md`
 - `validation:validation-v5-lightweight-runner-contract-minimum-agent-runner` -> `artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
 - `validation:validation-v5-lightweight-runner-contract-operating-viability` -> `artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md`
+- `validation:validation-v5-low-context-guide-replay-low-context-runner` -> `artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md`
+- `validation:validation-v5-minimal-protocol-pocket-basin-engineer` -> `artifact-space/validation-v5-minimal-protocol-pocket-basin-engineer.md`
+- `validation:validation-v5-minimal-protocol-pocket-conversation-ux` -> `artifact-space/validation-v5-minimal-protocol-pocket-conversation-ux.md`
+- `validation:validation-v5-minimal-protocol-pocket-field-sociologist` -> `artifact-space/validation-v5-minimal-protocol-pocket-field-sociologist.md`
+- `validation:validation-v5-minimal-protocol-pocket-invariant-math` -> `artifact-space/validation-v5-minimal-protocol-pocket-invariant-math.md`
+- `validation:validation-v5-minimal-protocol-pocket-learning-facilitator` -> `artifact-space/validation-v5-minimal-protocol-pocket-learning-facilitator.md`
+- `validation:validation-v5-minimal-protocol-pocket-minimum-agent-runner` -> `artifact-space/validation-v5-minimal-protocol-pocket-minimum-agent-runner.md`
+- `validation:validation-v5-minimal-protocol-pocket-operating-viability` -> `artifact-space/validation-v5-minimal-protocol-pocket-operating-viability.md`
 - `validation:validation-v5-minimal-record-floor-spec-basin-engineer` -> `artifact-space/validation-v5-minimal-record-floor-spec-basin-engineer.md`
 - `validation:validation-v5-minimal-record-floor-spec-conversation-ux` -> `artifact-space/validation-v5-minimal-record-floor-spec-conversation-ux.md`
 - `validation:validation-v5-minimal-record-floor-spec-field-sociologist` -> `artifact-space/validation-v5-minimal-record-floor-spec-field-sociologist.md`
@@ -75,12 +87,13 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-20.md`
+- `../iteration-22.md`
 - `graph.json`
 
 ## Open next steps
 
-- no open structural next steps inferred from the current graph state
+- open a narrow prototype design refinement for the repaired minimal `v5`
+  protocol-pocket shape
 
 ## Cross-basin handoff surfaces
 
@@ -92,6 +105,11 @@ Map the current basin structure from the graph-authoritative registry.
 - `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
 - `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
 - `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
+- `artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md`
+- `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
+- `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
+- `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`

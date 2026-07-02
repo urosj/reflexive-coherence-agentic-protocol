@@ -113,9 +113,9 @@
     "pressure-check-vs-fast-completion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The compact runtime contract and parent minimal record floors are viable as bounded scripted mechanics for five cases, with guide clarifications required for state_summary, handoff carrying semantics, and source pointers.",
-    "stopping_reason": "Record-floor replay synthesis recorded and parent guide validation completed; independent low-context guide replay remains open.",
-    "next_move_if_reopened": "Run an independent low-context guide replay; add local cases only if that replay exposes a concrete gap."
+    "most_recent_validated_direction": "The compact runtime contract and parent minimal record floors are viable as bounded scripted mechanics for five cases, with guide clarifications required for state_summary, handoff carrying semantics, and source pointers; parent low-context guide replay has now covered ask_one, preserve_only, and escalate, and parent minimal pocket validation has moved the main line to protocol-pocket prototype repair.",
+    "stopping_reason": "Parent low-context guide replay recorded for three actions; enum coverage for continue_light, handoff_only, and closed remains optional hardening while the parent minimal pocket prototype proceeds.",
+    "next_move_if_reopened": "Support the parent minimal v5 protocol-pocket prototype refinement; add local cases only if that refinement or enum-coverage replay exposes a concrete compact-runtime gap."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -183,7 +183,7 @@
       "artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "all five planned execution cases and the record-floor replay are mixed-positive inside narrow scripted ceilings; parent compact guide is validated as prototype guidance; independent low-context replay remains next"
+    "current_acceptance_state": "all five planned execution cases and the record-floor replay are mixed-positive inside narrow scripted ceilings; parent compact guide is validated as prototype guidance; low-context replay has covered ask_one, preserve_only, and escalate; remaining enum coverage is optional hardening while parent minimal pocket prototype repair is the active main line"
   },
   "regime_trace": {
     "parent_regime": "0.1",

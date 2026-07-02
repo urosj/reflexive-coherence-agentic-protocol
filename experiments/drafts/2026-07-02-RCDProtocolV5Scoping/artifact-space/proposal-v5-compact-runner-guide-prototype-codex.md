@@ -217,8 +217,10 @@ This guide prototype is not:
 - implementation links:
 - proposal links: `proposal-v5-lightweight-runner-contract-codex.md`, `proposal-v5-minimal-record-floor-spec-codex.md`
 - positive validation links:
-- mixed validation links: `implementation-v5-record-floor-replay-findings-codex.md`, `validation-v5-compact-runner-guide-prototype-basin-engineer.md`, `validation-v5-compact-runner-guide-prototype-conversation-ux.md`, `validation-v5-compact-runner-guide-prototype-invariant-math.md`, `validation-v5-compact-runner-guide-prototype-field-sociologist.md`, `validation-v5-compact-runner-guide-prototype-operating-viability.md`, `validation-v5-compact-runner-guide-prototype-learning-facilitator.md`, `validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md`
-- interpretation links: `interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
+- mixed validation links: `implementation-v5-record-floor-replay-findings-codex.md`, `validation-v5-compact-runner-guide-prototype-basin-engineer.md`, `validation-v5-compact-runner-guide-prototype-conversation-ux.md`, `validation-v5-compact-runner-guide-prototype-invariant-math.md`, `validation-v5-compact-runner-guide-prototype-field-sociologist.md`, `validation-v5-compact-runner-guide-prototype-operating-viability.md`, `validation-v5-compact-runner-guide-prototype-learning-facilitator.md`, `validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md`, `validation-v5-low-context-guide-replay-low-context-runner.md`
+- interpretation links: `interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`, `interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
 - contradictory validation links:
 - current acceptance state: bounded mixed-positive after seven-role validation;
-  accepted as prototype runner guidance only, not final `v5` text
+  low-context replay is bounded mixed-positive for `ask_one`, `preserve_only`,
+  and `escalate`; accepted as prototype runner guidance only, not final `v5`
+  text
