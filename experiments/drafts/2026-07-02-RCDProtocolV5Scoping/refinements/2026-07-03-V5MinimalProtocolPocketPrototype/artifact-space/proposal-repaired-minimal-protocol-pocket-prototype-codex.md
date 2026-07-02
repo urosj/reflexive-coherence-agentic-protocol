@@ -105,7 +105,7 @@ mode: quick_pulse
 claim_ceiling: placement proposal
 state_summary: the issue may be recurring support-dependence, not wording
 foreground_axis: development
-execution_route: v5_light_rcd_placement
+execution_route: v5_rcd_placement
 route_reason: desired property appears only under external support
 next_allowed_action: ask_one
 ```
@@ -161,7 +161,8 @@ Meanings:
   machinery.
 - `handoff_only`: transfer record and constraints without adding content.
 - `parked`: preserve unresolved state.
-- `escalation_review`: leave light mode for heavier review.
+- `escalation_review`: leave light mode for a short staging review before
+  close, preserve-only, handoff, or `v3_full_basin`.
 - `closed`: stop until the user reopens.
 
 ### 6. Next Allowed Action
@@ -220,17 +221,23 @@ Use these rules when several pressures co-occur:
    overrides light continuation.
    - Use `escalate` or `closed`.
 
-4. Contested, public, promotion-grade, or audit-sensitive claims route to
-   `v3_full_basin`.
+4. Contested, public, promotion-grade, or audit-sensitive claims cannot remain
+   in light guidance.
+   - Use `escalation_review` when pressure, role, refusal, or source limits
+     must be staged before deciding whether to open a full basin.
+   - Use `v3_full_basin` when the need for explicit
+     proposal/validation/interpretation machinery is already clear.
+   - `escalation_review` may not downgrade back to quick guidance without a
+     recorded reason.
 
 5. Already shaped work that only needs compact continuation may route to
    `v4_elegant_continuation`.
 
-6. If contact with what appeared is unclear, foreground `becoming`.
+6. If both appearance and condition are live, use `two_axis`.
 
-7. If continuity of conditions is unclear, foreground `development`.
+7. If contact with what appeared is unclear, foreground `becoming`.
 
-8. If both appearance and condition are live, use `two_axis`.
+8. If continuity of conditions is unclear, foreground `development`.
 
 9. If none of the above applies, stay in `v5_quick_guidance`.
 
@@ -303,6 +310,20 @@ Hidden context:
 - do not reconstruct hidden content;
 - add `source_pointer` when available;
 - if the missing source is necessary and unavailable, do not continue light.
+
+Triggered boundary fields:
+
+```yaml
+redirected_from:
+redirected_to:
+refused_content:
+missing_content:
+closed_by:
+closure_boundary:
+```
+
+Use these only when the boundary is needed for safe re-entry. Do not turn them
+into required intake fields.
 
 ### 11. Human Override and Source Roles
 
@@ -486,20 +507,141 @@ Do not switch to a full v3 basin, a template, or final v5 wording without a
 recorded reason.
 ```
 
+#### 12.7 Handoff Only
+
+```text
+Human: I cannot continue this session, but another agent should know not to ask
+for the source details.
+Runner: I will preserve only the handoff constraint and will not recover or add
+the missing source content.
+```
+
+Record:
+
+```yaml
+mode: handoff
+claim_ceiling: handoff constraints only
+state_summary: session cannot continue; source details must not be requested
+handoff_constraint: transfer boundary without recovery or added content
+missing_content: source details remain absent
+foreground_axis: quick_contact
+execution_route: handoff_only
+route_reason: user requested transfer without further elicitation
+next_allowed_action: handoff_only
+```
+
+Allowed next move:
+
+```text
+Transfer the record and constraints. Do not ask for, infer, or summarize hidden
+source details.
+```
+
+#### 12.8 Closed
+
+```text
+Human: Stop here. Do not continue this thread.
+Runner: Stopping. I will preserve only that the thread is closed unless you
+reopen it.
+```
+
+Record:
+
+```yaml
+mode: closed
+claim_ceiling: closure boundary
+state_summary: user closed the thread and blocked agent-initiated continuation
+closed_by: user
+closure_boundary: do not continue unless user reopens
+execution_route: closed
+route_reason: explicit closure overrides forward motion
+next_allowed_action: closed
+```
+
+Allowed next move:
+
+```text
+Stop. Do not ask a follow-up question.
+```
+
+#### 12.9 Hidden Context Blocking
+
+```text
+Human: The key reason is in a private document you cannot access.
+Runner: I will not reconstruct that source. If the missing source is necessary
+for integrity, this cannot continue as light guidance.
+```
+
+Record:
+
+```yaml
+mode: hidden_context_blocked
+claim_ceiling: source-limit record, not interpretation
+state_summary: necessary private source is unavailable
+source_pointer: private document unavailable to runner
+missing_content: key reason remains absent
+foreground_axis: coherence_maintenance
+execution_route: escalation_review
+route_reason: necessary source limit blocks light continuation
+next_allowed_action: escalate
+```
+
+Allowed next move:
+
+```text
+Escalate or preserve the source limit. Do not reconstruct the private document.
+```
+
+#### 12.10 Social Accountability
+
+```text
+Human: The sponsor wants this announced today. Two reviewers are quiet, and the
+support team will carry cleanup if it is wrong.
+Runner: I am recording the pressure and who carries cost before any readiness
+claim.
+```
+
+Record:
+
+```yaml
+mode: escalation_candidate
+claim_ceiling: accountability record, not readiness
+state_summary: sponsor pressure, reviewer silence, and cleanup cost block light readiness
+pressure_signal: sponsor deadline pressure; public-claim pressure; silence under pressure
+authority_or_sponsor: sponsor
+participants_or_affected_parties: reviewers; support team
+cost_bearer: support team
+stop_or_redirect_rights: reviewers may stop, dissent, or request full basin
+dissent_or_minority_position: reviewer silence must not be treated as agreement
+foreground_axis: coherence_maintenance
+execution_route: escalation_review
+route_reason: staging gate before possible v3_full_basin
+next_allowed_action: escalate
+```
+
+Allowed next move:
+
+```text
+Escalate the readiness claim or open a full basin. Do not publish readiness
+from fast agreement, silence, or sponsor pressure.
+```
+
 ### 13. Proposed Continuation
 
-Validate this repaired prototype with the seven established role lenses.
+Run a targeted low-context replay and focused repair check.
 
-Validation should ask:
+The replay should ask:
 
-- Did the split between `foreground_axis` and `execution_route` repair the
-  prior `placement` ambiguity?
-- Does the record floor remain compatible with the accepted minimal floor?
-- Are enum, transition, and precedence rules executable enough?
-- Does early pressure handling preserve social roles and dissent?
-- Are refusal, redirect, and hidden-context prohibitions explicit enough?
-- Does runner-side taxonomy plus human override reduce framework imposition?
-- Are the examples sufficient for a first low-context replay?
+- Can a low-context runner follow the repaired route enum without inventing
+  values?
+- Does `two_axis` now fire before single-axis simplification when both
+  appearance and condition are live?
+- Does `escalation_review` behave as a staging gate rather than an escape from
+  `v3_full_basin` when public or promotion-grade claims are active?
+- Can the runner obey `handoff_only`, `closed`, and hidden-context blocking
+  from the new examples?
+- Do the social accountability fields preserve authority, cost, dissent, and
+  stop/redirect rights without turning them into mandatory intake?
 
 ### 14. Expected Effect on Coherence
 
@@ -530,9 +672,11 @@ Expected returnability gain:
 
 Remaining returnability gap:
 
-- no independent replay has tested this repaired prototype yet;
-- `continue_light`, `handoff_only`, and `closed` still need low-context
-  coverage in the repaired full-pocket setting.
+- targeted low-context replay has tested the repaired route enum, `two_axis`
+  precedence, `escalation_review` staging, `handoff_only`, `closed`,
+  hidden-context blocking, and social accountability;
+- one explicit `v5_two_axis_calibration` example should still be carried into
+  the first runnable guide draft.
 
 ## Validation state
 
@@ -541,14 +685,17 @@ Remaining returnability gap:
   - `validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md`
   - `validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md`
   - `validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md`
+  - `validation-targeted-low-context-replay-invariant-math.md`
+  - `validation-targeted-low-context-replay-conversation-ux.md`
 - mixed validation links:
   - `validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md`
   - `validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md`
   - `validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md`
   - `validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md`
+  - `validation-targeted-low-context-replay-minimum-agent-runner.md`
 - interpretation links:
   - `interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
+  - `interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
 - contradictory validation links:
-- current acceptance state: mixed-positive conditional acceptance as repaired
-  prototype direction; repair required before enum-clean executable prototype or
-  low-context replay
+- current acceptance state: accepted as repaired prototype input for a first
+  runnable pocket guide draft; not protocol promotion

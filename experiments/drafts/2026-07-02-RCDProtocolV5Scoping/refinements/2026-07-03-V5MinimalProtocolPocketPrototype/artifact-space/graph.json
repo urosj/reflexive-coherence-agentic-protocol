@@ -81,6 +81,38 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-targeted-low-context-replay-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-targeted-low-context-replay-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-targeted-low-context-replay-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-targeted-low-context-replay-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -158,6 +190,41 @@
       "source": "interpretation:interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-targeted-low-context-replay-minimum-agent-runner",
+      "target": "proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-targeted-low-context-replay-invariant-math",
+      "target": "proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-targeted-low-context-replay-conversation-ux",
+      "target": "proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "target": "proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "target": "validation:validation-targeted-low-context-replay-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "target": "validation:validation-targeted-low-context-replay-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "target": "validation:validation-targeted-low-context-replay-conversation-ux",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -167,8 +234,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T22:43:45Z",
-    "last_cli_write_epoch": 1783032225.6229842,
+    "last_cli_write": "2026-07-02T23:06:28Z",
+    "last_cli_write_epoch": 1783033588.7887213,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

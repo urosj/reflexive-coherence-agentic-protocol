@@ -20,7 +20,11 @@
     "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
     "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
     "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
-    "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md"
+    "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+    "artifact-space/validation-targeted-low-context-replay-invariant-math.md",
+    "artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
+    "artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md"
   ],
   "purpose": "Re-entry surface for the repaired minimal v5 protocol-pocket prototype before any promoted protocols/v5 draft.",
   "structural_regime": {
@@ -29,13 +33,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 3,
+  "iterations_run": 5,
   "counts": {
-    "iterations": 3,
+    "iterations": 5,
     "proposals": 1,
     "implementations": 0,
-    "validations": 7,
-    "interpretations": 1
+    "validations": 10,
+    "interpretations": 2
   },
   "active_identities": [
     "Qingxu",
@@ -52,40 +56,43 @@
   "resolved_concerns": [
     "The repaired proposal keeps the accepted global record floor and makes foreground_axis/execution_route triggered route-preservation fields.",
     "The repaired proposal imports the accepted next_allowed_action enum, transition invariant, pressure check, refusal/redirect/hidden-context prohibitions, human override, and minimal examples.",
-    "Seven-role validation conditionally accepts the repaired direction while requiring small executable repairs before low-context replay."
+    "Seven-role validation conditionally accepts the repaired direction while requiring small executable repairs before low-context replay.",
+    "The small repair pass fixed the route enum mismatch, made two_axis precedence executable, clarified escalation_review as a staging gate before possible v3_full_basin, and added handoff_only, closed, hidden-context, and social-accountability examples.",
+    "Targeted low-context replay and focused repair check accept the repaired proposal as input for a first runnable pocket guide draft, with a two-axis route example and axis-versus-route clarification carried forward."
   ],
   "active_tension_basins": [
     "foreground-axis-vs-execution-route",
     "minimal-record-floor-vs-route-returnability",
     "runner-side-taxonomy-vs-human-override",
     "social-pressure-vs-light-entry",
-    "conditional-repair-vs-low-context-replay"
+    "first-runnable-guide-vs-protocol-promotion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The repaired minimal protocol-pocket prototype is mixed-positive and conditionally accepted as a design direction: the foreground_axis/execution_route split and four-field record floor hold, but the proposal is not yet enum-clean executable text.",
-    "stopping_reason": "Seven-role validation found small blocking repairs before low-context replay: route enum mismatch, two-axis precedence, escalation_review versus v3_full_basin, and uncovered boundary/social examples.",
-    "next_move_if_reopened": "Run a small repair pass on the proposal before any low-context replay, protocol-pocket promotion, selector change, schema, UI, or template claim."
+    "most_recent_validated_direction": "The repaired minimal protocol-pocket prototype passed targeted low-context replay/check as mixed-positive input for a first runnable pocket guide draft.",
+    "stopping_reason": "Replay/check completed; first runnable guide draft remains open before any protocol-pocket promotion, selector change, schema, UI, or template claim.",
+    "next_move_if_reopened": "Create a first runnable pocket guide draft in this prototype basin, carrying forward an explicit v5_two_axis_calibration example, axis-versus-route precedence clarification, and triggered social/boundary field discipline."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
     "positive_validation_links": [
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
-    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md"
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
+      "artifact-space/validation-targeted-low-context-replay-invariant-math.md",
+      "artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
+      "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
       "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
       "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
       "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
-      "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+      "artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "mixed-positive conditional acceptance as repaired prototype direction; repair required before enum-clean executable prototype or low-context replay"
+    "current_acceptance_state": "accepted as repaired prototype input for first runnable pocket guide draft; not protocol promotion"
   },
   "regime_trace": {
     "parent_regime": "0.1",

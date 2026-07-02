@@ -19,4 +19,5 @@ human-override, and example constraints.
 ## Next recorded move
 
 Seven-role validation of the repaired proposal has now run in the child basin.
-The current next move is a small repair pass before low-context replay.
+The child basin has also applied the small repair pass requested by validation.
+The current next move is targeted low-context replay and focused repair check.

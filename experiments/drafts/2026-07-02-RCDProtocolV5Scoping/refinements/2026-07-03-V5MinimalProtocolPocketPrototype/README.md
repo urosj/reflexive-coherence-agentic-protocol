@@ -27,6 +27,7 @@ runner-side and human-revisable, and add minimal examples.
 4. `artifact-space/graph.json`
 5. `artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 6. `artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
+7. `artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
 
 ## Active identities
 
@@ -52,6 +53,9 @@ runner-side and human-revisable, and add minimal examples.
   - adds precedence rules, early pressure checks, social-role fields,
     refusal/redirect/hidden-context prohibitions, human override, and minimal
     examples
+  - has now received the small repair pass requested by seven-role synthesis:
+    enum value fixed, `two_axis` precedence clarified, `escalation_review`
+    defined as a staging gate, and missing boundary/social examples added
 - seven role validations now produce a mixed-positive conditional result:
   - accepted: the architecture of the repair is coherent enough to continue
   - not accepted: enum-clean executable prototype text
@@ -60,29 +64,41 @@ runner-side and human-revisable, and add minimal examples.
 - `artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
   - records the synthesis
   - keeps the claim ceiling at prototype validation only
-  - names a small repair pass before low-context replay
+  - named the small repair pass now applied in the proposal
+- targeted low-context replay and focused repair check have now run:
+  - minimum-agent-runner: mixed-positive
+  - invariant-math: positive
+  - conversation-ux: positive
+  - result: accepted as repaired prototype input for a first runnable pocket
+    guide draft, not protocol promotion
+- `artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+  - records that the repair pass worked
+  - carries forward one explicit `v5_two_axis_calibration` example and
+    axis-versus-route precedence clarification into the guide draft
 
 ## Next Move
 
-Repair the prototype proposal before low-context replay.
+Create a first runnable pocket guide draft inside this prototype basin.
 
-Required repair cluster:
+The guide draft should include:
 
-1. replace `v5_light_rcd_placement` with `v5_rcd_placement`;
-2. make `two_axis` override the single-axis `becoming` and `development`
-   precedence rules, or move it before them;
-3. clarify whether `escalation_review` stages public/promotion-grade claims
-   before `v3_full_basin`, or whether those claims route directly to
-   `v3_full_basin`;
-4. add optional triggered boundary fields and minimal examples for
-   `handoff_only`, `closed`, hidden-context blocking, and social accountability
-   fields.
+1. a compact runner card;
+2. one opening question;
+3. pressure check;
+4. mode/route decision;
+5. four-field record floor;
+6. triggered fields only when needed;
+7. `next_allowed_action`;
+8. examples for quick guidance, Arc, RCD, two-axis, handoff, closed, hidden
+   context, and social accountability.
 
 ## Initial Open Questions
 
-1. Should the repair update the existing proposal in place, or record a small
-   follow-up repair artifact first?
-2. Is `escalation_review` a staging gate before `v3_full_basin`, or should
-   promotion-grade/public claims route directly to `v3_full_basin`?
-3. After repair, should the next check be a targeted low-context replay or a
-   smaller invariant-only revalidation?
+1. Can the first guide draft stay shorter than the proposal while preserving
+   the necessary behavior?
+2. How should the guide express `two_axis` without teaching unnecessary
+   taxonomy?
+3. How should the guide state axis-versus-route precedence for already-shaped
+   work that still has live appearance and condition uncertainty?
+4. Which examples belong in the guide body, and which should remain reference
+   examples?

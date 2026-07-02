@@ -102,12 +102,14 @@ The current best interpretation is:
 - the minimal protocol-pocket prototype refinement is now open and contains a
   repaired proposal validated as a mixed-positive conditional prototype
   direction;
-- that repaired proposal is not yet accepted as enum-clean executable prototype
-  text: it needs a small repair pass for a route enum mismatch, two-axis
-  precedence, `escalation_review` versus `v3_full_basin`, and uncovered
-  boundary/social examples;
+- that repaired proposal has received the small repair pass requested by
+  validation: route enum mismatch fixed, two-axis precedence clarified,
+  `escalation_review` defined as a staging gate before possible
+  `v3_full_basin`, and missing boundary/social examples added;
+- targeted low-context replay and focused repair check now accept the repaired
+  proposal as input for a first runnable pocket guide draft;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
-  set should be created until that repaired prototype is repaired and replayed.
+  set should be created from this result alone.
 
 ## Root Implementation
 
@@ -211,11 +213,20 @@ The current best interpretation is:
     `execution_route` only as triggered route-preservation fields
   - imports enum, transition, precedence, pressure, social-role,
     refusal/redirect, hidden-context, human-override, and example constraints
+  - now includes the post-validation repair pass:
+    `v5_rcd_placement` enum repair, two-axis precedence, `escalation_review`
+    staging semantics, boundary fields, and examples for `handoff_only`,
+    `closed`, hidden-context blocking, and social accountability
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
   - records seven-role mixed-positive conditional validation
   - accepts the repaired architecture as a prototype direction
   - does not accept the proposal as enum-clean executable text
-  - requires a small repair pass before low-context replay
+  - required the small repair pass that is now applied in the proposal
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+  - records targeted replay/check over the repaired proposal
+  - accepts the proposal as input for a first runnable pocket guide draft
+  - carries forward one explicit `v5_two_axis_calibration` example,
+    axis-versus-route precedence clarification, and triggered field discipline
 
 ## Active Refinement
 
@@ -260,7 +271,9 @@ The current best interpretation is:
     promoting `v5`
   - contains the first repaired prototype proposal
   - has seven-role mixed-positive conditional validation
-  - next move is a small repair pass before low-context replay
+  - has the post-validation repair pass applied
+  - has targeted low-context replay/check acceptance for guide drafting
+  - next move is a first runnable pocket guide draft
 
 Current guided-usability handoff:
 
@@ -290,15 +303,14 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
 
 ## Open Questions
 
-1. Should the prototype repair update the existing proposal directly, or record
-   a follow-up repair artifact first?
-2. Is `escalation_review` a staging gate before `v3_full_basin`, or should
-   public/promotion-grade claims route directly to `v3_full_basin`?
-3. After repair, should the next check be low-context replay or a narrow
-   invariant-only revalidation?
-4. Which uncovered paths must be example-tested before replay:
-   `handoff_only`, `closed`, hidden-context blocking, social accountability, or
-   all of them?
+1. Can the first runnable pocket guide draft stay short while preserving the
+   repaired behavior?
+2. How should the guide express `two_axis` and axis-versus-route precedence
+   without teaching unnecessary taxonomy?
+3. Which examples belong in the guide body versus reference examples?
+4. After the guide draft exists, should it receive targeted replay first or
+   seven-role validation?
