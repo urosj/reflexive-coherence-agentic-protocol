@@ -73,6 +73,8 @@ The current best interpretation is:
 - the first root runner-contract proposal is now validated as bounded
   mixed-positive: right design gate, not yet a canonical `v5` interface or
   final weak-agent runnable spec;
+- the compact-runtime prototype findings are now incorporated as parent
+  runner-contract constraints, still without promoting final `v5` readiness;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -84,6 +86,12 @@ The current best interpretation is:
   - connects Arc, RCD, candidate `v5`, and `v3`/`v4`
   - cross-references the runnable guidance scaffold as the active test surface
     for whether this placement/routing layer can actually be used
+- `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
+  - incorporates the compact-runtime prototype findings into parent scoping
+  - keeps required constraints focused on first contact, pressure check,
+    mode/transition, refusal, redirect, handoff, escalation, and claim ceiling
+  - names `next_allowed_action` enum and transition semantics as the next
+    smaller design fork
 
 ## Root Runner Contract
 
@@ -128,7 +136,10 @@ The current best interpretation is:
     scripted low-context ceiling
   - cross-case mixed-results synthesis has extracted parent-facing runner
     contract constraints
-  - next move is parent scoping update for compact runtime findings
+  - parent scoping update has incorporated those findings without `v5`
+    readiness promotion
+  - next move is a small `next_allowed_action` enum and transition semantics
+    refinement
 
 Current guided-usability handoff:
 
@@ -143,6 +154,10 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
+
+Current parent compact-runtime update:
+
+- `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
 
 ## Open Questions
 

@@ -18,6 +18,7 @@
     "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
     "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
     "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+    "artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md",
     "artifact-space/proposal-v5-lightweight-runner-contract-codex.md",
     "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
     "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
@@ -45,11 +46,11 @@
       "core-structure"
     ]
   },
-  "iterations_run": 14,
+  "iterations_run": 15,
   "counts": {
-    "iterations": 14,
+    "iterations": 15,
     "proposals": 3,
-    "implementations": 1,
+    "implementations": 2,
     "validations": 9,
     "interpretations": 3
   },
@@ -78,7 +79,8 @@
     "The compact runtime hard-stop refusal case has seven-role mixed-positive acceptance inside a narrow scripted-terminality ceiling.",
     "The compact runtime pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling.",
     "The compact runtime handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling.",
-    "The compact runtime mixed-results synthesis has extracted parent-facing runner-contract constraints."
+    "The compact runtime mixed-results synthesis has extracted parent-facing runner-contract constraints.",
+    "The parent scoping basin has incorporated compact-runtime findings without promoting final v5 readiness."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -89,12 +91,13 @@
     "conversational-guidance-vs-template-capture",
     "placement-routing-vs-execution-replacement",
     "lightweight-runner-contract-vs-protocol-weight",
-    "pressure-rights-vs-fast-completion"
+    "pressure-rights-vs-fast-completion",
+    "next-allowed-action-enum-vs-record-schema"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; the compact-runtime synthesis identifies required first-contact, pressure-check, mode, refusal, redirect, handoff, escalation, and claim-ceiling constraints.",
-    "stopping_reason": "Compact runtime mixed-results synthesis recorded; parent scoping update remains open.",
-    "next_move_if_reopened": "Add a parent scoping update that incorporates compact runtime findings without promoting final v5 readiness."
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; parent scoping now incorporates compact-runtime constraints for first contact, pressure check, mode, refusal, redirect, handoff, escalation, and claim ceiling.",
+    "stopping_reason": "Parent compact-runtime findings update recorded; action enum and transition semantics remain open.",
+    "next_move_if_reopened": "Define the small next_allowed_action enum and transition semantics before any final record schema or guide."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -104,6 +107,7 @@
       "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
       "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
       "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+      "artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md",
       "artifact-space/proposal-v5-lightweight-runner-contract-codex.md",
       "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
       "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
@@ -126,6 +130,6 @@
       "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, and compact-runtime mixed-results synthesis; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, and parent compact-runtime findings update; v5 not promoted"
   }
 }

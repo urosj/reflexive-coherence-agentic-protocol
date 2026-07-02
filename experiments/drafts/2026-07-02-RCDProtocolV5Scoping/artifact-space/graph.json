@@ -153,6 +153,14 @@
       "status": "in-use",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -297,6 +305,21 @@
       "target": "basin:2026-07-02-RCDProtocolV5Scoping",
       "type": "refines",
       "weight": 1.0
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -306,7 +329,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T19:17:19Z",
-    "last_cli_write_epoch": 1783019839.5038683
+    "last_cli_write": "2026-07-02T20:24:25Z",
+    "last_cli_write_epoch": 1783023865.9992015
   }
 }

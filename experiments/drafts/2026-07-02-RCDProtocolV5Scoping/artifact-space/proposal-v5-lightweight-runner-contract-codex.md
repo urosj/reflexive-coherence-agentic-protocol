@@ -432,11 +432,12 @@ Fail if validators find that the contract:
 
 ## Validation state
 
-- implementation links:
+- implementation links: `implementation-v5-compact-runtime-contract-findings-codex.md`
 - positive validation links: `validation-v5-lightweight-runner-contract-basin-engineer.md`, `validation-v5-lightweight-runner-contract-conversation-ux.md`
 - mixed validation links: `validation-v5-lightweight-runner-contract-invariant-math.md`, `validation-v5-lightweight-runner-contract-field-sociologist.md`, `validation-v5-lightweight-runner-contract-operating-viability.md`, `validation-v5-lightweight-runner-contract-learning-facilitator.md`, `validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
-- interpretation links: `interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
+- interpretation links: `interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`, `../refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
 - contradictory validation links:
 - current acceptance state: bounded mixed-positive; accepted as a root scoping
-  runner-contract candidate after revision, not accepted as canonical `v5`
-  interface, final schema, or weak-agent executable spec
+  runner-contract candidate after revision and compact-runtime prototype
+  synthesis, not accepted as canonical `v5` interface, final schema, or
+  weak-agent executable spec

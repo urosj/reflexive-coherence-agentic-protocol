@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 19
-- graph edges: 28
-- artifact nodes: 16
+- graph nodes: 20
+- graph edges: 31
+- artifact nodes: 17
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 2
@@ -25,6 +25,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-02-RCDProtocolV5Scoping` -> `.`
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `refinements/2026-07-02-V5CompactRuntimeContractPrototype/`
 - `basin:2026-07-02-V5GuidedUsabilityPrototype` -> `refinements/2026-07-02-V5GuidedUsabilityPrototype/`
+- `implementation:implementation-v5-compact-runtime-contract-findings-codex` -> `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
@@ -46,7 +47,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-14.md`
+- `../iteration-15.md`
 - `graph.json`
 
 ## Open next steps
@@ -62,3 +63,4 @@ Map the current basin structure from the graph-authoritative registry.
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
+- `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
