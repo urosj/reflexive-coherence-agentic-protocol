@@ -28,6 +28,8 @@ runner-side and human-revisable, and add minimal examples.
 5. `artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 6. `artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 7. `artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+8. `artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+9. `artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
 
 ## Active identities
 
@@ -75,30 +77,45 @@ runner-side and human-revisable, and add minimal examples.
   - records that the repair pass worked
   - carries forward one explicit `v5_two_axis_calibration` example and
     axis-versus-route precedence clarification into the guide draft
+- `artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+  - proposes a compact runnable guide surface, not promoted `v5`
+  - keeps first contact to a runner card and one opening question
+  - preserves the four-field record floor and triggered fields
+  - includes examples for quick guidance, Arc, RCD, two-axis, handoff, closed,
+    hidden context, and social accountability
+- targeted guide validation has now run:
+  - minimum-agent-runner: mixed
+  - conversation-ux: mixed-positive
+  - invariant-math: positive
+  - field-sociologist: positive
+  - result: conditionally accepted as runnable guide proposal for prototype
+    replay; repair required before stable minimum-guide acceptance
+- `artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
+  - records the targeted synthesis
+  - keeps the guide out of `protocols/v5`
+  - names the small repair pass now required
 
 ## Next Move
 
-Create a first runnable pocket guide draft inside this prototype basin.
+Run a small repair pass in the existing guide proposal.
 
-The guide draft should include:
+Required repairs:
 
-1. a compact runner card;
-2. one opening question;
-3. pressure check;
-4. mode/route decision;
-5. four-field record floor;
-6. triggered fields only when needed;
-7. `next_allowed_action`;
-8. examples for quick guidance, Arc, RCD, two-axis, handoff, closed, hidden
-   context, and social accountability.
+1. Clarify whether examples are pre-action routing records, post-action
+   returnable records, or both.
+2. Repair `next_allowed_action` examples so `ask_one` cannot be misread as a
+   repeated-question permission after the displayed runner question.
+3. Distinguish `closed` from `parked`.
+4. Distinguish `escalation_review` from `v3_full_basin`.
+5. Define `foreground_axis` values or mark them as provisional runner-side
+   notes.
+6. Tighten human-facing wording and anti-intake framing.
 
-## Initial Open Questions
+## Current Open Questions
 
-1. Can the first guide draft stay shorter than the proposal while preserving
-   the necessary behavior?
-2. How should the guide express `two_axis` without teaching unnecessary
-   taxonomy?
-3. How should the guide state axis-versus-route precedence for already-shaped
-   work that still has live appearance and condition uncertainty?
-4. Which examples belong in the guide body, and which should remain reference
-   examples?
+1. Can the timing repair make `ask_one` unambiguous for low-context runners?
+2. Can the repair preserve guide-card-first behavior without making the guide
+   heavier?
+3. Can social-accountability examples stay concrete without becoming intake?
+4. Is a narrow recheck enough after repair, or does the guide need another
+   multi-role validation?

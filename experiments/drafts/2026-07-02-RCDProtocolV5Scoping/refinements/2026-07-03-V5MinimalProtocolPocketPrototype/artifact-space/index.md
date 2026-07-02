@@ -13,18 +13,24 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 14
-- graph edges: 22
-- artifact nodes: 13
+- graph nodes: 20
+- graph edges: 33
+- artifact nodes: 19
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5MinimalProtocolPocketPrototype` -> `.`
+- `interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+- `proposal:proposal-first-runnable-v5-pocket-guide-codex` -> `artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
 - `proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex` -> `artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
+- `validation:validation-first-runnable-v5-pocket-guide-conversation-ux` -> `artifact-space/validation-first-runnable-v5-pocket-guide-conversation-ux.md`
+- `validation:validation-first-runnable-v5-pocket-guide-field-sociologist` -> `artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md`
+- `validation:validation-first-runnable-v5-pocket-guide-invariant-math` -> `artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md`
+- `validation:validation-first-runnable-v5-pocket-guide-minimum-agent-runner` -> `artifact-space/validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md`
 - `validation:validation-repaired-minimal-protocol-pocket-prototype-basin-engineer` -> `artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md`
 - `validation:validation-repaired-minimal-protocol-pocket-prototype-conversation-ux` -> `artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md`
 - `validation:validation-repaired-minimal-protocol-pocket-prototype-field-sociologist` -> `artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md`
@@ -40,17 +46,18 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-5.md`
+- `../iteration-7.md`
 - `graph.json`
 
 ## Open next steps
 
-- create a first runnable pocket guide draft:
-  - runner card
-  - one opening question
-  - pressure check
-  - mode/route decision
-  - four-field record floor
-  - triggered fields only when needed
-  - `next_allowed_action`
-  - examples for quick guidance, Arc, RCD, two-axis, handoff, closed, hidden context, and social accountability
+- run a small repair pass in
+  `artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`:
+  - clarify example record timing
+  - prevent `next_allowed_action: ask_one` from creating question loops
+  - distinguish `closed` from `parked`
+  - distinguish `escalation_review` from `v3_full_basin`
+  - define `foreground_axis` values or mark them as provisional runner-side
+    notes
+  - replace human-facing escalation wording with plainer "slow down" wording
+  - add explicit anti-intake framing for triggered fields and examples

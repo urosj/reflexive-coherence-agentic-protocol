@@ -93,16 +93,14 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Open next steps
 
-- create a first runnable pocket guide draft in
-  `refinements/2026-07-03-V5MinimalProtocolPocketPrototype`:
-  - compact runner card
-  - opening question
-  - pressure check
-  - mode/route decision
-  - four-field record floor
-  - triggered fields only when needed
-  - `next_allowed_action`
-  - examples for quick guidance, Arc, RCD, two-axis, handoff, closed, hidden context, and social accountability
+- repair
+  `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+  before stable minimum-guide acceptance:
+  - record timing and `ask_one` loop prevention
+  - `closed` versus `parked`
+  - `escalation_review` versus `v3_full_basin`
+  - `foreground_axis` value clarity
+  - plainer human-facing pressure wording and anti-intake framing
 
 ## Cross-basin handoff surfaces
 
@@ -122,6 +120,8 @@ Map the current basin structure from the graph-authoritative registry.
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`

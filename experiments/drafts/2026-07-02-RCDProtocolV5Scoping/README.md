@@ -108,6 +108,9 @@ The current best interpretation is:
   `v3_full_basin`, and missing boundary/social examples added;
 - targeted low-context replay and focused repair check now accept the repaired
   proposal as input for a first runnable pocket guide draft;
+- the first runnable pocket guide proposal now has targeted mixed-positive
+  validation in the prototype basin: accepted for prototype replay, but repair
+  required before stable minimum-guide acceptance;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -227,6 +230,15 @@ The current best interpretation is:
   - accepts the proposal as input for a first runnable pocket guide draft
   - carries forward one explicit `v5_two_axis_calibration` example,
     axis-versus-route precedence clarification, and triggered field discipline
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+  - records the first runnable guide proposal
+  - keeps claim ceiling at prototype guide validation only
+  - includes runner card, opening question, pressure check, route choice,
+    record floor, `next_allowed_action`, and concrete examples
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
+  - records targeted validation of the guide proposal
+  - conditionally accepts it as runnable proposal text for prototype replay
+  - requires a small repair pass before stable minimum-guide acceptance
 
 ## Active Refinement
 
@@ -273,7 +285,9 @@ The current best interpretation is:
   - has seven-role mixed-positive conditional validation
   - has the post-validation repair pass applied
   - has targeted low-context replay/check acceptance for guide drafting
-  - next move is a first runnable pocket guide draft
+  - contains the first runnable pocket guide proposal
+  - has targeted mixed-positive guide validation
+  - next move is a small guide repair pass, not promotion
 
 Current guided-usability handoff:
 
@@ -304,13 +318,15 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
 
 ## Open Questions
 
-1. Can the first runnable pocket guide draft stay short while preserving the
-   repaired behavior?
-2. How should the guide express `two_axis` and axis-versus-route precedence
-   without teaching unnecessary taxonomy?
-3. Which examples belong in the guide body versus reference examples?
-4. After the guide draft exists, should it receive targeted replay first or
-   seven-role validation?
+1. Can the guide repair clarify record timing and `ask_one` without making
+   first contact heavier?
+2. Can `closed` versus `parked`, `escalation_review` versus `v3_full_basin`,
+   and `foreground_axis` values be clarified as small runner-side guidance?
+3. Can the pressure/social examples stay concrete without becoming intake?
+4. After repair, is a narrow targeted recheck enough before a first usable
+   protocol draft shape?

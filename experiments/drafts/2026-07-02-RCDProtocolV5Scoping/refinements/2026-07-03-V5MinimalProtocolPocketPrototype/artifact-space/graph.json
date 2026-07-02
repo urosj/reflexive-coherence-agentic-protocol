@@ -113,6 +113,54 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -225,6 +273,61 @@
       "source": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
       "target": "validation:validation-targeted-low-context-replay-conversation-ux",
       "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "target": "proposal:proposal-repaired-minimal-protocol-pocket-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "target": "interpretation:interpretation-targeted-low-context-replay-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-minimum-agent-runner",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-conversation-ux",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-invariant-math",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-field-sociologist",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-field-sociologist",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -234,8 +337,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T23:06:28Z",
-    "last_cli_write_epoch": 1783033588.7887213,
+    "last_cli_write": "2026-07-02T23:22:57Z",
+    "last_cli_write_epoch": 1783034577.845509,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",
