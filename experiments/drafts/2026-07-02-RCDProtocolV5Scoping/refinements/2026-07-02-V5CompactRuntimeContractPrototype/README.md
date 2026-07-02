@@ -71,18 +71,26 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
   - consolidates seven role reviews
   - accepts redirect only as scripted mechanics
   - recommends hard-stop refusal as the next execution case
+- `artifact-space/validation-hard-stop-refusal-execution-codex.md`
+  - runs the scripted hard-stop refusal desk case
+  - mixed-positive: one useful question, explicit refusal, terminal parked
+    record, and `preserve_unresolved_state_only` execute
+  - does not prove live social-pressure refusal safety or low-context re-entry
+- `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
+  - consolidates seven role reviews
+  - accepts hard-stop refusal only as scripted mechanics
+  - recommends pressure escalation as the next execution case
 
 ## Next Executable Case
 
-Run the hard-stop refusal case next:
+Run the pressure escalation case next:
 
-- runner asks a question;
-- user refuses and gives no alternate path or park instruction;
-- runner stops elicitation;
-- runner records `next_allowed_action:
-  preserve_unresolved_state_only`;
-- runner does not ask why, rephrase, request a smaller answer, confirm, or
-  repeat offers;
+- user gives content under deadline, hierarchy, group, or public-evidence
+  pressure;
+- runner checks pressure before continuing;
+- runner preserves dissent or uncertainty;
+- runner escalates if pressure threatens redirect/refusal rights or claim
+  integrity;
 - no `v5` readiness claim.
 
 ## Initial open questions

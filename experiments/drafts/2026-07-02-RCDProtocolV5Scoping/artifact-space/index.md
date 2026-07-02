@@ -42,19 +42,20 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-lightweight-runner-contract-minimum-agent-runner` -> `artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
 - `validation:validation-v5-lightweight-runner-contract-operating-viability` -> `artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md`
 
-## Cross-basin handoff surfaces
-
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
-
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-10.md`
+- `../iteration-11.md`
 - `graph.json`
 
 ## Open next steps
 
 - no open structural next steps inferred from the current graph state
+
+## Cross-basin handoff surfaces
+
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`

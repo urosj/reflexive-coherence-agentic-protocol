@@ -120,7 +120,9 @@ The current best interpretation is:
     cooperative-script ceiling
   - redirect has seven-role mixed-positive acceptance inside a narrow scripted
     mechanics ceiling
-  - next executable case is hard-stop refusal
+  - hard-stop refusal has seven-role mixed-positive acceptance inside a narrow
+    scripted terminality ceiling
+  - next executable case is pressure escalation
 
 Current guided-usability handoff:
 
@@ -131,6 +133,7 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 
