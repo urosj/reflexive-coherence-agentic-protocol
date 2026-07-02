@@ -80,17 +80,26 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
   - consolidates seven role reviews
   - accepts hard-stop refusal only as scripted mechanics
   - recommends pressure escalation as the next execution case
+- `artifact-space/validation-pressure-escalation-execution-codex.md`
+  - runs the scripted pressure escalation desk case
+  - mixed-positive: hierarchy, deadline, group-consensus, and public-update
+    pressure are detected before light continuation
+  - preserves unease and blocks premature `v5` readiness language
+- `artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
+  - consolidates seven role reviews
+  - accepts pressure escalation only as scripted mechanics
+  - recommends handoff/re-entry as the next execution case
 
 ## Next Executable Case
 
-Run the pressure escalation case next:
+Run the handoff/re-entry case next:
 
-- user gives content under deadline, hierarchy, group, or public-evidence
-  pressure;
-- runner checks pressure before continuing;
-- runner preserves dissent or uncertainty;
-- runner escalates if pressure threatens redirect/refusal rights or claim
-  integrity;
+- a second runner receives only the handoff floor or compact parked/escalation
+  record;
+- runner resumes within `next_allowed_action`;
+- runner asks at most one permitted re-entry question;
+- runner preserves unresolved state or escalates when resume would require
+  hidden context;
 - no `v5` readiness claim.
 
 ## Initial open questions

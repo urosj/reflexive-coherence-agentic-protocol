@@ -122,7 +122,9 @@ The current best interpretation is:
     mechanics ceiling
   - hard-stop refusal has seven-role mixed-positive acceptance inside a narrow
     scripted terminality ceiling
-  - next executable case is pressure escalation
+  - pressure escalation has seven-role mixed-positive acceptance inside a
+    narrow scripted-pressure ceiling
+  - next executable case is handoff/re-entry
 
 Current guided-usability handoff:
 
@@ -134,6 +136,7 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 
 ## Open Questions
 

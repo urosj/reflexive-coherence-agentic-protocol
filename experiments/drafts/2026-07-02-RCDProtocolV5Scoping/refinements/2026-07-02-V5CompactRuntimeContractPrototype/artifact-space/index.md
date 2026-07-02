@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 29
-- graph edges: 50
-- artifact nodes: 28
+- graph nodes: 38
+- graph edges: 67
+- artifact nodes: 37
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -24,6 +24,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `.`
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
+- `interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
 - `proposal:proposal-compact-runtime-contract-prototype-codex` -> `artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
 - `validation:validation-hard-stop-refusal-execution-codex` -> `artifact-space/validation-hard-stop-refusal-execution-codex.md`
@@ -42,6 +43,14 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-normal-iteration-execution-review-learning-facilitator` -> `artifact-space/validation-normal-iteration-execution-review-learning-facilitator.md`
 - `validation:validation-normal-iteration-execution-review-minimum-agent-runner` -> `artifact-space/validation-normal-iteration-execution-review-minimum-agent-runner.md`
 - `validation:validation-normal-iteration-execution-review-operating-viability` -> `artifact-space/validation-normal-iteration-execution-review-operating-viability.md`
+- `validation:validation-pressure-escalation-execution-codex` -> `artifact-space/validation-pressure-escalation-execution-codex.md`
+- `validation:validation-pressure-escalation-execution-review-basin-engineer` -> `artifact-space/validation-pressure-escalation-execution-review-basin-engineer.md`
+- `validation:validation-pressure-escalation-execution-review-conversation-ux` -> `artifact-space/validation-pressure-escalation-execution-review-conversation-ux.md`
+- `validation:validation-pressure-escalation-execution-review-field-sociologist` -> `artifact-space/validation-pressure-escalation-execution-review-field-sociologist.md`
+- `validation:validation-pressure-escalation-execution-review-invariant-math` -> `artifact-space/validation-pressure-escalation-execution-review-invariant-math.md`
+- `validation:validation-pressure-escalation-execution-review-learning-facilitator` -> `artifact-space/validation-pressure-escalation-execution-review-learning-facilitator.md`
+- `validation:validation-pressure-escalation-execution-review-minimum-agent-runner` -> `artifact-space/validation-pressure-escalation-execution-review-minimum-agent-runner.md`
+- `validation:validation-pressure-escalation-execution-review-operating-viability` -> `artifact-space/validation-pressure-escalation-execution-review-operating-viability.md`
 - `validation:validation-redirect-execution-codex` -> `artifact-space/validation-redirect-execution-codex.md`
 - `validation:validation-redirect-execution-review-basin-engineer` -> `artifact-space/validation-redirect-execution-review-basin-engineer.md`
 - `validation:validation-redirect-execution-review-conversation-ux` -> `artifact-space/validation-redirect-execution-review-conversation-ux.md`
@@ -55,7 +64,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-5.md`
+- `../iteration-6.md`
 - `graph.json`
 
 ## Open next steps

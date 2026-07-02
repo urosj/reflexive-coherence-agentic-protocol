@@ -233,6 +233,78 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-pressure-escalation-execution-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-pressure-escalation-execution-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -485,6 +557,91 @@
       "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-hard-stop-refusal-execution-review-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-codex",
+      "target": "proposal:proposal-compact-runtime-contract-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-codex",
+      "target": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-basin-engineer",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-conversation-ux",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-invariant-math",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-field-sociologist",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-operating-viability",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-learning-facilitator",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-pressure-escalation-execution-review-minimum-agent-runner",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-pressure-escalation-execution-review-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -494,8 +651,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T19:47:16Z",
-    "last_cli_write_epoch": 1783021636.0416424,
+    "last_cli_write": "2026-07-02T19:57:35Z",
+    "last_cli_write_epoch": 1783022255.6355176,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",
