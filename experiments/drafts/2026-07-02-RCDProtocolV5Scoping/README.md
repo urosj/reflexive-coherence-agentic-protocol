@@ -126,7 +126,9 @@ The current best interpretation is:
     narrow scripted-pressure ceiling
   - handoff/re-entry has seven-role mixed-positive acceptance inside a narrow
     scripted low-context ceiling
-  - next move is cross-case mixed-results synthesis
+  - cross-case mixed-results synthesis has extracted parent-facing runner
+    contract constraints
+  - next move is parent scoping update for compact runtime findings
 
 Current guided-usability handoff:
 
@@ -140,6 +142,7 @@ Current compact-runtime prototype:
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
 
 ## Open Questions
 

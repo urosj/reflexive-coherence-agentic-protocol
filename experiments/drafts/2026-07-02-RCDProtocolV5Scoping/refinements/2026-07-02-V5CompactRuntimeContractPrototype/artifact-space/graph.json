@@ -377,6 +377,14 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -799,6 +807,36 @@
       "source": "interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-handoff-reentry-execution-review-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "proposal:proposal-compact-runtime-contract-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-redirect-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -808,8 +846,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T20:08:31Z",
-    "last_cli_write_epoch": 1783022911.2517655,
+    "last_cli_write": "2026-07-02T20:17:22Z",
+    "last_cli_write_epoch": 1783023442.1012719,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

@@ -13,15 +13,16 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 47
-- graph edges: 84
-- artifact nodes: 46
+- graph nodes: 48
+- graph edges: 90
+- artifact nodes: 47
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `.`
+- `interpretation:interpretation-compact-runtime-prototype-essential-findings-for-v5-codex` -> `artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
 - `interpretation:interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-normal-iteration-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
@@ -73,7 +74,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-7.md`
+- `../iteration-8.md`
 - `graph.json`
 
 ## Open next steps

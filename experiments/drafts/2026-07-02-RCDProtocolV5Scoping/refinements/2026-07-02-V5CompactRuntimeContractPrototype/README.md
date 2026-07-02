@@ -98,17 +98,22 @@ whether the contract can actually run without recreating `v3`/`v4` weight.
   - consolidates seven role reviews
   - accepts handoff/re-entry only as scripted mechanics
   - recommends cross-case mixed-results synthesis as the next move
+- `artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
+  - consolidates all five mixed-positive scripted cases
+  - identifies parent-facing runner-contract constraints
+  - separates essential blockers from optional hardening
+  - recommends a parent scoping update rather than more local execution cases
 
 ## Next Move
 
-Run a cross-case mixed-results synthesis next:
+Promote the essential findings into the parent scoping basin:
 
-- compare normal iteration, redirect, hard-stop refusal, pressure escalation,
-  and handoff/re-entry;
-- identify which constraints should feed parent `v5` scoping;
-- identify which mixed results are essential blockers and which are optional
-  hardening;
+- extract first-contact, pressure-check, mode/transition,
+  `next_allowed_action`, refusal, redirect, handoff, escalation, and
+  claim-ceiling implications;
 - keep final schema, UI, template, and deployment claims out of scope;
+- preserve `v5` as placement/runner-contract layer, not replacement for
+  `v3`/`v4`;
 - no `v5` readiness claim.
 
 ## Initial open questions

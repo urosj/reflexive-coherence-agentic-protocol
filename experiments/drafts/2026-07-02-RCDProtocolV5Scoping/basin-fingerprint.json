@@ -34,6 +34,7 @@
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
+    "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -44,9 +45,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 13,
+  "iterations_run": 14,
   "counts": {
-    "iterations": 13,
+    "iterations": 14,
     "proposals": 3,
     "implementations": 1,
     "validations": 9,
@@ -76,7 +77,8 @@
     "The compact runtime redirect case has seven-role mixed-positive acceptance inside a narrow scripted-mechanics ceiling.",
     "The compact runtime hard-stop refusal case has seven-role mixed-positive acceptance inside a narrow scripted-terminality ceiling.",
     "The compact runtime pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling.",
-    "The compact runtime handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling."
+    "The compact runtime handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling.",
+    "The compact runtime mixed-results synthesis has extracted parent-facing runner-contract constraints."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -90,9 +92,9 @@
     "pressure-rights-vs-fast-completion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; the compact runtime has mixed-positive scripted evidence for all five planned execution cases.",
-    "stopping_reason": "Compact runtime handoff/re-entry case recorded and synthesized; cross-case mixed-results synthesis remains open.",
-    "next_move_if_reopened": "Run a cross-case mixed-results synthesis in refinements/2026-07-02-V5CompactRuntimeContractPrototype."
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; the compact-runtime synthesis identifies required first-contact, pressure-check, mode, refusal, redirect, handoff, escalation, and claim-ceiling constraints.",
+    "stopping_reason": "Compact runtime mixed-results synthesis recorded; parent scoping update remains open.",
+    "next_move_if_reopened": "Add a parent scoping update that incorporates compact runtime findings without promoting final v5 readiness."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -112,6 +114,7 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
+      "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
     ],
@@ -123,6 +126,6 @@
       "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, and all five compact runtime execution cases; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, and compact-runtime mixed-results synthesis; v5 not promoted"
   }
 }

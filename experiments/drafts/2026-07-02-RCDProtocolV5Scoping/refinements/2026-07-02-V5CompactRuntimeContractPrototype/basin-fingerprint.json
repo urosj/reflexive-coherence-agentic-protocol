@@ -57,7 +57,8 @@
     "artifact-space/validation-handoff-reentry-execution-review-operating-viability.md",
     "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
     "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
-    "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md"
+    "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md"
   ],
   "purpose": "Re-entry surface for the narrow prototype that tests whether the compact v5 runtime contract can run before broader pocket, schema, or template design.",
   "structural_regime": {
@@ -66,13 +67,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 7,
+  "iterations_run": 8,
   "counts": {
-    "iterations": 7,
+    "iterations": 8,
     "proposals": 1,
     "implementations": 0,
     "validations": 40,
-    "interpretations": 5
+    "interpretations": 6
   },
   "active_identities": [
     "Qingxu",
@@ -92,7 +93,8 @@
     "The redirect case has seven-role mixed-positive acceptance inside a narrow scripted-mechanics ceiling.",
     "The hard-stop refusal case has seven-role mixed-positive acceptance inside a narrow scripted-terminality ceiling.",
     "The pressure escalation case has seven-role mixed-positive acceptance inside a narrow scripted-pressure ceiling.",
-    "The handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling."
+    "The handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling.",
+    "The five-case mixed result has been synthesized into parent-facing v5 runner-contract findings."
   ],
   "active_tension_basins": [
     "compact-runtime-vs-protocol-weight",
@@ -101,9 +103,9 @@
     "pressure-check-vs-fast-completion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The compact runtime contract can execute cooperative normal iteration, scripted redirect mechanics, scripted hard-stop refusal terminality, scripted pressure escalation, and scripted low-context handoff/re-entry without recreating v3/v4 weight.",
-    "stopping_reason": "All five planned execution cases recorded and synthesized; cross-case mixed-results review remains open.",
-    "next_move_if_reopened": "Run a cross-case mixed-results synthesis for the compact runtime prototype."
+    "most_recent_validated_direction": "The compact runtime contract is viable as a parent-facing v5 runner-contract prototype, with required first-contact, pressure-check, mode, refusal, redirect, handoff, escalation, and claim-ceiling constraints.",
+    "stopping_reason": "Cross-case mixed-results synthesis recorded; parent scoping update remains open.",
+    "next_move_if_reopened": "Promote compact runtime findings into the parent RCDProtocolV5Scoping basin as a constrained implementation or proposal update."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -157,10 +159,11 @@
       "artifact-space/validation-handoff-reentry-execution-review-operating-viability.md",
       "artifact-space/validation-handoff-reentry-execution-review-learning-facilitator.md",
       "artifact-space/validation-handoff-reentry-execution-review-minimum-agent-runner.md",
-      "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "all five planned execution cases mixed-positive inside narrow scripted ceilings; cross-case mixed-results synthesis remains next"
+    "current_acceptance_state": "all five planned execution cases mixed-positive inside narrow scripted ceilings and consolidated into parent-facing compact runtime findings; parent scoping update remains next"
   },
   "regime_trace": {
     "parent_regime": "0.1",
