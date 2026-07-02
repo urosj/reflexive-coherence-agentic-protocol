@@ -16,11 +16,12 @@ Use this record when asking whether a basin has actually faced the orthogonal pr
 
 ## Native grounding
 
-This record is grounded primarily in the repository's own RC and LoB materials:
+This record is grounded primarily in the repository's own RC snapshots and the
+canonical Arc of Becoming materials:
 
 - [theory/2025-11-RC-IdentityChoiceAbundance.md](../../theory/2025-11-RC-IdentityChoiceAbundance.md)
-- [theory/2026-01-LanguageOfBecoming.md](../../theory/2026-01-LanguageOfBecoming.md)
-- [theory/2026-01-LoB-Reinforcement.md](../../theory/2026-01-LoB-Reinforcement.md)
+- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
+- [2026-01-LoB-Reinforcement.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LoB-Reinforcement.md)
 - [theory/2026-02-CoherenceEngineering-v1.md](../../theory/2026-02-CoherenceEngineering-v1.md)
 
 These texts point toward basins, boundaries, permeability, curvature, collapse, attractor stability, and compatible manifold geometry.

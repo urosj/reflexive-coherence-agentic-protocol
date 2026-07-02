@@ -1,0 +1,76 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-02",
+    "status": "in-use",
+    "scope": "RCD Protocol V5 Scoping"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-rcd-protocol-v5-scope-codex.md",
+    "artifact-space/validation-rcd-v3-vs-v5-fit-codex.md",
+    "artifact-space/interpretation-rcd-v5-scoping-decision-codex.md",
+    "artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md",
+    "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
+    "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
+    "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+    "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md"
+  ],
+  "purpose": "Re-entry surface for the bounded claim that Reflexive Coherence Development is a strong future-v5 source candidate and that v5 must address adoption friction through progressive guidance.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 2,
+    "implementations": 1,
+    "validations": 2,
+    "interpretations": 2
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex"
+  ],
+  "resolved_concerns": [
+    "RCD should not be silently reduced to a small v3 wording update.",
+    "RCD should not be promoted as v5 without a dedicated design and validation basin.",
+    "Future v5 design must treat protocol nonuse, skipping, and shortcutting as design failures rather than user defects.",
+    "Guided human-content mode should be conversational-first, with templates used as support surfaces rather than the primary interaction.",
+    "Candidate v5 is now framed as a placement, routing, and scaffolding layer around v3/v4 execution rather than a replacement for v3 or v4."
+  ],
+  "active_tension_basins": [
+    "rcd-v3-vs-v5-fit",
+    "condition-development-axis",
+    "avoid-premature-v5-promotion",
+    "v5-adoption-friction",
+    "guided-human-content-vs-agentic-basin-creation",
+    "conversational-guidance-vs-template-capture",
+    "placement-routing-vs-execution-replacement"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer and test it through runnable scaffold execution cases; three desk-case runs are mixed-positive inside narrow ceilings.",
+    "stopping_reason": "Root execution map recorded and child mixed-results review completed; hard-stop refusal, re-entry, weak-agent, timebox, pressure, and template cases remain open.",
+    "next_move_if_reopened": "Run hard-stop refusal execution validation in the runnable scaffold before opening any broader v5 pocket design basin."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-rcd-v3-vs-v5-fit-codex.md",
+      "artifact-space/interpretation-rcd-v5-scoping-decision-codex.md",
+      "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
+      "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
+      "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "bounded-positive scoping with root execution map; v5 not promoted"
+  }
+}

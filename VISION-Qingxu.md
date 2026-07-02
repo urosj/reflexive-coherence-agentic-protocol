@@ -13,7 +13,9 @@ The current repository provides:
 - local tooling for basin structure, graph-backed support surfaces, and drift
   checks;
 - contextual theory copies, with the canonical theory archive maintained in
-  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence).
+  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence)
+  and the official Arc of Becoming papers collected in
+  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
 
 The vision is that this kind of protocol could help shift complex work from:
 
@@ -38,21 +40,23 @@ focused heavily on returnability: proposals, implementations, validations,
 interpretations, relations, fingerprints, and summaries that let another
 participant recover the work.
 
-The Arc of Becoming papers add a methodological rhythm for irreducible systems:
+The Arc of Becoming papers add a methodological rhythm for irreducible systems.
+Their official location is
+[urosj/geometric-reflexive-coherence/arc-of-becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
 
-- [Language of Becoming](theory/2026-01-LanguageOfBecoming.md)
+- [Language of Becoming](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
   describes regimes of coherence, identity, collapse, flux, stability,
   fragmentation, leakage, abundance, and lived geometry.
-- [Classification of Becoming](theory/2026-05-ClassificationOfBecoming.md)
+- [Classification of Becoming](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-ClassificationOfBecoming.md)
   asks what a system actually expressed before reducing the result to success
   or failure against a predicted endpoint.
-- [Interrogation of Becoming](theory/2026-05-InterrogationofBecoming.md)
+- [Interrogation of Becoming](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-InterrogationofBecoming.md)
   treats probes as bounded questions, not proof that the target phenomenon
   naturally exists.
-- [Naturalization of Becoming](theory/2026-05-NaturalizationOfBecoming.md)
+- [Naturalization of Becoming](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-NaturalizationOfBecoming.md)
   asks when a probe-supported capacity becomes available through the system's
   own regime.
-- [Cultivation of Becoming](theory/2026-05-CultivationOfBecoming.md)
+- [Cultivation of Becoming](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-CultivationOfBecoming.md)
   synthesizes the loop: orient, observe, classify, probe, withdraw,
   naturalize, and integrate.
 

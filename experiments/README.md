@@ -113,3 +113,6 @@ without additional framing.
 
 - [2026-04-09-CoherentInnovation](drafts/2026-04-09-CoherentInnovation/README.md)
 - [2026-05-12-GRCProtocolActivityRepresentation](drafts/2026-05-12-GRCProtocolActivityRepresentation/README.md)
+- [2026-07-02-RCDProtocolV5Scoping](drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+  Initial scoping record for Reflexive Coherence Development as a strong
+  future-`v5` source candidate, not promoted protocol guidance.

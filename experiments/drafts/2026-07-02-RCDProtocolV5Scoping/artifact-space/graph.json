@@ -1,0 +1,136 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-02-RCDProtocolV5Scoping",
+  "nodes": [
+    {
+      "id": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-rcd-protocol-v5-scope-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-rcd-v3-vs-v5-fit-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-rcd-v5-scoping-decision-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "basin:2026-07-02-V5GuidedUsabilityPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-02-V5GuidedUsabilityPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "target": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "target": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "target": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "target": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-02-V5GuidedUsabilityPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "target": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "target": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "RCD Protocol V5 Scoping",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-02T17:05:33Z",
+    "last_cli_write_epoch": 1783011933.534359
+  }
+}

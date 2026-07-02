@@ -71,7 +71,8 @@ For conceptual grounding:
 
 - [theory/README.md](theory/README.md)
 - [theory/2026-02-CoherenceEngineering-v1.md](theory/2026-02-CoherenceEngineering-v1.md)
-- [theory/2026-01-LanguageOfBecoming.md](theory/2026-01-LanguageOfBecoming.md)
+- [Arc of Becoming README](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/README.md)
+- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
 
 For a speculative long-range vision:
 

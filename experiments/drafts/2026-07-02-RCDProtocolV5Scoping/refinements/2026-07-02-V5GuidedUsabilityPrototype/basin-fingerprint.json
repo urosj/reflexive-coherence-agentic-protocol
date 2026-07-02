@@ -1,0 +1,91 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-02",
+    "status": "in-use",
+    "scope": "V5 Guided Usability Prototype"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-guided-usability-prototype-before-v5-pocket-codex.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-basin-engineer.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-conversation-ux.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-invariant-math.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-field-sociologist.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-operating-viability.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-learning-facilitator.md",
+    "artifact-space/validation-guided-usability-prototype-before-v5-pocket-minimum-agent-runner.md",
+    "artifact-space/interpretation-guided-usability-prototype-before-v5-pocket-consensus-consensus-steward.md",
+    "refinements/2026-07-02-RunnableGuidanceScaffold/basin-fingerprint.json"
+  ],
+  "purpose": "Re-entry surface for the refinement that prototypes guided usability before v5 pocket design.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 5,
+  "counts": {
+    "iterations": 5,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "basin-engineer",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "minimum-agent-runner",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [
+    "Seven role validators agree that guided usability should be prototyped before broader v5 pocket design.",
+    "Seven role validators do not accept the current proposal as a validated prototype design.",
+    "A nested refinement now specifies the runnable guidance scaffold requested by the consensus.",
+    "The nested refinement has mixed-positive quick-pulse, scripted human-redirect, and scripted refusal-to-park execution runs.",
+    "The nested refinement now has a cross-case mixed-results review with repair actions."
+  ],
+  "active_tension_basins": [
+    "conversational-guidance-vs-template-capture",
+    "human-content-vs-agentic-basin-creation",
+    "minimal-record-vs-returnability",
+    "quick-guidance-vs-full-audit-escalation"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Proceed with guided-usability prototyping before broader v5 pocket design; the nested scaffold has three mixed-positive desk-case runs and a repair sequence.",
+    "stopping_reason": "Quick pulse, scripted redirect, and scripted refusal-to-park are recorded; hard-stop refusal and pressure cases remain open.",
+    "next_move_if_reopened": "Run hard-stop refusal execution validation from refinements/2026-07-02-RunnableGuidanceScaffold/."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-basin-engineer.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-conversation-ux.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-invariant-math.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-field-sociologist.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-operating-viability.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-learning-facilitator.md",
+      "artifact-space/validation-guided-usability-prototype-before-v5-pocket-minimum-agent-runner.md",
+      "artifact-space/interpretation-guided-usability-prototype-before-v5-pocket-consensus-consensus-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "conditional consensus: proceed with prototype scaffolding; not v5-ready"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

@@ -97,8 +97,9 @@ Read:
 
 - [theory/README.md](theory/README.md)
 - [theory/2026-02-CoherenceEngineering-v1.md](theory/2026-02-CoherenceEngineering-v1.md)
-- [theory/2026-01-LanguageOfBecoming.md](theory/2026-01-LanguageOfBecoming.md)
-- [theory/2026-01-LoB-Reinforcement.md](theory/2026-01-LoB-Reinforcement.md)
+- [Arc of Becoming README](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/README.md)
+- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
+- [2026-01-LoB-Reinforcement.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LoB-Reinforcement.md)
 
 The theory layer explains why the repository treats structure, continuation,
 validation, and returnability as part of the work rather than as after-the-fact

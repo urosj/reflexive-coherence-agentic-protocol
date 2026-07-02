@@ -133,7 +133,10 @@ If you want the shortest working route:
 - `theory/`
   Contextual copies of theory papers used by the protocol work. The actively
   updated and canonical theory archive is
-  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence).
+  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence);
+  the official Arc of Becoming papers live in its
+  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
+  directory.
 
 - [VISION-Qingxu.md](VISION-Qingxu.md)
   A speculative, explicitly bounded imagination surface for possible future
@@ -147,7 +150,9 @@ In practice:
 - `implementation/` = structural tooling and validation support;
 - `experiments/` = live evidence field;
 - `theory/` = contextual theory copies; canonical theory lives in
-  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence).
+  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence),
+  with the Arc of Becoming papers collected under
+  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
 
 For guided multi-agent work, the preferred structural path is:
 
@@ -215,16 +220,27 @@ theoretically available.
 
 ### Conceptual Grounding
 
-The local `theory/` directory contains copies used to ground the protocol
-archive. For the current and complete theory paper set, use
+The local `theory/` directory contains contextual copies used to ground the
+protocol archive. For the current and complete theory paper set, use
 [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence).
+For the Arc of Becoming papers specifically, use the official
+[`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
+directory.
+
+A newer source track,
+[Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development),
+is being scoped as a possible future protocol direction in
+[experiments/drafts/2026-07-02-RCDProtocolV5Scoping](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md).
+That scoping record does not promote a `v5` pocket or change current selector
+guidance.
 
 Local starting points:
 
 - [theory/README.md](theory/README.md)
 - [theory/2026-02-CoherenceEngineering-v1.md](theory/2026-02-CoherenceEngineering-v1.md)
-- [theory/2026-01-LanguageOfBecoming.md](theory/2026-01-LanguageOfBecoming.md)
-- [theory/2026-01-LoB-Reinforcement.md](theory/2026-01-LoB-Reinforcement.md)
+- [Arc of Becoming README](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/README.md)
+- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
+- [2026-01-LoB-Reinforcement.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LoB-Reinforcement.md)
 
 ### Historical Derivation
 
@@ -403,7 +419,9 @@ The repository now has:
 - two protocol pockets: `v3` and `v4-elegant`;
 - multiple evidence basins in `experiments/`;
 - contextual theory copies in `theory/`, with canonical theory maintained in
-  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence);
+  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence)
+  and the Arc of Becoming collected in
+  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming);
 - explicit startup guidance, artifact naming rules, and context-pass rules for
   weaker agents;
 - a promoted hardening layer with `PH-3` as the current structural hardening
@@ -447,7 +465,9 @@ further live use, especially:
   is the canonical papers-first theory repository. The theory papers copied into
   this repository are contextual snapshots for the protocol work; the external
   theory repository is the actively updated home for the important theory
-  papers.
+  papers, including the official
+  [Arc of Becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
+  directory.
 - [reflexive-coherence-sim](https://github.com/urosj/reflexive-coherence-sim)
   is the PDE and adaptive-voxel simulation laboratory for RC.
 - [graph-reflexive-coherence](https://github.com/urosj/graph-reflexive-coherence)

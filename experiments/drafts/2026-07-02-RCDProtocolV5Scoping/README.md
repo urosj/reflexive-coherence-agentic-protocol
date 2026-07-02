@@ -1,0 +1,100 @@
+# RCD Protocol V5 Scoping
+
+Draft scoping basin for reading Reflexive Coherence Development as a possible
+next protocol direction.
+
+## Purpose
+
+This basin scopes whether the
+[Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development)
+series should be treated as a source for updating `v3` guidance or, more
+likely, as the source ground for a future `v5` protocol pocket alongside the
+Arc of Becoming.
+
+## Local stance
+
+- this basin uses graph-authoritative global structure via `artifact-space/graph.json`
+- this basin keeps markdown as the semantic layer
+- structural relations should be mutated through `rc-basins-cli`, not by hand-editing support surfaces unless recovery is required
+- this basin does not promote `v5`
+- this basin does not make Reflexive Coherence Development mandatory protocol guidance
+- this basin records a bounded scoping interpretation so later work can open a
+  real design basin without reconstructing the source relation
+
+## Entry order
+
+1. `basin-fingerprint.json`
+2. `bootstrap-a1.md`
+3. `artifact-space/index.md`
+4. `artifact-space/graph.json`
+5. `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
+6. `artifact-space/validation-rcd-v3-vs-v5-fit-codex.md`
+7. `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
+
+## Active identities
+
+- `Qingxu`
+- `codex`
+
+## Source Surfaces
+
+- [Protocol Becoming](../../../protocols/Protocol-Becoming.md)
+- [protocol selector](../../../protocols/README.md)
+- [Arc of Becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
+- [Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development)
+- [Becoming and Development: A Two-Axis Guide](https://github.com/urosj/geometric-reflexive-coherence/blob/main/reflexive-coherence-development/2026-06-BecomingAndDevelopment-TwoAxisGuide.md)
+- [RCD Agentic Guide](https://github.com/urosj/geometric-reflexive-coherence/blob/main/reflexive-coherence-development/2026-06-ReflexiveCoherenceDevelopment-AgenticGuide.md)
+
+## Current Scoping Result
+
+RCD appears too large to treat as only a wording update to `v3`.
+
+The current best interpretation is:
+
+- `v3` remains the heavier explicit protocol for shaping contested basins;
+- `v4-elegant` remains the compact continuation pocket;
+- RCD should be treated as a candidate source for a future `v5` pocket focused
+  on condition-oriented development, stewardship, and renewed attunement;
+- `v5` should be understood as a placement, routing, and scaffolding layer
+  around existing execution surfaces, not as a replacement for `v3` or `v4`;
+- Arc of Becoming frames unknown-oriented becoming and interpretation, while
+  RCD places moves in developmental direction and iteration sequence;
+- `v5` must carry an adoption-friction constraint: if the surface is too heavy
+  for agents or humans to enter, it fails as practice even if it is coherent
+  when fully used;
+- guided modes are likely central, especially agentic basin creation and
+  agentic-guided human-content sessions;
+- guided human-content should be conversational-first, with templates used as
+  support for memory, synthesis, handoff, or audit rather than as the first
+  object the human has to satisfy;
+- no `v5` pocket should be created until a separate design and validation basin
+  tests the minimal artifact shape.
+
+## Root Implementation
+
+- `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
+  - records the root execution map:
+    `light entry -> pressure identification -> placement -> guided mode -> minimal record -> re-entry -> stop/continue/escalate`
+  - connects Arc, RCD, candidate `v5`, and `v3`/`v4`
+  - cross-references the runnable guidance scaffold as the active test surface
+    for whether this placement/routing layer can actually be used
+
+## Active Refinement
+
+- [2026-07-02-V5GuidedUsabilityPrototype](refinements/2026-07-02-V5GuidedUsabilityPrototype/README.md)
+  - opened to prototype guidance before templates and before any broader `v5`
+    pocket design
+  - starts with the conversational-first guided-usability proposal
+  - contains the nested runnable guidance scaffold that tests the root
+    execution map under quick-pulse, redirect, refusal, re-entry, deadline, and
+    escalation pressure
+
+## Open Questions
+
+1. What minimum `v5` artifact shape would preserve RCD without turning it into a ledger bureaucracy?
+2. Which existing basins should be replayed as test cases for the development axis?
+3. Does RCD require new protocol surfaces, or can some functions be carried by existing proposal, validation, interpretation, and iteration notes?
+4. What is the smallest guided record that humans and agents will actually use?
+5. When should quick guidance escalate into full basin structure?
+6. How should v5 summarize conversational guidance without losing human
+   redirects, claim ceilings, or source contact?

@@ -46,7 +46,11 @@ history behind that surface.
 - `implementation/`: CLI tooling, schemas, lints, specifications, tests, and
   implementation-local basins.
 - `experiments/`: live evidence fields and protocol stress tests.
-- `theory/`: conceptual grounding used by the protocol.
+- `theory/`: contextual theory snapshots used by the protocol. Canonical theory
+  lives in
+  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence),
+  with the official Arc of Becoming papers under
+  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
 
 Use `implementation/src/` for executable Python support code. Keep generated or
 experiment-local artifacts inside their owning basin.

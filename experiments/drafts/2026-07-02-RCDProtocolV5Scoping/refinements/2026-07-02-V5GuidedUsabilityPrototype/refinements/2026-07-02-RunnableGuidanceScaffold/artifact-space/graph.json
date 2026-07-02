@@ -1,0 +1,1010 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-02-RunnableGuidanceScaffold",
+  "nodes": [
+    {
+      "id": "basin:2026-07-02-RunnableGuidanceScaffold",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-runnable-guided-usability-scaffold-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-runnable-guided-usability-scaffold-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-runnable-guided-usability-scaffold-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-quick-pulse-execution-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-quick-pulse-execution-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-human-redirect-execution-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-human-redirect-execution-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-human-redirect-execution-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-refusal-stop-execution-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-refusal-stop-execution-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-refusal-stop-execution-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-hard-stop-refusal-execution-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-hard-stop-refusal-execution-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-low-context-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-low-context-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-basin-engineer",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-conversation-ux",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-invariant-math",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-field-sociologist",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-operating-viability",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-learning-facilitator",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-runnable-guided-usability-scaffold-minimum-agent-runner",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "target": "validation:validation-runnable-guided-usability-scaffold-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-quick-pulse-execution-codex",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-quick-pulse-execution-codex",
+      "target": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-codex",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-codex",
+      "target": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-codex",
+      "target": "validation:validation-quick-pulse-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-basin-engineer",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-conversation-ux",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-invariant-math",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-field-sociologist",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-operating-viability",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-learning-facilitator",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-human-redirect-execution-review-minimum-agent-runner",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-human-redirect-execution-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-codex",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-codex",
+      "target": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-codex",
+      "target": "validation:validation-quick-pulse-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-codex",
+      "target": "validation:validation-human-redirect-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-codex",
+      "target": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-basin-engineer",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-conversation-ux",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-invariant-math",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-field-sociologist",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-operating-viability",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-learning-facilitator",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-refusal-stop-execution-review-minimum-agent-runner",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-refusal-stop-execution-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "validation:validation-quick-pulse-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-codex",
+      "target": "proposal:proposal-runnable-guided-usability-scaffold-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-codex",
+      "target": "interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-codex",
+      "target": "validation:validation-refusal-stop-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-codex",
+      "target": "interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-codex",
+      "target": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-basin-engineer",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-conversation-ux",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-invariant-math",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-field-sociologist",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-operating-viability",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-learning-facilitator",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-hard-stop-refusal-execution-review-minimum-agent-runner",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "target": "validation:validation-hard-stop-refusal-execution-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-basin-engineer",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-conversation-ux",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-invariant-math",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-field-sociologist",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-operating-viability",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-learning-facilitator",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-low-context-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "target": "validation:validation-low-context-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Runnable Guidance Scaffold",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-02T18:20:32Z",
+    "last_cli_write_epoch": 1783016432.9248967,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}
