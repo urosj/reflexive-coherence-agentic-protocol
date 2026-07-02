@@ -161,6 +161,38 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-repair-check-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -328,6 +360,36 @@
       "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward",
       "target": "validation:validation-first-runnable-v5-pocket-guide-field-sociologist",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-repair-check-invariant-math",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner",
+      "target": "proposal:proposal-first-runnable-v5-pocket-guide-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-repair-check-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward",
+      "target": "validation:validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -337,8 +399,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T23:22:57Z",
-    "last_cli_write_epoch": 1783034577.845509,
+    "last_cli_write": "2026-07-02T23:35:37Z",
+    "last_cli_write_epoch": 1783035337.5833864,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

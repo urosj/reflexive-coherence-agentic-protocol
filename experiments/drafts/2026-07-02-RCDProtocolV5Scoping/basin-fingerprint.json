@@ -105,6 +105,10 @@
     "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md",
     "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md",
     "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md",
+    "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -115,9 +119,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 23,
+  "iterations_run": 24,
   "counts": {
-    "iterations": 23,
+    "iterations": 24,
     "proposals": 7,
     "implementations": 3,
     "validations": 38,
@@ -162,7 +166,8 @@
     "The repaired minimal protocol-pocket prototype has seven-role mixed-positive conditional validation: the architecture is accepted as a prototype direction, but repair is required before low-context replay.",
     "The repaired prototype proposal has now received the requested repair pass: route enum mismatch fixed, two-axis precedence clarified, escalation_review staged before possible v3_full_basin, and boundary/social examples added.",
     "Targeted low-context replay and focused repair check accept the repaired prototype as input for a first runnable pocket guide draft.",
-    "The first runnable pocket guide proposal has targeted mixed-positive validation: conditionally accepted as runnable proposal text for prototype replay, with a small repair pass required before stable minimum-guide acceptance."
+    "The first runnable pocket guide proposal has targeted mixed-positive validation: conditionally accepted as runnable proposal text for prototype replay, with a small repair pass required before stable minimum-guide acceptance.",
+    "Repaired guide replay accepts the first runnable guide as a stable minimum-guide prototype inside the experiment ceiling, without promoting protocols/v5."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -177,12 +182,12 @@
     "minimal-record-floor-vs-full-schema",
     "compact-guide-usability-vs-runner-weight",
     "minimal-protocol-pocket-vs-premature-v5-promotion",
-    "guide-repair-vs-stable-minimum-runner"
+    "minimum-guide-prototype-vs-first-usable-v5-draft"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a lightweight placement and cultivation pocket that combines Arc and RCD as two attention axes, adds pre-execution routing beyond v3/v4, and now has a first runnable guide proposal conditionally accepted for prototype replay.",
-    "stopping_reason": "Targeted guide validation found small timing and wording repairs before stable minimum-guide acceptance; no protocols/v5 folder, selector change, final schema, UI, or template claim follows yet.",
-    "next_move_if_reopened": "Repair the first runnable pocket guide proposal around record timing, ask_one loop prevention, closed versus parked, escalation_review versus v3_full_basin, foreground_axis values, and anti-intake wording."
+    "most_recent_validated_direction": "Treat candidate v5 as a lightweight placement and cultivation pocket that combines Arc and RCD as two attention axes, adds pre-execution routing beyond v3/v4, and now has a repaired first runnable guide accepted as a stable minimum-guide prototype inside the experiment ceiling.",
+    "stopping_reason": "Repaired-guide replay is complete; no protocols/v5 folder, selector change, final schema, UI, or template claim follows yet.",
+    "next_move_if_reopened": "Draft a first usable v5 protocol-pocket proposal in the experiment area using the accepted guide card, route rules, four-field record floor, triggered fields, and replay-tested timing rule."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -219,6 +224,8 @@
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md",
@@ -283,6 +290,8 @@
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-conversation-ux.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md",
+      "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-codex.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-basin-engineer.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/validation-record-floor-replay-review-conversation-ux.md",
@@ -294,6 +303,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, and targeted guide validation conditionally accepting the first runnable guide proposal for prototype replay; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, and repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling; v5 not promoted"
   }
 }

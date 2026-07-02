@@ -30,6 +30,7 @@ runner-side and human-revisable, and add minimal examples.
 7. `artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
 8. `artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
 9. `artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
+10. `artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
 
 ## Active identities
 
@@ -94,28 +95,37 @@ runner-side and human-revisable, and add minimal examples.
   - records the targeted synthesis
   - keeps the guide out of `protocols/v5`
   - names the small repair pass now required
+- first runnable guide repair and replay have now run:
+  - minimum-agent-runner: positive
+  - invariant-math: positive
+  - conversation-ux: mixed-positive
+  - result: accepted as stable minimum-guide prototype for first runnable guide
+    use inside this basin, not protocol promotion
+- `artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
+  - records that the timing and `ask_one` replay blocker is repaired
+  - keeps `preserve_only` as acceptable post-question preservation under the
+    prototype ceiling
+  - recommends parent scoping update and a first usable `v5` protocol-pocket
+    proposal in the experiment area
 
 ## Next Move
 
-Run a small repair pass in the existing guide proposal.
+Bring the repaired-guide replay result back to parent scoping, then draft a
+first usable `v5` protocol-pocket proposal in the experiment area.
 
-Required repairs:
+The next proposal should reuse:
 
-1. Clarify whether examples are pre-action routing records, post-action
-   returnable records, or both.
-2. Repair `next_allowed_action` examples so `ask_one` cannot be misread as a
-   repeated-question permission after the displayed runner question.
-3. Distinguish `closed` from `parked`.
-4. Distinguish `escalation_review` from `v3_full_basin`.
-5. Define `foreground_axis` values or mark them as provisional runner-side
-   notes.
-6. Tighten human-facing wording and anti-intake framing.
+1. accepted guide card;
+2. route rules;
+3. four-field record floor;
+4. triggered fields;
+5. replay-tested timing rule.
 
 ## Current Open Questions
 
-1. Can the timing repair make `ask_one` unambiguous for low-context runners?
-2. Can the repair preserve guide-card-first behavior without making the guide
-   heavier?
-3. Can social-accountability examples stay concrete without becoming intake?
-4. Is a narrow recheck enough after repair, or does the guide need another
-   multi-role validation?
+1. Can the first usable protocol-pocket proposal stay at guide/prototype
+   ceiling rather than becoming premature promoted `v5`?
+2. How much of the guide should become protocol text, and how much should stay
+   as runner-side reference?
+3. Should the first usable proposal include only one short example per route,
+   or keep examples in the prototype basin?

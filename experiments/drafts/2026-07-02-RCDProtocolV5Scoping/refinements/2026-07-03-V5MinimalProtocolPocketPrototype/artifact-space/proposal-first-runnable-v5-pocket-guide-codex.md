@@ -64,7 +64,7 @@ If choices help, use plain options:
 - clarify what conditions are needed;
 - keep both appearance and conditions in view;
 - continue from known structure;
-- escalate because trust, pressure, or evidence is at stake.
+- slow down because trust, pressure, or evidence is at stake.
 
 Do not begin by teaching Arc, RCD, `v5`, `v3`, or `v4` taxonomy.
 
@@ -127,6 +127,17 @@ Route meanings:
   handoff, or possible `v3_full_basin`.
 - `closed`: stop until the user reopens.
 
+Route distinctions:
+
+- `closed` means the user or condition blocks continuation until reopened;
+  `parked` means unresolved state is preserved without closure or forward
+  motion.
+- `escalation_review` is a staging gate for pressure, source, role, refusal,
+  or claim-integrity constraints before deciding whether to close, preserve,
+  hand off, or enter `v3_full_basin`.
+- `v3_full_basin` is used when full proposal/validation/interpretation
+  machinery is already clearly needed.
+
 ### 5. Precedence
 
 Use this order when multiple routes seem possible:
@@ -167,7 +178,7 @@ Use this order when multiple routes seem possible:
 
 ### 6. Record Floor
 
-Every returnable record carries only:
+Every returnable record carries this four-field floor:
 
 ```yaml
 mode:
@@ -186,6 +197,16 @@ foreground_axis:
 execution_route:
 route_reason:
 ```
+
+`foreground_axis` is a runner-side attention note, not a required human-facing
+label:
+
+- `quick_contact`: lightweight placement/contact only.
+- `becoming`: Arc-style uncertainty about what appeared.
+- `development`: RCD-style uncertainty about continuity of conditions.
+- `two_axis`: appearance and sustaining conditions are live together.
+- `coherence_maintenance`: claim integrity, pressure, execution, or audit
+  boundary is foregrounded.
 
 Add source-role fields only when source roles matter:
 
@@ -222,6 +243,9 @@ closure_boundary:
 
 These triggered fields are not a checklist.
 
+Do not ask the human to fill these fields. Record only what is already visible,
+volunteered, or necessary for safe handoff.
+
 ### 7. Next Allowed Action
 
 Use only:
@@ -232,6 +256,10 @@ ask_one | continue_light | preserve_only | handoff_only | escalate | closed
 
 Read `next_allowed_action` before asking, summarizing, adding content, or
 changing route.
+
+Timing rule: `next_allowed_action` authorizes the next runner move, and that
+move consumes it. After the runner asks the one bounded question, a returnable
+record must not leave `ask_one` as unused permission for another question.
 
 | Value | First permitted move | First prohibited move |
 | --- | --- | --- |
@@ -245,6 +273,11 @@ changing route.
 ### 8. Examples
 
 Examples are behavior constraints for replay. They are not mandatory templates.
+Unless a heading says otherwise, the record is a pre-action routing record
+paired with the first permitted `Runner:` move. The displayed `Runner:` move
+consumes `next_allowed_action`. If a record is returned after the question has
+already been asked, preserve the asked question and use `preserve_only` until
+the human responds or reopens the route.
 
 #### 8.1 Quick Guidance
 
@@ -403,6 +436,10 @@ Runner: I am recording the pressure and who carries cost before any readiness
 claim.
 ```
 
+The social fields below are present because the human already supplied the
+sponsor, deadline, reviewer silence, and cost-bearer context. Do not ask a
+social-field intake form.
+
 Record:
 
 ```yaml
@@ -475,13 +512,17 @@ Validation should ask:
   - `validation-targeted-low-context-replay-conversation-ux.md`
   - `validation-first-runnable-v5-pocket-guide-invariant-math.md`
   - `validation-first-runnable-v5-pocket-guide-field-sociologist.md`
+  - `validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md`
+  - `validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md`
 - mixed validation links:
   - `validation-targeted-low-context-replay-minimum-agent-runner.md`
   - `interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
   - `validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md`
   - `validation-first-runnable-v5-pocket-guide-conversation-ux.md`
   - `interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
+  - `validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md`
+  - `interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
 - contradictory validation links:
-- current acceptance state: conditionally accepted as runnable guide proposal for
-  prototype replay; repair required before stable minimum-guide acceptance; not
-  protocol promotion
+- current acceptance state: repaired and accepted as stable minimum-guide
+  prototype for first runnable guide use inside this basin; not protocol
+  promotion

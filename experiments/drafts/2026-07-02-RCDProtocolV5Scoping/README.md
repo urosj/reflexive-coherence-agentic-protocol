@@ -111,6 +111,8 @@ The current best interpretation is:
 - the first runnable pocket guide proposal now has targeted mixed-positive
   validation in the prototype basin: accepted for prototype replay, but repair
   required before stable minimum-guide acceptance;
+- repaired guide replay now accepts the first runnable guide as a stable
+  minimum-guide prototype inside the experiment ceiling;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -239,6 +241,12 @@ The current best interpretation is:
   - records targeted validation of the guide proposal
   - conditionally accepts it as runnable proposal text for prototype replay
   - requires a small repair pass before stable minimum-guide acceptance
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
+  - records repaired-guide replay
+  - accepts the repaired guide as stable minimum-guide prototype inside the
+    experiment ceiling
+  - recommends a first usable `v5` protocol-pocket proposal in the experiment
+    area, not promoted `protocols/v5`
 
 ## Active Refinement
 
@@ -287,7 +295,9 @@ The current best interpretation is:
   - has targeted low-context replay/check acceptance for guide drafting
   - contains the first runnable pocket guide proposal
   - has targeted mixed-positive guide validation
-  - next move is a small guide repair pass, not promotion
+  - has repaired-guide replay acceptance as a stable minimum-guide prototype
+  - next move is a first usable protocol-pocket proposal in the experiment
+    area, not promotion
 
 Current guided-usability handoff:
 
@@ -320,13 +330,13 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
 
 ## Open Questions
 
-1. Can the guide repair clarify record timing and `ask_one` without making
-   first contact heavier?
-2. Can `closed` versus `parked`, `escalation_review` versus `v3_full_basin`,
-   and `foreground_axis` values be clarified as small runner-side guidance?
-3. Can the pressure/social examples stay concrete without becoming intake?
-4. After repair, is a narrow targeted recheck enough before a first usable
-   protocol draft shape?
+1. What is the smallest first usable `v5` protocol-pocket proposal that can
+   reuse the repaired guide without promoting `protocols/v5`?
+2. Which guide details belong in protocol text, and which should remain
+   runner-side reference?
+3. Does the first usable proposal need examples for every route, or only enough
+   examples to preserve the timing and trigger-field invariants?
