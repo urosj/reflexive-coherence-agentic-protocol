@@ -13,15 +13,16 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 54
-- graph edges: 111
-- artifact nodes: 53
+- graph nodes: 60
+- graph edges: 124
+- artifact nodes: 59
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-02-RunnableGuidanceScaffold` -> `.`
+- `interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 - `interpretation:interpretation-execution-cases-mixed-results-review-codex` -> `artifact-space/interpretation-execution-cases-mixed-results-review-codex.md`
 - `interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md`
@@ -30,6 +31,11 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-refusal-stop-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-refusal-stop-execution-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-runnable-guided-usability-scaffold-consensus-codex` -> `artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md`
 - `proposal:proposal-runnable-guided-usability-scaffold-codex` -> `artifact-space/proposal-runnable-guided-usability-scaffold-codex.md`
+- `validation:validation-bare-metadata-reentry-hard-stop-refusal-codex` -> `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md`
+- `validation:validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer` -> `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer.md`
+- `validation:validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux` -> `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux.md`
+- `validation:validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math` -> `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math.md`
+- `validation:validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner` -> `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md`
 - `validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex` -> `artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-codex.md`
 - `validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer` -> `artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-basin-engineer.md`
 - `validation:validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux` -> `artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-conversation-ux.md`
@@ -80,7 +86,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-10.md`
+- `../iteration-11.md`
 - `graph.json`
 
 ## Open next steps

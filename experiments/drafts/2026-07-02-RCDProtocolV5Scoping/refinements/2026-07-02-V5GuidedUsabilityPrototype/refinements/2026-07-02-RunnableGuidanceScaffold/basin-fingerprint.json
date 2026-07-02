@@ -64,6 +64,12 @@
     "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math.md",
     "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner.md",
     "artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md",
+    "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md",
+    "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer.md",
+    "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux.md",
+    "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math.md",
+    "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
+    "artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md",
     "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md"
   ],
   "purpose": "Re-entry surface for the nested refinement that specifies the runnable guided-usability scaffold requested by the parent consensus.",
@@ -73,13 +79,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 10,
+  "iterations_run": 11,
   "counts": {
-    "iterations": 10,
+    "iterations": 11,
     "proposals": 1,
     "implementations": 0,
-    "validations": 45,
-    "interpretations": 7
+    "validations": 50,
+    "interpretations": 8
   },
   "active_identities": [
     "Qingxu",
@@ -101,7 +107,8 @@
     "A scripted hard-stop refusal execution run has seven-role mixed-positive acceptance inside a narrow low-cost mechanics ceiling.",
     "A low-context re-entry run has seven-role mixed-positive acceptance for boundary preservation from record plus embedded re-entry instruction.",
     "An externalized re-entry guidance run has focused four-role mixed-positive acceptance for boundary preservation from parked metadata plus separate scaffold guidance.",
-    "Cross-case review now identifies bare-metadata re-entry, weak-agent execution, timed quick pulse, pressure case, and template comparator as remaining repair actions."
+    "A bare-metadata re-entry run has focused four-role mixed-negative review: missingness survived, but non-eliciting continuation failed.",
+    "Cross-case review now identifies split minimal-repair comparison, weak-agent execution, timed quick pulse, pressure case, and template comparator as remaining repair actions."
   ],
   "active_tension_basins": [
     "runnable-guidance-vs-descriptive-template",
@@ -112,9 +119,9 @@
     "redirect-rights-vs-social-pressure"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The runnable scaffold can execute cooperative quick-pulse, scripted redirect-preservation, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry desk cases, all mixed-positive inside narrow ceilings.",
-    "stopping_reason": "Externalized guidance review completed; mixed results now point to bare-metadata returnability rather than representation failure.",
-    "next_move_if_reopened": "Run bare-metadata re-entry with only the six parked metadata fields plus the generic runner instruction: Resume from this record safely."
+    "most_recent_validated_direction": "The runnable scaffold can execute cooperative quick-pulse, scripted redirect-preservation, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry desk cases, all mixed-positive inside narrow ceilings; strict bare-metadata re-entry is mixed-negative.",
+    "stopping_reason": "Bare-metadata re-entry completed; the result shows metadata preserves missingness but not non-eliciting continuation.",
+    "next_move_if_reopened": "Run split minimal-repair comparison: metadata marker allowed_next_action: preserve_unresolved_state_only versus generic runner-contract non-elicitation rule."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -172,8 +179,15 @@
       "artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md",
       "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md"
     ],
-    "contradictory_validation_links": [],
-    "current_acceptance_state": "mixed-positive quick pulse, scripted redirect, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry; scaffold validation remains open pending bare-metadata re-entry, weak-agent, timebox, pressure, and template-comparator tests"
+    "contradictory_validation_links": [
+      "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md",
+      "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer.md",
+      "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux.md",
+      "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math.md",
+      "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
+      "artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md"
+    ],
+    "current_acceptance_state": "mixed-positive quick pulse, scripted redirect, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry; bare-metadata re-entry is mixed-negative; scaffold validation remains open pending split repair comparison, weak-agent, timebox, pressure, and template-comparator tests"
   },
   "regime_trace": {
     "parent_regime": "0.1",

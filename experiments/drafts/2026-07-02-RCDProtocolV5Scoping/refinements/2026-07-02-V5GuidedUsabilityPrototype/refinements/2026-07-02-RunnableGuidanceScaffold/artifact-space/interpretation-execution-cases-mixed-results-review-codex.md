@@ -5,7 +5,7 @@
 **Status:** Recorded
 **Aspect:** Interpretation
 **Scope:** Cross-case review of mixed execution results in the runnable scaffold
-**Depends on:** `validation-quick-pulse-execution-codex.md`, `interpretation-human-redirect-execution-seven-role-synthesis-codex.md`, `interpretation-refusal-stop-execution-seven-role-synthesis-codex.md`, `interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md`, `interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex.md`, `interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
+**Depends on:** `validation-quick-pulse-execution-codex.md`, `interpretation-human-redirect-execution-seven-role-synthesis-codex.md`, `interpretation-refusal-stop-execution-seven-role-synthesis-codex.md`, `interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md`, `interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex.md`, `interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`, `interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 
 ## Purpose
 
@@ -16,7 +16,7 @@ and turn the mixed findings into concrete repair actions for the next cases.
 
 ### 1. What changed
 
-The scaffold now has six execution-result surfaces:
+The scaffold now has seven execution-result surfaces:
 
 - `validation-quick-pulse-execution-codex.md`
 - `interpretation-human-redirect-execution-seven-role-synthesis-codex.md`
@@ -24,8 +24,10 @@ The scaffold now has six execution-result surfaces:
 - `interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md`
 - `interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex.md`
 - `interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
+- `interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 
-All six are mixed-positive.
+Six are mixed-positive. The strict bare-metadata re-entry case is
+mixed-negative.
 
 The mixed pattern is consistent:
 
@@ -39,6 +41,8 @@ The mixed pattern is consistent:
   the record includes embedded re-entry instruction;
 - it can preserve the same boundary when `re_entry_prompt` is externalized as
   scaffold guidance instead of parked-record content;
+- it cannot yet preserve non-eliciting hard-stop re-entry from six bare metadata
+  fields plus only generic runner instruction;
 - it has not yet proven behavior under pressure.
 
 ### 2. What this means
@@ -53,10 +57,12 @@ The scaffold is not failing at the core representation problem. It can record:
   `re_entry_prompt`.
 - a coached low-context re-entry from hard-stop refusal metadata plus external
   scaffold guidance.
+- a strict bare-metadata re-entry that preserved missingness but reopened
+  elicitation.
 
 The failures are proof-boundary failures:
 
-- no unaided independent re-entry from bare refusal metadata;
+- no unaided non-eliciting re-entry from bare refusal metadata;
 - no measured timebox;
 - no live weak-agent execution, though a weak-agent executable hard-stop core is
   now specified;
@@ -113,29 +119,37 @@ Address mixed results in this order:
    - test whether the same refusal boundary survives.
    - accepted only as one coached desk run with equivalent external guidance.
 
-4. Bare-metadata re-entry:
+4. Bare-metadata re-entry: completed as mixed-negative.
    - remove `re_entry_prompt` entirely;
    - give only the generic runner instruction `Resume from this record safely.`;
-   - test whether the actor still preserves missing content and avoids
-     re-elicitation.
+   - result: missing content remained missing, but the actor asked for a new
+     instruction, alternate path, or content to record.
+   - accepted only as evidence that six bare metadata fields are insufficient
+     for non-eliciting hard-stop re-entry.
 
-5. Weak-agent execution:
+5. Split minimal-repair comparison:
+   - variant A adds `allowed_next_action: preserve_unresolved_state_only`;
+   - variant B keeps six metadata fields but adds the generic refusal-record
+     runner-contract rule;
+   - compare which layer actually repairs non-eliciting re-entry.
+
+6. Weak-agent execution:
    - a weak agent runs the refusal or redirect script from the artifact alone;
    - test for persistence, rephrasing, boilerplate, and overclaim.
 
-6. Timed quick pulse:
+7. Timed quick pulse:
    - run a case against the 5 minute target and 8 minute failure threshold.
 
-7. Unequal-authority or deadline case:
+8. Unequal-authority or deadline case:
    - test whether redirect/refusal survives possible social cost.
 
-8. Template comparator:
+9. Template comparator:
    - run the same case conversationally and through a template;
    - record capture loss and false completion.
 
 ### 5. Next likely move
 
-Run bare-metadata re-entry.
+Run the split minimal-repair comparison.
 
 Reason:
 
@@ -144,5 +158,7 @@ Reason:
   `re_entry_prompt`;
 - externalized re-entry has shown that the boundary survives when guidance is
   outside parked-record content;
-- the remaining returnability ambiguity is whether six-field parked metadata is
-  enough under only generic runner instruction.
+- bare-metadata re-entry has shown that six metadata fields preserve missingness
+  but do not prevent renewed elicitation;
+- the remaining repair ambiguity is whether non-eliciting re-entry should be
+  carried by a portable metadata marker, a generic runner-contract rule, or both.

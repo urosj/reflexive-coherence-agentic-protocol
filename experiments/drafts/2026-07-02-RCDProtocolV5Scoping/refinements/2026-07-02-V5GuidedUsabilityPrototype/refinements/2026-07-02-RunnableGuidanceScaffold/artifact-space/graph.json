@@ -433,6 +433,54 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -990,6 +1038,71 @@
       "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
       "target": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "target": "validation:validation-externalized-reentry-guidance-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "target": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "target": "validation:validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "target": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -999,8 +1112,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T18:20:32Z",
-    "last_cli_write_epoch": 1783016432.9248967,
+    "last_cli_write": "2026-07-02T18:31:03Z",
+    "last_cli_write_epoch": 1783017063.7577043,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

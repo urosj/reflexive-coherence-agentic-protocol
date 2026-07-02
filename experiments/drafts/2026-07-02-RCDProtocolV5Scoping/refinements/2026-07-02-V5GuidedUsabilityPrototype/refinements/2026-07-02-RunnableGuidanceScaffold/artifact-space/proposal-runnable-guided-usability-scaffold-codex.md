@@ -357,10 +357,13 @@ Fail if:
   - `validation-externalized-reentry-guidance-hard-stop-refusal-codex.md`
   - `interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
   - `interpretation-execution-cases-mixed-results-review-codex.md`
-- contradictory validation links: none
+- contradictory validation links:
+  - `validation-bare-metadata-reentry-hard-stop-refusal-codex.md`
+  - `interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 - current acceptance state: conditionally accepted as initial runnable proposal;
   quick-pulse, scripted redirect, scripted refusal-to-park, and scripted
   hard-stop refusal execution have mixed-positive runs; coached low-context
   re-entry and externalized-guidance re-entry have mixed-positive
-  boundary-preservation evidence; live redirect, weak-agent, bare-metadata
-  re-entry, deadline, template, and unequal-authority cases remain open
+  boundary-preservation evidence; bare-metadata re-entry is mixed-negative and
+  shows non-eliciting continuation needs repair; live redirect, weak-agent,
+  repair comparison, deadline, template, and unequal-authority cases remain open

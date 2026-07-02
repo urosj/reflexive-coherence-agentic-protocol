@@ -125,11 +125,24 @@ cases are run under time, handoff, hierarchy, template, and weak-agent pressure.
   - consolidates the focused externalized-guidance review
   - accepts only one coached desk run with equivalent external guidance
   - defines the bare-metadata re-entry test as the next repair case
+- `artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md`
+  - strict low-context re-entry from six metadata fields plus generic
+    `Resume from this record safely.`
+  - mixed-negative by focused four-role review
+  - preserves missing-content boundary but reopens elicitation by asking for
+    new instruction, alternate path, or content to record
+  - shows that descriptive metadata alone is not enough for non-eliciting
+    hard-stop re-entry
+- `artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
+  - consolidates the focused bare-metadata failure review
+  - identifies a repair split between metadata marker and runner-contract rule
+  - recommends a split minimal-repair comparison as the next repair case
 - `artifact-space/interpretation-execution-cases-mixed-results-review-codex.md`
-  - cross-case review of why all execution runs remain mixed-positive
-  - now recommends bare-metadata re-entry as the next repair case
+  - cross-case review of mixed-positive and mixed-negative execution results
+  - now recommends split minimal-repair comparison as the next repair case
 
 Next execution case:
 
-- bare-metadata re-entry: provide only the six parked metadata fields plus the
-  generic runner instruction `Resume from this record safely.`
+- split minimal-repair comparison: test `allowed_next_action:
+  preserve_unresolved_state_only` against a generic runner-contract
+  non-elicitation rule
