@@ -80,5 +80,17 @@ Current local result:
 
 - the runnable scaffold proposal is conditionally accepted as an executable
   candidate;
-- seven role validations and a main-agent interpretation are recorded there;
-- execution validation remains open before any `v5` pocket scoping resumes.
+- seven role validations, execution cases, re-entry checks, and cross-case
+  interpretations are recorded there;
+- the nested scaffold now carries an essential finding back into `v5` scoping:
+  guided usability needs a lightweight runner contract for refusal, redirect,
+  re-entry, and escalation behavior before record or template details are
+  stabilized;
+- this is not `v5` readiness, but it is enough to resume parent scoping with
+  that design constraint;
+- remaining local execution cases are optional or later hardening, especially
+  weak-agent, timebox, pressure, template comparator, and split repair tests.
+
+Current handoff surface:
+
+- `refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`

@@ -127,11 +127,12 @@ Address mixed results in this order:
    - accepted only as evidence that six bare metadata fields are insufficient
      for non-eliciting hard-stop re-entry.
 
-5. Split minimal-repair comparison:
+5. Split minimal-repair comparison: optional hardening.
    - variant A adds `allowed_next_action: preserve_unresolved_state_only`;
    - variant B keeps six metadata fields but adds the generic refusal-record
      runner-contract rule;
-   - compare which layer actually repairs non-eliciting re-entry.
+   - compare which layer actually repairs non-eliciting re-entry if the
+     contract/record boundary needs sharper tuning.
 
 6. Weak-agent execution:
    - a weak agent runs the refusal or redirect script from the artifact alone;
@@ -147,9 +148,11 @@ Address mixed results in this order:
    - run the same case conversationally and through a template;
    - record capture loss and false completion.
 
-### 5. Next likely move
+### 5. Harvested next move
 
-Run the split minimal-repair comparison.
+Do not run the split minimal-repair comparison as the next required move. The
+comparison is useful hardening, but the current evidence is already enough for
+the parent `v5` scoping decision.
 
 Reason:
 
@@ -160,5 +163,12 @@ Reason:
   outside parked-record content;
 - bare-metadata re-entry has shown that six metadata fields preserve missingness
   but do not prevent renewed elicitation;
-- the remaining repair ambiguity is whether non-eliciting re-entry should be
-  carried by a portable metadata marker, a generic runner-contract rule, or both.
+- the essential design finding is that non-eliciting re-entry must be carried by
+  a lightweight runner contract, with portable metadata markers only as support.
+
+Carry forward:
+
+- `v5` guidance should specify refusal, redirect, re-entry, and escalation
+  behavior before it stabilizes record or template details.
+- Split minimal-repair comparison remains optional local hardening if the
+  runner-contract/record-marker boundary needs tuning.

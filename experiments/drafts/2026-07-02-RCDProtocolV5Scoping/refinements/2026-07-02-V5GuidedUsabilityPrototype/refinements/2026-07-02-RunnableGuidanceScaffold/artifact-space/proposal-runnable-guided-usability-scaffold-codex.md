@@ -357,6 +357,7 @@ Fail if:
   - `validation-externalized-reentry-guidance-hard-stop-refusal-codex.md`
   - `interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
   - `interpretation-execution-cases-mixed-results-review-codex.md`
+  - `interpretation-guided-usability-essential-findings-for-v5-codex.md`
 - contradictory validation links:
   - `validation-bare-metadata-reentry-hard-stop-refusal-codex.md`
   - `interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
@@ -365,5 +366,7 @@ Fail if:
   hard-stop refusal execution have mixed-positive runs; coached low-context
   re-entry and externalized-guidance re-entry have mixed-positive
   boundary-preservation evidence; bare-metadata re-entry is mixed-negative and
-  shows non-eliciting continuation needs repair; live redirect, weak-agent,
-  repair comparison, deadline, template, and unequal-authority cases remain open
+  shows non-eliciting continuation needs an explicit runner contract; the local
+  micro-test sequence has been harvested for parent `v5` scoping; split repair
+  comparison is optional hardening; live redirect, weak-agent, deadline,
+  template, and unequal-authority cases remain open

@@ -21,7 +21,8 @@
     "artifact-space/validation-guided-usability-prototype-before-v5-pocket-learning-facilitator.md",
     "artifact-space/validation-guided-usability-prototype-before-v5-pocket-minimum-agent-runner.md",
     "artifact-space/interpretation-guided-usability-prototype-before-v5-pocket-consensus-consensus-steward.md",
-    "refinements/2026-07-02-RunnableGuidanceScaffold/basin-fingerprint.json"
+    "refinements/2026-07-02-RunnableGuidanceScaffold/basin-fingerprint.json",
+    "refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
   "purpose": "Re-entry surface for the refinement that prototypes guided usability before v5 pocket design.",
   "structural_regime": {
@@ -30,9 +31,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 5,
+  "iterations_run": 6,
   "counts": {
-    "iterations": 5,
+    "iterations": 6,
     "proposals": 1,
     "implementations": 0,
     "validations": 7,
@@ -54,8 +55,9 @@
     "Seven role validators agree that guided usability should be prototyped before broader v5 pocket design.",
     "Seven role validators do not accept the current proposal as a validated prototype design.",
     "A nested refinement now specifies the runnable guidance scaffold requested by the consensus.",
-    "The nested refinement has mixed-positive quick-pulse, scripted human-redirect, and scripted refusal-to-park execution runs.",
-    "The nested refinement now has a cross-case mixed-results review with repair actions."
+    "The nested refinement has mixed-positive quick-pulse, scripted human-redirect, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry runs.",
+    "The nested refinement has a mixed-negative bare-metadata re-entry run showing that metadata preserves missingness but not non-eliciting continuation.",
+    "The nested refinement harvested the essential v5 finding: guided usability needs a lightweight runner contract before record or template details are stabilized."
   ],
   "active_tension_basins": [
     "conversational-guidance-vs-template-capture",
@@ -64,9 +66,9 @@
     "quick-guidance-vs-full-audit-escalation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Proceed with guided-usability prototyping before broader v5 pocket design; the nested scaffold has three mixed-positive desk-case runs and a repair sequence.",
-    "stopping_reason": "Quick pulse, scripted redirect, and scripted refusal-to-park are recorded; hard-stop refusal and pressure cases remain open.",
-    "next_move_if_reopened": "Run hard-stop refusal execution validation from refinements/2026-07-02-RunnableGuidanceScaffold/."
+    "most_recent_validated_direction": "Proceed from guided-usability prototyping back into parent v5 scoping with a runner-contract constraint; the nested scaffold has mixed-positive desk cases, one mixed-negative bare-metadata re-entry case, and an essential findings handoff.",
+    "stopping_reason": "The nested scaffold has enough evidence for a v5 scoping constraint: refusal, redirect, re-entry, and escalation behavior must be explicit in a lightweight runner contract before records or templates are stabilized.",
+    "next_move_if_reopened": "Resume parent RCDProtocolV5Scoping with the guided-usability runner-contract constraint. Remaining child execution cases are optional or later hardening."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -81,7 +83,7 @@
       "artifact-space/interpretation-guided-usability-prototype-before-v5-pocket-consensus-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "conditional consensus: proceed with prototype scaffolding; not v5-ready"
+    "current_acceptance_state": "conditional consensus: guided-usability prototyping produced a v5 scoping constraint; not v5-ready; remaining scaffold execution cases are optional or later hardening"
   },
   "regime_trace": {
     "parent_regime": "0.1",

@@ -32,16 +32,16 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-rcd-v3-vs-v5-fit-codex` -> `artifact-space/validation-rcd-v3-vs-v5-fit-codex.md`
 - `validation:validation-v5-adoption-friction-and-guidance-fit-codex` -> `artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md`
 
+## Cross-basin handoff surfaces
+
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-5.md`
+- `../iteration-6.md`
 - `graph.json`
-
-## Cross-basin outputs
-
-- `../refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md`
 
 ## Open next steps
 

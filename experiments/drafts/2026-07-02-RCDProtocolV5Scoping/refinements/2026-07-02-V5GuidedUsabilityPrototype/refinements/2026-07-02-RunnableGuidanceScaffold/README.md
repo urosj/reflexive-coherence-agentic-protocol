@@ -139,10 +139,23 @@ cases are run under time, handoff, hierarchy, template, and weak-agent pressure.
   - recommends a split minimal-repair comparison as the next repair case
 - `artifact-space/interpretation-execution-cases-mixed-results-review-codex.md`
   - cross-case review of mixed-positive and mixed-negative execution results
-  - now recommends split minimal-repair comparison as the next repair case
+  - identifies split minimal-repair comparison as the remaining local repair
+    ambiguity
+- `artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+  - harvests runnable-scaffold evidence into parent `v5` scoping
+  - concludes that guided usability needs a lightweight runner contract before
+    records or templates are specified
+  - marks split minimal-repair comparison as optional hardening, not the next
+    required move
 
-Next execution case:
+Next scoping move:
+
+- carry the runner-contract constraint back into parent `v5` scoping: refusal,
+  redirect, re-entry, and escalation behavior must be explicit before record or
+  template details are treated as stable
+
+Optional local hardening:
 
 - split minimal-repair comparison: test `allowed_next_action:
   preserve_unresolved_state_only` against a generic runner-contract
-  non-elicitation rule
+  non-elicitation rule, if the contract/record boundary needs sharper tuning

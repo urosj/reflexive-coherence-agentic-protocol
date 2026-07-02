@@ -67,6 +67,9 @@ The current best interpretation is:
 - guided human-content should be conversational-first, with templates used as
   support for memory, synthesis, handoff, or audit rather than as the first
   object the human has to satisfy;
+- guided usability now carries a tested scoping constraint: refusal, redirect,
+  re-entry, and escalation behavior need a lightweight runner contract before
+  record or template details are treated as stable;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -88,6 +91,12 @@ The current best interpretation is:
   - contains the nested runnable guidance scaffold that tests the root
     execution map under quick-pulse, redirect, refusal, re-entry, deadline, and
     escalation pressure
+  - has harvested the essential finding that the next `v5` scoping move should
+    specify a runner contract before stabilizing records or templates
+
+Current guided-usability handoff:
+
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
 
 ## Open Questions
 
@@ -98,3 +107,6 @@ The current best interpretation is:
 5. When should quick guidance escalate into full basin structure?
 6. How should v5 summarize conversational guidance without losing human
    redirects, claim ceilings, or source contact?
+7. What is the smallest runner contract that preserves refusal, redirect,
+   re-entry, and escalation behavior without recreating the weight of `v3` or
+   `v4`?

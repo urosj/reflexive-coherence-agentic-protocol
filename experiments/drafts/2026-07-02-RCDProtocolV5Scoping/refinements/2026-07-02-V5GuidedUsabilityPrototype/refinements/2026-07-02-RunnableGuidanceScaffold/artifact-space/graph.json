@@ -481,6 +481,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -1103,6 +1111,26 @@
       "source": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
       "target": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-execution-cases-mixed-results-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
+      "target": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1112,8 +1140,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T18:31:03Z",
-    "last_cli_write_epoch": 1783017063.7577043,
+    "last_cli_write": "2026-07-02T18:39:56Z",
+    "last_cli_write_epoch": 1783017596.7455456,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

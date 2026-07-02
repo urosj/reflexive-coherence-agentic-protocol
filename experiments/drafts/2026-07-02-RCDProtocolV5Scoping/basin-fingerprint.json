@@ -18,7 +18,8 @@
     "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
     "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
     "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
-    "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md"
+    "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
+    "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
   "purpose": "Re-entry surface for the bounded claim that Reflexive Coherence Development is a strong future-v5 source candidate and that v5 must address adoption friction through progressive guidance.",
   "structural_regime": {
@@ -27,9 +28,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 5,
+  "iterations_run": 6,
   "counts": {
-    "iterations": 5,
+    "iterations": 6,
     "proposals": 2,
     "implementations": 1,
     "validations": 2,
@@ -44,7 +45,8 @@
     "RCD should not be promoted as v5 without a dedicated design and validation basin.",
     "Future v5 design must treat protocol nonuse, skipping, and shortcutting as design failures rather than user defects.",
     "Guided human-content mode should be conversational-first, with templates used as support surfaces rather than the primary interaction.",
-    "Candidate v5 is now framed as a placement, routing, and scaffolding layer around v3/v4 execution rather than a replacement for v3 or v4."
+    "Candidate v5 is now framed as a placement, routing, and scaffolding layer around v3/v4 execution rather than a replacement for v3 or v4.",
+    "The guided-usability child basin has harvested the essential finding that refusal, redirect, re-entry, and escalation behavior need a lightweight runner contract before records or templates are stabilized."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -56,9 +58,9 @@
     "placement-routing-vs-execution-replacement"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer and test it through runnable scaffold execution cases; three desk-case runs are mixed-positive inside narrow ceilings.",
-    "stopping_reason": "Root execution map recorded and child mixed-results review completed; hard-stop refusal, re-entry, weak-agent, timebox, pressure, and template cases remain open.",
-    "next_move_if_reopened": "Run hard-stop refusal execution validation in the runnable scaffold before opening any broader v5 pocket design basin."
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with an explicit guided-usability runner contract; the child scaffold has mixed-positive desk cases, one mixed-negative bare-metadata re-entry case, and an essential findings handoff.",
+    "stopping_reason": "Root execution map recorded and child guided-usability findings harvested; local execution hardening remains useful but no longer blocks parent v5 scoping.",
+    "next_move_if_reopened": "Open the next v5 scoping/design move around the lightweight runner contract before stabilizing records, templates, or a full v5 pocket."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -68,9 +70,10 @@
       "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
       "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
       "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
-      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md"
+      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
+      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded-positive scoping with root execution map; v5 not promoted"
+    "current_acceptance_state": "bounded-positive scoping with root execution map and guided-usability runner-contract constraint; v5 not promoted"
   }
 }

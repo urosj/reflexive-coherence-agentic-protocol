@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 60
-- graph edges: 124
-- artifact nodes: 59
+- graph nodes: 61
+- graph edges: 128
+- artifact nodes: 60
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -25,6 +25,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 - `interpretation:interpretation-execution-cases-mixed-results-review-codex` -> `artifact-space/interpretation-execution-cases-mixed-results-review-codex.md`
 - `interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
+- `interpretation:interpretation-guided-usability-essential-findings-for-v5-codex` -> `artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
 - `interpretation:interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-human-redirect-execution-seven-role-synthesis-codex` -> `artifact-space/interpretation-human-redirect-execution-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex` -> `artifact-space/interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex.md`
@@ -86,7 +87,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-11.md`
+- `../iteration-12.md`
 - `graph.json`
 
 ## Open next steps

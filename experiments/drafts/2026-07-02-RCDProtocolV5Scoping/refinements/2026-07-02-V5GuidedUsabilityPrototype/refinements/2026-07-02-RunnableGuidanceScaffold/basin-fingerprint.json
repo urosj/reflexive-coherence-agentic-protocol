@@ -70,7 +70,8 @@
     "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-invariant-math.md",
     "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
     "artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md",
-    "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md"
+    "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md",
+    "artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
   "purpose": "Re-entry surface for the nested refinement that specifies the runnable guided-usability scaffold requested by the parent consensus.",
   "structural_regime": {
@@ -79,13 +80,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 11,
+  "iterations_run": 12,
   "counts": {
-    "iterations": 11,
+    "iterations": 12,
     "proposals": 1,
     "implementations": 0,
     "validations": 50,
-    "interpretations": 8
+    "interpretations": 9
   },
   "active_identities": [
     "Qingxu",
@@ -108,7 +109,8 @@
     "A low-context re-entry run has seven-role mixed-positive acceptance for boundary preservation from record plus embedded re-entry instruction.",
     "An externalized re-entry guidance run has focused four-role mixed-positive acceptance for boundary preservation from parked metadata plus separate scaffold guidance.",
     "A bare-metadata re-entry run has focused four-role mixed-negative review: missingness survived, but non-eliciting continuation failed.",
-    "Cross-case review now identifies split minimal-repair comparison, weak-agent execution, timed quick pulse, pressure case, and template comparator as remaining repair actions."
+    "Cross-case review identifies split minimal-repair comparison, weak-agent execution, timed quick pulse, pressure case, and template comparator as remaining repair actions.",
+    "Essential findings for v5 have been harvested: guided usability needs a lightweight runner contract before record or template details are stabilized."
   ],
   "active_tension_basins": [
     "runnable-guidance-vs-descriptive-template",
@@ -120,8 +122,8 @@
   ],
   "directional_summary": {
     "most_recent_validated_direction": "The runnable scaffold can execute cooperative quick-pulse, scripted redirect-preservation, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry desk cases, all mixed-positive inside narrow ceilings; strict bare-metadata re-entry is mixed-negative.",
-    "stopping_reason": "Bare-metadata re-entry completed; the result shows metadata preserves missingness but not non-eliciting continuation.",
-    "next_move_if_reopened": "Run split minimal-repair comparison: metadata marker allowed_next_action: preserve_unresolved_state_only versus generic runner-contract non-elicitation rule."
+    "stopping_reason": "Local execution cases have produced the essential v5 finding: bare metadata preserves missingness but not non-eliciting continuation, so refusal/re-entry safety belongs in a runner contract with optional record markers.",
+    "next_move_if_reopened": "Return to parent v5 scoping with the runner-contract constraint. Optional hardening: run split minimal-repair comparison between allowed_next_action: preserve_unresolved_state_only and a generic runner-contract non-elicitation rule."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -177,7 +179,8 @@
       "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-invariant-math.md",
       "artifact-space/validation-externalized-reentry-guidance-hard-stop-refusal-review-minimum-agent-runner.md",
       "artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md",
-      "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md"
+      "artifact-space/interpretation-execution-cases-mixed-results-review-codex.md",
+      "artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
     ],
     "contradictory_validation_links": [
       "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-codex.md",
@@ -187,7 +190,7 @@
       "artifact-space/validation-bare-metadata-reentry-hard-stop-refusal-review-minimum-agent-runner.md",
       "artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md"
     ],
-    "current_acceptance_state": "mixed-positive quick pulse, scripted redirect, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry; bare-metadata re-entry is mixed-negative; scaffold validation remains open pending split repair comparison, weak-agent, timebox, pressure, and template-comparator tests"
+    "current_acceptance_state": "mixed-positive quick pulse, scripted redirect, scripted refusal-to-park, scripted hard-stop refusal, coached low-context re-entry, and externalized-guidance re-entry; bare-metadata re-entry is mixed-negative; local findings are sufficient to carry a runner-contract constraint into parent v5 scoping; split repair comparison, weak-agent, timebox, pressure, and template-comparator tests remain optional or later hardening"
   },
   "regime_trace": {
     "parent_regime": "0.1",

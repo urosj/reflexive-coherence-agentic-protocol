@@ -34,17 +34,16 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-guided-usability-prototype-before-v5-pocket-minimum-agent-runner` -> `artifact-space/validation-guided-usability-prototype-before-v5-pocket-minimum-agent-runner.md`
 - `validation:validation-guided-usability-prototype-before-v5-pocket-operating-viability` -> `artifact-space/validation-guided-usability-prototype-before-v5-pocket-operating-viability.md`
 
+## Cross-basin handoff surfaces
+
+- `refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-5.md`
+- `../iteration-6.md`
 - `graph.json`
-
-## Nested refinement outputs
-
-- `../refinements/2026-07-02-RunnableGuidanceScaffold/basin-fingerprint.json`
-- `../refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md`
 
 ## Open next steps
 
