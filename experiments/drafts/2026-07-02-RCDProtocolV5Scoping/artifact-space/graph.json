@@ -233,6 +233,78 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-minimal-record-floor-spec-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
     }
   ],
   "edges": [
@@ -477,6 +549,91 @@
       "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "target": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -486,7 +643,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T20:34:19Z",
-    "last_cli_write_epoch": 1783024459.5400703
+    "last_cli_write": "2026-07-02T20:45:21Z",
+    "last_cli_write_epoch": 1783025121.7814271
   }
 }

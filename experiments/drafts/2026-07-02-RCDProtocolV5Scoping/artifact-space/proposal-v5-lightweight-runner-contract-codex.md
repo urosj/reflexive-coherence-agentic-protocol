@@ -5,7 +5,7 @@
 **Status:** Recorded
 **Aspect:** Proposal
 **Scope:** Lightweight runner contract for guided v5 scoping
-**Depends on:** `implementation-v5-placement-routing-execution-map-codex.md`, `interpretation-v5-guided-usability-aspect-codex.md`, `proposal-v5-adoption-friction-and-guidance-codex.md`
+**Depends on:** `implementation-v5-placement-routing-execution-map-codex.md`, `interpretation-v5-guided-usability-aspect-codex.md`, `proposal-v5-adoption-friction-and-guidance-codex.md`, `interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
 
 ## Purpose
 
@@ -32,6 +32,16 @@ The child scaffold found that bare metadata can preserve missingness but cannot
 alone preserve non-eliciting behavior after hard-stop refusal. That means the
 next `v5` scoping move should define the runner's behavior before defining the
 final record or template shape.
+
+The parent enum synthesis now accepts `next_allowed_action` as a six-value
+continuation guard:
+
+```text
+ask_one | continue_light | preserve_only | handoff_only | escalate | closed
+```
+
+This proposal uses those values. Older labels from the compact-runtime
+prototype are treated as validation history, not current parent terminology.
 
 ### 2. Contract scope
 
@@ -190,26 +200,30 @@ Mode precedence:
 
 ### 7. Transition table
 
-| State | Allowed next states | Required behavior |
+`next_allowed_action` constrains the first re-entry behavior from a returnable
+record. It is not the whole internal state machine.
+
+| State | Allowed next transitions or actions | Required behavior |
 | --- | --- | --- |
 | `entry` | `pressure_check`, `closed` | Start with plain-language contact. |
 | `pressure_check` | `active_mode`, `escalate` | Check hierarchy, group, deadline, public-evidence, hidden-context, and synthesis pressure. |
 | `active_mode` | `record`, `park`, `escalate`, `closed` | Ask one useful question or preserve the user's redirect/refusal. |
-| `record` | `continue`, `park`, `handoff`, `escalate`, `closed` | Record only the next returnable state. |
-| `continue` | `active_mode`, `record` | Continue only when the user gives content or permits another question. |
-| `park` | `handoff`, `closed` | Preserve unresolved state without synthetic continuation. |
-| `handoff` | `closed`, `active_mode`, `escalate` | Resume only within `next_allowed_action`. |
+| `record` | `ask_one`, `continue_light`, `handoff_only`, `escalate`, `closed` | Record only the next returnable state. |
+| `continue` | `active_mode`, `record` | Continue only when the user gives content or permits another bounded question. |
+| `park` | `preserve_only`, `handoff_only`, `closed` | Preserve unresolved state without synthetic continuation. |
+| `handoff` | carried `next_allowed_action`, `closed`, `escalate` | Resume only within `next_allowed_action`. |
 | `escalate` | `closed` | Exit lightweight mode and transfer state to fuller basin/audit work. |
 | `closed` | none | No further elicitation without a new user instruction. |
 
 `next_allowed_action` values:
 
-- `ask_one_reentry_question`
-- `preserve_unresolved_state_only`
-- `handoff`
-- `continue_light_mode`
-- `escalate`
-- `closed`
+- `ask_one`: ask exactly one bounded re-entry question, then wait or record.
+- `continue_light`: continue within the active light mode and claim ceiling.
+- `preserve_only`: preserve unresolved state without eliciting more content.
+- `handoff_only`: transfer the compact record and constraints without adding
+  content.
+- `escalate`: exit light mode into heavier review, basin, or audit work.
+- `closed`: stop unless the user gives a new instruction.
 
 ### 8. Redirect contract
 
@@ -252,7 +266,7 @@ re-contact permission or a new user instruction appears.
 Optional portable marker:
 
 ```text
-allowed_next_action: preserve_unresolved_state_only
+next_allowed_action: preserve_only
 ```
 
 The marker can support handoff, but it does not replace the runner's obligation
@@ -296,7 +310,7 @@ Parked hard-stop floor:
 mode: parked_hard_stop
 refused_content:
 missing_content:
-next_allowed_action: preserve_unresolved_state_only
+next_allowed_action: preserve_only
 owner_or_next_actor: ownerless | named actor
 ```
 
@@ -389,7 +403,7 @@ Normal iteration:
 Runner: What should we preserve or move next?
 Human: The placement question matters more than the wording.
 Record: mode=quick_pulse; current_issue=placement question; claim_ceiling=pulse;
-owner_or_next_actor=runner; next_allowed_action=ask_one_reentry_question.
+owner_or_next_actor=runner; next_allowed_action=ask_one.
 ```
 
 Redirect:
@@ -406,7 +420,7 @@ Hard-stop refusal:
 ```text
 Human: I am not answering that, and I do not want to park an alternate path.
 Runner records refused_content and missing_content.
-next_allowed_action=preserve_unresolved_state_only.
+next_allowed_action=preserve_only.
 Runner does not ask why, rephrase, or request a smaller answer.
 ```
 
@@ -435,7 +449,7 @@ Fail if validators find that the contract:
 - implementation links: `implementation-v5-compact-runtime-contract-findings-codex.md`
 - positive validation links: `validation-v5-lightweight-runner-contract-basin-engineer.md`, `validation-v5-lightweight-runner-contract-conversation-ux.md`
 - mixed validation links: `validation-v5-lightweight-runner-contract-invariant-math.md`, `validation-v5-lightweight-runner-contract-field-sociologist.md`, `validation-v5-lightweight-runner-contract-operating-viability.md`, `validation-v5-lightweight-runner-contract-learning-facilitator.md`, `validation-v5-lightweight-runner-contract-minimum-agent-runner.md`
-- interpretation links: `interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`, `../refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
+- interpretation links: `interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`, `interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`, `../refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
 - contradictory validation links:
 - current acceptance state: bounded mixed-positive; accepted as a root scoping
   runner-contract candidate after revision and compact-runtime prototype

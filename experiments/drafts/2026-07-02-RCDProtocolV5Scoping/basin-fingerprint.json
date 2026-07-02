@@ -37,6 +37,15 @@
     "artifact-space/validation-v5-next-allowed-action-enum-learning-facilitator.md",
     "artifact-space/validation-v5-next-allowed-action-enum-minimum-agent-runner.md",
     "artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/proposal-v5-minimal-record-floor-spec-codex.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-basin-engineer.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-conversation-ux.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-invariant-math.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-field-sociologist.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-operating-viability.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
+    "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
+    "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/basin-fingerprint.json",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md",
     "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md",
@@ -55,13 +64,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 16,
+  "iterations_run": 17,
   "counts": {
-    "iterations": 16,
-    "proposals": 4,
+    "iterations": 17,
+    "proposals": 5,
     "implementations": 2,
-    "validations": 16,
-    "interpretations": 4
+    "validations": 23,
+    "interpretations": 5
   },
   "active_identities": [
     "Qingxu",
@@ -90,7 +99,8 @@
     "The compact runtime handoff/re-entry case has seven-role mixed-positive acceptance inside a narrow scripted low-context ceiling.",
     "The compact runtime mixed-results synthesis has extracted parent-facing runner-contract constraints.",
     "The parent scoping basin has incorporated compact-runtime findings without promoting final v5 readiness.",
-    "The next_allowed_action enum has seven-role bounded mixed-positive acceptance as a parent continuation guard."
+    "The next_allowed_action enum has seven-role bounded mixed-positive acceptance as a parent continuation guard.",
+    "The minimal record-floor specification has seven-role bounded mixed-positive acceptance as a parent record floor."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -105,9 +115,9 @@
     "minimal-record-floor-vs-full-schema"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; next_allowed_action is now bounded mixed-positive as a six-value parent continuation guard.",
-    "stopping_reason": "Action enum and transition semantics recorded; minimal record-floor specification remains open.",
-    "next_move_if_reopened": "Update the root runner-contract proposal to use the accepted enum, then define minimal record floors against it."
+    "most_recent_validated_direction": "Treat candidate v5 as a placement/routing/scaffolding layer with a compact runner contract before schema or template design; next_allowed_action and minimal record floors now have bounded mixed-positive parent acceptance.",
+    "stopping_reason": "Minimal record-floor specification recorded and synthesized; replay against compact-runtime cases remains open.",
+    "next_move_if_reopened": "Run a small record-floor replay over the five compact-runtime cases without promoting final v5 schema."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -146,9 +156,18 @@
       "artifact-space/validation-v5-next-allowed-action-enum-operating-viability.md",
       "artifact-space/validation-v5-next-allowed-action-enum-learning-facilitator.md",
       "artifact-space/validation-v5-next-allowed-action-enum-minimum-agent-runner.md",
-      "artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/proposal-v5-minimal-record-floor-spec-codex.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-basin-engineer.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-conversation-ux.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-invariant-math.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-field-sociologist.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-operating-viability.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
+      "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
+      "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, and next_allowed_action enum; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, and minimal record-floor specification; v5 not promoted"
   }
 }

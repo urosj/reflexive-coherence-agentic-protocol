@@ -79,6 +79,10 @@ The current best interpretation is:
   continuation guard:
   `ask_one`, `continue_light`, `preserve_only`, `handoff_only`, `escalate`,
   `closed`;
+- the minimal record-floor specification is now bounded mixed-positive as a
+  parent floor: every returnable record preserves `mode`, `claim_ceiling`,
+  `state_summary`, and `next_allowed_action`, with trigger-only fields for
+  source roles, redirects, refusals, pressure, handoff, and escalation;
 - no `v5` pocket should be created until a separate design and validation basin
   tests the minimal artifact shape.
 
@@ -94,8 +98,8 @@ The current best interpretation is:
   - incorporates the compact-runtime prototype findings into parent scoping
   - keeps required constraints focused on first contact, pressure check,
     mode/transition, refusal, redirect, handoff, escalation, and claim ceiling
-  - names `next_allowed_action` enum and transition semantics as the next
-    smaller design fork
+  - names `next_allowed_action` enum and minimal record floors as the next
+    smaller design forks
 
 ## Root Runner Contract
 
@@ -103,9 +107,8 @@ The current best interpretation is:
   - defines the behavior-before-schema contract for guided `v5` use
   - keeps the runtime surface compact:
     `start light -> ask one question -> preserve human/scaffold distinction -> honor redirect/refusal -> record next returnable state -> stop or escalate`
-  - adds mode invariants, transition table, `next_allowed_action`, post-refusal
-    forbidden moves, mode-specific record floors, pressure checks, and handoff
-    floors
+  - uses the accepted six-value `next_allowed_action` enum in the transition
+    table, post-refusal marker, record floors, and examples
 - `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
   - records seven-role validation
   - accepts the proposal as a bounded mixed-positive root scoping candidate
@@ -120,6 +123,17 @@ The current best interpretation is:
   - records seven-role bounded mixed-positive validation
   - recommends updating the runner contract and then defining minimal record
     floors against the enum
+- `artifact-space/proposal-v5-minimal-record-floor-spec-codex.md`
+  - defines the parent record floor as action-conditioned rather than a full
+    schema
+  - requires every returnable record to preserve `mode`, `claim_ceiling`,
+    `state_summary`, and `next_allowed_action`
+  - adds trigger-only floors for source roles, redirects, refusals, parked
+    unresolved state, handoff, pressure, and escalation
+- `artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`
+  - records seven-role bounded mixed-positive validation
+  - recommends a small record-floor replay over the compact-runtime cases
+    before any final schema, guide, or UI work
 
 ## Active Refinement
 
@@ -151,8 +165,8 @@ The current best interpretation is:
     contract constraints
   - parent scoping update has incorporated those findings without `v5`
     readiness promotion
-  - next move is a small `next_allowed_action` enum and transition semantics
-    refinement
+  - next parent-facing move is a small record-floor replay over the five
+    compact-runtime cases
 
 Current guided-usability handoff:
 
