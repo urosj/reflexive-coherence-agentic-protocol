@@ -41,6 +41,16 @@ Use the `v3` materials when the basin needs more explicit machinery:
 - [protocols/v3/README.md](protocols/v3/README.md)
 - [protocols/v3/experiment-start-guide.md](protocols/v3/experiment-start-guide.md)
 
+There is also a current `v5` extension draft:
+
+- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+
+Read it when you want the emerging placement/routing/cultivation pocket and
+implementation-authorization trail. Do not treat it as installed selector
+guidance until `protocols/v5` exists. The draft is reflexively bootstrapped:
+it was developed through the existing `v3`/`v4-elegant` protocol machinery and
+the Arc/RCD background papers that it incorporates.
+
 ## 3. Learn The Artifact Loop
 
 Read the relevant artifact templates under:
@@ -87,6 +97,7 @@ Use these basins to see how the protocol changed under use:
 3. [implementation/basins/2026-03-18-RCBasinsCliV01/README.md](implementation/basins/2026-03-18-RCBasinsCliV01/README.md)
 4. [implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md](implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md)
 5. [experiments/2026-04-15-V03DomainFitBudgetProbe/README.md](experiments/2026-04-15-V03DomainFitBudgetProbe/README.md)
+6. [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
 
 Do not try to read every iteration first. Start with each basin README, then
 open the artifact index or the latest interpretation when you need detail.

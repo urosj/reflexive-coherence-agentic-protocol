@@ -114,5 +114,10 @@ without additional framing.
 - [2026-04-09-CoherentInnovation](drafts/2026-04-09-CoherentInnovation/README.md)
 - [2026-05-12-GRCProtocolActivityRepresentation](drafts/2026-05-12-GRCProtocolActivityRepresentation/README.md)
 - [2026-07-02-RCDProtocolV5Scoping](drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
-  Initial scoping record for Reflexive Coherence Development as a strong
-  future-`v5` source candidate, not promoted protocol guidance.
+  Current `v5` extension draft: RCD + Arc placement/routing/cultivation
+  pocket, guided usability, compact runtime, candidate surfaces, live
+  guided-human evidence, and a repaired implementation-authorization packet.
+  Current verdict is `ready_for_protocols_v5_implementation`; `protocols/v5`
+  has not yet been created. The draft was bootstrapped by the existing
+  `v3`/`v4-elegant` protocol practice and the Arc/RCD background papers
+  themselves, not by an external method.

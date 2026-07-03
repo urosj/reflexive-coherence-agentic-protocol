@@ -52,6 +52,14 @@ For the current reusable protocol:
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
 - [protocols/v3/README.md](protocols/v3/README.md)
 
+For the current extension draft:
+
+- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+  `v5` placement/routing/cultivation pocket draft. It is authorized for a later
+  `protocols/v5` implementation move, but `protocols/v5` is not installed yet.
+  It was bootstrapped through the existing `v3`/`v4-elegant` protocol practice
+  and the Arc/RCD background papers, not through an external method.
+
 For protocol hardening:
 
 - [protocols/hardening/README.md](protocols/hardening/README.md)

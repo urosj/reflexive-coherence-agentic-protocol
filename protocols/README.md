@@ -82,6 +82,17 @@ The current live evidence for that recommendation is now stronger than before:
   - compact-body, support-surface-first
   - better when the basin wants lower artifact noise while still preserving local meaning
 
+Current extension draft:
+
+- `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/`
+  - emerging `v5` placement/routing/cultivation pocket
+  - implementation-authorized under an exact packet envelope
+  - bootstrapped through existing `v3`/`v4-elegant` protocol practice and the
+    Arc/RCD background papers themselves
+  - not yet installed as `protocols/v5`
+  - not current selector guidance and not a replacement for `v3/` or
+    `v4-elegant/`
+
 ## Current recommended path
 
 If you do not yet have a strong reason to choose otherwise, use this pattern:
@@ -96,6 +107,12 @@ The current recommendation is:
 
 - `v3/` first for shaping
 - `v4-elegant/` later for bounded continuation, if justified
+
+The `v5` extension draft should be read as the next protocol-development line:
+placement and routing before execution. Until `protocols/v5` exists, do not
+use it as the installed selector path. Its development is part of its evidence:
+it was shaped with the existing protocol and the papers it is meant to carry,
+not through an external design method.
 
 ## Suggested selector
 
@@ -152,6 +169,10 @@ Preferred large-basin rule:
 - `prompts/README.md`
   - stored operator prompts for guided agent use
   - use this when agents need stronger behavioral framing than a bare start-guide reference provides
+- `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md`
+  - current `v5` extension draft and implementation-authorization trail
+  - use this to inspect the next protocol-development line, not as installed
+    selector guidance
 
 ## PH-3 hardening mode
 

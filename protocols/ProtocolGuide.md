@@ -29,6 +29,25 @@ Treat the current repository guidance as a staged path, not as two equal startin
 
 If you are choosing under uncertainty, this is the best current default.
 
+## Current Extension Draft
+
+The current `v5` extension draft lives at:
+
+- `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md`
+
+It frames `v5` as a lightweight placement, routing, and cultivation pocket for
+work that is not yet ready for execution. Its current verdict is
+`ready_for_protocols_v5_implementation`, but `protocols/v5` is not installed
+yet.
+
+It is a reflexive bootstrap: the draft was developed through the existing
+`v3`/`v4-elegant` protocol machinery and the Arc/RCD background papers that it
+incorporates, not through an external design method.
+
+Until that implementation exists, use this guide's installed selector path:
+`v3` for shaping and contested work, then `v4-elegant` for bounded compact
+continuation when justified.
+
 ## Structural support recommendation
 
 Independent of pocket choice:

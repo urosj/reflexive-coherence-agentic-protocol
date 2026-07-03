@@ -101,6 +101,8 @@ If this is your first encounter with the protocol repository, start with:
 - [protocols/README.md](protocols/README.md) for the current protocol selector.
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md) for the
   current compact protocol path.
+- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+  for the current `v5` extension draft and implementation-authorization trail.
 - [VISION-Qingxu.md](VISION-Qingxu.md) for a speculative view of what the
   protocol, Arc of Becoming, and graph-based basin infrastructure could make
   possible.
@@ -229,10 +231,22 @@ directory.
 
 A newer source track,
 [Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development),
-is being scoped as a possible future protocol direction in
+has now been scoped as the source ground for a `v5` extension draft in
 [experiments/drafts/2026-07-02-RCDProtocolV5Scoping](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md).
-That scoping record does not promote a `v5` pocket or change current selector
-guidance.
+That draft combines RCD, Arc of Becoming, guided usability, compact runtime
+work, record floors, candidate v5 surfaces, live guided-human evidence, and a
+repaired implementation-authorization packet.
+
+It is also a reflexive bootstrap: the `v5` draft was developed through the
+existing `v3`/`v4-elegant` protocol machinery while using the Arc and RCD
+background papers as its own source content. It was not designed by an external
+method and then imported.
+
+Current status:
+
+- `ready_for_protocols_v5_implementation`;
+- `protocols/v5` has not yet been created;
+- current stable selector guidance still starts from `v3` and `v4-elegant`.
 
 Local starting points:
 
@@ -359,6 +373,15 @@ The reusable pockets are:
 Each pocket has its own pickup README, protocol fingerprint, startup guide,
 instructions, and templates.
 
+Current extension draft:
+
+- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+  `v5` placement/routing/cultivation pocket draft, now authorized for a later
+  `protocols/v5` implementation move under an exact packet envelope. It is not
+  yet an installed protocol pocket. The draft was bootstrapped through the
+  existing `v3`/`v4-elegant` protocol practice and its own Arc/RCD background
+  papers, not through an external method.
+
 ### 3. Hardening Layer
 
 Hardening lives in:
@@ -417,6 +440,10 @@ The repository now has:
 
 - a selector-based reusable protocol layer in `protocols/`;
 - two protocol pockets: `v3` and `v4-elegant`;
+- a `v5` extension draft in `experiments/drafts/2026-07-02-RCDProtocolV5Scoping/`
+  with implementation authorization, but no installed `protocols/v5` pocket
+  yet; this draft is reflexively bootstrapped from the existing protocol
+  machinery and the background papers it incorporates;
 - multiple evidence basins in `experiments/`;
 - contextual theory copies in `theory/`, with canonical theory maintained in
   [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence)
