@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 15,
+  "iterations_run": 16,
   "counts": {
-    "iterations": 15,
+    "iterations": 16,
     "proposals": 2,
     "implementations": 0,
     "validations": 18,
-    "interpretations": 11
+    "interpretations": 12
   },
   "active_identities": [
     "Qingxu",
@@ -52,7 +52,8 @@
     "The draft specification and implementation plan passed seven-role validation after a small repair bundle.",
     "The small repair was applied and repaired replay passed under the experiment-local ceiling.",
     "The user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
-    "Public wording approval, selector-entry approval, maintenance/drift ownership, and independent observation remain open before implementation authorization."
+    "Candidate public wording review accepts the selector wording and README claim ceiling after small repair.",
+    "Stable selector installation approval, maintenance/drift ownership, and independent observation or waiver policy remain open before implementation authorization."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -72,12 +73,13 @@
     "pasture-artifact-usefulness-vs-domain-validation",
     "draft-specification-vs-protocol-promotion",
     "implementation-plan-vs-implementation-authorization",
-    "review-positive-draft-vs-implementation-authorization"
+    "review-positive-draft-vs-implementation-authorization",
+    "public-wording-accepted-vs-stable-selector-installation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness is accepted for promotion planning but not implementation authorization: the repaired draft specification and implementation plan passed replay and user-supplied consolidated review, while public wording, selector-entry approval, maintenance/drift ownership, and independent observation remain open.",
-    "stopping_reason": "Seven-role validation, repair, repaired replay, and human/maintainer review are incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
-    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for public wording, selector-entry approval, maintenance/drift ownership, independent observation requirement or waiver policy, and final promotion decision vocabulary."
+    "most_recent_validated_direction": "Promotion readiness is accepted for promotion planning but not implementation authorization: the repaired draft specification and implementation plan passed replay and human/maintainer review, and candidate public wording review is satisfied after small repair.",
+    "stopping_reason": "Seven-role validation, repair, repaired replay, human/maintainer review, and public wording review are incorporated; no protocols/v5 text, stable selector installation, final schema, UI, template, or public-evidence claim is created.",
+    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation approval and exact diffs, maintenance/drift ownership, independent observation requirement or waiver policy, and final promotion decision vocabulary."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -92,13 +94,14 @@
       "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md",
       "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/basin-fingerprint.json",
       "artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md",
-      "artifact-space/interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md"
+      "artifact-space/interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md"
     ],
     "mixed_validation_links": [
       "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; repaired draft specification and implementation plan replay-positive; human/maintainer review gate satisfied; public wording, selector-entry approval, maintenance/drift ownership, and independent observation still open; not ready for protocols/v5 implementation; protocols/v5 uncreated"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; repaired draft specification and implementation plan replay-positive; human/maintainer review gate satisfied; public wording review satisfied after small repair; stable selector installation approval, maintenance/drift ownership, and independent observation or waiver policy still open; not ready for protocols/v5 implementation; protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

@@ -1,5 +1,9 @@
 # Candidate V5 Protocol Pocket
 
+Warning: This is an experiment-local candidate draft. It is not a promoted
+protocol, not a default recommendation, and not a replacement for `v3` or
+`v4-elegant`.
+
 **Status:** experiment-local candidate draft  
 **Claim ceiling:** draft surface for validation and replay only  
 **Not:** promoted protocol, selector guidance, default recommendation, final
@@ -152,9 +156,9 @@ Possible selector-entry wording to test:
 
 ```text
 Use v5 when the next task is not yet execution, but placement: start light,
-notice pressure, decide whether the work is quick guidance, Arc framing, RCD
-placement, two-axis calibration, v4 continuation, v3 basin work, handoff,
-parking, escalation, or closure.
+notice pressure, pick the smallest adequate route, and leave a returnable state
+without overclaiming.
 ```
 
-This wording is not approved selector text.
+This wording is accepted for public selector review after small wording repair.
+It is not approved stable selector installation text.

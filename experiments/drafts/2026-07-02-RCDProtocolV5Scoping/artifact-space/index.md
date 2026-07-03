@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 88
-- graph edges: 158
-- artifact nodes: 82
+- graph nodes: 89
+- graph edges: 160
+- artifact nodes: 83
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -33,6 +33,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `implementation:implementation-v5-record-floor-replay-findings-codex` -> `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
 - `interpretation:interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex.md`
+- `interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-public-wording-scoping-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md`
@@ -115,7 +116,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-46.md`
+- `../iteration-47.md`
 - `graph.json`
 
 ## Open next steps

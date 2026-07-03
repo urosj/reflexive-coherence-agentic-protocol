@@ -705,6 +705,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-public-wording-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1502,6 +1510,16 @@
       "source": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
       "target": "interpretation:interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1511,7 +1529,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T11:33:07Z",
-    "last_cli_write_epoch": 1783078387.0620615
+    "last_cli_write": "2026-07-03T11:47:56Z",
+    "last_cli_write_epoch": 1783079276.1286974
   }
 }

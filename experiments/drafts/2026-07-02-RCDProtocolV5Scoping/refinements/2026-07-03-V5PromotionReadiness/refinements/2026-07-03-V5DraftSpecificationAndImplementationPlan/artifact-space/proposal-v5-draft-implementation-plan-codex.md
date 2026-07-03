@@ -214,11 +214,12 @@ Candidate selector wording for later review:
 
 ```text
 Use v5 when the next task is not yet execution, but placement: start light,
-notice pressure, decide the smallest adequate route, and leave a returnable
+notice pressure, pick the smallest adequate route, and leave a returnable
 state without overclaiming.
 ```
 
-This wording is not approved public text.
+This wording is accepted for public selector review after small wording repair.
+It is not approved stable selector installation text.
 
 ### 6. Validation Sequence Before Any Implementation
 

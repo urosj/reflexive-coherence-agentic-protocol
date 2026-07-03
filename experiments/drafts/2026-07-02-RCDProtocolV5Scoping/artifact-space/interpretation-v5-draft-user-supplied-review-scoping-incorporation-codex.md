@@ -33,8 +33,8 @@ At root level, the important content is:
 - the draft is no longer only role-validated and replay-positive;
 - supplied review now supports its planning use;
 - human/maintainer review is resolved for this draft;
-- public wording review remains open;
-- selector-entry approval remains open;
+- public wording review is now satisfied after small repair;
+- stable selector installation approval remains open;
 - maintenance/drift ownership remains open;
 - independent observation remains open unless explicitly waived later;
 - `protocols/v5` remains uncreated.
@@ -58,8 +58,8 @@ not_promotable_yet
 ```
 
 This keeps the main architectural result clear: v5 is shaped as a lightweight
-placement/routing/cultivation pocket, but promotion still depends on public
-wording, selector, maintenance, and observation gates.
+placement/routing/cultivation pocket, but promotion still depends on selector
+installation, maintenance, and observation gates.
 
 ### 3. What this does not prove
 
@@ -67,7 +67,7 @@ This does not prove:
 
 - v5 should become a public protocol now;
 - v5 should become selector default;
-- public claim ceiling wording is final;
+- stable selector installation wording is approved as a repository diff;
 - maintenance ownership is assigned;
 - independent/native pressure behavior is proven;
 - the root should track internal child-refinement details.

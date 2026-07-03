@@ -281,6 +281,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -576,6 +584,16 @@
       "source": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
       "target": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -585,8 +603,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T11:33:07Z",
-    "last_cli_write_epoch": 1783078387.074551,
+    "last_cli_write": "2026-07-03T11:47:56Z",
+    "last_cli_write_epoch": 1783079276.015424,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

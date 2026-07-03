@@ -84,13 +84,15 @@ evidence gathering to specification review while keeping promotion blocked.
   behavior, pressure behavior, transition coverage, and invalid enum rejection
 - user-supplied consolidated review resolves the human/maintainer review gate
   and accepts the repaired draft for promotion planning
-- public wording approval, selector-entry approval, maintenance/drift ownership,
-  and independent observation remain open before implementation authorization
+- public wording repair has been applied to the implementation-plan selector
+  wording: `decide` became `pick`
+- stable selector installation approval, maintenance/drift ownership, and
+  independent observation remain open before implementation authorization
 
 ## Next Recorded Move
 
 Prepare an experiment-local implementation-authorization review packet for the
-remaining blockers: public claim ceiling placement, selector/public wording
-approval, maintenance and drift ownership, independent observation requirement
-or waiver policy, and final `ready_for_protocols_v5_implementation` decision
-vocabulary. Do not create `protocols/v5`.
+remaining blockers: stable selector installation approval and exact diffs,
+maintenance and drift ownership, independent observation requirement or waiver
+policy, and final `ready_for_protocols_v5_implementation` decision vocabulary.
+Do not create `protocols/v5`.

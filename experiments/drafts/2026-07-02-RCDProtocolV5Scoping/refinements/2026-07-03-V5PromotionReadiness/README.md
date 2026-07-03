@@ -144,29 +144,29 @@ and what gate must pass before creating protocol files.
     rejection
   - now has user-supplied consolidated review resolving the human/maintainer
     review gate and accepting the repaired draft for promotion planning
-  - still leaves public wording approval, selector-entry approval,
-    maintenance/drift ownership, and independent observation open before
+  - candidate public wording review accepts the selector wording and README
+    claim ceiling after small repair
+  - still leaves stable selector installation approval, maintenance/drift
+    ownership, and independent observation or waiver policy open before
     implementation authorization
   - remains experiment-local and does not create `protocols/v5`
 
 ## Open Questions
 
-1. Who should approve the public wording and selector-entry surface?
+1. Who should approve stable selector installation and exact selector diffs?
 2. Who owns maintenance/drift checks after any promotion?
 3. Who can independently observe or review the next live guided-human session,
    or what waiver policy is acceptable?
-4. Should selector/public wording review incorporate the explicit handoff-label
-   repair before any protocol promotion?
-5. Should ecological/domain review be sought for the pasture patch-role
+4. Should ecological/domain review be sought for the pasture patch-role
    artifact?
-6. What exact decision artifact is required to move from
+5. What exact decision artifact is required to move from
    `accepted_for_promotion_planning` to
    `ready_for_protocols_v5_implementation`?
 
 ## Next Recorded Move
 
 Prepare an experiment-local implementation-authorization review packet focused
-on the remaining blockers: public wording, selector-entry approval,
-maintenance/drift ownership, independent observation requirement or waiver
-policy, and final promotion decision vocabulary. Current evidence is accepted
-for promotion planning but still does not create `protocols/v5`.
+on the remaining blockers: stable selector installation approval and exact
+diffs, maintenance/drift ownership, independent observation requirement or
+waiver policy, and final promotion decision vocabulary. Current evidence is
+accepted for promotion planning but still does not create `protocols/v5`.

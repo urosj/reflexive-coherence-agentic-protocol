@@ -68,14 +68,21 @@ candidate files rather than retesting the earlier packet/prototype prose.
 - a handoff ambiguity was found and repaired by explicit next-action labels:
   `runner_will_act`, `human_choice_needed`, `waiting_for_human_content`, and
   `session_close_or_record`
+- public wording review accepted the candidate selector wording and README
+  claim ceiling after small repair
+- the small repair has been applied: selector wording now uses `pick the
+  smallest adequate route`, and the README opens with a plain-language
+  experiment-local warning
 - current ceiling remains: `candidate_surfaces_replay_positive;
   guided_session_simulation_positive_after_transcript_repair;
   live_guided_human_session_with_trace;
   handoff_ambiguity_repaired_by_explicit_action_label;
+  public_wording_review_satisfied_after_small_repair;
   not_promotable`
 
 ## Next Recorded Move
 
-Pursue stronger evidence: independent observation of a live session,
-human/maintainer review, selector/public wording review, or ecological/domain
-review of the pasture artifact. Do not create `protocols/v5`.
+Pursue remaining readiness blockers: stable selector installation approval,
+maintenance/drift ownership, independent observation or waiver policy, and
+ecological/domain review of the pasture artifact if that artifact is used as
+evidence. Do not create `protocols/v5`.

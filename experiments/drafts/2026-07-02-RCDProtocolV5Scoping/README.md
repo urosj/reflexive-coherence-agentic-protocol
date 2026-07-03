@@ -209,9 +209,11 @@ The current best interpretation is:
   after small repair and positive experiment-local replay;
 - user-supplied consolidated review resolves the human/maintainer review gate
   and accepts the repaired draft for promotion planning;
-- remaining promotion blockers are public wording approval, selector-entry
-  approval, maintenance/drift ownership, and independent observation or an
-  explicit waiver policy;
+- public wording review accepts the candidate selector wording and README claim
+  ceiling after small repair;
+- remaining promotion blockers are stable selector installation approval,
+  maintenance/drift ownership, and independent observation or an explicit
+  waiver policy;
 - the next move is an implementation-authorization packet inside
   `V5PromotionReadiness`, not protocol creation;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
@@ -535,9 +537,9 @@ The current best interpretation is:
     self-review accepted as bounded evidence input; RCD guide fit accepted as
     comparative design-fit evidence; candidate draft exists; candidate-surface
     validation/replay is positive; repaired draft spec/plan replay is positive;
-    human/maintainer review is satisfied; public wording approval,
-    selector-entry approval, maintenance/drift ownership, and independent
-    observation remain open
+    human/maintainer review is satisfied; public wording review is satisfied
+    after small repair; stable selector installation approval,
+    maintenance/drift ownership, and independent observation remain open
   - next move is an implementation-authorization packet, not protocol creation
 
 Current guided-usability handoff:
@@ -595,7 +597,7 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Who should approve the public wording and selector-entry surface?
+1. Who should approve stable selector installation and exact selector diffs?
 2. Who owns maintenance/drift checks after any promotion?
 3. Should the next evidence move be externally observed or live guided-human
    use of the candidate runner card, or should an explicit waiver policy be

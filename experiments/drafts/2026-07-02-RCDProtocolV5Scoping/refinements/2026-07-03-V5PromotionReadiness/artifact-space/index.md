@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 35
-- graph edges: 58
-- artifact nodes: 31
+- graph nodes: 36
+- graph edges: 60
+- artifact nodes: 32
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 3
@@ -27,6 +27,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
 - `interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md`
+- `interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md`
@@ -62,7 +63,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-15.md`
+- `../iteration-16.md`
 - `graph.json`
 
 ## Open next steps

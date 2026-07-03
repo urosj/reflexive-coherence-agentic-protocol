@@ -22,9 +22,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 8,
+  "iterations_run": 9,
   "counts": {
-    "iterations": 8,
+    "iterations": 9,
     "proposals": 2,
     "implementations": 1,
     "validations": 12,
@@ -50,7 +50,8 @@
     "The small repair pass clarified first-use behavior, route recording, action-owner labels, transition semantics, authority/affected-party ceilings, selector replay path, and validation outcome vocabulary.",
     "Repaired selector-entry, first-session, boundary, pressure, transition, and invalid-enum replay passed under the experiment-local ceiling.",
     "The user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
-    "Public wording approval, selector-entry approval, maintenance/drift ownership, and independent observation remain open before implementation authorization.",
+    "Public wording repair has been applied to the implementation-plan selector wording: decide became pick.",
+    "Stable selector installation approval, maintenance/drift ownership, and independent observation remain open before implementation authorization.",
     "The basin keeps protocols/v5 uncreated and treats the repaired draft as planning input only."
   ],
   "active_tension_basins": [
@@ -63,9 +64,9 @@
     "draftable-but-not-promotable"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed targeted experiment-local replay and user-supplied consolidated review; it is accepted for promotion planning but not implementation authorization.",
-    "stopping_reason": "Seven-role validation, small repair, repaired replay, and human/maintainer review are complete; public wording approval, selector-entry approval, maintenance/drift ownership, and independent observation remain open; no protocols/v5 files, selector diffs, or public protocol claims were created.",
-    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for remaining blockers before any protocols/v5 promotion decision."
+    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed replay and user-supplied review, and its selector wording now carries the public-wording repair; it is accepted for promotion planning but not implementation authorization.",
+    "stopping_reason": "Seven-role validation, small repair, repaired replay, human/maintainer review, and public wording repair are complete; stable selector installation approval, maintenance/drift ownership, and independent observation remain open; no protocols/v5 files, selector diffs, or public protocol claims were created.",
+    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation, maintenance/drift ownership, independent observation or waiver policy, and final promotion decision."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -83,7 +84,7 @@
       "artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted_for_promotion_planning; human_maintainer_review_gate_satisfied; public_wording_selector_maintenance_observation_gates_open; not_ready_for_protocols_v5_implementation; protocols/v5_uncreated"
+    "current_acceptance_state": "accepted_for_promotion_planning; human_maintainer_review_gate_satisfied; public_wording_repair_applied; stable_selector_installation_maintenance_observation_gates_open; not_ready_for_protocols_v5_implementation; protocols/v5_uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

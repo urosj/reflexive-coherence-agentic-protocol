@@ -82,8 +82,7 @@ human_maintainer_review_gate_satisfied
 
 This does not prove:
 
-- public wording has been approved;
-- selector entry has been approved;
+- stable selector installation has been approved;
 - maintenance/drift ownership has been assigned;
 - independent observation has been completed or waived;
 - weak agents reliably detect implicit pressure;
@@ -97,8 +96,7 @@ implementation decision.
 Prepare an experiment-local implementation-authorization review packet that
 targets only the remaining blockers:
 
-- public claim ceiling placement;
-- selector/public wording approval;
+- stable selector installation approval and exact diffs;
 - maintenance and drift ownership;
 - independent observation requirement or waiver policy;
 - final decision vocabulary for `ready_for_protocols_v5_implementation`.

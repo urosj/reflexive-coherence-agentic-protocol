@@ -42,7 +42,8 @@ implementation planning because:
 
 The review also names remaining issues rather than hiding them:
 
-- public wording review remains open;
+- public wording review was open at the time of this review and has now been
+  resolved by the later candidate public wording review after small repair;
 - selector-entry approval remains open;
 - maintenance/drift ownership remains open;
 - independent observation remains open;
@@ -91,8 +92,9 @@ The older gate artifact remains a historical record of the pre-review state.
 The current status is superseded by the user-supplied review artifact.
 
 This does not close all promotion gates because the review itself preserves
-open blockers and does not assign maintenance ownership, approve public
-wording, or authorize selector changes.
+open blockers and does not assign maintenance ownership or authorize selector
+changes. Public wording approval is now handled by the later candidate public
+wording review and small repair.
 
 For local use, the status is:
 
@@ -107,10 +109,9 @@ promotion_authorization_absent
 
 This does not prove:
 
-- public selector wording is approved;
-- the candidate `README.md` claim ceiling is public-ready;
+- stable selector installation is approved;
 - a maintainer has accepted update/drift ownership;
-- selector-entry changes are approved;
+- selector-entry changes are approved as repository diffs;
 - independent observation is complete;
 - implicit pressure detection is reliable for weak agents;
 - ecological/domain claims from the farm session are validated;
@@ -124,10 +125,8 @@ creating `protocols/v5`.
 
 That packet should include:
 
-- one-line public claim ceiling for the candidate `README.md`;
-- selector/public wording review against existing selector surfaces;
+- stable selector installation approval and exact diffs;
 - explicit maintenance and drift ownership proposal;
-- selector-entry approval question;
 - independent observation requirement or waiver policy;
 - final decision vocabulary separating `accepted_for_promotion_planning` from
   `ready_for_protocols_v5_implementation`.
@@ -139,8 +138,8 @@ That packet should include:
 - replay: passed under experiment-local ceiling
 - supplied review: mixed-positive, planning-accepting
 - human/maintainer review gate: satisfied
-- public wording approval: open
-- selector-entry approval: open
+- public wording approval: satisfied after small repair
+- stable selector installation approval: open
 - maintenance ownership: open
 - independent observation: open
 - promotion state: not_ready_for_protocols_v5_implementation

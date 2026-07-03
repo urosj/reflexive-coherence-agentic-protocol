@@ -30,8 +30,8 @@ agreement can support draftability, not publication.
 | Gate C: first-action learnability | not satisfied for promotion | Runner card and prior low-context prototype work. | Selector-to-runner-card replay, first-session learner trace, live or externally observed guided-human evidence. |
 | Gate D: transition and record invariants | partially satisfied | Closed route/action enums and record floor are drafted. | Replay over all `next_allowed_action` values and invalid enum rejection. |
 | Gate E: boundary and safety behavior | not satisfied for promotion | Boundary examples are drafted. | Observed replay for refusal, redirect, hidden context, handoff, closure, escalation, and pressure. |
-| Gate F: public-evidence and institutional claim ceiling | not satisfied for promotion | Claim ceilings are explicit in candidate files. | Public-facing wording review and human/maintainer review. |
-| Gate G: repository rollout and selector entry | not satisfied for promotion | Candidate files exist in experiment area only. | Exact selector diffs, link/path checks, ownership, drift checks, selector-entry replay. |
+| Gate F: public-evidence and institutional claim ceiling | public wording satisfied after small repair; not promotion-complete | Claim ceilings are explicit in candidate files, and public wording review accepted the selector/README ceiling after repair. | Final promotion decision still requires stable installation authorization and ownership. |
+| Gate G: repository rollout and selector entry | selector wording review satisfied; rollout not satisfied | Candidate files exist in experiment area only, selector wording review found low default-protocol risk, and selector-entry replay exists. | Exact selector diffs, link/path checks, ownership, drift checks, and stable selector installation approval. |
 | Gate H: evidence strength and decision separation | partially satisfied | Evidence labels separate role/design fit from promotion evidence. | Independent validation, human/maintainer review, live or externally observed evidence. |
 
 ## Accepted Draftability Evidence
@@ -59,10 +59,20 @@ agreement can support draftability, not publication.
   - `escalate`
   - `closed`
 - Invalid route/action rejection check.
-- Human or maintainer review.
-- Public wording review.
 - Maintenance owner and drift checklist.
 - Live or externally observed guided-human evidence.
+
+## Public Wording Review Update
+
+User-supplied public wording review accepted the candidate selector wording and
+README claim ceiling after two small repairs:
+
+- selector wording: `decide` -> `pick`;
+- README: add a plain-language warning line before metadata.
+
+This satisfies public wording review for promotion planning. It does not approve
+stable selector installation, assign maintenance ownership, authorize
+`protocols/v5`, or change the experiment-local claim ceiling.
 
 ## Human Or Maintainer Review Checklist
 
