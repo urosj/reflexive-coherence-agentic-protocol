@@ -13,18 +13,21 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 23
-- graph edges: 45
-- artifact nodes: 22
+- graph nodes: 25
+- graph edges: 47
+- artifact nodes: 23
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
+- `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
+- `interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex` -> `artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md`
 - `proposal:proposal-v5-experiment-local-promotion-plan-codex` -> `artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
 - `proposal:proposal-v5-promotion-readiness-gates-codex` -> `artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
 - `validation:validation-v5-experiment-local-promotion-plan-conversation-ux` -> `artifact-space/validation-v5-experiment-local-promotion-plan-conversation-ux.md`
@@ -49,9 +52,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-6.md`
+- `../iteration-7.md`
 - `graph.json`
 
 ## Open next steps
 
-- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
+- no open structural next steps inferred from the current graph state

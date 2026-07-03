@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 6,
+  "iterations_run": 7,
   "counts": {
-    "iterations": 6,
+    "iterations": 7,
     "proposals": 2,
     "implementations": 0,
     "validations": 17,
-    "interpretations": 3
+    "interpretations": 4
   },
   "active_identities": [
     "Qingxu",
@@ -38,7 +38,10 @@
   ],
   "resolved_concerns": [
     "Promotion readiness has been separated from packet acceptance and packet hardening.",
-    "The first gates proposal treats the current packet as promotion-candidate, not promotion-ready."
+    "The first gates proposal treats the current packet as promotion-candidate, not promotion-ready.",
+    "Promotion readiness gates were repaired and accepted as the current gate set.",
+    "The experiment-local promotion plan was accepted as a planning surface, not promotion evidence.",
+    "The RCD Agentic Guide fit review found no inexpressible essential guide gap and added candidate-draft requirements."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -48,15 +51,19 @@
     "protocol-clarity-vs-usability-weight"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "A readiness-gates proposal has been drafted but not validated.",
-    "stopping_reason": "The basin starts readiness review; no protocols/v5 text or selector change is created.",
-    "next_move_if_reopened": "Validate the readiness-gates proposal with role lenses."
+    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: repaired gates and the experiment-local promotion plan are accepted, and RCD Agentic Guide fit is accepted as comparative design-fit evidence with candidate-draft requirements.",
+    "stopping_reason": "Guide-fit evaluation and parent incorporation are recorded; no protocols/v5 text or selector change is created.",
+    "next_move_if_reopened": "Draft an experiment-local v5 candidate packet using the accepted promotion plan and RCD guide-fit requirements, then run selector, first-session, boundary, pressure, and transition replay."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
-    "positive_validation_links": [],
+    "positive_validation_links": [
+      "artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md"
+    ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "proposal open for validation; current claim is promotion-candidate, not promotion-ready"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; promotion evidence still absent and protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

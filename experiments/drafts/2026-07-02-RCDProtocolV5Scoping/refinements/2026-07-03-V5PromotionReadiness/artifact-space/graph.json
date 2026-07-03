@@ -185,6 +185,22 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5RcdAgenticGuideFitReview/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -412,6 +428,17 @@
       "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
       "target": "validation:validation-v5-experiment-local-promotion-plan-field-sociologist",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex",
+      "target": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -421,8 +448,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T07:44:41Z",
-    "last_cli_write_epoch": 1783064681.7283347,
+    "last_cli_write": "2026-07-03T08:12:23Z",
+    "last_cli_write_epoch": 1783066343.0406682,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",
