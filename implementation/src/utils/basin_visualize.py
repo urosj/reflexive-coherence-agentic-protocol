@@ -17,6 +17,22 @@ SUPPORTED_GRAPH_VERSIONS = {"0.1", "0.2", "0.3"}
 GRAPH_RELATIVE_PATH = Path("artifact-space") / "graph.json"
 DEFAULT_WIDTH = 1280
 DEFAULT_HEIGHT = 820
+VISUALIZATION_VERSION = "0.2"
+SOURCE_STATUS_VISUAL_STATUSES = {
+    "accepted",
+    "blocked",
+    "blocker",
+    "draft",
+    "in-use",
+    "mixed",
+    "mixed-positive",
+    "not-ready",
+    "promotion-ready",
+    "recorded",
+    "repair-needed",
+    "repaired",
+    "review",
+}
 
 
 class VisualizationError(RuntimeError):
@@ -54,6 +70,91 @@ def iteration_number(filename: str) -> int | None:
     if not match:
         return None
     return int(match.group(1))
+
+
+def normalize_status_value(value: Any) -> str:
+    normalized = str(value or "").strip().lower().replace("_", "-")
+    return normalized or "recorded"
+
+
+def read_visual_status_text(graph_basin_root: Path, node_path: str) -> str:
+    if node_path in {"", "."}:
+        return ""
+    path = graph_basin_root / node_path
+    if not path.is_file():
+        return ""
+    try:
+        return path.read_text(encoding="utf-8")
+    except OSError:
+        return ""
+
+
+def content_state_match(text: str, state: str) -> bool:
+    state_pattern = re.escape(state)
+    return bool(
+        re.search(
+            rf"(?:current readiness state|current state|promotion state|authorization state|final verdict)\s*:"
+            rf"[\s`a-z-]*{state_pattern}\b",
+            text,
+        )
+    )
+
+
+def derive_visual_status(
+    *,
+    raw_status: Any,
+    kind: str,
+    original_id: str,
+    node_path: str,
+    artifact_text: str,
+) -> tuple[str, str, bool]:
+    source_status = normalize_status_value(raw_status)
+    if source_status in SOURCE_STATUS_VISUAL_STATUSES and source_status not in {"recorded", "draft"}:
+        return source_status, f"source status: {source_status}", False
+
+    context = f"{original_id}\n{node_path}\n{artifact_text}".lower()
+
+    if content_state_match(context, "ready-for-protocols-v5-implementation") or content_state_match(
+        context, "ready_for_protocols_v5_implementation"
+    ):
+        return "promotion-ready", "derived from current ready_for_protocols_v5_implementation state", True
+
+    if (
+        content_state_match(context, "not-ready-for-protocols-v5-implementation")
+        or content_state_match(context, "not_ready_for_protocols_v5_implementation")
+        or re.search(r"\bnot[_ -]ready[_ -]for[_ -]protocols[_/-]v5[_ -]implementation\b", context)
+        or re.search(r"\bnot ready for `?protocols/v5`?\b", context)
+    ):
+        return "not-ready", "derived from explicit not-ready promotion state", True
+
+    if re.search(r"\b(?:validation polarity|returnability result)\s*:\s*(?:blocker|blocked)\b", context):
+        return "blocker", "derived from blocker validation/result line", True
+
+    if re.search(r"\baccepted[_-]after[_-][a-z0-9_-]*repair\b", context):
+        return "repaired", "derived from accepted-after-repair verdict", True
+    if re.search(r"\b(?:conditional-positive repaired|repair(?:ed)? and accepted|satisfied after small repair)\b", context):
+        return "repaired", "derived from repaired positive outcome", True
+
+    if re.search(r"\b(?:repair required|required repairs|repair-needed|needs repair)\b", context):
+        return "repair-needed", "derived from explicit repair requirement", True
+
+    if re.search(r"\b(?:validation polarity|returnability result)\s*:\s*mixed(?:-positive)?\b", context):
+        return "mixed-positive", "derived from mixed validation/result line", True
+    if re.search(r"\b(?:bounded mixed-positive|mixed-positive)\b", context):
+        return "mixed-positive", "derived from mixed-positive outcome language", True
+
+    if re.search(r"\b(?:validation polarity|returnability result)\s*:\s*(?:positive|conditional-positive)\b", context):
+        return "accepted", "derived from positive validation/result line", True
+    if re.search(r"\b(?:accepted[_-]for|accepted as|accepted for|fit:\s*accepted|accept as)\b", context):
+        return "accepted", "derived from accepted outcome language", True
+
+    if "review" in original_id.lower() or "review" in node_path.lower():
+        return "review", "derived from review artifact identity", True
+
+    if kind == "basin" and source_status == "recorded":
+        return "in-use", "derived from basin node fallback", True
+
+    return source_status, f"source status: {source_status}", False
 
 
 def extract_iteration_outputs(basin_root: Path) -> dict[str, int]:
@@ -139,6 +240,7 @@ def load_graph_records(basin_root: Path, *, recursive: bool) -> list[dict[str, A
                 "graph_path": graph_path,
                 "source_graph_path": normalize_rel_path(rel_to(graph_path, basin_root)),
                 "source_basin_path": graph_rel,
+                "graph_basin_root": graph_basin_root,
                 "namespace": graph_namespace(graph_rel),
                 "iteration_outputs": extract_iteration_outputs(graph_basin_root),
             }
@@ -168,12 +270,24 @@ def normalize_basin_family(basin_root: Path, *, recursive: bool = False) -> dict
             node_id_map[original_id] = node_id
             node_path = normalize_rel_path(str(raw_node.get("path", "")))
             iteration = record["iteration_outputs"].get(node_path)
+            kind = str(raw_node.get("kind", "unknown"))
+            artifact_text = read_visual_status_text(record["graph_basin_root"], node_path)
+            visual_status, visual_status_basis, visual_status_derived = derive_visual_status(
+                raw_status=raw_node.get("status"),
+                kind=kind,
+                original_id=original_id,
+                node_path=node_path,
+                artifact_text=artifact_text,
+            )
             node = {
                 "id": node_id,
                 "original_id": original_id,
-                "kind": str(raw_node.get("kind", "unknown")),
+                "kind": kind,
                 "path": node_path,
                 "status": raw_node.get("status"),
+                "visual_status": visual_status,
+                "visual_status_basis": visual_status_basis,
+                "visual_status_derived": visual_status_derived,
                 "agent": raw_node.get("agent"),
                 "date": raw_node.get("date"),
                 "tags": raw_node.get("tags", []),
@@ -272,9 +386,20 @@ def normalize_basin_family(basin_root: Path, *, recursive: bool = False) -> dict
     for node in nodes:
         node["degree"] = node["in_degree"] + node["out_degree"]
 
+    visual_status_counts: dict[str, int] = {}
+    for node in nodes:
+        visual_status = str(node.get("visual_status") or "recorded")
+        visual_status_counts[visual_status] = visual_status_counts.get(visual_status, 0) + 1
+
     events, ordering = derive_events(nodes, edges)
     return {
         "metadata": {
+            "visualization_version": VISUALIZATION_VERSION,
+            "visual_status_counts": dict(sorted(visual_status_counts.items())),
+            "visual_status_derivation": (
+                "source status is preserved; visual_status is derived from source status "
+                "or artifact outcome language for aura coloring only"
+            ),
             "root_basin_name": basin_root.name,
             "recursive": recursive,
             "graph_count": len(records),
@@ -479,6 +604,8 @@ def render_html(
       --line: #d8dde4;
       --accent: #2f6f7e;
       --focus: #c67a1c;
+      --warn: #b8681d;
+      --danger: #b7443d;
     }}
     * {{ box-sizing: border-box; }}
     body {{
@@ -521,6 +648,11 @@ def render_html(
       font-size: 12px;
     }}
     .stat strong {{ color: var(--ink); font-weight: 650; }}
+    .version {{
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+    }}
     #graph {{
       width: 100%;
       height: calc(100vh - 154px);
@@ -574,10 +706,10 @@ def render_html(
     }}
     input[type="range"] {{ width: 100%; }}
     aside {{
-      display: grid;
-      grid-template-rows: auto auto minmax(0, 1fr);
       background: var(--panel);
       min-width: 0;
+      height: 100vh;
+      overflow: auto;
     }}
     .side-section {{
       padding: 16px;
@@ -597,11 +729,57 @@ def render_html(
       font-weight: 650;
       overflow-wrap: anywhere;
     }}
-    .event-text, .details, .legend {{
+    .event-text, .details, .legend, .filter-group, .search-meta {{
       color: var(--muted);
       font-size: 13px;
       line-height: 1.45;
       overflow-wrap: anywhere;
+    }}
+    .search-row {{
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      margin-bottom: 8px;
+    }}
+    #artifact-search {{
+      min-width: 0;
+      min-height: 34px;
+      border: 1px solid #bdc6cf;
+      border-radius: 6px;
+      color: var(--ink);
+      font: inherit;
+      font-size: 13px;
+      padding: 0 10px;
+    }}
+    .filter-header {{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 12px 0 6px;
+    }}
+    .filter-title {{
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }}
+    .filter-list {{
+      display: grid;
+      gap: 4px;
+    }}
+    .filter-list label {{
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 24px;
+      color: var(--muted);
+      font-size: 13px;
+    }}
+    .filter-list input {{
+      flex: 0 0 auto;
+      accent-color: var(--accent);
     }}
     .legend-row {{
       display: flex;
@@ -619,9 +797,19 @@ def render_html(
     .node {{ stroke: #ffffff; stroke-width: 1.5; cursor: pointer; }}
     .node.dimmed {{ }}
     .node.active {{ stroke: var(--focus); stroke-width: 4; }}
+    .node.selected {{ stroke: #1d252c; stroke-width: 3; }}
+    .node.neighbor {{ stroke: var(--accent); stroke-width: 2.4; }}
+    .node.search-match {{ stroke: #101820; stroke-width: 3; }}
+    .status-aura {{
+      pointer-events: none;
+      fill: none;
+      stroke-width: 5;
+      stroke-linejoin: round;
+    }}
     .link {{ stroke-opacity: 0.34; fill: none; }}
     .link.dimmed {{ }}
     .link.active {{ stroke: var(--focus); stroke-opacity: 0.85; stroke-width: 3; }}
+    .link.neighborhood {{ stroke-opacity: 0.82; }}
     .label {{
       pointer-events: none;
       font-size: 10px;
@@ -633,7 +821,7 @@ def render_html(
     }}
     @media (max-width: 900px) {{
       .layout {{ grid-template-columns: 1fr; }}
-      aside {{ min-height: 380px; }}
+      aside {{ height: auto; min-height: 380px; }}
       .controls {{ grid-template-columns: repeat(4, auto) 1fr; }}
       #event-count {{ display: none; }}
     }}
@@ -645,6 +833,7 @@ def render_html(
       <header>
         <h1>{html.escape(title)}</h1>
         <div class="stats">
+          <span class="version">v{html.escape(str(data['metadata']['visualization_version']))}</span>
           <span class="stat"><strong>{data['metadata']['graph_count']}</strong> graphs</span>
           <span class="stat"><strong>{data['metadata']['node_count']}</strong> nodes</span>
           <span class="stat"><strong>{data['metadata']['edge_count']}</strong> edges</span>
@@ -670,6 +859,26 @@ def render_html(
         <h2>Current Event</h2>
         <p id="event-title" class="event-title"></p>
         <p id="event-text" class="event-text"></p>
+      </section>
+      <section class="side-section">
+        <h2>Search</h2>
+        <div class="search-row">
+          <input id="artifact-search" type="search" placeholder="Find artifact, basin, agent, or status" aria-label="Search artifacts">
+          <button id="search-next-button" type="button">Find</button>
+        </div>
+        <div id="search-result-count" class="search-meta">No search active.</div>
+      </section>
+      <section class="side-section">
+        <h2>Filters</h2>
+        <div class="filter-header">
+          <span class="filter-title">Kind</span>
+          <button id="reset-filters-button" type="button">Reset</button>
+        </div>
+        <div id="kind-filters" class="filter-list"></div>
+        <div class="filter-header">
+          <span class="filter-title">Visual Status</span>
+        </div>
+        <div id="status-filters" class="filter-list"></div>
       </section>
       <section class="side-section">
         <h2>Legend</h2>
@@ -707,6 +916,24 @@ def render_html(
       "expands-to": "#c67a1c",
       unknown: "#8b949e"
     }};
+    const NONE_STATUS = "__none__";
+    const statusAura = {{
+      accepted: "#d79a22",
+      "promotion-ready": "#2f8b57",
+      positive: "#2f8b57",
+      implemented: "#2f8b57",
+      "in-use": "#2f6f7e",
+      "mixed-positive": "#c67a1c",
+      mixed: "#c67a1c",
+      "repair-needed": "#9b5f2a",
+      repaired: "#7c62a3",
+      "not-ready": "#b8681d",
+      blocker: "#b7443d",
+      blocked: "#b7443d",
+      draft: "#75839b",
+      review: "#4c6f91",
+      recorded: "#8b949e"
+    }};
     const nodes = data.nodes.map(d => ({{...d, visibleAt: Infinity}}));
     const edges = data.edges.map(d => ({{...d, visibleAt: Infinity}}));
     const nodeById = new Map(nodes.map(d => [d.id, d]));
@@ -728,15 +955,31 @@ def render_html(
       if (source) source.edgeRevealTimes.push(edge.visibleAt);
       if (target) target.edgeRevealTimes.push(edge.visibleAt);
     }});
+    const neighborsById = new Map(nodes.map(node => [node.id, new Set()]));
+    const connectedEdgesByNodeId = new Map(nodes.map(node => [node.id, new Set()]));
+    edges.forEach(edge => {{
+      if (neighborsById.has(edge.source)) neighborsById.get(edge.source).add(edge.target);
+      if (neighborsById.has(edge.target)) neighborsById.get(edge.target).add(edge.source);
+      if (connectedEdgesByNodeId.has(edge.source)) connectedEdgesByNodeId.get(edge.source).add(edge.id);
+      if (connectedEdgesByNodeId.has(edge.target)) connectedEdgesByNodeId.get(edge.target).add(edge.id);
+    }});
+    let selectedNodeId = null;
+    let searchQuery = "";
+    let searchMatchIds = new Set();
+    let lastSearchResults = [];
 
     const svg = d3.select("#graph");
     const width = {DEFAULT_WIDTH};
     const height = {DEFAULT_HEIGHT};
     const root = svg.append("g");
     const linkLayer = root.append("g");
+    const auraLayer = root.append("g");
     const nodeLayer = root.append("g");
     const labelLayer = root.append("g");
-    svg.call(d3.zoom().scaleExtent([0.15, 5]).on("zoom", event => root.attr("transform", event.transform)));
+    const zoomBehavior = d3.zoom()
+      .scaleExtent([0.15, 5])
+      .on("zoom", event => root.attr("transform", event.transform));
+    svg.call(zoomBehavior);
 
     const simulationLinks = edges.map(edge => ({{...edge}}));
     const simulation = d3.forceSimulation(nodes)
@@ -754,13 +997,19 @@ def render_html(
       .attr("stroke", d => edgeColor[d.type] || edgeColor.unknown)
       .attr("stroke-width", d => d.derived ? 2.4 : Math.max(1, Math.sqrt(Number(d.weight) || 1)));
 
+    const aura = auraLayer.selectAll("circle")
+      .data(nodes, d => d.id)
+      .join("circle")
+      .attr("class", "status-aura")
+      .attr("stroke", d => statusAuraColor(d));
+
     const node = nodeLayer.selectAll("circle")
       .data(nodes, d => d.id)
       .join("circle")
       .attr("class", "node")
       .attr("r", d => radius(d))
       .attr("fill", d => colorByKind[d.kind] || colorByKind.unknown)
-      .on("click", (_, d) => showNodeDetails(d))
+      .on("click", (_, d) => selectNode(d))
       .call(d3.drag()
         .on("start", dragstarted)
         .on("drag", dragged)
@@ -775,11 +1024,16 @@ def render_html(
     link.on("click", (_, d) => showEdgeDetails(d));
 
     const kinds = Array.from(new Set(nodes.map(d => d.kind))).sort();
-    d3.select("#legend").selectAll(".legend-row")
-      .data(kinds)
-      .join("div")
-      .attr("class", "legend-row")
-      .html(kind => `<span class="swatch" style="background:${{colorByKind[kind] || colorByKind.unknown}}"></span><span>${{escapeHtml(kind)}}</span>`);
+    const statuses = Array.from(new Set(nodes.map(d => normalizeStatus(visualStatus(d))))).sort((a, b) => {{
+      if (a === NONE_STATUS) return -1;
+      if (b === NONE_STATUS) return 1;
+      return a.localeCompare(b);
+    }});
+    const activeKinds = new Set(kinds);
+    const activeStatuses = new Set(statuses);
+    renderLegend(kinds);
+    renderFilterControls("kind-filters", kinds, activeKinds, value => value);
+    renderFilterControls("status-filters", statuses, activeStatuses, statusLabel);
 
     const slider = document.getElementById("history-slider");
     slider.min = -1;
@@ -796,6 +1050,20 @@ def render_html(
     document.getElementById("forward-button").addEventListener("click", () => setSequence(currentSequence + 1));
     document.getElementById("context-mode-button").addEventListener("click", () => setReplayMode("context"));
     document.getElementById("growth-mode-button").addEventListener("click", () => setReplayMode("growth"));
+    document.getElementById("reset-filters-button").addEventListener("click", resetFilters);
+    document.getElementById("search-next-button").addEventListener("click", selectFirstSearchResult);
+    document.getElementById("artifact-search").addEventListener("input", event => updateSearch(event.target.value));
+    document.getElementById("artifact-search").addEventListener("keydown", event => {{
+      if (event.key === "Enter") {{
+        event.preventDefault();
+        selectFirstSearchResult();
+      }}
+      if (event.key === "Escape") {{
+        event.preventDefault();
+        event.target.value = "";
+        updateSearch("");
+      }}
+    }});
 
     setSequence(currentSequence);
 
@@ -805,6 +1073,9 @@ def render_html(
         .attr("y1", d => d.source.y)
         .attr("x2", d => d.target.x)
         .attr("y2", d => d.target.y);
+      aura
+        .attr("cx", d => d.x)
+        .attr("cy", d => d.y);
       node
         .attr("cx", d => d.x)
         .attr("cy", d => d.y);
@@ -843,23 +1114,7 @@ def render_html(
       document.getElementById("event-title").textContent = active ? `${{active.sequence + 1}}. ${{active.label}}` : "Start";
       document.getElementById("event-text").textContent = active ? `${{active.explanation}} (${{active.ordering_strategy}}, ${{replayMode}} mode)` : `${{replayMode}} mode before the first event.`;
 
-      node
-        .classed("dimmed", d => isBeforeEvent(d))
-        .classed("active", d => active && active.node_id === d.id)
-        .transition().duration(180)
-        .style("opacity", d => nodeOpacity(d))
-        .attr("r", d => active && active.node_id === d.id ? timeRadius(d) + 5 : timeRadius(d));
-
-      link
-        .classed("dimmed", d => isBeforeEvent(d))
-        .classed("active", d => active && active.edge_id === d.id)
-        .transition().duration(180)
-        .style("stroke-opacity", d => linkOpacity(d))
-        .attr("stroke-width", d => active && active.edge_id === d.id ? 4 : (d.derived ? 2.4 : Math.max(1, Math.sqrt(Number(d.weight) || 1))));
-
-      label
-        .transition().duration(180)
-        .style("opacity", d => labelOpacity(d));
+      updateVisualState(active);
     }}
 
     function setReplayMode(mode) {{
@@ -877,23 +1132,284 @@ def render_html(
       }}
     }}
 
+    function updateVisualState(active) {{
+      aura
+        .classed("active", d => active && active.node_id === d.id)
+        .classed("selected", d => selectedNodeId === d.id)
+        .transition().duration(180)
+        .style("opacity", d => auraOpacity(d))
+        .attr("r", d => auraRadius(d, active))
+        .attr("stroke", d => statusAuraColor(d));
+
+      node
+        .classed("dimmed", d => isBeforeEvent(d) || isInteractionDimmed(d))
+        .classed("active", d => active && active.node_id === d.id)
+        .classed("selected", d => selectedNodeId === d.id)
+        .classed("neighbor", d => selectedNodeId && isNeighborNode(d) && selectedNodeId !== d.id)
+        .classed("search-match", d => searchMatchIds.has(d.id))
+        .transition().duration(180)
+        .style("opacity", d => nodeOpacity(d))
+        .style("pointer-events", d => nodeInteractive(d) ? "auto" : "none")
+        .attr("r", d => active && active.node_id === d.id ? timeRadius(d) + 5 : timeRadius(d));
+
+      link
+        .classed("dimmed", d => isBeforeEvent(d) || isInteractionDimmedEdge(d))
+        .classed("active", d => active && active.edge_id === d.id)
+        .classed("neighborhood", d => selectedNodeId && edgeTouchesNode(d, selectedNodeId))
+        .transition().duration(180)
+        .style("stroke-opacity", d => linkOpacity(d))
+        .style("pointer-events", d => linkInteractive(d) ? "auto" : "none")
+        .attr("stroke-width", d => active && active.edge_id === d.id ? 4 : edgeWidth(d));
+
+      label
+        .transition().duration(180)
+        .style("opacity", d => labelOpacity(d));
+    }}
+
+    function renderLegend(kindValues) {{
+      const legend = d3.select("#legend");
+      legend.html("");
+      legend.append("div")
+        .attr("class", "filter-title")
+        .text("Kinds");
+      legend.selectAll(".legend-kind")
+        .data(kindValues)
+        .join("div")
+        .attr("class", "legend-row legend-kind")
+        .html(kind => `<span class="swatch" style="background:${{colorByKind[kind] || colorByKind.unknown}}"></span><span>${{escapeHtml(kind)}}</span>`);
+      legend.append("div")
+        .attr("class", "filter-title")
+        .style("margin-top", "12px")
+        .text("Status Auras");
+      legend.selectAll(".legend-status")
+        .data(["promotion-ready", "accepted", "mixed-positive", "repaired", "repair-needed", "not-ready", "blocker", "in-use", "recorded"])
+        .join("div")
+        .attr("class", "legend-row legend-status")
+        .html(status => `<span class="swatch" style="background:${{statusAura[status]}}"></span><span>${{escapeHtml(status)}}</span>`);
+    }}
+
+    function renderFilterControls(containerId, values, activeSet, labelFn) {{
+      const rows = d3.select(`#${{containerId}}`).selectAll("label")
+        .data(values)
+        .join("label");
+      rows.html(value => `<input type="checkbox" checked data-filter-value="${{escapeHtml(value)}}"><span>${{escapeHtml(labelFn(value))}}</span>`);
+      rows.select("input").on("change", function(_, value) {{
+        if (this.checked) {{
+          activeSet.add(value);
+        }} else {{
+          activeSet.delete(value);
+        }}
+        updateSearch(document.getElementById("artifact-search").value);
+        updateVisualState(data.events[currentSequence]);
+      }});
+    }}
+
+    function resetFilters() {{
+      activeKinds.clear();
+      kinds.forEach(kind => activeKinds.add(kind));
+      activeStatuses.clear();
+      statuses.forEach(status => activeStatuses.add(status));
+      d3.selectAll("#kind-filters input, #status-filters input").property("checked", true);
+      updateSearch(document.getElementById("artifact-search").value);
+      updateVisualState(data.events[currentSequence]);
+    }}
+
+    function updateSearch(value) {{
+      searchQuery = String(value || "").trim().toLowerCase();
+      searchMatchIds = new Set();
+      if (!searchQuery) {{
+        lastSearchResults = [];
+        document.getElementById("search-result-count").textContent = "No search active.";
+        updateVisualState(data.events[currentSequence]);
+        return;
+      }}
+      const allMatches = nodes.filter(d => nodeMatchesQuery(d, searchQuery));
+      lastSearchResults = allMatches.filter(d => nodePassesFilters(d));
+      searchMatchIds = new Set(lastSearchResults.map(d => d.id));
+      if (lastSearchResults.length > 0) {{
+        document.getElementById("search-result-count").textContent = `${{lastSearchResults.length}} visible match${{lastSearchResults.length === 1 ? "" : "es"}}.`;
+      }} else if (allMatches.length > 0) {{
+        document.getElementById("search-result-count").textContent = `${{allMatches.length}} match${{allMatches.length === 1 ? "" : "es"}} hidden by filters.`;
+      }} else {{
+        document.getElementById("search-result-count").textContent = "No matches.";
+      }}
+      updateVisualState(data.events[currentSequence]);
+    }}
+
+    function selectFirstSearchResult() {{
+      if (searchQuery && lastSearchResults.length === 0) {{
+        updateSearch(document.getElementById("artifact-search").value);
+      }}
+      if (lastSearchResults.length === 0) return;
+      selectNode(lastSearchResults[0], {{center: true}});
+    }}
+
+    function selectNode(d, options = {{}}) {{
+      selectedNodeId = d.id;
+      showNodeDetails(d);
+      updateVisualState(data.events[currentSequence]);
+      if (options.center) centerOnNode(d);
+    }}
+
+    function centerOnNode(d) {{
+      if (!Number.isFinite(d.x) || !Number.isFinite(d.y)) return;
+      const scale = 1.35;
+      const transform = d3.zoomIdentity
+        .translate(width / 2 - d.x * scale, height / 2 - d.y * scale)
+        .scale(scale);
+      svg.transition().duration(360).call(zoomBehavior.transform, transform);
+    }}
+
+    function nodeMatchesQuery(d, query) {{
+      const tags = Array.isArray(d.tags) ? d.tags.join(" ") : "";
+      const haystack = [
+        d.id,
+        d.original_id,
+        d.path,
+        d.kind,
+        d.status,
+        d.visual_status,
+        d.visual_status_basis,
+        d.agent,
+        d.basin_id,
+        d.source_basin_path,
+        tags
+      ].join(" ").toLowerCase();
+      return haystack.includes(query);
+    }}
+
+    function normalizeStatus(value) {{
+      const text = String(value ?? "").trim().toLowerCase();
+      return text || NONE_STATUS;
+    }}
+
+    function statusLabel(status) {{
+      return status === NONE_STATUS ? "none" : status;
+    }}
+
+    function statusAuraColor(d) {{
+      return statusAura[normalizeStatus(visualStatus(d))] || "#8b949e";
+    }}
+
+    function nodePassesFilters(d) {{
+      return activeKinds.has(d.kind) && activeStatuses.has(normalizeStatus(visualStatus(d)));
+    }}
+
+    function visualStatus(d) {{
+      return d.visual_status || d.status || "recorded";
+    }}
+
+    function linkPassesFilters(d) {{
+      const source = nodeById.get(edgeSourceId(d));
+      const target = nodeById.get(edgeTargetId(d));
+      return Boolean(source && target && nodePassesFilters(source) && nodePassesFilters(target));
+    }}
+
+    function edgeSourceId(d) {{
+      return d.source && d.source.id ? d.source.id : d.source;
+    }}
+
+    function edgeTargetId(d) {{
+      return d.target && d.target.id ? d.target.id : d.target;
+    }}
+
+    function edgeTouchesNode(d, nodeId) {{
+      return edgeSourceId(d) === nodeId || edgeTargetId(d) === nodeId;
+    }}
+
+    function edgeWidth(d) {{
+      return d.derived ? 2.4 : Math.max(1, Math.sqrt(Number(d.weight) || 1));
+    }}
+
+    function isNeighborNode(d) {{
+      if (!selectedNodeId) return false;
+      if (d.id === selectedNodeId) return true;
+      const neighbors = neighborsById.get(selectedNodeId);
+      return Boolean(neighbors && neighbors.has(d.id));
+    }}
+
+    function isInteractionDimmed(d) {{
+      const selectionDims = selectedNodeId && !isNeighborNode(d);
+      const searchDims = searchActive() && !searchMatchIds.has(d.id);
+      return Boolean(selectionDims || searchDims);
+    }}
+
+    function isInteractionDimmedEdge(d) {{
+      const sourceId = edgeSourceId(d);
+      const targetId = edgeTargetId(d);
+      const selectionDims = selectedNodeId && !edgeTouchesNode(d, selectedNodeId);
+      const searchDims = searchActive() && !searchMatchIds.has(sourceId) && !searchMatchIds.has(targetId);
+      return Boolean(selectionDims || searchDims);
+    }}
+
+    function searchActive() {{
+      return Boolean(searchQuery && searchMatchIds.size > 0);
+    }}
+
+    function nodeInteractive(d) {{
+      return nodeOpacity(d) > 0.08;
+    }}
+
+    function linkInteractive(d) {{
+      return linkOpacity(d) > 0.05;
+    }}
+
     function isBeforeEvent(d) {{
       return d.visibleAt > currentSequence;
     }}
 
     function nodeOpacity(d) {{
-      if (!isBeforeEvent(d)) return ageOpacity(d.visibleAt);
-      return replayMode === "growth" ? 0 : 0.10;
+      if (!nodePassesFilters(d)) return 0;
+      const base = isBeforeEvent(d) ? (replayMode === "growth" ? 0 : 0.10) : ageOpacity(d.visibleAt);
+      if (base === 0) return 0;
+      const selectionRelevant = selectedNodeId && isNeighborNode(d);
+      const searchRelevant = searchActive() && searchMatchIds.has(d.id);
+      if (selectedNodeId && !selectionRelevant && !searchRelevant) return Math.min(base, 0.07);
+      if (searchActive() && !searchRelevant && !selectionRelevant) return Math.min(base, 0.06);
+      if (searchRelevant || selectedNodeId === d.id) return Math.max(base, 0.88);
+      if (selectionRelevant) return Math.max(base, 0.62);
+      return base;
     }}
 
     function linkOpacity(d) {{
-      if (!isBeforeEvent(d)) return edgeOpacity(d.visibleAt);
-      return replayMode === "growth" ? 0 : 0.05;
+      if (!linkPassesFilters(d)) return 0;
+      const base = isBeforeEvent(d) ? (replayMode === "growth" ? 0 : 0.05) : edgeOpacity(d.visibleAt);
+      if (base === 0) return 0;
+      const sourceId = edgeSourceId(d);
+      const targetId = edgeTargetId(d);
+      const selectionRelevant = selectedNodeId && edgeTouchesNode(d, selectedNodeId);
+      const searchRelevant = searchActive() && (searchMatchIds.has(sourceId) || searchMatchIds.has(targetId));
+      if (selectedNodeId && !selectionRelevant && !searchRelevant) return Math.min(base, 0.035);
+      if (searchActive() && !searchRelevant && !selectionRelevant) return Math.min(base, 0.035);
+      if (selectionRelevant) return Math.max(base, 0.72);
+      if (searchRelevant) return Math.max(base, 0.58);
+      return base;
     }}
 
     function labelOpacity(d) {{
-      if (!isBeforeEvent(d)) return 0.86;
-      return replayMode === "growth" ? 0 : 0.04;
+      if (!nodePassesFilters(d)) return 0;
+      const base = isBeforeEvent(d) ? (replayMode === "growth" ? 0 : 0.04) : 0.86;
+      if (base === 0) return 0;
+      if (selectedNodeId && !isNeighborNode(d) && !searchMatchIds.has(d.id)) return Math.min(base, 0.05);
+      if (searchActive() && !searchMatchIds.has(d.id) && !isNeighborNode(d)) return Math.min(base, 0.04);
+      return base;
+    }}
+
+    function auraOpacity(d) {{
+      if (!nodePassesFilters(d)) return 0;
+      if (normalizeStatus(visualStatus(d)) === NONE_STATUS) return 0;
+      const base = nodeOpacity(d);
+      if (base <= 0) return 0;
+      const normalized = normalizeStatus(visualStatus(d));
+      if (normalized === "accepted" || normalized === "blocker" || normalized === "blocked") return Math.max(0.12, Math.min(0.48, base * 0.48));
+      if (normalized === "mixed-positive" || normalized === "mixed") return Math.max(0.10, Math.min(0.38, base * 0.42));
+      return Math.max(0.06, Math.min(0.24, base * 0.28));
+    }}
+
+    function auraRadius(d, active) {{
+      const r = timeRadius(d);
+      if (r <= 0) return 0;
+      return r + (active && active.node_id === d.id ? 9 : 6);
     }}
 
     function ageOpacity(visibleAt) {{
@@ -927,7 +1443,9 @@ def render_html(
     function showNodeDetails(d) {{
       document.getElementById("details").innerHTML = `
         <p><strong>${{escapeHtml(d.kind)}}:</strong> ${{escapeHtml(d.original_id)}}</p>
-        <p>status: ${{escapeHtml(d.status || "none")}}</p>
+        <p>source status: ${{escapeHtml(d.status || "none")}}</p>
+        <p>visual status: ${{escapeHtml(visualStatus(d))}}</p>
+        <p>visual basis: ${{escapeHtml(d.visual_status_basis || "none")}}</p>
         <p>agent: ${{escapeHtml(d.agent || "none")}}</p>
         <p>date: ${{escapeHtml(d.date || "none")}}</p>
         <p>basin: ${{escapeHtml(d.source_basin_path)}}</p>
@@ -936,6 +1454,8 @@ def render_html(
     }}
 
     function showEdgeDetails(d) {{
+      selectedNodeId = null;
+      updateVisualState(data.events[currentSequence]);
       document.getElementById("details").innerHTML = `
         <p><strong>${{escapeHtml(d.type)}} edge</strong></p>
         <p>source: ${{escapeHtml(d.source.id || d.source)}}</p>

@@ -1,8 +1,8 @@
 # Basin Visualization
 
-**Current version:** `v0.1`
+**Current version:** `v0.2`
 
-**Implementation status:** `v0.1 implemented locally, pending visual review`
+**Implementation status:** `v0.2 implemented locally, pending visual review`
 
 ## Purpose
 
@@ -21,7 +21,7 @@ can inspect:
 - places where findings are promoted back up instead of disappearing inside a
   child basin
 
-`v0.1` is an implementation support utility. It reads existing graph surfaces
+This is an implementation support utility. It reads existing graph surfaces
 and emits a visual inspection artifact. It must not mutate basin structure.
 
 ## Basis
@@ -45,9 +45,9 @@ The motivating visualization need is the Artifact Lineage Graph:
 - nested refinement basins remain visible as part of the same lineage
 - visual weight shows influence or dependency, not truth or merit
 
-## Current v0.1 implementation state
+## Current implementation state
 
-The current `v0.1` implementation exists under:
+The current `v0.2` implementation exists under:
 
 - `implementation/src/utils/basin_visualize.py`
 - `implementation/src/utils/install_visualization_assets.py`
@@ -75,6 +75,13 @@ Implemented behavior:
 - active-event focus pulse
 - temporal ghosting
 - time-aware node radius based on visible incident edges
+- status aura layer for accepted, mixed, blocker, recorded, and other statuses
+- semantic `visual_status` derivation from artifact outcome language for aura
+  coloring, while preserving source `status`
+- selected-node direct-neighborhood highlighting
+- artifact search across ids, paths, kind, status, agent, basin path, and tags
+- kind and status filters
+- generated metadata marker `visualization_version: "0.2"`
 
 Current local smoke output:
 
@@ -107,7 +114,7 @@ Current validation coverage:
 Current validation limit:
 
 - browser rendering behavior is inspected manually in the generated HTML
-- automated browser/canvas testing is intentionally not part of `v0.1`
+- automated browser/canvas testing is intentionally not part of `v0.2`
 
 ## Visualization program
 
@@ -450,6 +457,28 @@ Interpretation boundary:
 Dynamic-geometry overlays should be opt-in because they can visually dominate
 ordinary lineage structure.
 
+### Derived Visual Status
+
+The visualization may derive a separate `visual_status` field for display when
+the source graph node status is too coarse to make aura coloring useful.
+
+Rules:
+
+- source `status` must remain present and unchanged
+- `visual_status` must be marked as derived when it comes from artifact text or
+  filename/path evidence
+- derivation may use explicit outcome phrases such as validation polarity,
+  returnability result, accepted-after-repair verdicts, and promotion readiness
+  state
+- derivation must be conservative and explainable through a short basis string
+- derived visual status is an inspection aid only, not a protocol truth claim
+
+Use case:
+
+- make accepted, mixed-positive, repaired, not-ready, blocker, review, and
+  promotion-ready regions visible even when graph registries only say
+  `recorded` or `in-use`
+
 ## Event-stream model
 
 The visualization should be able to render a basin as a sequence of events, not
@@ -577,15 +606,27 @@ Expected controls over time:
 - show selected-node neighborhood
 - export current view as SVG or HTML, when practical
 
-`v0.1` should include only the controls required to inspect the first lineage
-graph:
+`v0.1` includes only the controls required to inspect the first animated
+lineage graph:
 
 - pan and zoom
 - node hover tooltips
 - click-to-pin or click-to-show details
 - history scroller or event slider
 - play, pause, step forward, and step backward
-- basic kind filtering if cheap
+
+`v0.2` turns the same generated HTML into a more practical inspection surface:
+
+- search by filename/path, id, status, agent, basin path, or tags
+- kind filters
+- visual-status filters
+- selected-node direct-neighborhood highlighting
+- status auras that keep artifact kind color separate from acceptance or
+  tension state
+- derived visual status so auras are meaningful when graph registries only
+  expose coarse states such as `recorded` and `in-use`
+- no separate CLI visualization-version selector unless a future version breaks
+  the current generated-file contract
 
 ## Version and release cadence
 
@@ -605,35 +646,43 @@ So `v0.1` should not be a thin proof-of-machinery. It should be a complete
 animated lineage-inspection experience for one graph family. Future versions
 should be larger usage-driven additions, not one small mechanism at a time.
 
-Possible usage-driven releases:
+Usage-driven releases:
 
 - `v0.1`
   - Artifact Lineage Graph
   - animated lineage inspection, not only a static graph
   - event stream derived from current graph and iteration evidence
-- history scroller with play, pause, step, and jump controls
-- replay mode toggle:
-  - Context mode
-  - Growth mode
-- basic node and edge birth animation
-- time-aware node radius:
-  - nodes start small when they appear
-  - nodes grow as their incident edges appear
-  - final radius still reflects structural degree/citation centrality
-- basic focus pulse for the active event
-- basic temporal ghosting so current work is more visible than older context
+  - history scroller with play, pause, step, and jump controls
+  - replay mode toggle:
+    - Context mode
+    - Growth mode
+  - basic node and edge birth animation
+  - time-aware node radius:
+    - nodes start small when they appear
+    - nodes grow as their incident edges appear
+    - final radius still reflects structural degree/citation centrality
+  - basic focus pulse for the active event
+  - basic temporal ghosting so current work is more visible than older context
   - Python stdlib extractor
   - generated HTML
   - local D3 dependency only
   - no `npm`
   - no graph mutation
 - `v0.2`
-  - only if `v0.1` usage shows these are needed
-  - improved stable layout
-  - richer tooltips
-  - better event reconstruction from iteration notes
-  - branch-aware replay controls
-  - optional action particles
+  - justified by first visual review of the V5 scoping smoke output:
+    animation and growth mode are useful, but dense graphs need direct
+    navigation and semantic filtering
+  - same CLI and same lineage graph family
+  - generated HTML marks `visualization_version: "0.2"`
+  - selected-node neighborhood highlighting
+  - kind filtering
+  - visual-status filtering
+  - artifact search with first-match pan/zoom
+  - consensus/status auras
+  - conservative semantic `visual_status` extraction from artifact Markdown
+    outcome phrases
+  - no dynamic-geometry overlay yet
+  - no edge bundling yet
 - `v0.3`
   - only if the next needed view is clear from use
   - refinement depth tree or constraint tightening graph
@@ -712,9 +761,61 @@ This ceiling is meant to prevent the visualization effort from becoming a long
 term project while still making the first result useful enough to inspect real
 basin history.
 
+## Coherent release boundary for v0.2
+
+`v0.2` is an inspection upgrade over the same animated lineage graph. It should
+make the generated output useful on dense real basin families without changing
+the repository contract or turning visualization into a separate product.
+
+The goal is:
+
+- one generated HTML surface that can be replayed by another clone
+- better navigation through dense artifact history
+- semantic inspection without implying protocol authority
+- no CLI mode split until a future version has incompatible behavior
+
+`v0.2` must include:
+
+- [x] generated metadata field `visualization_version: "0.2"`
+- [x] same command shape as `v0.1`; no required `--visualization-version`
+- [x] selected-node neighborhood highlighting
+- [x] kind filters
+- [x] visual-status filters
+- [x] artifact search across ids, paths, kind, status, agent, basin path, and
+  tags
+- [x] first visible search match can be centered with the search action
+- [x] consensus/status auras behind nodes
+- [x] semantic `visual_status` layer for aura coloring when source graph status
+  is only `recorded` or `in-use`
+- [x] source `status` is preserved separately from derived `visual_status`
+- [x] filters, search, replay mode, and time-aware radius compose without
+  changing source graph data
+- [x] generated HTML remains portable and contains no absolute local paths
+- [x] unit tests cover generated v0.2 markers
+- [ ] manual browser review of the regenerated V5 smoke output
+
+`v0.2` must not include:
+
+- dynamic-geometry overlay
+- edge bundling
+- action particles
+- branch-aware replay controls
+- a new graph family
+- web server, npm, bundler, or packaged application
+- promotion of visual metrics into protocol claims
+
+Deferred candidates:
+
+- dynamic-geometry overlay if `budget`, `weight`, and transfer fields become
+  common enough to inspect visually
+- edge bundling if visual density remains the main inspection blocker after
+  filters and neighborhood highlighting
+- branch-aware replay if users inspect cross-basin ancestry more than local
+  artifact neighborhoods
+
 ## Core decision
 
-`v0.1` should introduce a new implementation-local utility:
+The visualization program uses one implementation-local utility:
 
 - `basin_visualize.py`
 

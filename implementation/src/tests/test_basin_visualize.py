@@ -67,6 +67,7 @@ class BasinVisualizeTests(unittest.TestCase):
 
         data = self.visualize.normalize_basin_family(basin)
 
+        self.assertEqual(data["metadata"]["visualization_version"], "0.2")
         self.assertEqual(data["metadata"]["graph_count"], 1)
         self.assertEqual(data["metadata"]["node_count"], 3)
         self.assertEqual(data["metadata"]["edge_count"], 1)
@@ -108,6 +109,43 @@ class BasinVisualizeTests(unittest.TestCase):
         derived = [edge for edge in data["edges"] if edge["type"] == "expands-to"]
         self.assertEqual(len(derived), 1)
         self.assertEqual(data["metadata"]["derived_edge_count"], 1)
+
+    def test_derives_visual_status_from_artifact_text_without_mutating_source_status(self) -> None:
+        basin = self.root / "basin"
+        _write(
+            basin / "artifact-space" / "validation-mixed.md",
+            "# Validation\n\n**Status:** Recorded\n\n- validation polarity: mixed-positive\n",
+        )
+        _write(
+            basin / "artifact-space" / "interpretation-ready.md",
+            "# Interpretation\n\nCurrent readiness state:\n\n```text\nready_for_protocols_v5_implementation\n```\n",
+        )
+        _write(
+            basin / "artifact-space" / "interpretation-repaired.md",
+            "# Interpretation\n\nThe review verdict was:\n\n```text\naccepted_after_small_repair\n```\n",
+        )
+        _write_graph(
+            basin / "artifact-space" / "graph.json",
+            basin_id="basin",
+            nodes=[
+                {"id": "validation:mixed", "kind": "validation", "path": "artifact-space/validation-mixed.md", "status": "recorded"},
+                {"id": "interpretation:ready", "kind": "interpretation", "path": "artifact-space/interpretation-ready.md", "status": "recorded"},
+                {"id": "interpretation:repaired", "kind": "interpretation", "path": "artifact-space/interpretation-repaired.md", "status": "recorded"},
+            ],
+            edges=[],
+        )
+
+        data = self.visualize.normalize_basin_family(basin)
+
+        by_id = {node["original_id"]: node for node in data["nodes"]}
+        self.assertEqual(by_id["validation:mixed"]["status"], "recorded")
+        self.assertEqual(by_id["validation:mixed"]["visual_status"], "mixed-positive")
+        self.assertTrue(by_id["validation:mixed"]["visual_status_derived"])
+        self.assertEqual(by_id["interpretation:ready"]["visual_status"], "promotion-ready")
+        self.assertEqual(by_id["interpretation:repaired"]["visual_status"], "repaired")
+        self.assertEqual(data["metadata"]["visual_status_counts"]["mixed-positive"], 1)
+        self.assertEqual(data["metadata"]["visual_status_counts"]["promotion-ready"], 1)
+        self.assertEqual(data["metadata"]["visual_status_counts"]["repaired"], 1)
 
     def test_iteration_output_fallback_is_recorded_in_event_metadata(self) -> None:
         basin = self.root / "basin"
@@ -180,10 +218,25 @@ class BasinVisualizeTests(unittest.TestCase):
         self.assertIn('id="play-button"', text)
         self.assertIn('id="context-mode-button"', text)
         self.assertIn('id="growth-mode-button"', text)
+        self.assertIn('id="artifact-search"', text)
+        self.assertIn('id="kind-filters"', text)
+        self.assertIn('id="status-filters"', text)
+        self.assertIn('id="reset-filters-button"', text)
+        self.assertIn('"visualization_version":"0.2"', text)
         self.assertIn('min="-1"', text)
         self.assertIn('let replayMode = "context"', text)
         self.assertIn('setReplayMode("growth")', text)
         self.assertIn('setSequence(-1)', text)
+        self.assertIn('function renderFilterControls', text)
+        self.assertIn('function selectNode', text)
+        self.assertIn('function updateSearch', text)
+        self.assertIn('function searchActive', text)
+        self.assertIn('function statusAuraColor', text)
+        self.assertIn('function visualStatus', text)
+        self.assertIn('visual status:', text)
+        self.assertIn('visual_status', text)
+        self.assertIn('.attr("class", "status-aura")', text)
+        self.assertIn('neighborsById', text)
         self.assertIn('.style("opacity", d => nodeOpacity(d))', text)
         self.assertIn('.style("stroke-opacity", d => linkOpacity(d))', text)
         self.assertIn("function visibleDegree(d)", text)
