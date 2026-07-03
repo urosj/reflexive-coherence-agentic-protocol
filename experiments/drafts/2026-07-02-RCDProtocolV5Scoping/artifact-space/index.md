@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 79
-- graph edges: 147
-- artifact nodes: 73
+- graph nodes: 80
+- graph edges: 149
+- artifact nodes: 74
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -44,6 +44,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-original-questions-checkpoint-codex` -> `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex` -> `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
+- `interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex` -> `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
 - `proposal:proposal-rcd-protocol-v5-scope-codex` -> `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
 - `proposal:proposal-v5-adoption-friction-and-guidance-codex` -> `artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md`
 - `proposal:proposal-v5-compact-runner-guide-prototype-codex` -> `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
@@ -106,7 +107,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-37.md`
+- `../iteration-38.md`
 - `graph.json`
 
 ## Open next steps

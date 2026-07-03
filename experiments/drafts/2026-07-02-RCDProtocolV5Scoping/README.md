@@ -154,6 +154,15 @@ The current best interpretation is:
   re-entry, bare-metadata failure, and `next_allowed_action`, but does not prove
   v5 readiness, pressure robustness, live usability, or public-evidence
   readiness;
+- RCD Agentic Guide fit review now exists under promotion readiness and accepts
+  guide fit as comparative design-fit evidence: no inexpressible essential
+  guide gap was found, but future candidate `v5` text must carry an RCD route
+  mini-card, scaffolded-vs-native examples, support-debt terms, high-stakes
+  boundary examples, facilitation-dependency warnings, artifact-capture
+  correction, and ordinary-language entry;
+- parent scoping has now incorporated scaffold self-review and RCD guide-fit
+  evidence together: they support draftability and replay design, not
+  promotion;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -364,6 +373,17 @@ The current best interpretation is:
 - `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
   - accepts the scaffold history map as bounded evidence input
   - says scaffold history can guide replay design but cannot replace replay
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5RcdAgenticGuideFitReview/artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md`
+  - accepts RCD Agentic Guide fit as comparative design-fit evidence
+  - finds no inexpressible essential guide gap
+  - adds candidate-draft requirements for RCD placement, scaffolded-vs-native
+    claims, support debt, high-stakes boundaries, facilitation dependency,
+    artifact-capture correction, and ordinary-language entry
+- `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
+  - incorporates scaffold self-review and RCD guide-fit review into parent
+    scoping
+  - keeps both as draftability/replay-design evidence rather than promotion
+    evidence
 
 ## Active Refinement
 
@@ -433,11 +453,13 @@ The current best interpretation is:
   - has repaired readiness gates accepted by targeted recheck
   - has a validated experiment-local promotion plan
   - has cross-reference to scaffold bootstrapping self-review
+  - has RCD Agentic Guide fit review accepted as comparative design-fit
+    evidence with no inexpressible essential guide gap
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
-    self-review accepted as bounded evidence input; promotion evidence still
-    absent
-  - next move is parent scoping incorporation or an experiment-local replay
-    evidence pass, not protocol creation
+    self-review accepted as bounded evidence input; RCD guide fit accepted as
+    comparative design-fit evidence; promotion evidence still absent
+  - next move is an experiment-local candidate draft or replay evidence pass,
+    not protocol creation
 
 Current guided-usability handoff:
 
@@ -475,6 +497,8 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5RcdAgenticGuideFitReview/artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -486,8 +510,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Should the promotion-plan and scaffold self-review results be incorporated
-   into a parent-facing interpretation next?
-2. Should the next executable move be a replay evidence pass before any
+1. Should the next executable move be a replay evidence pass before any
    candidate draft?
-3. Which scaffold findings should become explicit replay requirements?
+2. Which scaffold and RCD guide-fit findings should become explicit replay
+   requirements?
+3. Should an experiment-local candidate draft be opened now, or only after the
+   replay evidence pass?

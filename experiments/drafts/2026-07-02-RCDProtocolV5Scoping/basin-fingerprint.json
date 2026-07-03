@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 37,
+  "iterations_run": 38,
   "counts": {
-    "iterations": 37,
+    "iterations": 38,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 13
+    "interpretations": 14
   },
   "active_identities": [
     "Qingxu",
@@ -194,7 +194,12 @@
     "Seven-role validation accepts the experiment-local packet as the current v5 packet surface after guided-learning repair; optional hardening remains separate from promotion-readiness.",
     "Parent scoping now has a parent-facing interpretation incorporating the accepted packet result without creating protocols/v5.",
     "Parent scoping now incorporates bounded packet hardening: boundary examples, one-page runner card, and enum coverage accepted positive; guided human-content simulation accepted mixed-positive simulated evidence; evidence remains single-identity-weak.",
-    "The V5PromotionReadiness refinement is open with a gates proposal that treats the current packet as promotion-candidate, not promotion-ready."
+    "The V5PromotionReadiness refinement is open with a gates proposal that treats the current packet as promotion-candidate, not promotion-ready.",
+    "Promotion-readiness gates have been repaired and accepted by targeted recheck as the current gate set.",
+    "The experiment-local promotion plan has been validated and accepted as a planning surface, not promotion evidence.",
+    "Scaffold bootstrapping self-review is accepted as bounded process evidence for replay design and promotion planning.",
+    "RCD Agentic Guide fit review is accepted as comparative design-fit evidence; no inexpressible essential guide gap was found.",
+    "Parent scoping now incorporates scaffold self-review and RCD guide-fit review without creating protocols/v5."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -213,12 +218,14 @@
     "accepted-experiment-packet-vs-promotion-readiness",
     "single-identity-hardening-evidence-vs-promotion-readiness",
     "simulated-guided-session-vs-live-use-evidence",
-    "promotion-readiness-gates-vs-premature-protocol-creation"
+    "promotion-readiness-gates-vs-premature-protocol-creation",
+    "comparative-design-fit-vs-promotion-evidence",
+    "candidate-draft-vs-replay-first"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping incorporates the accepted experiment-local v5 packet and its bounded hardening results; promotion-readiness gates are now proposed but unvalidated.",
-    "stopping_reason": "Promotion-readiness review has started, but no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Validate refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md."
+    "most_recent_validated_direction": "Parent scoping now incorporates accepted readiness gates, accepted experiment-local promotion plan, scaffold bootstrapping self-review, and RCD Agentic Guide fit review. These support experiment-local draftability and replay design, not protocols/v5 promotion.",
+    "stopping_reason": "Parent-facing incorporation is complete; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Choose between an experiment-local candidate draft or an experiment-local replay evidence pass covering selector entry, first session, boundary behavior, pressure behavior, and transition coverage."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -280,7 +287,12 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md",
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md",
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
-      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
+      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md",
+      "refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
+      "refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
+      "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md",
+      "refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5RcdAgenticGuideFitReview/artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
@@ -355,6 +367,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling, first usable v5 protocol-pocket proposal drafted, seven-role validation accepting its direction, loop-order repair applied, targeted recheck accepting the repaired proposal as stable experimental low-context runnable guidance, seven-role validation accepting the experiment-local packet after guided-learning repair, parent incorporation of that packet result, parent incorporation of bounded packet hardening, and promotion-readiness gates proposal drafted; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, and RCD Agentic Guide fit incorporated as comparative design-fit evidence; promotion evidence remains absent and protocols/v5 is not created"
   }
 }
