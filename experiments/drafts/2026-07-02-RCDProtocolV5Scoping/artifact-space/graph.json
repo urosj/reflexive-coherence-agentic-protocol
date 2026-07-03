@@ -489,6 +489,78 @@
       "status": "in-use",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1049,6 +1121,96 @@
       "target": "basin:2026-07-02-RCDProtocolV5Scoping",
       "type": "refines",
       "weight": 1.0
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1058,7 +1220,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T22:24:58Z",
-    "last_cli_write_epoch": 1783031098.2899098
+    "last_cli_write": "2026-07-02T23:52:35Z",
+    "last_cli_write_epoch": 1783036355.2734797
   }
 }

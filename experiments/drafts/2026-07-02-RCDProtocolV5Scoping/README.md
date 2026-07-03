@@ -113,6 +113,10 @@ The current best interpretation is:
   required before stable minimum-guide acceptance;
 - repaired guide replay now accepts the first runnable guide as a stable
   minimum-guide prototype inside the experiment ceiling;
+- the first usable `v5` protocol-pocket proposal now exists in the parent
+  scoping basin; it reuses the repaired guide card, route set, four-field
+  record floor, triggered fields, and timing rule without promoting
+  `protocols/v5`;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -247,6 +251,19 @@ The current best interpretation is:
     experiment ceiling
   - recommends a first usable `v5` protocol-pocket proposal in the experiment
     area, not promoted `protocols/v5`
+- `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
+  - records the first usable parent `v5` protocol-pocket proposal
+  - reuses the repaired guide card, route set, four-field record floor,
+    triggered fields, and timing rule
+  - keeps `foreground_axis`, `execution_route`, and `route_reason` as
+    triggered route-preservation fields rather than a global `placement` field
+- `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+  - records seven-role validation of the first usable pocket proposal
+  - accepts the proposal direction
+  - requires narrow loop-order repair before stable low-context runnable
+    guidance
+  - keeps the claim below final `v5`, selector guidance, schema, UI, template,
+    or `protocols/v5` promotion
 
 ## Active Refinement
 
@@ -325,6 +342,7 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
@@ -334,9 +352,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. What is the smallest first usable `v5` protocol-pocket proposal that can
-   reuse the repaired guide without promoting `protocols/v5`?
-2. Which guide details belong in protocol text, and which should remain
-   runner-side reference?
-3. Does the first usable proposal need examples for every route, or only enough
-   examples to preserve the timing and trigger-field invariants?
+1. Can the loop-order repair remove the last ask-before-precedence failure
+   mode without making the pocket heavier?
+2. Can the no-question branch stay conversational rather than becoming another
+   intake condition?
+3. Which tiny examples are enough for repair without turning the proposal into
+   a template library?
