@@ -146,20 +146,20 @@ and what gate must pass before creating protocol files.
     review gate and accepting the repaired draft for promotion planning
   - candidate public wording review accepts the selector wording and README
     claim ceiling after small repair
-  - still leaves stable selector installation approval, maintenance/drift
-    ownership, and independent observation or waiver policy open before
-    implementation authorization
+  - selector-entry approval accepts the experiment-local replay path from
+    repaired selector wording to runner card to one bounded first move
+  - maintenance/drift ownership and another live session are no longer
+    pre-implementation blockers by maintainer/steward decision
+  - still leaves stable selector installation approval and final implementation
+    authorization open
   - remains experiment-local and does not create `protocols/v5`
 
 ## Open Questions
 
 1. Who should approve stable selector installation and exact selector diffs?
-2. Who owns maintenance/drift checks after any promotion?
-3. Who can independently observe or review the next live guided-human session,
-   or what waiver policy is acceptable?
-4. Should ecological/domain review be sought for the pasture patch-role
+2. Should ecological/domain review be sought for the pasture patch-role
    artifact?
-5. What exact decision artifact is required to move from
+3. What exact decision artifact is required to move from
    `accepted_for_promotion_planning` to
    `ready_for_protocols_v5_implementation`?
 
@@ -167,6 +167,6 @@ and what gate must pass before creating protocol files.
 
 Prepare an experiment-local implementation-authorization review packet focused
 on the remaining blockers: stable selector installation approval and exact
-diffs, maintenance/drift ownership, independent observation requirement or
-waiver policy, and final promotion decision vocabulary. Current evidence is
-accepted for promotion planning but still does not create `protocols/v5`.
+diffs, link/path checks for future promoted file locations, and final promotion
+decision vocabulary. Current evidence is accepted for promotion planning but
+still does not create `protocols/v5`.

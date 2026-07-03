@@ -88,8 +88,10 @@ The supporting reasons are:
 
 The review explicitly keeps these blockers open:
 
-- public wording review;
-- selector-entry approval;
+- public wording review, since resolved by later public wording review after
+  small repair;
+- selector-entry approval, since resolved by later experiment-local
+  selector-entry replay-path approval;
 - maintenance/drift ownership assignment;
 - independent observation or externally witnessed/live guided-human evidence;
 - explicit decision not to treat the review alone as implementation

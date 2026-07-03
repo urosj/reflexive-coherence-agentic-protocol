@@ -22,9 +22,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 9,
+  "iterations_run": 11,
   "counts": {
-    "iterations": 9,
+    "iterations": 11,
     "proposals": 2,
     "implementations": 1,
     "validations": 12,
@@ -51,7 +51,9 @@
     "Repaired selector-entry, first-session, boundary, pressure, transition, and invalid-enum replay passed under the experiment-local ceiling.",
     "The user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
     "Public wording repair has been applied to the implementation-plan selector wording: decide became pick.",
-    "Stable selector installation approval, maintenance/drift ownership, and independent observation remain open before implementation authorization.",
+    "Selector-entry replay-path approval now exists in the candidate-surface line for the path from repaired selector wording to runner card to one bounded first move.",
+    "Maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
+    "Stable selector installation approval and final implementation authorization remain open.",
     "The basin keeps protocols/v5 uncreated and treats the repaired draft as planning input only."
   ],
   "active_tension_basins": [
@@ -59,14 +61,14 @@
     "lightweight-runner-vs-specification-weight",
     "implementation-plan-vs-implementation-authorization",
     "selector-wording-vs-non-replacement-claim",
-    "live-session-evidence-vs-independent-review",
+    "future-live-session-refinement-vs-preimplementation-blocker",
     "review-positive-draft-vs-implementation-authorization",
     "draftable-but-not-promotable"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed replay and user-supplied review, and its selector wording now carries the public-wording repair; it is accepted for promotion planning but not implementation authorization.",
-    "stopping_reason": "Seven-role validation, small repair, repaired replay, human/maintainer review, and public wording repair are complete; stable selector installation approval, maintenance/drift ownership, and independent observation remain open; no protocols/v5 files, selector diffs, or public protocol claims were created.",
-    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation, maintenance/drift ownership, independent observation or waiver policy, and final promotion decision."
+    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed replay and user-supplied review, its selector wording carries the public-wording repair, selector-entry replay-path approval exists in the candidate line, and maintenance/additional live-session gates are removed for current implementation authorization.",
+    "stopping_reason": "Seven-role validation, small repair, repaired replay, human/maintainer review, public wording repair, selector-entry replay-path approval, and maintenance/live-session gating decision are complete; stable selector installation approval remains open; no protocols/v5 files, selector diffs, or public protocol claims were created.",
+    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation and exact diffs, link/path checks for future promoted file locations, and final promotion decision."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -84,7 +86,7 @@
       "artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted_for_promotion_planning; human_maintainer_review_gate_satisfied; public_wording_repair_applied; stable_selector_installation_maintenance_observation_gates_open; not_ready_for_protocols_v5_implementation; protocols/v5_uncreated"
+    "current_acceptance_state": "accepted_for_promotion_planning; human_maintainer_review_gate_satisfied; public_wording_repair_applied; selector_entry_replay_path_approved_experiment_local; maintenance_and_additional_live_session_not_blocking; stable_selector_installation_open; final_implementation_authorization_open; protocols/v5_uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

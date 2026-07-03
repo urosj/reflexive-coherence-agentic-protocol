@@ -508,12 +508,16 @@ separate review.
 
 Before promotion, v5 still requires:
 
-- explicit human or maintainer review;
-- public wording review;
-- selector-entry review;
-- maintenance and drift ownership;
+- stable selector installation approval and exact diffs;
 - final route/action invariant check;
 - decision artifact authorizing a separate implementation move.
+
+Current promotion-planning evidence has already recorded human/maintainer
+review, public wording review after small repair, and experiment-local
+selector-entry replay-path approval. Maintenance/drift ownership and another
+live session are not current pre-implementation blockers by maintainer/steward
+decision. Those approvals do not authorize stable selector installation or
+`protocols/v5` creation.
 
 ### 17. Likely Validation Questions
 

@@ -13,6 +13,13 @@ Record the new parent-facing state after `V5PromotionReadiness` incorporated
 the supplied review of the repaired draft v5 specification and implementation
 plan.
 
+**Supersession note:** this artifact records the state before public wording,
+selector-entry, and maintenance/observation gating updates. Current gating
+status is superseded by
+`interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex`:
+maintenance/drift ownership and another live or independent session are no
+longer pre-implementation blockers.
+
 ## Interpretation
 
 ### 1. What changed

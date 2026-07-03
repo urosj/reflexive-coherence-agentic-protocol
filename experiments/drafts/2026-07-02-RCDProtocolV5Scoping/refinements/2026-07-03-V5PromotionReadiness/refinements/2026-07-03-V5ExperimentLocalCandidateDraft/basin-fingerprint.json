@@ -20,13 +20,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 6,
+  "iterations_run": 7,
   "counts": {
-    "iterations": 6,
+    "iterations": 7,
     "proposals": 0,
     "implementations": 2,
-    "validations": 12,
-    "interpretations": 5
+    "validations": 13,
+    "interpretations": 6
   },
   "active_identities": [
     "Qingxu",
@@ -43,7 +43,9 @@
     "A guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair.",
     "A live guided-human farm session produced a pasture patch-role artifact and accepted handoff-clarity repair under the live-trace ceiling.",
     "Public wording review accepted the candidate selector wording and README claim ceiling after small repair.",
-    "The public wording repair has been applied: selector wording uses pick the smallest adequate route, and the README starts with a plain-language experiment-local warning."
+    "The public wording repair has been applied: selector wording uses pick the smallest adequate route, and the README starts with a plain-language experiment-local warning.",
+    "Selector-entry approval accepts the experiment-local path from repaired selector wording to runner card to one bounded first move.",
+    "Maintainer/steward gating decision records that maintenance/drift ownership and another live session are not pre-implementation blockers."
   ],
   "active_tension_basins": [
     "candidate-draft-vs-protocol-promotion",
@@ -54,12 +56,14 @@
     "live-human-trace-vs-independent-observation",
     "pasture-artifact-usefulness-vs-ecological-validation",
     "handoff-clarity-repair-vs-guide-surface-update",
-    "public-wording-accepted-vs-stable-selector-installation"
+    "public-wording-accepted-vs-stable-selector-installation",
+    "selector-entry-approved-vs-stable-selector-installation",
+    "maintenance-observation-not-blocking-vs-future-refinement"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Candidate surfaces are replay-positive, simulated guided-session positive, live guided-human trace positive after handoff repair, and public wording review positive after small repair.",
-    "stopping_reason": "Candidate replay, simulated session, live trace, public wording review, and public wording repair are recorded; no protocols/v5 files, stable selector installation, independent-observer claims, maintainer ownership claims, or promotion claims were created.",
-    "next_move_if_reopened": "Pursue stable selector installation approval, maintenance/drift ownership, independent observation or waiver policy, and ecological/domain review of the pasture artifact if used as evidence."
+    "most_recent_validated_direction": "Candidate surfaces are replay-positive, simulated guided-session positive, live guided-human trace positive after handoff repair, public wording review positive after small repair, selector-entry replay path approved under the experiment ceiling, and maintenance/additional live-session gates removed for current implementation authorization.",
+    "stopping_reason": "Candidate replay, simulated session, live trace, public wording review, public wording repair, selector-entry approval, and maintenance/live-session gating decision are recorded; no protocols/v5 files, stable selector installation, or promotion claims were created.",
+    "next_move_if_reopened": "Pursue stable selector installation approval, exact selector/protocol diffs, link/path checks for future promoted file locations, and final implementation authorization."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -80,10 +84,12 @@
       "artifact-space/interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex.md",
       "artifact-space/validation-v5-candidate-public-wording-review-user-supplied-review.md",
       "artifact-space/implementation-v5-candidate-public-wording-small-repair-codex.md",
-      "artifact-space/interpretation-v5-candidate-public-wording-review-repair-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-v5-candidate-public-wording-review-repair-synthesis-consensus-steward.md",
+      "artifact-space/validation-v5-candidate-selector-entry-approval-user-supplied-review.md",
+      "artifact-space/interpretation-v5-candidate-selector-entry-approval-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "candidate_surfaces_replay_positive; guided_session_simulation_positive_after_transcript_repair; live_guided_human_session_with_trace_positive_after_handoff_repair; public_wording_review_satisfied_after_small_repair; stable_selector_installation_unapproved; maintenance_drift_ownership_open; independent_observation_or_waiver_open; not_promotable"
+    "current_acceptance_state": "candidate_surfaces_replay_positive; guided_session_simulation_positive_after_transcript_repair; live_guided_human_session_with_trace_positive_after_handoff_repair; public_wording_review_satisfied_after_small_repair; selector_entry_replay_path_approved_experiment_local; maintenance_and_additional_live_session_not_blocking; stable_selector_installation_unapproved; final_implementation_authorization_open; not_promotable"
   },
   "regime_trace": {
     "parent_regime": "0.1",

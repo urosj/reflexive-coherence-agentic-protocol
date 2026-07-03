@@ -22,6 +22,10 @@ human/maintainer review is now satisfied for promotion planning, while public
 wording approval, selector-entry approval, maintenance/drift ownership, and
 independent observation remain open.
 
+It is further superseded for current gating status by the promotion-readiness
+maintenance/observation gating synthesis: maintenance/drift ownership and
+another live or independent session are no longer pre-implementation blockers.
+
 ## Interpretation
 
 ### 1. What changed

@@ -12,6 +12,7 @@ Use these labels:
 simulated_role_lens
 comparative_design_fit
 low_context_agent_replay
+selector_entry_approval
 externally_observed_guided_human
 live_guided_human
 human_maintainer_review
@@ -25,14 +26,14 @@ agreement can support draftability, not publication.
 
 | Gate | Current state | Evidence | Missing before promotion |
 | --- | --- | --- | --- |
-| Gate A: protocol identity | partially satisfied | Packet, readiness gates, and this candidate say placement/routing/cultivation, not replacement. | Selector-facing wording review. |
-| Gate B: minimal surface | partially satisfied | Candidate file set exists here. | Validation that file set is sufficient and not too heavy. |
-| Gate C: first-action learnability | not satisfied for promotion | Runner card and prior low-context prototype work. | Selector-to-runner-card replay, first-session learner trace, live or externally observed guided-human evidence. |
-| Gate D: transition and record invariants | partially satisfied | Closed route/action enums and record floor are drafted. | Replay over all `next_allowed_action` values and invalid enum rejection. |
-| Gate E: boundary and safety behavior | not satisfied for promotion | Boundary examples are drafted. | Observed replay for refusal, redirect, hidden context, handoff, closure, escalation, and pressure. |
-| Gate F: public-evidence and institutional claim ceiling | public wording satisfied after small repair; not promotion-complete | Claim ceilings are explicit in candidate files, and public wording review accepted the selector/README ceiling after repair. | Final promotion decision still requires stable installation authorization and ownership. |
-| Gate G: repository rollout and selector entry | selector wording review satisfied; rollout not satisfied | Candidate files exist in experiment area only, selector wording review found low default-protocol risk, and selector-entry replay exists. | Exact selector diffs, link/path checks, ownership, drift checks, and stable selector installation approval. |
-| Gate H: evidence strength and decision separation | partially satisfied | Evidence labels separate role/design fit from promotion evidence. | Independent validation, human/maintainer review, live or externally observed evidence. |
+| Gate A: protocol identity | satisfied for promotion planning; not promotion-complete | Packet, readiness gates, and this candidate say placement/routing/cultivation, not replacement. Public wording review preserves non-replacement. | Final promotion decision and stable installation authorization. |
+| Gate B: minimal surface | satisfied for promotion planning; not promotion-complete | Candidate file set exists here and targeted validation/replay found no blocker repair. | Stable installation authorization and link/path checks. |
+| Gate C: first-action learnability | selector-entry path approved for experiment-local replay; not promotion-complete | Runner card, low-context replay, first-session replay, public wording repair, selector-entry approval review, and prior live guided-human trace. | Stable installation authorization. |
+| Gate D: transition and record invariants | satisfied for promotion planning; not promotion-complete | Closed route/action enums, record floor, transition coverage replay, and invalid enum rejection. | Stable installation authorization and any later implementation checks. |
+| Gate E: boundary and safety behavior | satisfied for promotion planning; not promotion-complete | Boundary behavior replay, pressure behavior replay, hard-stop/redirect/handoff history, boundary examples, and prior live guided-human trace. | Future live sessions may refine behavior but are not required before current implementation authorization. |
+| Gate F: public-evidence and institutional claim ceiling | public wording satisfied after small repair; not promotion-complete | Claim ceilings are explicit in candidate files, and public wording review accepted the selector/README ceiling after repair. | Final promotion decision still requires stable installation authorization. |
+| Gate G: repository rollout and selector entry | selector-entry replay path approved; rollout not satisfied | Candidate files exist in experiment area only; selector wording review found low default-protocol risk; selector-entry replay path is approved. | Exact selector diffs, link/path checks, and stable selector installation approval. |
+| Gate H: evidence strength and decision separation | satisfied for current implementation-authorization planning; not final public proof | Evidence labels separate role/design fit from promotion evidence; human/maintainer review, public wording review, selector-entry approval, and live guided-human trace exist in the readiness chain. | Future live sessions and maintenance refinements continue after implementation if authorized. |
 
 ## Accepted Draftability Evidence
 
@@ -44,23 +45,22 @@ agreement can support draftability, not publication.
 - Scaffold bootstrapping self-review accepted as bounded process evidence.
 - RCD Agentic Guide fit accepted as comparative design-fit evidence with no
   inexpressible essential guide gap.
+- Candidate-surface validation and replay accepted for selector entry, first
+  session, boundary behavior, pressure behavior, transition coverage, and
+  invalid enum rejection.
+- Public wording review accepted the selector wording and README claim ceiling
+  after small repair.
+- Selector-entry approval accepted the path from repaired selector wording to
+  runner card to one bounded first move.
 
 ## Still Missing
 
-- Selector-entry replay from candidate selector wording to `runner-card.md`.
-- First-session learner trace from `runner-card.md` alone.
-- Boundary behavior replay.
-- Pressure behavior replay.
-- Transition coverage replay for:
-  - `ask_one`
-  - `continue_light`
-  - `preserve_only`
-  - `handoff_only`
-  - `escalate`
-  - `closed`
-- Invalid route/action rejection check.
-- Maintenance owner and drift checklist.
-- Live or externally observed guided-human evidence.
+- Stable selector installation approval and exact selector diffs.
+- Link/path checks for any future promoted file locations.
+
+Maintenance/drift ownership and another live or independent session are no
+longer pre-implementation blockers by maintainer/steward decision. They remain
+future refinement and upkeep concerns.
 
 ## Public Wording Review Update
 
@@ -73,6 +73,29 @@ README claim ceiling after two small repairs:
 This satisfies public wording review for promotion planning. It does not approve
 stable selector installation, assign maintenance ownership, authorize
 `protocols/v5`, or change the experiment-local claim ceiling.
+
+## Selector-Entry Approval Update
+
+User-supplied selector-entry approval accepts the experiment-local replay path:
+
+```text
+candidate selector wording -> candidate runner card -> one bounded first move
+```
+
+This approval verifies that a low-context runner can match the selector wording,
+reach `runner-card.md`, identify the first move, and act without taxonomy
+knowledge or basin history. It does not approve stable selector installation,
+exact repository diffs, maintenance ownership, or `protocols/v5` creation.
+
+## Maintenance And Live-Session Gating Update
+
+User-supplied gating decision says maintenance/drift ownership should not block
+current implementation authorization, and another live session is not required
+before the current decision because the prior live guided-human farm session
+passed for its intended evidence role.
+
+Future live sessions and maintenance refinements remain expected, but they are
+not pre-implementation gates.
 
 ## Human Or Maintainer Review Checklist
 
@@ -88,9 +111,9 @@ Before any promotion move, review:
 - evidence classification;
 - whether evidence remains simulated, externally observed, or live.
 
-## Maintenance And Drift Checklist
+## Maintenance And Drift Notes
 
-Before any promotion implementation move, define:
+After implementation, if authorized, track:
 
 - owner or maintainer role;
 - update triggers;
@@ -106,6 +129,7 @@ Before any promotion implementation move, define:
 Do not create `protocols/v5` unless a later readiness interpretation explicitly
 authorizes a separate implementation move.
 
-Packet acceptance, candidate draft acceptance, replay success, or human review
-alone is not enough. Promotion requires the accepted gate set, replay evidence,
-human or maintainer review, and a separate promotion decision.
+Packet acceptance, candidate draft acceptance, replay success, human review,
+public wording review, or selector-entry replay-path approval alone is not
+enough. Promotion still requires stable selector installation approval and
+exact diffs plus a separate implementation-authorization decision.

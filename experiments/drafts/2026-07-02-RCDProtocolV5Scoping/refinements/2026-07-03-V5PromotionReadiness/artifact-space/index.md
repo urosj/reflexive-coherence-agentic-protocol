@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 36
-- graph edges: 60
-- artifact nodes: 32
+- graph nodes: 39
+- graph edges: 66
+- artifact nodes: 35
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 3
@@ -28,6 +28,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
 - `interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md`
+- `interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md`
@@ -35,6 +36,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md`
+- `interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
 - `interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex` -> `artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md`
@@ -46,6 +48,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-experiment-local-promotion-plan-invariant-math` -> `artifact-space/validation-v5-experiment-local-promotion-plan-invariant-math.md`
 - `validation:validation-v5-experiment-local-promotion-plan-learning-facilitator` -> `artifact-space/validation-v5-experiment-local-promotion-plan-learning-facilitator.md`
 - `validation:validation-v5-experiment-local-promotion-plan-operating-viability` -> `artifact-space/validation-v5-experiment-local-promotion-plan-operating-viability.md`
+- `validation:validation-v5-maintenance-observation-gating-decision-user-supplied-review` -> `artifact-space/validation-v5-maintenance-observation-gating-decision-user-supplied-review.md`
 - `validation:validation-v5-promotion-readiness-gates-basin-engineer` -> `artifact-space/validation-v5-promotion-readiness-gates-basin-engineer.md`
 - `validation:validation-v5-promotion-readiness-gates-conversation-ux` -> `artifact-space/validation-v5-promotion-readiness-gates-conversation-ux.md`
 - `validation:validation-v5-promotion-readiness-gates-field-sociologist` -> `artifact-space/validation-v5-promotion-readiness-gates-field-sociologist.md`
@@ -63,7 +66,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-16.md`
+- `../iteration-18.md`
 - `graph.json`
 
 ## Open next steps

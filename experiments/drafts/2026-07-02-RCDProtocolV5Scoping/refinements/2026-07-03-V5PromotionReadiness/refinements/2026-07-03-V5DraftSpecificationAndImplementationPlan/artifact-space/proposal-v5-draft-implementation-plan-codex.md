@@ -352,14 +352,15 @@ is ready.
 
 Promotion still requires:
 
-- explicit human or maintainer review;
-- public wording review;
-- selector-entry approval;
-- maintenance/drift ownership;
+- stable selector installation approval and exact diffs;
 - evidence ledger update;
 - structural validation;
 - portability scan for absolute paths;
 - separate interpretation authorizing implementation.
+
+Maintenance/drift ownership and another live session are not current
+pre-implementation blockers by maintainer/steward decision. They remain later
+refinement and upkeep concerns.
 
 Promotion decision outcomes:
 
@@ -397,8 +398,10 @@ Do not implement if:
 - source conversation preservation remains unclear;
 - pressure boundaries are weak;
 - public wording implies v5 replaces v3/v4;
-- human/maintainer review is absent;
-- selector-entry review is absent;
+- human/maintainer review is absent from the readiness chain;
+- public wording review is absent from the readiness chain;
+- selector-entry replay-path approval is absent from the readiness chain;
+- stable selector installation approval and exact diffs are absent;
 - evidence is still single-identity-only and no accepted ceiling explains that;
 - a maintainer explicitly says not to promote.
 

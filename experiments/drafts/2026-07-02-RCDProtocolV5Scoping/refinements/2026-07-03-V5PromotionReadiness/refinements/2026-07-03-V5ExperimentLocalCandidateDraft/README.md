@@ -73,16 +73,22 @@ candidate files rather than retesting the earlier packet/prototype prose.
 - the small repair has been applied: selector wording now uses `pick the
   smallest adequate route`, and the README opens with a plain-language
   experiment-local warning
+- selector-entry approval review accepts the experiment-local path from
+  repaired selector wording to runner card to one bounded first move
+- maintenance/drift ownership and another live session are no longer
+  pre-implementation blockers by maintainer/steward decision
 - current ceiling remains: `candidate_surfaces_replay_positive;
   guided_session_simulation_positive_after_transcript_repair;
   live_guided_human_session_with_trace;
   handoff_ambiguity_repaired_by_explicit_action_label;
   public_wording_review_satisfied_after_small_repair;
+  selector_entry_replay_path_approved_experiment_local;
+  maintenance_and_additional_live_session_not_blocking;
   not_promotable`
 
 ## Next Recorded Move
 
 Pursue remaining readiness blockers: stable selector installation approval,
-maintenance/drift ownership, independent observation or waiver policy, and
-ecological/domain review of the pasture artifact if that artifact is used as
-evidence. Do not create `protocols/v5`.
+exact selector/protocol diffs, link/path checks for future promoted file
+locations, and final implementation authorization. Do not create `protocols/v5`
+without that final authorization.

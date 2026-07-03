@@ -93,15 +93,8 @@
     "not replacement for v3 or v4-elegant"
   ],
   "next_required_evidence": [
-    "selector-entry replay",
-    "first-session learner trace",
-    "boundary behavior replay",
-    "pressure behavior replay",
-    "transition coverage replay",
-    "invalid enum rejection check",
-    "human or maintainer review",
-    "public wording review",
-    "maintenance and drift checklist",
-    "live or externally observed guided-human evidence before promotion"
+    "stable selector installation approval and exact diffs",
+    "link/path checks for future promoted file locations",
+    "final implementation-authorization decision"
   ]
 }

@@ -211,9 +211,13 @@ The current best interpretation is:
   and accepts the repaired draft for promotion planning;
 - public wording review accepts the candidate selector wording and README claim
   ceiling after small repair;
+- selector-entry approval accepts the experiment-local replay path from repaired
+  selector wording to runner card to one bounded first move;
+- maintenance/drift ownership and another live session are no longer
+  pre-implementation blockers by maintainer/steward decision;
 - remaining promotion blockers are stable selector installation approval,
-  maintenance/drift ownership, and independent observation or an explicit
-  waiver policy;
+  exact selector/protocol diffs, link/path checks for future promoted file
+  locations, and final implementation authorization;
 - the next move is an implementation-authorization packet inside
   `V5PromotionReadiness`, not protocol creation;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
@@ -538,8 +542,10 @@ The current best interpretation is:
     comparative design-fit evidence; candidate draft exists; candidate-surface
     validation/replay is positive; repaired draft spec/plan replay is positive;
     human/maintainer review is satisfied; public wording review is satisfied
-    after small repair; stable selector installation approval,
-    maintenance/drift ownership, and independent observation remain open
+    after small repair; selector-entry replay-path approval is satisfied under
+    the experiment ceiling; maintenance/drift ownership and another live
+    session are not current blockers; stable selector installation approval and
+    final implementation authorization remain open
   - next move is an implementation-authorization packet, not protocol creation
 
 Current guided-usability handoff:
@@ -598,10 +604,6 @@ Current parent updates and guide prototype:
 ## Open Questions
 
 1. Who should approve stable selector installation and exact selector diffs?
-2. Who owns maintenance/drift checks after any promotion?
-3. Should the next evidence move be externally observed or live guided-human
-   use of the candidate runner card, or should an explicit waiver policy be
-   accepted?
-4. What exact decision artifact is required to move from
+2. What exact decision artifact is required to move from
    `accepted_for_promotion_planning` to
    `ready_for_protocols_v5_implementation`?

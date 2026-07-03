@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 47,
+  "iterations_run": 49,
   "counts": {
-    "iterations": 47,
+    "iterations": 49,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 23
+    "interpretations": 25
   },
   "active_identities": [
     "Qingxu",
@@ -210,7 +210,9 @@
     "The surfaced draft spec/plan content passed seven-role validation after small repair and positive experiment-local replay.",
     "Root scoping now records that user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
     "Root scoping records that public wording review accepts the candidate selector wording and README claim ceiling after small repair.",
-    "Root scoping keeps protocols/v5 promotion blocked on stable selector installation approval, maintenance/drift ownership, and independent observation or waiver policy."
+    "Root scoping records that selector-entry approval accepts the experiment-local replay path from repaired selector wording to runner card to one bounded first move.",
+    "Root scoping records that maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
+    "Root scoping keeps protocols/v5 promotion blocked on stable selector installation approval, exact diffs, link/path checks, and final implementation authorization."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -236,19 +238,21 @@
     "external-witness-requirement-vs-permanent-limbo",
     "scaffold-as-debt-vs-developmental-bridge",
     "pressure-calibration-vs-over-escalation",
-    "live-human-trace-vs-independent-observation",
+    "future-live-session-refinement-vs-preimplementation-blocker",
     "handoff-label-repair-vs-public-guide-surface",
     "pasture-artifact-usefulness-vs-domain-validation",
     "draft-specification-vs-protocol-promotion",
     "implementation-plan-vs-implementation-authorization",
     "root-summary-vs-child-internal-topology",
     "planning-accepted-draft-vs-implementation-authorization",
-    "public-wording-accepted-vs-stable-selector-installation"
+    "public-wording-accepted-vs-stable-selector-installation",
+    "selector-entry-approved-vs-stable-selector-installation",
+    "maintenance-observation-not-blocking-vs-future-refinement"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces, positive guided-session simulation, user-supplied review, live guided-human farm trace with repaired handoff ambiguity, repaired draft spec/implementation-plan content accepted for promotion planning, and public wording review accepted after small repair.",
-    "stopping_reason": "Seven-role validation, repair, repaired replay, human/maintainer review, and public wording review are surfaced through the readiness child basin; stable selector installation approval, maintenance/drift ownership, and independent observation or waiver policy remain open; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Prepare an implementation-authorization packet inside V5PromotionReadiness for stable selector installation approval and exact diffs, maintenance/drift ownership, independent observation or waiver policy, and final promotion decision vocabulary."
+    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces, guided-session evidence, live guided-human farm trace, repaired draft spec/implementation-plan content accepted for promotion planning, public wording review accepted after small repair, selector-entry replay path approved under the experiment ceiling, and maintenance/additional-live-session gates removed for current implementation authorization.",
+    "stopping_reason": "Seven-role validation, repair, repaired replay, human/maintainer review, public wording review, selector-entry approval, and maintenance/live-session gating decision are surfaced through the readiness child basin; stable selector installation approval and final implementation authorization remain open; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Prepare an implementation-authorization packet inside V5PromotionReadiness for stable selector installation approval and exact diffs, link/path checks for future promoted file locations, and final promotion decision vocabulary."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -394,6 +398,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, guided-human session simulation positive under simulation ceiling, user-supplied review positive as design-fit evidence, live guided-human farm trace positive after handoff repair, repaired draft specification/implementation-plan content surfaced by V5PromotionReadiness as accepted for promotion planning with human/maintainer review satisfied, and candidate public wording review satisfied after small repair; stable selector installation approval, maintenance/drift ownership, and independent observation or waiver policy remain open; protocols/v5 is not created"
+    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, guided-human session simulation positive under simulation ceiling, user-supplied review positive as design-fit evidence, live guided-human farm trace positive after handoff repair, repaired draft specification/implementation-plan content surfaced by V5PromotionReadiness as accepted for promotion planning with human/maintainer review satisfied, candidate public wording review satisfied after small repair, selector-entry replay path approved experiment-local, and maintenance/additional live session not blocking; stable selector installation approval and final implementation authorization remain open; protocols/v5 is not created"
   }
 }

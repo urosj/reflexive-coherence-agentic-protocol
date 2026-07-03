@@ -86,13 +86,18 @@ evidence gathering to specification review while keeping promotion blocked.
   and accepts the repaired draft for promotion planning
 - public wording repair has been applied to the implementation-plan selector
   wording: `decide` became `pick`
-- stable selector installation approval, maintenance/drift ownership, and
-  independent observation remain open before implementation authorization
+- selector-entry replay-path approval now exists in the candidate-surface line
+  for the path from repaired selector wording to runner card to one bounded
+  first move
+- maintenance/drift ownership and another live session are no longer
+  pre-implementation blockers by maintainer/steward decision
+- stable selector installation approval and final implementation authorization
+  remain open
 
 ## Next Recorded Move
 
 Prepare an experiment-local implementation-authorization review packet for the
 remaining blockers: stable selector installation approval and exact diffs,
-maintenance and drift ownership, independent observation requirement or waiver
-policy, and final `ready_for_protocols_v5_implementation` decision vocabulary.
-Do not create `protocols/v5`.
+link/path checks for future promoted file locations, and final
+`ready_for_protocols_v5_implementation` decision vocabulary. Do not create
+`protocols/v5`.

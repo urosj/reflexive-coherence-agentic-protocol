@@ -13,6 +13,12 @@ Consolidate what the supplied review changes in the local promotion-readiness
 state, and preserve the boundary between planning acceptance and implementation
 authorization.
 
+**Supersession note:** this artifact records the state before public wording,
+selector-entry, and maintenance/observation gating updates. Current gating
+status is superseded by the promotion-readiness maintenance/observation gating
+synthesis: maintenance/drift ownership and another live or independent session
+are no longer pre-implementation blockers.
+
 ## Interpretation
 
 ### 1. What changed
@@ -44,7 +50,8 @@ The review also names remaining issues rather than hiding them:
 
 - public wording review was open at the time of this review and has now been
   resolved by the later candidate public wording review after small repair;
-- selector-entry approval remains open;
+- selector-entry approval was open at the time of this review and has now been
+  resolved for the experiment-local replay path;
 - maintenance/drift ownership remains open;
 - independent observation remains open;
 - the candidate `README.md` should expose the claim ceiling earlier;
