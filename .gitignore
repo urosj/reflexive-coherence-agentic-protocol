@@ -16,6 +16,12 @@ ENV/
 .pyre/
 .hypothesis/
 
+# Local implementation assets
+implementation/vendor/
+
+# Local generated outputs
+outputs/
+
 # Packaging/build artifacts
 build/
 dist/

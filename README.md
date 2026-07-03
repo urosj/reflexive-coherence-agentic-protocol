@@ -248,6 +248,26 @@ Current status:
 - `protocols/v5` has not yet been created;
 - current stable selector guidance still starts from `v3` and `v4-elegant`.
 
+You can also explore the `v5` scoping basin as an interactive lineage
+visualization. This is a generated local inspection aid, not a committed
+repository artifact and not evidence of protocol maturity:
+
+```bash
+python3 implementation/src/utils/basin_visualize.py \
+  experiments/drafts/2026-07-02-RCDProtocolV5Scoping \
+  --recursive \
+  --output outputs/v5-lineage.html \
+  --dump-json outputs/v5-lineage.json \
+  --d3-url https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js \
+  --pretty
+```
+
+Then open `outputs/v5-lineage.html` in a browser. The generated file shows the
+V5 basin family with replay controls, Context/Growth modes, status auras,
+search, filters, basin ownership regions, and parent-child basin hierarchy.
+`outputs/` is ignored by git, so this can be regenerated locally without adding
+large generated artifacts to the repository.
+
 Local starting points:
 
 - [theory/README.md](theory/README.md)
