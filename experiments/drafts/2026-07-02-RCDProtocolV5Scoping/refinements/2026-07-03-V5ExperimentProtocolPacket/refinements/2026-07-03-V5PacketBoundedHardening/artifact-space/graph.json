@@ -1,0 +1,187 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5PacketBoundedHardening",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5PacketBoundedHardening",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-packet-boundary-examples-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-packet-boundary-examples-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-packet-boundary-examples-role-subset-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-packet-boundary-examples-role-subset-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-packet-boundary-examples-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-packet-one-page-runner-card-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-packet-one-page-runner-card-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-packet-one-page-runner-card-role-subset-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-packet-one-page-runner-card-role-subset-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-packet-one-page-runner-card-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-packet-enum-coverage-replay-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-packet-enum-coverage-replay-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-packet-enum-coverage-replay-role-subset-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-packet-enum-coverage-replay-role-subset-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-packet-enum-coverage-replay-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-packet-guided-human-session-simulation-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-packet-guided-human-session-simulation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-packet-guided-human-session-simulation-role-subset-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-packet-guided-human-session-simulation-role-subset-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-packet-guided-human-session-simulation-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-v5-packet-boundary-examples-role-subset-codex",
+      "target": "implementation:implementation-v5-packet-boundary-examples-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-boundary-examples-synthesis-codex",
+      "target": "implementation:implementation-v5-packet-boundary-examples-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-boundary-examples-synthesis-codex",
+      "target": "validation:validation-v5-packet-boundary-examples-role-subset-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-packet-one-page-runner-card-role-subset-codex",
+      "target": "implementation:implementation-v5-packet-one-page-runner-card-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-one-page-runner-card-synthesis-codex",
+      "target": "implementation:implementation-v5-packet-one-page-runner-card-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-one-page-runner-card-synthesis-codex",
+      "target": "validation:validation-v5-packet-one-page-runner-card-role-subset-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-packet-enum-coverage-replay-role-subset-codex",
+      "target": "implementation:implementation-v5-packet-enum-coverage-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-enum-coverage-replay-synthesis-codex",
+      "target": "implementation:implementation-v5-packet-enum-coverage-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-enum-coverage-replay-synthesis-codex",
+      "target": "validation:validation-v5-packet-enum-coverage-replay-role-subset-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-packet-guided-human-session-simulation-role-subset-codex",
+      "target": "implementation:implementation-v5-packet-guided-human-session-simulation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-guided-human-session-simulation-synthesis-codex",
+      "target": "implementation:implementation-v5-packet-guided-human-session-simulation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-guided-human-session-simulation-synthesis-codex",
+      "target": "validation:validation-v5-packet-guided-human-session-simulation-role-subset-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Packet Bounded Hardening",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T00:55:34Z",
+    "last_cli_write_epoch": 1783040134.2234871,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

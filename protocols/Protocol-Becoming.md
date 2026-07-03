@@ -8,7 +8,12 @@ It exists because complex inquiry often cannot know its final property-space in 
 
 ## Source Idea
 
-The local Arc of Becoming papers describe a sequence:
+The canonical Arc of Becoming papers live in
+[urosj/geometric-reflexive-coherence/arc-of-becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
+Local copies in this repository are contextual snapshots for protocol history,
+not the official paper location.
+
+The Arc of Becoming describes a sequence:
 
 ```text
 Language of Becoming:
@@ -31,13 +36,13 @@ The agentic protocol applies this sequence to collaborative knowledge creation.
 
 The local object is not a physical organism or simulated field. The local object is a basin: a structured field of proposals, validations, implementations, interpretations, iterations, refinements, budgets, weights, and retrospectives through which a question becomes more coherent.
 
-Primary local theory sources:
+Primary Arc sources:
 
-- `../theory/2026-01-LanguageOfBecoming.md`
-- `../theory/2026-05-ClassificationOfBecoming.md`
-- `../theory/2026-05-InterrogationofBecoming.md`
-- `../theory/2026-05-NaturalizationOfBecoming.md`
-- `../theory/2026-05-CultivationOfBecoming.md`
+- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
+- [2026-05-ClassificationOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-ClassificationOfBecoming.md)
+- [2026-05-InterrogationofBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-InterrogationofBecoming.md)
+- [2026-05-NaturalizationOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-NaturalizationOfBecoming.md)
+- [2026-05-CultivationOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-05-CultivationOfBecoming.md)
 
 ## Core Mapping
 

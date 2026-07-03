@@ -1,0 +1,57 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Scaffold Bootstrapping Self Review"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-07-03-V5ScaffoldBootstrappingSelfReview.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Scaffold history map accepted as bounded evidence input for promotion planning, not promotion evidence.",
+    "stopping_reason": "Targeted validations passed after bounded self-review map repairs; further scaffold repair should require a specific promotion gate.",
+    "next_move_if_reopened": "Push the self-review result into promotion readiness or parent scoping as evidence-context, not protocols/v5 promotion."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-scaffold-history-map-learning-facilitator.md",
+      "artifact-space/validation-v5-scaffold-history-map-invariant-math.md",
+      "artifact-space/validation-v5-scaffold-history-map-field-sociologist.md",
+      "artifact-space/validation-v5-scaffold-history-map-operating-viability.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted as bounded scaffold-history evidence map; not promotion evidence"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

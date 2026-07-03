@@ -1,0 +1,420 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5DraftSpecificationAndImplementationPlan",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-draft-specification-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-draft-specification-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-draft-implementation-plan-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-specification-plan-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-specification-plan-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-draft-specification-plan-small-repair-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-repaired-selector-entry-replay-low-context-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-repaired-selector-entry-replay-low-context-runner.md",
+      "status": "recorded",
+      "agent": "low-context-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-repaired-first-session-replay-low-context-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-repaired-first-session-replay-low-context-runner.md",
+      "status": "recorded",
+      "agent": "low-context-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner.md",
+      "status": "recorded",
+      "agent": "low-context-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-user-supplied-consolidated-review-user-supplied-review.md",
+      "status": "recorded",
+      "agent": "user-supplied-review",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-minimum-agent-runner",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-minimum-agent-runner",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-conversation-ux",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-conversation-ux",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-invariant-math",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-invariant-math",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-field-sociologist",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-field-sociologist",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-operating-viability",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-operating-viability",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-learning-facilitator",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-learning-facilitator",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-basin-engineer",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-specification-plan-basin-engineer",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-specification-plan-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "target": "interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-selector-entry-replay-low-context-runner",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-selector-entry-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-selector-entry-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-first-session-replay-low-context-runner",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-first-session-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-first-session-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-repaired-selector-entry-replay-low-context-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-repaired-first-session-replay-low-context-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Draft Specification And Implementation Plan",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T11:31:47Z",
+    "last_cli_write_epoch": 1783078307.56951,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5CandidateLiveGuidedHumanFarmSession",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5CandidateLiveGuidedHumanFarmSession",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-candidate-live-guided-human-farm-session-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-candidate-live-guided-human-farm-session-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-live-guided-human-farm-session-trace-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-live-guided-human-farm-session-trace-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-live-farm-session-human-steward-ambiguity-human-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-live-farm-session-human-steward-ambiguity-human-steward.md",
+      "status": "recorded",
+      "agent": "human-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-live-farm-session-handoff-clarity-repair-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-live-farm-session-handoff-clarity-repair-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-live-farm-session-handoff-repair-confirmation-human-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-live-farm-session-handoff-repair-confirmation-human-steward.md",
+      "status": "recorded",
+      "agent": "human-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "artifact:artifact-v5-live-guided-human-farm-session-conversation-record",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-live-guided-human-farm-session-conversation-record.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-live-guided-human-farm-session-trace-codex",
+      "target": "proposal:proposal-v5-candidate-live-guided-human-farm-session-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-live-farm-session-human-steward-ambiguity-human-steward",
+      "target": "implementation:implementation-v5-live-guided-human-farm-session-trace-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-live-farm-session-handoff-clarity-repair-codex",
+      "target": "validation:validation-v5-live-farm-session-human-steward-ambiguity-human-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward",
+      "target": "implementation:implementation-v5-live-guided-human-farm-session-trace-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward",
+      "target": "validation:validation-v5-live-farm-session-human-steward-ambiguity-human-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward",
+      "target": "implementation:implementation-v5-live-farm-session-handoff-clarity-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-live-farm-session-handoff-repair-confirmation-human-steward",
+      "target": "implementation:implementation-v5-live-farm-session-handoff-clarity-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-live-guided-human-farm-session-conversation-record",
+      "target": "proposal:proposal-v5-candidate-live-guided-human-farm-session-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-live-guided-human-farm-session-trace-codex",
+      "target": "artifact:artifact-v5-live-guided-human-farm-session-conversation-record",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward",
+      "target": "artifact:artifact-v5-live-guided-human-farm-session-conversation-record",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Candidate Live Guided Human Farm Session",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T10:18:18Z",
+    "last_cli_write_epoch": 1783073898.192046,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

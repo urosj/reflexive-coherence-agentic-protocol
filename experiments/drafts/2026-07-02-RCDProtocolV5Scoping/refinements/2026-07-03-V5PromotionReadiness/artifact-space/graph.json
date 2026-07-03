@@ -1,0 +1,700 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5PromotionReadiness",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5PromotionReadiness",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-promotion-readiness-gates-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-experiment-local-promotion-plan-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-experiment-local-promotion-plan-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-experiment-local-promotion-plan-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-experiment-local-promotion-plan-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-experiment-local-promotion-plan-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-experiment-local-promotion-plan-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-experiment-local-promotion-plan-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-experiment-local-promotion-plan-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-experiment-local-promotion-plan-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-experiment-local-promotion-plan-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5RcdAgenticGuideFitReview/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ExperimentLocalCandidateDraft/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review.md",
+      "status": "recorded",
+      "agent": "user-supplied-review",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-maintenance-observation-gating-decision-user-supplied-review",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-maintenance-observation-gating-decision-user-supplied-review.md",
+      "status": "recorded",
+      "agent": "user-supplied-review",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ImplementationAuthorizationPacket/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-basin-engineer",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-conversation-ux",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-invariant-math",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-field-sociologist",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-operating-viability",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-learning-facilitator",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-minimum-agent-runner",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-experiment-local-promotion-plan-operating-viability",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-experiment-local-promotion-plan-invariant-math",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-experiment-local-promotion-plan-conversation-ux",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-experiment-local-promotion-plan-learning-facilitator",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-experiment-local-promotion-plan-field-sociologist",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-experiment-local-promotion-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-v5-experiment-local-promotion-plan-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-v5-experiment-local-promotion-plan-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-v5-experiment-local-promotion-plan-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-v5-experiment-local-promotion-plan-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward",
+      "target": "validation:validation-v5-experiment-local-promotion-plan-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex",
+      "target": "basin:2026-07-03-V5RcdAgenticGuideFitReview",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex",
+      "target": "validation:validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-candidate-public-wording-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-maintenance-observation-gating-decision-user-supplied-review",
+      "target": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-maintenance-observation-gating-decision-user-supplied-review",
+      "target": "interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
+      "target": "validation:validation-v5-maintenance-observation-gating-decision-user-supplied-review",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Promotion Readiness",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T13:32:35Z",
+    "last_cli_write_epoch": 1783085555.0769575,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

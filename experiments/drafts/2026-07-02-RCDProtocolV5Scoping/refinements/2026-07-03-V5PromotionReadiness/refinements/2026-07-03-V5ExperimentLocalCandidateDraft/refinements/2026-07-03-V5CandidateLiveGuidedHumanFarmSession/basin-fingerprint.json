@@ -1,0 +1,77 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Candidate Live Guided Human Farm Session"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Re-entry surface for the live guided-human farm session trace, pasture patch-role artifact, and handoff-clarity repair.",
+  "authorship_mode": "single-identity-weak live-human-trace write-up",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 1,
+    "implementations": 2,
+    "validations": 2,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "human-steward",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [
+    "Live human-steward content was recorded as farm/pasture maintenance evidence.",
+    "The source-level conversation record was preserved alongside the structured trace.",
+    "The runner produced a returnable pasture patch-role vocabulary and concrete orchard-garden patch intervention hypothesis.",
+    "The handoff ambiguity was named and a four-label action-ownership repair was defined.",
+    "The human steward accepted the explicit `human_choice_needed` label as clear enough for this session."
+  ],
+  "active_tension_basins": [
+    "live-human-trace-vs-independent-observation",
+    "source-conversation-record-vs-independent-transcript-audit",
+    "pasture-maintenance-hypothesis-vs-ecological-prescription",
+    "guided-usability-output-vs-ambiguous-handoff",
+    "comfort-labor-pressure-vs-pollinator-habitat"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Live guided-human session produced useful pasture patch-role evidence, the source conversation record is preserved, and the handoff ambiguity was repaired locally by explicit next-action ownership labels.",
+    "stopping_reason": "Local conversation record, structured trace, ambiguity validation, repair confirmation, and synthesis are recorded; evidence is ready for upward incorporation under the live-trace ceiling.",
+    "next_move_if_reopened": "Incorporate upward as live guided-human trace evidence while preserving missing independent-observer, maintainer, selector, and ecological-validation ceilings."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/artifact-v5-live-guided-human-farm-session-conversation-record.md",
+      "artifact-space/implementation-v5-live-guided-human-farm-session-trace-codex.md",
+      "artifact-space/implementation-v5-live-farm-session-handoff-clarity-repair-codex.md",
+      "artifact-space/validation-v5-live-farm-session-handoff-repair-confirmation-human-steward.md",
+      "artifact-space/interpretation-v5-live-guided-human-farm-session-synthesis-consensus-steward.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-v5-live-farm-session-human-steward-ambiguity-human-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "live_guided_human_session_with_trace; source conversation record preserved; useful pasture artifact; handoff ambiguity repaired by explicit action label; upward incorporation ready"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

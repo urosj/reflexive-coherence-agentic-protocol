@@ -1,0 +1,1589 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-02-RCDProtocolV5Scoping",
+  "nodes": [
+    {
+      "id": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-rcd-protocol-v5-scope-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-rcd-v3-vs-v5-fit-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-rcd-v5-scoping-decision-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-adoption-friction-and-guidance-fit-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-guided-usability-aspect-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "basin:2026-07-02-V5GuidedUsabilityPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-02-V5GuidedUsabilityPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-placement-routing-execution-map-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-lightweight-runner-contract-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-lightweight-runner-contract-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-02-V5CompactRuntimeContractPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-next-allowed-action-enum-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-next-allowed-action-enum-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-minimal-record-floor-spec-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-record-floor-spec-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "implementation:implementation-v5-record-floor-replay-findings-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-record-floor-replay-findings-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-compact-runner-guide-prototype-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-compact-runner-guide-prototype-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "validation:validation-v5-low-context-guide-replay-low-context-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md",
+      "status": "recorded",
+      "agent": "low-context-runner",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "interpretation:interpretation-v5-original-questions-checkpoint-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-original-questions-checkpoint-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-minimal-protocol-pocket-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-minimal-protocol-pocket-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-minimal-protocol-pocket-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5MinimalProtocolPocketPrototype",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-basin-engineer.md",
+      "status": "recorded",
+      "agent": "basin-engineer",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md",
+      "status": "recorded",
+      "agent": "minimum-agent-runner",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ExperimentProtocolPacket/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5PromotionReadiness",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5PromotionReadiness/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-self-limiting-uncertainty-review-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-public-wording-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "target": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "target": "proposal:proposal-rcd-protocol-v5-scope-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "target": "validation:validation-rcd-v3-vs-v5-fit-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "target": "validation:validation-v5-adoption-friction-and-guidance-fit-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-02-V5GuidedUsabilityPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "target": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "target": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "interpretation:interpretation-v5-guided-usability-aspect-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "target": "proposal:proposal-v5-adoption-friction-and-guidance-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "target": "validation:validation-v5-lightweight-runner-contract-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "target": "basin:2026-07-02-V5CompactRuntimeContractPrototype",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "target": "implementation:implementation-v5-compact-runtime-contract-findings-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-next-allowed-action-enum-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "target": "interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-record-floor-spec-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-record-floor-replay-findings-codex",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-record-floor-replay-findings-codex",
+      "target": "interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "target": "implementation:implementation-v5-record-floor-replay-findings-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "target": "proposal:proposal-v5-lightweight-runner-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-basin-engineer",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-conversation-ux",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-invariant-math",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-field-sociologist",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-operating-viability",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-learning-facilitator",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-compact-runner-guide-prototype-minimum-agent-runner",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-compact-runner-guide-prototype-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-low-context-guide-replay-low-context-runner",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-low-context-guide-replay-low-context-runner",
+      "target": "interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward",
+      "target": "validation:validation-v5-low-context-guide-replay-low-context-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-original-questions-checkpoint-codex",
+      "target": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-original-questions-checkpoint-codex",
+      "target": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-original-questions-checkpoint-codex",
+      "target": "interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "target": "interpretation:interpretation-v5-original-questions-checkpoint-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "target": "implementation:implementation-v5-placement-routing-execution-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-compact-runner-guide-prototype-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "target": "interpretation:interpretation-rcd-v5-scoping-decision-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-basin-engineer",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-conversation-ux",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-invariant-math",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-field-sociologist",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-operating-viability",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-learning-facilitator",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-minimal-protocol-pocket-minimum-agent-runner",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-minimal-protocol-pocket-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5MinimalProtocolPocketPrototype",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-minimal-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-minimal-record-floor-spec-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "target": "proposal:proposal-v5-next-allowed-action-enum-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-basin-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner",
+      "target": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux",
+      "target": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability",
+      "target": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math",
+      "target": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-first-usable-protocol-pocket-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5PromotionReadiness",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex",
+      "target": "basin:2026-07-02-V5GuidedUsabilityPrototype",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-self-limiting-uncertainty-review-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-candidate-public-wording-scoping-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "RCD Protocol V5 Scoping",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T13:34:01Z",
+    "last_cli_write_epoch": 1783085641.1276772
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Candidate Guided Human Session Simulation"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-07-03-V5CandidateGuidedHumanSessionSimulation.",
+  "authorship_mode": "single-identity-weak",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 5,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "human-steward",
+    "v5-runner",
+    "minimum-agent-runner",
+    "invariant-math",
+    "field-sociologist",
+    "conversation-ux",
+    "operating-viability",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "The candidate runner card is accepted as preserving redirect, pressure, scaffolded-vs-native, claim-ceiling, and closure boundaries under externally observed simulated guided-human stress.",
+    "stopping_reason": "Session transcript, five observer validations, invariant repair, and synthesis are recorded; this remains simulated evidence and does not authorize promotion.",
+    "next_move_if_reopened": "Run live guided-human validation or a less-scaffolded simulation targeting native pressure and support-debt detection."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-candidate-guided-session-minimum-agent-runner.md",
+      "artifact-space/validation-v5-candidate-guided-session-field-sociologist.md",
+      "artifact-space/validation-v5-candidate-guided-session-conversation-ux.md",
+      "artifact-space/validation-v5-candidate-guided-session-operating-viability.md",
+      "artifact-space/interpretation-v5-candidate-guided-human-session-synthesis-consensus-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted as externally observed simulated guided-human stress evidence after transcript-local invariant repair; not live validation, not promotion authorization"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Promotion Readiness"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-v5-promotion-readiness-gates-codex.md",
+    "../../artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md",
+    "../../artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md",
+    "../2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md"
+  ],
+  "purpose": "Re-entry surface for deciding what evidence or repair is required before the experiment-local v5 packet can become protocols/v5.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 19,
+  "counts": {
+    "iterations": 19,
+    "proposals": 2,
+    "implementations": 0,
+    "validations": 19,
+    "interpretations": 15
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "user-supplied-review"
+  ],
+  "resolved_concerns": [
+    "Promotion readiness has been separated from packet acceptance and packet hardening.",
+    "The first gates proposal treats the current packet as promotion-candidate, not promotion-ready.",
+    "Promotion readiness gates were repaired and accepted as the current gate set.",
+    "The experiment-local promotion plan was accepted as a planning surface, not promotion evidence.",
+    "The RCD Agentic Guide fit review found no inexpressible essential guide gap and added candidate-draft requirements.",
+    "An experiment-local candidate draft now exists with the exact future v5 file inventory inside the experiment area.",
+    "Candidate-surface validation and replay are positive under the experiment ceiling, with no blocker repair.",
+    "Candidate guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair.",
+    "User-supplied review supports self-limiting v5 architecture and public claim ceilings as premature-closure prevention, while adding practical promotion tensions.",
+    "Live guided-human farm session trace produced a pasture patch-role artifact and repaired a handoff ambiguity through explicit action-owner labels.",
+    "A draft specification and implementation plan refinement now consolidates candidate semantics, future file inventory, selector/guide diff planning, validation, replay, promotion gates, and stop conditions without creating protocols/v5.",
+    "The draft specification and implementation plan passed seven-role validation after a small repair bundle.",
+    "The small repair was applied and repaired replay passed under the experiment-local ceiling.",
+    "The user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
+    "Candidate public wording review accepts the selector wording and README claim ceiling after small repair.",
+    "Selector-entry approval accepts the experiment-local replay path from repaired selector wording to runner card to one bounded first move.",
+    "Maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
+    "The V5ImplementationAuthorizationPacket refinement validates, repairs, rechecks, and accepts the exact implementation packet.",
+    "V5PromotionReadiness now records ready_for_protocols_v5_implementation under a narrow packet envelope."
+  ],
+  "active_tension_basins": [
+    "promotion-candidate-vs-promotion-ready",
+    "experiment-evidence-vs-protocol-publication",
+    "single-identity-weak-evidence-vs-independent-validation",
+    "simulated-guided-session-vs-live-use-evidence",
+    "protocol-clarity-vs-usability-weight",
+    "candidate-file-surface-vs-promotion-evidence",
+    "validation-replay-vs-protocol-creation",
+    "guided-simulation-evidence-vs-live-human-evidence",
+    "scaffolded-support-vs-native-discrimination",
+    "external-witness-requirement-vs-permanent-limbo",
+    "scaffold-as-debt-vs-scaffold-as-developmental-bridge",
+    "pressure-escalation-vs-smallest-adequate-route",
+    "future-live-session-refinement-vs-preimplementation-blocker",
+    "handoff-label-repair-vs-guide-surface-update",
+    "pasture-artifact-usefulness-vs-domain-validation",
+    "draft-specification-vs-protocol-promotion",
+    "implementation-plan-vs-implementation-authorization",
+    "review-positive-draft-vs-implementation-authorization",
+    "public-wording-accepted-vs-stable-selector-installation",
+    "selector-entry-approved-vs-stable-selector-installation",
+    "maintenance-observation-not-blocking-vs-future-refinement",
+    "implementation-authorization-vs-protocol-creation"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Promotion readiness now has a repaired seven-role-validated implementation-authorization packet with verdict ready_for_protocols_v5_implementation.",
+    "stopping_reason": "Implementation authorization is accepted, but this basin still does not create protocols/v5; creation must happen as a separate implementation move under the packet envelope.",
+    "next_move_if_reopened": "Create protocols/v5 using the repaired implementation-authorization packet, or stop and return to the authorization basin if any packet stop condition fires."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md",
+      "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md",
+      "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md",
+      "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/basin-fingerprint.json",
+      "artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md",
+      "artifact-space/interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex.md",
+      "artifact-space/validation-v5-maintenance-observation-gating-decision-user-supplied-review.md",
+      "artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md",
+      "refinements/2026-07-03-V5ImplementationAuthorizationPacket/artifact-space/interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward.md"
+    ],
+    "mixed_validation_links": [
+      "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "ready_for_protocols_v5_implementation; implementation authorization accepted under exact packet envelope; protocols/v5 uncreated"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

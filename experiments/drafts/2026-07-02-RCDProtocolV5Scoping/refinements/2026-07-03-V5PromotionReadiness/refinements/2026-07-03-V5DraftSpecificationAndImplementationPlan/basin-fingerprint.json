@@ -1,0 +1,96 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Draft Specification And Implementation Plan"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-v5-draft-specification-codex.md",
+    "artifact-space/proposal-v5-draft-implementation-plan-codex.md"
+  ],
+  "purpose": "Re-entry surface for the experiment-local v5 draft specification and implementation plan before any protocols/v5 promotion.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 11,
+  "counts": {
+    "iterations": 11,
+    "proposals": 2,
+    "implementations": 1,
+    "validations": 12,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "minimum-agent-runner",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "basin-engineer",
+    "consensus-steward",
+    "low-context-runner"
+  ],
+  "resolved_concerns": [
+    "A draft v5 specification now states protocol identity, Arc/RCD relation, v3/v4 non-replacement, route/action enums, record floor, runtime loop, boundary rules, guided-human behavior, and invariants.",
+    "A draft implementation plan now states future file inventory, selector/guide diff plan, validation sequence, replay sequence, promotion gates, implementation steps, and stop conditions.",
+    "Seven-role validation accepted the draft only after a small repair bundle.",
+    "The small repair pass clarified first-use behavior, route recording, action-owner labels, transition semantics, authority/affected-party ceilings, selector replay path, and validation outcome vocabulary.",
+    "Repaired selector-entry, first-session, boundary, pressure, transition, and invalid-enum replay passed under the experiment-local ceiling.",
+    "The user-supplied consolidated review resolves the human/maintainer review gate and accepts the repaired draft for promotion planning.",
+    "Public wording repair has been applied to the implementation-plan selector wording: decide became pick.",
+    "Selector-entry replay-path approval now exists in the candidate-surface line for the path from repaired selector wording to runner card to one bounded first move.",
+    "Maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
+    "Stable selector installation approval and final implementation authorization remain open.",
+    "The basin keeps protocols/v5 uncreated and treats the repaired draft as planning input only."
+  ],
+  "active_tension_basins": [
+    "draft-specification-vs-protocol-promotion",
+    "lightweight-runner-vs-specification-weight",
+    "implementation-plan-vs-implementation-authorization",
+    "selector-wording-vs-non-replacement-claim",
+    "future-live-session-refinement-vs-preimplementation-blocker",
+    "review-positive-draft-vs-implementation-authorization",
+    "draftable-but-not-promotable"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed replay and user-supplied review, its selector wording carries the public-wording repair, selector-entry replay-path approval exists in the candidate line, and maintenance/additional live-session gates are removed for current implementation authorization.",
+    "stopping_reason": "Seven-role validation, small repair, repaired replay, human/maintainer review, public wording repair, selector-entry replay-path approval, and maintenance/live-session gating decision are complete; stable selector installation approval remains open; no protocols/v5 files, selector diffs, or public protocol claims were created.",
+    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation and exact diffs, link/path checks for future promoted file locations, and final promotion decision."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/implementation-v5-draft-specification-plan-small-repair-codex.md",
+      "artifact-space/validation-v5-draft-repaired-selector-entry-replay-low-context-runner.md",
+      "artifact-space/validation-v5-draft-repaired-first-session-replay-low-context-runner.md",
+      "artifact-space/validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner.md",
+      "artifact-space/interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward.md",
+      "artifact-space/validation-v5-draft-user-supplied-consolidated-review-user-supplied-review.md",
+      "artifact-space/interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted_for_promotion_planning; human_maintainer_review_gate_satisfied; public_wording_repair_applied; selector_entry_replay_path_approved_experiment_local; maintenance_and_additional_live_session_not_blocking; stable_selector_installation_open; final_implementation_authorization_open; protocols/v5_uncreated"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

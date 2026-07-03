@@ -1,0 +1,58 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 RCD Agentic Guide Fit Review"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-07-03-V5RcdAgenticGuideFitReview.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 4,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "RCD Agentic Guide fit is accepted as comparative design-fit evidence for v5 at placement-pocket level; no inexpressible essential guide gap was found, but candidate-draft requirements must carry RCD route mini-card, scaffolded-vs-native examples, support debt, high-stakes boundary, facilitation dependency, artifact-capture reset, and ordinary-language entry.",
+    "stopping_reason": "Requested fit review, targeted role-lens evaluations, self-evaluation synthesis, and parent incorporation are recorded.",
+    "next_move_if_reopened": "Use the carry-forward requirements when drafting an experiment-local v5 candidate packet; do not create protocols/v5 from this evidence alone."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-rcd-agentic-guide-fit-learning-learning-facilitator.md",
+      "artifact-space/validation-v5-rcd-agentic-guide-fit-invariants-invariant-math.md",
+      "artifact-space/validation-v5-rcd-agentic-guide-fit-social-boundaries-field-sociologist.md",
+      "artifact-space/validation-v5-rcd-agentic-guide-fit-operability-operating-viability.md",
+      "artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted as comparative design-fit evidence; not promotion evidence by itself"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

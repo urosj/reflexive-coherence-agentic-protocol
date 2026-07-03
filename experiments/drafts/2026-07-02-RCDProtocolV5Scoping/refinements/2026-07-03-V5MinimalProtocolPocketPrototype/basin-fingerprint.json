@@ -1,0 +1,124 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Minimal Protocol Pocket Prototype"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
+    "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
+    "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
+    "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+    "artifact-space/validation-targeted-low-context-replay-invariant-math.md",
+    "artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
+    "artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md",
+    "artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-conversation-ux.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md",
+    "artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md",
+    "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md",
+    "artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md"
+  ],
+  "purpose": "Re-entry surface for the repaired minimal v5 protocol-pocket prototype before any promoted protocols/v5 draft.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 8,
+  "counts": {
+    "iterations": 8,
+    "proposals": 2,
+    "implementations": 0,
+    "validations": 17,
+    "interpretations": 4
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "basin-engineer",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "minimum-agent-runner",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [
+    "The repaired proposal keeps the accepted global record floor and makes foreground_axis/execution_route triggered route-preservation fields.",
+    "The repaired proposal imports the accepted next_allowed_action enum, transition invariant, pressure check, refusal/redirect/hidden-context prohibitions, human override, and minimal examples.",
+    "Seven-role validation conditionally accepts the repaired direction while requiring small executable repairs before low-context replay.",
+    "The small repair pass fixed the route enum mismatch, made two_axis precedence executable, clarified escalation_review as a staging gate before possible v3_full_basin, and added handoff_only, closed, hidden-context, and social-accountability examples.",
+    "Targeted low-context replay and focused repair check accept the repaired proposal as input for a first runnable pocket guide draft, with a two-axis route example and axis-versus-route clarification carried forward.",
+    "The first runnable pocket guide proposal now exists as a prototype guide draft with compact first contact, four-field record floor, triggered fields, and examples for quick guidance, Arc, RCD, two-axis, handoff, closed, hidden context, and social accountability.",
+    "Targeted guide validation conditionally accepts the guide as runnable proposal text for prototype replay while requiring a small repair pass before stable minimum-guide acceptance.",
+    "The guide repair and replay accept the repaired guide as a stable minimum-guide prototype for first runnable guide use inside this basin, while keeping it below protocols/v5 promotion."
+  ],
+  "active_tension_basins": [
+    "foreground-axis-vs-execution-route",
+    "minimal-record-floor-vs-route-returnability",
+    "runner-side-taxonomy-vs-human-override",
+    "social-pressure-vs-light-entry",
+    "minimum-guide-prototype-vs-first-usable-v5-draft"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The repaired first runnable guide is accepted as a stable minimum-guide prototype for first runnable guide use inside this basin.",
+    "stopping_reason": "Guide replay is complete under prototype ceiling; next work is parent-facing protocol-pocket drafting, not protocol promotion, selector change, schema, UI, or template finalization.",
+    "next_move_if_reopened": "Bring the repaired-guide replay result into parent scoping and draft a first usable v5 protocol-pocket proposal in the experiment area."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
+      "artifact-space/validation-targeted-low-context-replay-invariant-math.md",
+      "artifact-space/validation-targeted-low-context-replay-conversation-ux.md",
+      "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-invariant-math.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-field-sociologist.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-repair-replay-minimum-agent-runner.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-invariant-math.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
+      "artifact-space/validation-repaired-minimal-protocol-pocket-prototype-minimum-agent-runner.md",
+      "artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/validation-targeted-low-context-replay-minimum-agent-runner.md",
+      "artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-minimum-agent-runner.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-conversation-ux.md",
+      "artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md",
+      "artifact-space/validation-first-runnable-v5-pocket-guide-repair-check-conversation-ux.md",
+      "artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "repaired first runnable guide accepted as stable minimum-guide prototype for first runnable guide use inside this basin; not protocol promotion"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}
