@@ -81,16 +81,30 @@ and what gate must pass before creating protocol files.
     re-entry, bare-metadata failure, and `next_allowed_action`
   - scaffold history does not prove v5 readiness, live usability, pressure
     robustness, public-evidence readiness, or `protocols/v5` creation
+- RCD Agentic Guide fit review exists under this readiness basin and accepts
+  guide fit as comparative design-fit evidence:
+  - no inexpressible essential guide gap was found
+  - future candidate text should include the RCD route mini-card,
+    scaffolded-vs-native examples, support debt, high-stakes boundaries,
+    facilitation dependency, artifact-capture correction, and
+    ordinary-language entry
+- `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/`
+  - contains concrete candidate protocol surfaces in `candidate-protocol-v5/`
+  - uses the exact future file inventory: `README.md`, `runner-card.md`,
+    `route-action-table.md`, `record-floor.md`, `boundary-examples.md`,
+    `promotion-evidence.md`, and `protocol-fingerprint.json`
+  - is experiment-local only and does not create `protocols/v5`
+  - is ready for validation and replay
 
 ## Open Questions
 
-1. How should the promotion-plan synthesis and scaffold self-review be pushed
-   back into parent scoping?
-2. Should the next move be an experiment-local candidate draft or a replay
-   evidence pass?
-3. Which scaffold findings should become explicit replay requirements?
+1. Do the candidate surfaces pass targeted validation?
+2. Does replay from the candidate surfaces preserve first-action learnability,
+   route/action invariants, boundary behavior, and pressure handling?
+3. What wording repairs are needed before any future `protocols/v5` draft can
+   be considered?
 
 ## Next Recorded Move
 
-Push promotion-plan validation and scaffold self-review results into parent
-scoping as evidence-context. Do not create `protocols/v5` yet.
+Run targeted validation and replay against the experiment-local candidate
+surfaces. Do not create `protocols/v5` yet.

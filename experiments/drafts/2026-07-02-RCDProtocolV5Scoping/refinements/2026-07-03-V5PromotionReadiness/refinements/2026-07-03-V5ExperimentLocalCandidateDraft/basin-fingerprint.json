@@ -1,0 +1,61 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Experiment Local Candidate Draft"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Re-entry surface for the experiment-local candidate v5 draft files that are ready for validation and replay but not protocols/v5 promotion.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 0,
+    "implementations": 1,
+    "validations": 0,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [
+    "Exact future file surfaces now exist inside the experiment area.",
+    "The candidate draft incorporates accepted packet, promotion-plan, scaffold self-review, and RCD guide-fit requirements.",
+    "The draft remains explicitly non-promotional and does not create protocols/v5."
+  ],
+  "active_tension_basins": [
+    "candidate-draft-vs-protocol-promotion",
+    "first-use-learnability-vs-complete-surface",
+    "route-action-invariants-vs-human-readable-guidance",
+    "replay-ready-evidence-vs-live-promotion-evidence"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Implementation recorded: candidate-protocol-v5 contains README.md, runner-card.md, route-action-table.md, record-floor.md, boundary-examples.md, promotion-evidence.md, and protocol-fingerprint.json. Validation and replay are pending.",
+    "stopping_reason": "Candidate draft surfaces and parent incorporation are recorded; no protocols/v5 files or selector changes were created.",
+    "next_move_if_reopened": "Run targeted validation and replay over selector entry, first session, boundary behavior, pressure behavior, and transition coverage."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "implementation recorded; validation and replay pending; not promotion evidence"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

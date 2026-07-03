@@ -641,6 +641,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1393,6 +1401,11 @@
       "source": "interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex",
       "target": "basin:2026-07-02-V5GuidedUsabilityPrototype",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1402,7 +1415,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T08:19:32Z",
-    "last_cli_write_epoch": 1783066772.3303103
+    "last_cli_write": "2026-07-03T08:36:01Z",
+    "last_cli_write_epoch": 1783067761.926648
   }
 }

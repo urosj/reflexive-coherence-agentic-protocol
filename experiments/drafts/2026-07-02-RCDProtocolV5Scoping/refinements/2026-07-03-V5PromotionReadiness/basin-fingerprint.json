@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 7,
+  "iterations_run": 8,
   "counts": {
-    "iterations": 7,
+    "iterations": 8,
     "proposals": 2,
     "implementations": 0,
     "validations": 17,
-    "interpretations": 4
+    "interpretations": 5
   },
   "active_identities": [
     "Qingxu",
@@ -41,29 +41,33 @@
     "The first gates proposal treats the current packet as promotion-candidate, not promotion-ready.",
     "Promotion readiness gates were repaired and accepted as the current gate set.",
     "The experiment-local promotion plan was accepted as a planning surface, not promotion evidence.",
-    "The RCD Agentic Guide fit review found no inexpressible essential guide gap and added candidate-draft requirements."
+    "The RCD Agentic Guide fit review found no inexpressible essential guide gap and added candidate-draft requirements.",
+    "An experiment-local candidate draft now exists with the exact future v5 file inventory inside the experiment area."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
     "experiment-evidence-vs-protocol-publication",
     "single-identity-weak-evidence-vs-independent-validation",
     "simulated-guided-session-vs-live-use-evidence",
-    "protocol-clarity-vs-usability-weight"
+    "protocol-clarity-vs-usability-weight",
+    "candidate-file-surface-vs-promotion-evidence",
+    "validation-replay-vs-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: repaired gates and the experiment-local promotion plan are accepted, and RCD Agentic Guide fit is accepted as comparative design-fit evidence with candidate-draft requirements.",
-    "stopping_reason": "Guide-fit evaluation and parent incorporation are recorded; no protocols/v5 text or selector change is created.",
-    "next_move_if_reopened": "Draft an experiment-local v5 candidate packet using the accepted promotion plan and RCD guide-fit requirements, then run selector, first-session, boundary, pressure, and transition replay."
+    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: candidate-protocol-v5 files now exist in the experiment-local candidate draft basin, but validation and replay are still pending.",
+    "stopping_reason": "Candidate draft surfaces are recorded and incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
+    "next_move_if_reopened": "Run targeted validation and replay over selector entry, first session from runner-card.md, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
     "positive_validation_links": [
       "artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
       "artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
-      "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md"
+      "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md",
+      "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; promotion evidence still absent and protocols/v5 uncreated"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; validation/replay and promotion evidence still absent; protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

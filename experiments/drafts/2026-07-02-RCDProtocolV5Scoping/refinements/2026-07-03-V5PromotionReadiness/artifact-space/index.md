@@ -13,17 +13,19 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 25
-- graph edges: 47
-- artifact nodes: 23
+- graph nodes: 27
+- graph edges: 49
+- artifact nodes: 24
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 1
+- refinement basin nodes: 2
 
 ## Structural nodes
 
+- `basin:2026-07-03-V5ExperimentLocalCandidateDraft` -> `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/`
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
+- `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
@@ -52,7 +54,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-7.md`
+- `../iteration-8.md`
 - `graph.json`
 
 ## Open next steps

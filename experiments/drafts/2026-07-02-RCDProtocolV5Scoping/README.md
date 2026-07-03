@@ -163,6 +163,13 @@ The current best interpretation is:
 - parent scoping has now incorporated scaffold self-review and RCD guide-fit
   evidence together: they support draftability and replay design, not
   promotion;
+- an experiment-local candidate draft now exists under promotion readiness with
+  concrete candidate surfaces in `candidate-protocol-v5/`: `README.md`,
+  `runner-card.md`, `route-action-table.md`, `record-floor.md`,
+  `boundary-examples.md`, `promotion-evidence.md`, and
+  `protocol-fingerprint.json`;
+- parent scoping now incorporates that candidate draft as replay-ready surface
+  material, not promotion evidence;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -384,6 +391,13 @@ The current best interpretation is:
     scoping
   - keeps both as draftability/replay-design evidence rather than promotion
     evidence
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md`
+  - records the experiment-local candidate draft files under
+    `candidate-protocol-v5/`
+  - marks validation and replay as pending
+- `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
+  - incorporates the candidate draft into root parent scoping
+  - keeps the current ceiling at `draftable_but_not_promotable`
 
 ## Active Refinement
 
@@ -455,10 +469,13 @@ The current best interpretation is:
   - has cross-reference to scaffold bootstrapping self-review
   - has RCD Agentic Guide fit review accepted as comparative design-fit
     evidence with no inexpressible essential guide gap
+  - has experiment-local candidate protocol surfaces in
+    `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/candidate-protocol-v5/`
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
     self-review accepted as bounded evidence input; RCD guide fit accepted as
-    comparative design-fit evidence; promotion evidence still absent
-  - next move is an experiment-local candidate draft or replay evidence pass,
+    comparative design-fit evidence; candidate draft exists; validation/replay
+    and promotion evidence still absent
+  - next move is targeted validation and replay against the candidate surfaces,
     not protocol creation
 
 Current guided-usability handoff:
@@ -499,6 +516,8 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5RcdAgenticGuideFitReview/artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md`
 - `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md`
+- `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -510,9 +529,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Should the next executable move be a replay evidence pass before any
-   candidate draft?
-2. Which scaffold and RCD guide-fit findings should become explicit replay
-   requirements?
-3. Should an experiment-local candidate draft be opened now, or only after the
-   replay evidence pass?
+1. Do the candidate surfaces pass targeted role validation?
+2. Does replay from the candidate surfaces preserve first-action learnability,
+   route/action invariants, boundary behavior, pressure behavior, and transition
+   coverage?
+3. What wording repairs are needed before any future `protocols/v5` draft can
+   be considered?

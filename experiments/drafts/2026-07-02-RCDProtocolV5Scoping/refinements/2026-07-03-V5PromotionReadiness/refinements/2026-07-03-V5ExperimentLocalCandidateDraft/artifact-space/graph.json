@@ -1,0 +1,52 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5ExperimentLocalCandidateDraft",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-experiment-local-candidate-draft-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-experiment-local-candidate-draft-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-local-candidate-draft-status-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "interpretation:interpretation-v5-experiment-local-candidate-draft-status-codex",
+      "target": "implementation:implementation-v5-experiment-local-candidate-draft-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Experiment Local Candidate Draft",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T08:33:01Z",
+    "last_cli_write_epoch": 1783067581.8387163,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

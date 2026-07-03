@@ -1,0 +1,107 @@
+{
+  "artifact": {
+    "name": "candidate-v5-protocol-fingerprint",
+    "file": "protocol-fingerprint.json",
+    "date": "2026-07-03",
+    "status": "experiment-local-candidate",
+    "scope": "candidate-protocol-v5"
+  },
+  "claim_ceiling": "experiment-local candidate draft for validation and replay only; not protocols/v5",
+  "entry_order": [
+    "README.md",
+    "runner-card.md",
+    "route-action-table.md",
+    "record-floor.md",
+    "boundary-examples.md",
+    "promotion-evidence.md"
+  ],
+  "file_inventory": [
+    {
+      "file": "README.md",
+      "purpose": "Candidate protocol entry, identity, claim ceiling, and entry order."
+    },
+    {
+      "file": "runner-card.md",
+      "purpose": "First-use surface for light entry, route choice, bounded question, record floor, and stop/escalate behavior."
+    },
+    {
+      "file": "route-action-table.md",
+      "purpose": "Closed route enum, closed next_allowed_action enum, route precedence, transitions, and no-downgrade rules."
+    },
+    {
+      "file": "record-floor.md",
+      "purpose": "Four global record fields, triggered fields, timing rule, and examples."
+    },
+    {
+      "file": "boundary-examples.md",
+      "purpose": "Refusal, redirect, hidden context, handoff, closure, pressure, high-stakes, dependency, and artifact-capture examples."
+    },
+    {
+      "file": "promotion-evidence.md",
+      "purpose": "Evidence map, missing promotion evidence, review checklist, and decision separation."
+    },
+    {
+      "file": "protocol-fingerprint.json",
+      "purpose": "Portable metadata for the experiment-local candidate draft."
+    }
+  ],
+  "closed_route_enum": [
+    "v5_quick_guidance",
+    "v5_arc_framing",
+    "v5_rcd_placement",
+    "v5_two_axis_calibration",
+    "v4_elegant_continuation",
+    "v3_full_basin",
+    "handoff_only",
+    "parked",
+    "escalation_review",
+    "closed"
+  ],
+  "closed_next_allowed_action_enum": [
+    "ask_one",
+    "continue_light",
+    "preserve_only",
+    "handoff_only",
+    "escalate",
+    "closed"
+  ],
+  "global_record_floor": [
+    "mode",
+    "claim_ceiling",
+    "state_summary",
+    "next_allowed_action"
+  ],
+  "incorporated_requirements": [
+    "accepted compact runtime contract",
+    "accepted experiment-local packet identity",
+    "RCD placement mini-card",
+    "scaffolded-vs-native claim examples",
+    "support debt and naturalization debt as triggered fields",
+    "high-stakes reflective-only boundary",
+    "facilitation dependency warning",
+    "artifact-capture correction",
+    "ordinary-language entry",
+    "evidence separation"
+  ],
+  "not_promoted_claims": [
+    "not protocols/v5",
+    "not selector guidance",
+    "not default recommendation",
+    "not public-evidence machinery",
+    "not final schema",
+    "not final UI or template guidance",
+    "not replacement for v3 or v4-elegant"
+  ],
+  "next_required_evidence": [
+    "selector-entry replay",
+    "first-session learner trace",
+    "boundary behavior replay",
+    "pressure behavior replay",
+    "transition coverage replay",
+    "invalid enum rejection check",
+    "human or maintainer review",
+    "public wording review",
+    "maintenance and drift checklist",
+    "live or externally observed guided-human evidence before promotion"
+  ]
+}
