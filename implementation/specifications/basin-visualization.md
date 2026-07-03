@@ -2,7 +2,7 @@
 
 **Current version:** `v0.2`
 
-**Implementation status:** `v0.2 implemented locally, pending visual review`
+**Implementation status:** `v0.2 implemented locally, reviewed against V5 smoke output`
 
 ## Purpose
 
@@ -60,6 +60,19 @@ Implemented behavior:
 - graph version support for `0.1`, `0.2`, and `0.3`
 - graph-local id namespacing
 - derived `expands-to` edges from parent basin nodes to child graph roots
+- derived `contains-basin` hierarchy edges from parent basin roots directly to
+  child graph roots
+- hidden layout-only basin membership links in the generated HTML, used to keep
+  all nodes in the same basin family physically connected without adding
+  visible lineage edges or timeline events
+- soft basin-path layout anchors so disconnected artifact clusters remain near
+  their owning basin instead of drifting into unrelated components
+- soft basin-region hulls and labels around nodes with the same
+  `source_basin_path`, so ownership is visible without adding membership edges
+  to the graph registry or event stream
+- basin-root selection keeps member nodes visually prominent, making "which
+  nodes belong to this basin" inspectable even when no source dependency edge
+  connects the basin root to each artifact
 - node in-degree, out-degree, and total degree metrics
 - deterministic event stream with sequencing fallback metadata
 - JSON dump mode through `--dump-json`
@@ -98,8 +111,11 @@ Current smoke result:
 
 - 15 graph registries
 - 397 nodes
-- 719 edges
-- 1116 events
+- 733 visible semantic edges
+- 28 derived visible hierarchy edges
+- 1130 events
+- 15 basin-region groups
+- 382 hidden layout-only basin membership links in the generated HTML
 - no warnings
 - no absolute local paths in generated HTML
 
@@ -110,11 +126,65 @@ Current validation coverage:
   and generated HTML markers
 - live smoke generation verifies that a real basin family can emit browser
   output
+- manual V5 smoke review verified that Context/Growth replay, connected layout,
+  softened basin hierarchy, basin ownership regions, and basin-root membership
+  selection are useful enough for local inspection
 
 Current validation limit:
 
 - browser rendering behavior is inspected manually in the generated HTML
 - automated browser/canvas testing is intentionally not part of `v0.2`
+
+## Semantic and Presentation Boundary
+
+The utility separates graph meaning from presentation scaffolding.
+
+Source graph relations:
+
+- come directly from each basin's `artifact-space/graph.json`
+- are emitted in JSON and HTML
+- are counted as visible edges
+- appear in the event stream
+- can be clicked and inspected as lineage or dependency evidence
+
+Derived visible hierarchy relations:
+
+- are created by the visualization extractor only when recursive basin loading
+  finds a parent graph node that points to a child refinement basin with its own
+  graph registry
+- include `expands-to` from the parent basin marker node to the child graph root
+- include `contains-basin` from the parent basin root to the child graph root
+- are emitted in JSON and HTML
+- are counted as visible derived edges
+- appear in the event stream as hierarchy events
+- must be visually quiet enough that they explain basin structure without
+  dominating artifact lineage
+
+Hidden layout-only relations:
+
+- are generated only inside the HTML runtime
+- include `layout-membership` force links from each source basin root to the
+  nodes whose `source_basin_path` matches that basin
+- are not emitted in the JSON graph edge list
+- are not counted in `edge_count`
+- are not added to the event stream
+- are not clickable
+- exist only to prevent basin-local components from drifting into a disjoint
+  visual layout
+
+Basin-region hulls:
+
+- are generated only inside the HTML runtime
+- group nodes by `source_basin_path`
+- use low-opacity filled paths and labels to show basin ownership
+- update during replay, filtering, search, and selection
+- must not be interpreted as dependency, validation, acceptance, maturity, or
+  promotion evidence
+
+The rule is:
+
+> visible graph edges explain lineage or hierarchy; hidden layout links and
+> basin regions explain ownership and readability only.
 
 ## Visualization program
 
@@ -160,6 +230,28 @@ Edges:
   - `promotes-to`
   - `supersedes`
 
+Visualization-derived visible hierarchy edges:
+
+- `expands-to`
+  - source: the parent graph's child basin marker node
+  - target: the child graph's root basin node
+  - purpose: show that a graph-local basin marker opens into a separately
+    registered refinement graph
+- `contains-basin`
+  - source: the parent graph's root basin node
+  - target: the child graph's root basin node
+  - purpose: show the direct basin hierarchy in a way that remains legible when
+    the marker-node path is hard to see
+
+Visualization-only layout relations:
+
+- `layout-membership`
+  - source: a source basin root
+  - target: any node whose `source_basin_path` belongs to that basin
+  - purpose: keep basin-local components connected in the force simulation
+  - visibility: never drawn, never exported as a semantic edge, never included
+    in replay events
+
 Primary questions answered:
 
 - Which artifacts started a refinement branch?
@@ -176,6 +268,9 @@ Visual encoding:
 - edge thickness by explicit graph weight, budget transfer, or relation count
 - opacity by age or activity recency
 - border/halo by acceptance or validation state when available
+- soft basin-region hull and label by `source_basin_path`
+- softened derived hierarchy edges for parent-child basin structure
+- hidden layout-membership links for physical cohesion only
 
 `v0.1` should implement this view first.
 
@@ -576,6 +671,17 @@ Useful narrative effects:
   - mixed border for mixed-positive or unresolved tension
   - soft halo for accepted consensus
   - red outline only for explicit blockers
+- basin ownership regions:
+  - low-opacity hulls around nodes from the same `source_basin_path`
+  - labels that name the owning basin or refinement
+  - visible enough to distinguish basin territories
+  - quiet enough that they do not compete with nodes, auras, or active events
+  - should update when replay, filters, search, or selection hide nodes
+- basin-root membership emphasis:
+  - selecting a basin root should keep its member nodes prominent
+  - this answers "which nodes does this basin hold?"
+  - it should not require adding visible dependency edges from the basin record
+    to every artifact
 - edge bundling:
   - optional clutter reduction for many references to the same artifact
   - should not hide relation type when the user inspects an edge
@@ -625,6 +731,12 @@ lineage graph:
   tension state
 - derived visual status so auras are meaningful when graph registries only
   expose coarse states such as `recorded` and `in-use`
+- soft basin-region hulls and labels by `source_basin_path`
+- basin-root selection that highlights basin members as an owned set
+- hidden layout-membership force links so sparse or internally disconnected
+  basin contents still render as one inspectable family
+- quiet `contains-basin` hierarchy links that show parent-child basin structure
+  without overpowering source artifact relations
 - no separate CLI visualization-version selector unless a future version breaks
   the current generated-file contract
 
@@ -672,6 +784,9 @@ Usage-driven releases:
   - justified by first visual review of the V5 scoping smoke output:
     animation and growth mode are useful, but dense graphs need direct
     navigation and semantic filtering
+  - refined by later V5 visual review:
+    visible basin hierarchy was too indirect at first, then too invasive, and
+    sparse basin-local components could still render as disjoint islands
   - same CLI and same lineage graph family
   - generated HTML marks `visualization_version: "0.2"`
   - selected-node neighborhood highlighting
@@ -681,6 +796,16 @@ Usage-driven releases:
   - consensus/status auras
   - conservative semantic `visual_status` extraction from artifact Markdown
     outcome phrases
+  - visible derived `expands-to` and `contains-basin` hierarchy links for
+    recursive basin families
+  - hidden `layout-membership` force links so the rendered family stays
+    connected without adding semantic graph edges
+  - soft basin-path anchors to keep source-basin clusters near their owning
+    basin
+  - low-opacity basin-region hulls and labels by `source_basin_path`
+  - basin-root selection highlights member nodes as an ownership set
+  - visible hierarchy links are softened so ownership and parent-child
+    structure do not dominate artifact lineage
   - no dynamic-geometry overlay yet
   - no edge bundling yet
 - `v0.3`
@@ -788,11 +913,22 @@ The goal is:
 - [x] semantic `visual_status` layer for aura coloring when source graph status
   is only `recorded` or `in-use`
 - [x] source `status` is preserved separately from derived `visual_status`
+- [x] direct derived parent-basin-root to child-basin-root hierarchy edges so
+  basin lineage remains legible in dense graphs
+- [x] hidden layout-only membership links keep the rendered basin family from
+  becoming disjoint without treating membership as a semantic dependency
+- [x] basin-path layout anchors reduce disconnected component drift while
+  preserving local dependency structure
+- [x] soft basin-region hulls and labels show which nodes belong to each source
+  basin without making ownership look like a dependency edge
+- [x] selecting a basin root highlights its member nodes as an owned set
 - [x] filters, search, replay mode, and time-aware radius compose without
   changing source graph data
 - [x] generated HTML remains portable and contains no absolute local paths
 - [x] unit tests cover generated v0.2 markers
-- [ ] manual browser review of the regenerated V5 smoke output
+- [x] manual browser review of the regenerated V5 smoke output, including
+  Context/Growth replay, connected layout, hierarchy visibility, and basin
+  ownership regions
 
 `v0.2` must not include:
 
@@ -1086,6 +1222,34 @@ Graphviz may be added later as an optional static layout/export backend.
 
 It should not be required for `v0.1`.
 
+`v0.2` extends the layout contract for recursive basin families:
+
+- the rendered basin family should not appear as unrelated disjoint graph
+  islands when nodes still share a source basin family
+- source artifact edges remain the semantic structure
+- derived `contains-basin` and `expands-to` edges show parent-child basin
+  hierarchy, but should have low visual weight and low force strength
+- hidden `layout-membership` links may be added inside the generated HTML
+  runtime from basin roots to nodes in the same `source_basin_path`
+- hidden layout links should connect the force simulation without changing the
+  exported graph JSON or event stream
+- soft basin-path anchors may be used to reduce drift and keep each source
+  basin near its hierarchy position
+- basin-region hulls should be computed from currently visible nodes so
+  filtering, search, Context replay, and Growth replay do not leave stale
+  ownership regions on screen
+- basin-region labels should name the owning basin compactly and remain
+  secondary to node labels and active-event details
+
+The intended visual hierarchy is:
+
+1. active event and selected/search-relevant nodes
+2. source artifact relations and local neighborhoods
+3. status auras and node kind colors
+4. basin-region ownership hulls
+5. quiet derived parent-child basin hierarchy
+6. hidden layout-only membership links, which are never drawn
+
 ## Version extension policy
 
 Only the Artifact Lineage Graph is executable in `v0.1`.
@@ -1315,13 +1479,28 @@ The smoke result should confirm:
 - no absolute repository paths appear in generated HTML
 - expected node and edge counts are visible in embedded data
 - event count and ordering strategy are visible in embedded metadata
+- visible semantic edge count remains separate from hidden layout-only
+  membership links
+- basin-region group count and ownership behavior are inspectable in the
+  generated HTML
 - missing D3 produces a clear failure
 - installed D3 path produces a renderable local HTML file
 - the animated replay is informative enough to inspect lineage and change
 
+Current V5 smoke counts:
+
+- 15 graph registries
+- 397 nodes
+- 733 visible semantic edges
+- 28 derived visible hierarchy edges
+- 1130 replay events
+- 15 basin-region groups
+- 382 hidden layout-only membership links
+- 0 extraction warnings
+
 ## Implementation checklist
 
-Current `v0.1` checklist state:
+Current implementation checklist state:
 
 - [x] `implementation/src/utils/` exists and is documented
 - [x] `.gitignore` excludes `implementation/vendor/`
@@ -1333,6 +1512,14 @@ Current `v0.1` checklist state:
 - [x] `basin_visualize.py` supports recursive refinement graph discovery
 - [x] graph-local ids are namespaced
 - [x] derived `expands-to` edges link parent basin nodes to child graph roots
+- [x] derived `contains-basin` edges link parent basin roots directly to child
+  graph roots
+- [x] generated HTML adds hidden `layout-membership` force links so basin-local
+  components remain connected without extra visible edges
+- [x] generated HTML anchors nodes toward their `source_basin_path`
+- [x] generated HTML draws low-opacity basin-region hulls for each
+  `source_basin_path`
+- [x] generated HTML treats basin-root selection as membership selection
 - [x] node degree metrics are computed
 - [x] event stream is derived
 - [x] event ordering metadata is embedded
@@ -1358,10 +1545,12 @@ Current `v0.1` checklist state:
 - [x] failure mode for missing D3 is clear
 - [x] input basin files are not mutated
 
-Remaining `v0.1` review item:
+Current local review status:
 
-- [ ] human visual review of `outputs/v5-lineage.html` for usefulness,
+- [x] human visual review of `outputs/v5-lineage.html` for usefulness,
   legibility, and whether Context/Growth replay communicates narrative change
+- [x] human visual review of v0.2 refinements for connected basin layout,
+  softened hierarchy edges, and visible basin ownership regions
 
 ## Validation boundary
 
@@ -1385,3 +1574,29 @@ Remaining `v0.1` review item:
 
 It is only an inspection aid for existing basin lineage and refinement
 structure.
+
+`v0.2` is accepted only if:
+
+- it preserves the `v0.1` portability, no-mutation, no-`npm`, and generated HTML
+  contract
+- it keeps source graph `status` separate from derived `visual_status`
+- it makes status auras informative without claiming truth, safety, or
+  maturity
+- it makes dense real basin families searchable and filterable
+- it prevents recursive basin families from visually fragmenting into
+  unrelated disjoint islands
+- it shows parent-child basin hierarchy without letting derived hierarchy edges
+  dominate the artifact lineage
+- it makes source basin ownership visible through region hulls and basin-root
+  membership selection
+- hidden layout links remain presentation-only and are excluded from the JSON
+  edge list and replay events
+- generated output remains portable and contains no absolute local paths
+
+`v0.2` is not accepted as:
+
+- a new graph-registry schema
+- proof that source graph edges are complete
+- proof that basin contents are coherent
+- an authority for promotion, maturity, acceptance, or protocol readiness
+- a substitute for human review of the basin artifacts themselves

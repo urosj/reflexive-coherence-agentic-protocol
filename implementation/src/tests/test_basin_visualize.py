@@ -108,7 +108,11 @@ class BasinVisualizeTests(unittest.TestCase):
         self.assertIn("refinements/child::proposal:shared", ids)
         derived = [edge for edge in data["edges"] if edge["type"] == "expands-to"]
         self.assertEqual(len(derived), 1)
-        self.assertEqual(data["metadata"]["derived_edge_count"], 1)
+        hierarchy = [edge for edge in data["edges"] if edge["type"] == "contains-basin"]
+        self.assertEqual(len(hierarchy), 1)
+        self.assertEqual(hierarchy[0]["source"], "root::basin:parent")
+        self.assertEqual(hierarchy[0]["target"], "refinements/child::basin:child")
+        self.assertEqual(data["metadata"]["derived_edge_count"], 2)
 
     def test_derives_visual_status_from_artifact_text_without_mutating_source_status(self) -> None:
         basin = self.root / "basin"
@@ -235,6 +239,19 @@ class BasinVisualizeTests(unittest.TestCase):
         self.assertIn('function visualStatus', text)
         self.assertIn('visual status:', text)
         self.assertIn('visual_status', text)
+        self.assertIn('contains-basin', text)
+        self.assertIn('const displayLinks = edges.map', text)
+        self.assertIn('function buildLayoutMembershipLinks', text)
+        self.assertIn('layout-membership', text)
+        self.assertIn('function buildBasinAnchors', text)
+        self.assertIn('.attr("class", "basin-region")', text)
+        self.assertIn('function buildBasinGroups', text)
+        self.assertIn('function basinHullPath', text)
+        self.assertIn('function nodeInSelectedBasin', text)
+        self.assertIn('source basin membership', text)
+        self.assertIn('function linkDistance', text)
+        self.assertIn('function linkStrength', text)
+        self.assertIn('if (d.type === "contains-basin") return 1.3;', text)
         self.assertIn('.attr("class", "status-aura")', text)
         self.assertIn('neighborsById', text)
         self.assertIn('.style("opacity", d => nodeOpacity(d))', text)

@@ -348,6 +348,7 @@ def normalize_basin_family(basin_root: Path, *, recursive: bool = False) -> dict
         if node["kind"] != "basin" or node["path"] == ".":
             continue
         target_basin_path = join_rel(node["source_basin_path"], node["path"])
+        parent_root = root_node_by_basin_path.get(node["source_basin_path"])
         target_root = root_node_by_basin_path.get(target_basin_path)
         if not target_root:
             continue
@@ -371,6 +372,28 @@ def normalize_basin_family(basin_root: Path, *, recursive: bool = False) -> dict
             }
         )
         derived_index += 1
+        if parent_root and parent_root != target_root:
+            parent_node = node_by_id.get(parent_root)
+            edges.append(
+                {
+                    "id": f"derived::contains-basin:{derived_index}",
+                    "source": parent_root,
+                    "target": target_root,
+                    "original_source": parent_node["original_id"] if parent_node else parent_root,
+                    "original_target": target_root,
+                    "type": "contains-basin",
+                    "weight": None,
+                    "polarity": None,
+                    "notes": "derived direct hierarchy link from parent basin root to child graph root",
+                    "basin_id": node["basin_id"],
+                    "source_basin_path": node["source_basin_path"],
+                    "source_graph_path": node["source_graph_path"],
+                    "graph_index": node["graph_index"],
+                    "graph_edge_index": derived_index,
+                    "derived": True,
+                }
+            )
+            derived_index += 1
 
     for edge in edges:
         source = node_by_id.get(edge["source"])
@@ -794,6 +817,22 @@ def render_html(
       border: 1px solid rgba(0,0,0,0.18);
       flex: 0 0 auto;
     }}
+    .basin-region {{
+      pointer-events: none;
+      stroke-width: 1.2;
+      stroke-dasharray: 7 5;
+      stroke-linejoin: round;
+    }}
+    .basin-region-label {{
+      pointer-events: none;
+      font-size: 11px;
+      font-weight: 650;
+      fill: #4b5b68;
+      paint-order: stroke;
+      stroke: #fff;
+      stroke-width: 4px;
+      stroke-linejoin: round;
+    }}
     .node {{ stroke: #ffffff; stroke-width: 1.5; cursor: pointer; }}
     .node.dimmed {{ }}
     .node.active {{ stroke: var(--focus); stroke-width: 4; }}
@@ -913,6 +952,7 @@ def render_html(
       refines: "#bd6f2f",
       supports: "#4f9a77",
       contradicts: "#b44a3f",
+      "contains-basin": "#6d8295",
       "expands-to": "#c67a1c",
       unknown: "#8b949e"
     }};
@@ -934,6 +974,15 @@ def render_html(
       review: "#4c6f91",
       recorded: "#8b949e"
     }};
+    const basinRegionPalette = [
+      "#6d8295",
+      "#9b7a46",
+      "#6f8f72",
+      "#8a6f9b",
+      "#b37a6b",
+      "#5f8d91",
+      "#9a7f5e"
+    ];
     const nodes = data.nodes.map(d => ({{...d, visibleAt: Infinity}}));
     const edges = data.edges.map(d => ({{...d, visibleAt: Infinity}}));
     const nodeById = new Map(nodes.map(d => [d.id, d]));
@@ -972,6 +1021,7 @@ def render_html(
     const width = {DEFAULT_WIDTH};
     const height = {DEFAULT_HEIGHT};
     const root = svg.append("g");
+    const basinLayer = root.append("g");
     const linkLayer = root.append("g");
     const auraLayer = root.append("g");
     const nodeLayer = root.append("g");
@@ -981,21 +1031,39 @@ def render_html(
       .on("zoom", event => root.attr("transform", event.transform));
     svg.call(zoomBehavior);
 
-    const simulationLinks = edges.map(edge => ({{...edge}}));
+    const basinGroups = buildBasinGroups(nodes);
+    const displayLinks = edges.map(edge => ({{...edge}}));
+    const simulationLinks = displayLinks.concat(buildLayoutMembershipLinks(nodes));
+    const basinAnchors = buildBasinAnchors(nodes);
     const simulation = d3.forceSimulation(nodes)
-      .force("link", d3.forceLink(simulationLinks).id(d => d.id).distance(d => d.type === "expands-to" ? 110 : 76).strength(0.34))
+      .force("link", d3.forceLink(simulationLinks).id(d => d.id).distance(d => linkDistance(d)).strength(d => linkStrength(d)))
       .force("charge", d3.forceManyBody().strength(-145))
+      .force("basinX", d3.forceX(d => basinAnchorX(d)).strength(d => basinAnchorStrength(d)))
+      .force("basinY", d3.forceY(d => basinAnchorY(d)).strength(d => basinAnchorStrength(d)))
       .force("center", d3.forceCenter(width / 2, height / 2))
       .force("collision", d3.forceCollide().radius(d => radius(d) + 5));
     for (let i = 0; i < 180; i += 1) simulation.tick();
     simulation.alpha(0.12).restart();
 
+    const basinRegion = basinLayer.selectAll("path")
+      .data(basinGroups, d => d.path)
+      .join("path")
+      .attr("class", "basin-region")
+      .attr("fill", d => basinRegionColor(d))
+      .attr("stroke", d => basinRegionColor(d));
+
+    const basinRegionLabel = basinLayer.selectAll("text")
+      .data(basinGroups, d => d.path)
+      .join("text")
+      .attr("class", "basin-region-label")
+      .text(d => d.label);
+
     const link = linkLayer.selectAll("line")
-      .data(simulationLinks, d => d.id)
+      .data(displayLinks, d => d.id)
       .join("line")
       .attr("class", "link")
       .attr("stroke", d => edgeColor[d.type] || edgeColor.unknown)
-      .attr("stroke-width", d => d.derived ? 2.4 : Math.max(1, Math.sqrt(Number(d.weight) || 1)));
+      .attr("stroke-width", d => edgeWidth(d));
 
     const aura = auraLayer.selectAll("circle")
       .data(nodes, d => d.id)
@@ -1068,6 +1136,11 @@ def render_html(
     setSequence(currentSequence);
 
     simulation.on("tick", () => {{
+      basinRegion
+        .attr("d", d => basinHullPath(d.nodes));
+      basinRegionLabel
+        .attr("x", d => basinLabelPosition(d.nodes).x)
+        .attr("y", d => basinLabelPosition(d.nodes).y);
       link
         .attr("x1", d => d.source.x)
         .attr("y1", d => d.source.y)
@@ -1107,6 +1180,73 @@ def render_html(
       return parts[parts.length - 1].slice(0, 34);
     }}
 
+    function buildBasinGroups(nodeRows) {{
+      const grouped = d3.group(nodeRows, d => d.source_basin_path || ".");
+      const paths = Array.from(grouped.keys()).sort((a, b) => {{
+        if (a === ".") return -1;
+        if (b === ".") return 1;
+        return a.localeCompare(b);
+      }});
+      return paths.map((path, index) => ({{
+        path,
+        index,
+        depth: path === "." ? 0 : path.split("/refinements/").length,
+        label: basinRegionLabelForPath(path),
+        nodes: grouped.get(path) || []
+      }}));
+    }}
+
+    function basinRegionLabelForPath(path) {{
+      if (path === ".") return data.metadata.root_basin_name || "root basin";
+      const parts = path.split("/");
+      return parts[parts.length - 1].slice(0, 42);
+    }}
+
+    function basinRegionColor(group) {{
+      return basinRegionPalette[group.index % basinRegionPalette.length];
+    }}
+
+    function basinHullPath(groupNodes) {{
+      const visibleNodes = visibleNodesForBasin(groupNodes);
+      if (visibleNodes.length === 0) return null;
+      const points = [];
+      visibleNodes.forEach(node => {{
+        const baseRadius = timeRadius(node) + 24;
+        const steps = 10;
+        for (let i = 0; i < steps; i += 1) {{
+          const angle = (Math.PI * 2 * i) / steps;
+          points.push([
+            node.x + Math.cos(angle) * baseRadius,
+            node.y + Math.sin(angle) * baseRadius
+          ]);
+        }}
+      }});
+      const hull = d3.polygonHull(points);
+      if (!hull) return null;
+      return `M${{hull.map(point => point.join(",")).join("L")}}Z`;
+    }}
+
+    function basinLabelPosition(groupNodes) {{
+      const visibleNodes = visibleNodesForBasin(groupNodes);
+      if (visibleNodes.length === 0) return {{x: -1000, y: -1000}};
+      let left = Infinity;
+      let top = Infinity;
+      visibleNodes.forEach(node => {{
+        left = Math.min(left, node.x);
+        top = Math.min(top, node.y);
+      }});
+      return {{x: left - 18, y: top - 24}};
+    }}
+
+    function visibleNodesForBasin(groupNodes) {{
+      return groupNodes.filter(node =>
+        Number.isFinite(node.x) &&
+        Number.isFinite(node.y) &&
+        nodePassesFilters(node) &&
+        nodeOpacity(node) > 0
+      );
+    }}
+
     function setSequence(next) {{
       currentSequence = Math.max(-1, Math.min(data.events.length - 1, next));
       slider.value = currentSequence;
@@ -1133,6 +1273,15 @@ def render_html(
     }}
 
     function updateVisualState(active) {{
+      basinRegion
+        .transition().duration(180)
+        .style("fill-opacity", d => basinRegionOpacity(d))
+        .style("stroke-opacity", d => basinRegionStrokeOpacity(d));
+
+      basinRegionLabel
+        .transition().duration(180)
+        .style("opacity", d => basinRegionLabelOpacity(d));
+
       aura
         .classed("active", d => active && active.node_id === d.id)
         .classed("selected", d => selectedNodeId === d.id)
@@ -1186,6 +1335,13 @@ def render_html(
         .join("div")
         .attr("class", "legend-row legend-status")
         .html(status => `<span class="swatch" style="background:${{statusAura[status]}}"></span><span>${{escapeHtml(status)}}</span>`);
+      legend.append("div")
+        .attr("class", "filter-title")
+        .style("margin-top", "12px")
+        .text("Basin Regions");
+      legend.append("div")
+        .attr("class", "legend-row")
+        .html('<span class="swatch" style="background:#6d8295; opacity:0.35"></span><span>source basin membership</span>');
     }}
 
     function renderFilterControls(containerId, values, activeSet, labelFn) {{
@@ -1318,14 +1474,117 @@ def render_html(
     }}
 
     function edgeWidth(d) {{
+      if (d.type === "contains-basin") return 1.3;
+      if (d.derived && d.type === "expands-to") return 1.5;
+      if (d.derived && d.type === "refines") return 1.4;
+      if (d.type === "expands-to" || d.type === "refines") return 1.8;
       return d.derived ? 2.4 : Math.max(1, Math.sqrt(Number(d.weight) || 1));
+    }}
+
+    function linkDistance(d) {{
+      if (d.type === "contains-basin") return 260;
+      if (d.type === "layout-membership") return 120;
+      if (d.type === "expands-to") return 145;
+      if (d.type === "refines") return 120;
+      return 76;
+    }}
+
+    function linkStrength(d) {{
+      if (d.type === "contains-basin") return 0.035;
+      if (d.type === "layout-membership") return 0.065;
+      if (d.type === "expands-to") return 0.08;
+      if (d.type === "refines") return 0.18;
+      return 0.30;
+    }}
+
+    function buildBasinAnchors(nodeRows) {{
+      const paths = Array.from(new Set(nodeRows.map(d => d.source_basin_path || "."))).sort((a, b) => {{
+        if (a === ".") return -1;
+        if (b === ".") return 1;
+        return a.localeCompare(b);
+      }});
+      const byPath = new Map(paths.map(path => [path, {{path, children: []}}]));
+      paths.forEach(path => {{
+        if (path === ".") return;
+        const node = byPath.get(path);
+        const parent = byPath.get(parentBasinPath(path)) || byPath.get(".");
+        if (node && parent) parent.children.push(node);
+      }});
+      const rootNode = byPath.get(".") || {{path: ".", children: []}};
+      const hierarchy = d3.hierarchy(rootNode, d => d.children);
+      hierarchy.sort((a, b) => a.data.path.localeCompare(b.data.path));
+      d3.tree().size([height * 0.78, width * 0.76])(hierarchy);
+      const anchors = new Map();
+      hierarchy.each(d => anchors.set(d.data.path, {{
+        x: 70 + d.y,
+        y: 70 + d.x
+      }}));
+      return anchors;
+    }}
+
+    function parentBasinPath(path) {{
+      const text = String(path || ".");
+      if (text === ".") return ".";
+      const marker = "/refinements/";
+      const index = text.lastIndexOf(marker);
+      if (index >= 0) return text.slice(0, index);
+      if (text.startsWith("refinements/")) return ".";
+      return ".";
+    }}
+
+    function basinAnchorX(d) {{
+      const anchor = basinAnchors.get(d.source_basin_path || ".");
+      return anchor ? anchor.x : width / 2;
+    }}
+
+    function basinAnchorY(d) {{
+      const anchor = basinAnchors.get(d.source_basin_path || ".");
+      return anchor ? anchor.y : height / 2;
+    }}
+
+    function basinAnchorStrength(d) {{
+      return d.kind === "basin" && d.path === "." ? 0.12 : 0.04;
+    }}
+
+    function buildLayoutMembershipLinks(nodeRows) {{
+      const rootByBasinPath = new Map();
+      nodeRows.forEach(node => {{
+        if (node.kind === "basin" && node.path === ".") {{
+          rootByBasinPath.set(node.source_basin_path || ".", node.id);
+        }}
+      }});
+      return nodeRows
+        .filter(node => {{
+          const rootId = rootByBasinPath.get(node.source_basin_path || ".");
+          return rootId && node.id !== rootId;
+        }})
+        .map(node => ({{
+          id: `layout::member:${{node.id}}`,
+          source: rootByBasinPath.get(node.source_basin_path || "."),
+          target: node.id,
+          type: "layout-membership",
+          layoutOnly: true
+        }}));
     }}
 
     function isNeighborNode(d) {{
       if (!selectedNodeId) return false;
       if (d.id === selectedNodeId) return true;
+      if (nodeInSelectedBasin(d)) return true;
       const neighbors = neighborsById.get(selectedNodeId);
       return Boolean(neighbors && neighbors.has(d.id));
+    }}
+
+    function selectedBasinPath() {{
+      if (!selectedNodeId) return null;
+      const selected = nodeById.get(selectedNodeId);
+      if (!selected || selected.kind !== "basin" || selected.path !== ".") return null;
+      return selected.source_basin_path || ".";
+    }}
+
+    function nodeInSelectedBasin(d) {{
+      const basinPath = selectedBasinPath();
+      return basinPath !== null && (d.source_basin_path || ".") === basinPath;
     }}
 
     function isInteractionDimmed(d) {{
@@ -1383,7 +1642,27 @@ def render_html(
       if (searchActive() && !searchRelevant && !selectionRelevant) return Math.min(base, 0.035);
       if (selectionRelevant) return Math.max(base, 0.72);
       if (searchRelevant) return Math.max(base, 0.58);
+      if (!isBeforeEvent(d) && d.type === "contains-basin") return Math.max(base, 0.24);
+      if (!isBeforeEvent(d) && d.type === "expands-to") return Math.max(base, 0.30);
+      if (!isBeforeEvent(d) && d.type === "refines") return Math.max(base, 0.36);
       return base;
+    }}
+
+    function basinRegionOpacity(group) {{
+      const visibleNodes = visibleNodesForBasin(group.nodes);
+      if (visibleNodes.length === 0) return 0;
+      const containsSelected = selectedNodeId && group.nodes.some(node => node.id === selectedNodeId || nodeInSelectedBasin(node));
+      const containsSearch = searchActive() && group.nodes.some(node => searchMatchIds.has(node.id));
+      if (selectedNodeId && !containsSelected && !containsSearch) return 0.025;
+      if (searchActive() && !containsSearch && !containsSelected) return 0.025;
+      const countOpacity = Math.min(0.12, 0.045 + visibleNodes.length * 0.0025);
+      return containsSelected || containsSearch ? Math.max(countOpacity, 0.13) : countOpacity;
+    }}
+
+    function basinRegionStrokeOpacity(group) {{
+      const base = basinRegionOpacity(group);
+      if (base === 0) return 0;
+      return Math.min(0.28, base + 0.09);
     }}
 
     function labelOpacity(d) {{
@@ -1393,6 +1672,15 @@ def render_html(
       if (selectedNodeId && !isNeighborNode(d) && !searchMatchIds.has(d.id)) return Math.min(base, 0.05);
       if (searchActive() && !searchMatchIds.has(d.id) && !isNeighborNode(d)) return Math.min(base, 0.04);
       return base;
+    }}
+
+    function basinRegionLabelOpacity(group) {{
+      if (visibleNodesForBasin(group.nodes).length === 0) return 0;
+      const containsSelected = selectedNodeId && group.nodes.some(node => node.id === selectedNodeId || nodeInSelectedBasin(node));
+      const containsSearch = searchActive() && group.nodes.some(node => searchMatchIds.has(node.id));
+      if (containsSelected || containsSearch) return 0.82;
+      if (selectedNodeId || searchActive()) return 0.12;
+      return 0.38;
     }}
 
     function auraOpacity(d) {{
