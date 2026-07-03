@@ -35,7 +35,7 @@ without collapsing the protocol into a rigid workflow engine.
 
 ## Current implementation state
 
-The implementation layer now has two practical lines:
+The implementation layer now has three practical lines:
 
 - `rc-basins-cli v0.2`
   - the preferred structural mutation path for larger multi-agent basin families
@@ -53,6 +53,14 @@ The implementation layer now has two practical lines:
   - explicit structured exceptions for `0.1` descendants under `v0.3`
   - split-mode descendant transfer
   - child-ledger seeding and synchronization after real parent-child transfer
+- basin visualization utility `v0.2`
+  - reads existing basin graph registries without mutating basin content
+  - renders animated local HTML inspection surfaces for basin families
+  - supports recursive refinement discovery, Context/Growth replay, search,
+    filters, status auras, basin ownership regions, and quiet parent-child basin
+    hierarchy
+  - keeps generated outputs local and ignored by git unless a future explicit
+    publishing decision is made
 
 What `v0.3` does not yet include:
 
@@ -73,11 +81,19 @@ The current `v0.3` evidence line now has two main surfaces:
 The most important operational result from that experiment line is no longer merely “the commands exist.”
 It is that `show-budget` now has live external evidence as a real navigation surface rather than only an internal diagnostic.
 
+The basin visualization line is an inspection aid, not a structural authority.
+Its source specification is
+[specifications/basin-visualization.md](specifications/basin-visualization.md),
+and the utility entry point is documented in
+[src/utils/README.md](src/utils/README.md).
+
 ## Recommended entry points
 
 - [specifications/rc-basins-cli-v0.2.md](specifications/rc-basins-cli-v0.2.md)
 - [specifications/rc-basins-cli-v0.3.md](specifications/rc-basins-cli-v0.3.md)
 - [specifications/protocol-lint-v2.md](specifications/protocol-lint-v2.md)
+- [specifications/basin-visualization.md](specifications/basin-visualization.md)
+- [src/utils/README.md](src/utils/README.md)
 - [basins/2026-04-14-RCBasinsCliV03Shaping/README.md](basins/2026-04-14-RCBasinsCliV03Shaping/README.md)
 
 ## Layout rule
