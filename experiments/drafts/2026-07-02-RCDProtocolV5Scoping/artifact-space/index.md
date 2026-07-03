@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 70
-- graph edges: 129
-- artifact nodes: 66
+- graph nodes: 75
+- graph edges: 143
+- artifact nodes: 71
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 3
@@ -32,6 +32,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
 - `interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex` -> `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
@@ -63,6 +64,10 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-first-usable-protocol-pocket-learning-facilitator` -> `artifact-space/validation-v5-first-usable-protocol-pocket-learning-facilitator.md`
 - `validation:validation-v5-first-usable-protocol-pocket-minimum-agent-runner` -> `artifact-space/validation-v5-first-usable-protocol-pocket-minimum-agent-runner.md`
 - `validation:validation-v5-first-usable-protocol-pocket-operating-viability` -> `artifact-space/validation-v5-first-usable-protocol-pocket-operating-viability.md`
+- `validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux` -> `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md`
+- `validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math` -> `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md`
+- `validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner` -> `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md`
+- `validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability` -> `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md`
 - `validation:validation-v5-lightweight-runner-contract-basin-engineer` -> `artifact-space/validation-v5-lightweight-runner-contract-basin-engineer.md`
 - `validation:validation-v5-lightweight-runner-contract-conversation-ux` -> `artifact-space/validation-v5-lightweight-runner-contract-conversation-ux.md`
 - `validation:validation-v5-lightweight-runner-contract-field-sociologist` -> `artifact-space/validation-v5-lightweight-runner-contract-field-sociologist.md`
@@ -97,24 +102,28 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-26.md`
+- `../iteration-28.md`
 - `graph.json`
 
 ## Open next steps
 
-- repair `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
-  before stable low-context runnable guidance:
-  - ask only when precedence and `next_allowed_action` permit
-  - add a no-question branch when the human already supplied enough direction
-  - add a stop/hidden/pressure-first shortcut before the full precedence list
-  - add one post-question returnability example showing `ask_one` consumed and
-    `preserve_only` used while waiting
-- keep the claim ceiling below final `v5`, selector guidance, schema, UI,
-  template text, or `protocols/v5` promotion
+- assemble an experiment-level protocol packet before any `protocols/v5`
+  promotion:
+  - status and claim ceiling
+  - runner guide card
+  - route precedence
+  - record floor
+  - timing rule
+  - minimal examples
+  - explicit non-promotion boundary
+- likely next artifact:
+  `artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
+- optional hardening remains available for enum coverage:
+  `continue_light`, `handoff_only`, and `closed`
 
 ## Latest response surface
 
-- `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 
 ## Cross-basin handoff surfaces
 
@@ -133,6 +142,11 @@ Map the current basin structure from the graph-authoritative registry.
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md`
+- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md`
+- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md`
+- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md`
+- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
@@ -147,3 +161,5 @@ Map the current basin structure from the graph-authoritative registry.
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
 - `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md`
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`

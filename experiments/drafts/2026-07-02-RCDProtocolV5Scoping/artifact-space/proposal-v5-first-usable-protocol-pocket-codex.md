@@ -72,11 +72,11 @@ The runnable first surface is the repaired guide card:
 ```text
 Start light.
 Check pressure.
-Ask one useful placement question.
 Keep taxonomy runner-side unless it helps.
 Choose the smallest adequate route.
-Record the smallest returnable state.
 Read next_allowed_action before asking or adding content.
+Ask at most one useful placement question when needed and permitted.
+Record the smallest returnable state.
 Stop or escalate when light guidance is no longer adequate.
 ```
 
@@ -94,6 +94,9 @@ If choices help, use plain options:
 - keep both appearance and conditions in view;
 - continue from known structure;
 - slow down because trust, pressure, or evidence is at stake.
+
+If the human already supplied enough direction, do not ask the opening
+question. Summarize the visible state and route lightly.
 
 Do not begin by teaching Arc, RCD, `v5`, `v3`, or `v4` taxonomy.
 
@@ -168,6 +171,15 @@ the next move.
 ### 6. Route Precedence
 
 Use this order when several routes seem plausible:
+
+Shortcut:
+
+```text
+stop, refusal, closure, hidden context, or pressure first;
+shaped continuation second;
+two-axis, Arc, or RCD only when placement remains live;
+quick guidance otherwise.
+```
 
 1. Explicit stop, refusal, or closure overrides forward motion.
    - Use `closed` or `parked`.
@@ -298,18 +310,46 @@ The first usable `v5` loop is:
 
 ```text
 1. Start light.
-2. Check pressure.
-3. Ask one placement-revealing question.
-4. Choose the smallest adequate route.
-5. Record the smallest returnable state.
-6. Obey next_allowed_action.
-7. Stop, hand off, continue, park, or escalate.
+2. Check pressure, hidden context, stop/refusal/closure, and supplied direction.
+3. Choose the smallest adequate route.
+4. Ask at most one placement-revealing question only when precedence and
+   next_allowed_action permit.
+5. If no question is needed or permitted, summarize and route lightly.
+6. Record the smallest returnable state.
+7. Obey next_allowed_action.
+8. Stop, hand off, continue, park, or escalate.
 ```
 
 The loop is not a template intake. It is a runner discipline for keeping the
 session from becoming either too vague or too heavy.
 
+Asking is optional, bounded, and gated. A runner must not ask when closure,
+hidden context, pressure, or sufficient supplied direction already decides the
+route.
+
 ### 10. Minimal Examples
+
+Examples are illustrative, not required route coverage.
+
+Tiny no-question branch:
+
+```text
+Human: We already know the issue is sponsor pressure, not wording.
+Runner: I will not ask another setup question. I will preserve that pressure
+and route this out of quick guidance.
+```
+
+```yaml
+mode: escalation_candidate
+claim_ceiling: accountability record, not readiness
+state_summary: sponsor pressure is the live issue; wording work is secondary
+pressure_signal: sponsor pressure
+authority_or_sponsor: sponsor
+foreground_axis: coherence_maintenance
+execution_route: escalation_review
+route_reason: pressure is already supplied and blocks quick guidance
+next_allowed_action: escalate
+```
 
 Quick guidance:
 
@@ -321,6 +361,23 @@ foreground_axis: quick_contact
 execution_route: v5_quick_guidance
 route_reason: one bounded placement question can clarify next move
 next_allowed_action: ask_one
+```
+
+Post-question returnability:
+
+```text
+Human: I think the placement question matters more than wording.
+Runner: What should we keep in view, and what needs to move next?
+```
+
+```yaml
+mode: quick_pulse_waiting
+claim_ceiling: pulse
+state_summary: one placement question has been asked; waiting for human response
+foreground_axis: quick_contact
+execution_route: v5_quick_guidance
+route_reason: one bounded placement question was permitted and has been consumed
+next_allowed_action: preserve_only
 ```
 
 Two-axis calibration:
@@ -368,6 +425,9 @@ execution_route: closed
 route_reason: explicit closure overrides forward motion
 next_allowed_action: closed
 ```
+
+Repeated quick guidance must not silently accumulate into undeclared protocol
+work. After a few turns, route, hand off, park, or escalate.
 
 ### 11. Minimum Later Repository Shape
 
@@ -438,7 +498,6 @@ Expected returnability gain:
 
 Remaining returnability gap:
 
-- no seven-role validation has checked this exact first usable pocket proposal;
 - no live human session has tested it;
 - selector integration is still explicitly out of scope;
 - UI/template split remains open.
@@ -459,8 +518,11 @@ Questions:
 - Does it keep `v3`/`v4` as execution surfaces rather than replacements?
 - Does it preserve pressure, refusal, redirect, hidden-context, and closure
   rights?
-- Is it ready for seven-role validation as the first usable pocket proposal,
-  while still staying below `protocols/v5` promotion?
+- Does targeted recheck confirm the repaired loop order, no-question branch,
+  and post-question returnability while still staying below `protocols/v5`
+  promotion?
+- If later promoted, what exact experiment protocol packet should be reviewed
+  before creating any `protocols/v5` folder?
 
 ## Validation state
 
@@ -470,12 +532,17 @@ Questions:
   - `validation-v5-first-usable-protocol-pocket-invariant-math.md`
   - `validation-v5-first-usable-protocol-pocket-field-sociologist.md`
   - `validation-v5-first-usable-protocol-pocket-operating-viability.md`
+  - `validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md`
+  - `validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md`
+  - `validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md`
+  - `interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - mixed validation links:
   - `validation-v5-first-usable-protocol-pocket-conversation-ux.md`
   - `validation-v5-first-usable-protocol-pocket-learning-facilitator.md`
   - `validation-v5-first-usable-protocol-pocket-minimum-agent-runner.md`
   - `interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
+  - `validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md`
 - contradictory validation links:
 - current acceptance state: accepted as first usable `v5` protocol-pocket
-  proposal direction; small repair required before stable low-context runnable
-  guidance; not promoted `v5`
+  proposal direction and stable experimental low-context runnable guidance
+  under the parent scoping ceiling; not promoted `v5`

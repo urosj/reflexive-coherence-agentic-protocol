@@ -61,6 +61,11 @@
     "artifact-space/interpretation-v5-original-questions-checkpoint-codex.md",
     "artifact-space/proposal-v5-minimal-protocol-pocket-codex.md",
     "artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md",
+    "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md",
+    "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md",
+    "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md",
+    "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md",
+    "artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md",
     "artifact-space/validation-v5-minimal-protocol-pocket-basin-engineer.md",
     "artifact-space/validation-v5-minimal-protocol-pocket-conversation-ux.md",
     "artifact-space/validation-v5-minimal-protocol-pocket-invariant-math.md",
@@ -120,13 +125,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 26,
+  "iterations_run": 28,
   "counts": {
-    "iterations": 26,
+    "iterations": 28,
     "proposals": 8,
     "implementations": 3,
-    "validations": 45,
-    "interpretations": 10
+    "validations": 49,
+    "interpretations": 11
   },
   "active_identities": [
     "Qingxu",
@@ -170,7 +175,9 @@
     "The first runnable pocket guide proposal has targeted mixed-positive validation: conditionally accepted as runnable proposal text for prototype replay, with a small repair pass required before stable minimum-guide acceptance.",
     "Repaired guide replay accepts the first runnable guide as a stable minimum-guide prototype inside the experiment ceiling, without promoting protocols/v5.",
     "The first usable v5 protocol-pocket proposal has been drafted in the parent scoping basin, reusing the repaired guide card, route set, four-field record floor, triggered fields, and replay-tested timing rule.",
-    "Seven-role validation accepts the first usable v5 protocol-pocket proposal direction while requiring narrow loop-order repair before stable low-context runnable guidance."
+    "Seven-role validation accepts the first usable v5 protocol-pocket proposal direction while requiring narrow loop-order repair before stable low-context runnable guidance.",
+    "The first usable v5 protocol-pocket proposal loop-order repair has been applied: questioning is gated by route precedence and next_allowed_action, the no-question branch is explicit, stop/refusal/closure/hidden-context/pressure shortcut is foregrounded, and post-question state uses preserve_only while waiting.",
+    "Targeted recheck accepts the repaired first usable v5 protocol-pocket proposal as stable experimental low-context runnable guidance under the parent scoping ceiling, after guide-card ordering was aligned with the repaired loop."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -185,12 +192,12 @@
     "minimal-record-floor-vs-full-schema",
     "compact-guide-usability-vs-runner-weight",
     "minimal-protocol-pocket-vs-premature-v5-promotion",
-    "first-usable-v5-draft-vs-loop-order-repair"
+    "experiment-protocol-packet-vs-premature-promotion"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The first usable v5 protocol-pocket proposal direction is accepted under seven-role validation, with loop-order repair required before stable low-context runnable guidance.",
-    "stopping_reason": "Validation found a narrow ask-before-precedence failure mode; no protocols/v5 folder, selector change, final schema, UI, or template claim follows yet.",
-    "next_move_if_reopened": "Repair proposal-v5-first-usable-protocol-pocket-codex.md around loop order, no-question branch, stop/hidden/pressure shortcut, and post-question returnability example."
+    "most_recent_validated_direction": "The repaired first usable v5 protocol-pocket proposal is accepted as stable experimental low-context runnable guidance under the parent scoping ceiling.",
+    "stopping_reason": "Targeted recheck accepted the repair, but no protocols/v5 folder, selector change, final schema, UI, or template claim follows yet.",
+    "next_move_if_reopened": "Assemble proposal-v5-experiment-protocol-packet-codex.md from the accepted guide card, route precedence, record floor, timing rule, minimal examples, status, claim ceiling, and non-promotion boundary."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -224,6 +231,11 @@
       "artifact-space/validation-v5-first-usable-protocol-pocket-invariant-math.md",
       "artifact-space/validation-v5-first-usable-protocol-pocket-field-sociologist.md",
       "artifact-space/validation-v5-first-usable-protocol-pocket-operating-viability.md",
+      "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md",
+      "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md",
+      "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md",
+      "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md",
+      "artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-conversation-ux.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-field-sociologist.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-learning-facilitator.md",
@@ -291,6 +303,7 @@
       "artifact-space/validation-v5-first-usable-protocol-pocket-learning-facilitator.md",
       "artifact-space/validation-v5-first-usable-protocol-pocket-minimum-agent-runner.md",
       "artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-basin-engineer.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-invariant-math.md",
       "refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/validation-repaired-minimal-protocol-pocket-prototype-operating-viability.md",
@@ -314,6 +327,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling, first usable v5 protocol-pocket proposal drafted, and seven-role validation accepting its direction with loop-order repair required; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling, first usable v5 protocol-pocket proposal drafted, seven-role validation accepting its direction, loop-order repair applied, and targeted recheck accepting the repaired proposal as stable experimental low-context runnable guidance; v5 not promoted"
   }
 }

@@ -117,6 +117,13 @@ The current best interpretation is:
   scoping basin; it reuses the repaired guide card, route set, four-field
   record floor, triggered fields, and timing rule without promoting
   `protocols/v5`;
+- seven-role validation accepts the first usable protocol-pocket proposal
+  direction, and the narrow loop-order repair has now been applied: asking is
+  optional, gated by route/action precedence, and followed by `preserve_only`
+  when the one question has been consumed;
+- targeted recheck accepts the repaired proposal as stable experimental
+  low-context runnable guidance under the parent scoping ceiling after the
+  compact guide card was aligned with the repaired loop;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -257,13 +264,26 @@ The current best interpretation is:
     triggered fields, and timing rule
   - keeps `foreground_axis`, `execution_route`, and `route_reason` as
     triggered route-preservation fields rather than a global `placement` field
+  - now applies the loop-order repair requested by validation: ask only when
+    precedence and `next_allowed_action` permit, allow a no-question branch,
+    foreground stop/hidden/pressure shortcut, and preserve post-question
+    waiting state with `preserve_only`
+  - has compact guide-card ordering aligned with the repaired loop
 - `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
   - records seven-role validation of the first usable pocket proposal
   - accepts the proposal direction
-  - requires narrow loop-order repair before stable low-context runnable
-    guidance
+  - required the narrow loop-order repair now applied in the proposal before
+    stable low-context runnable guidance
   - keeps the claim below final `v5`, selector guidance, schema, UI, template,
     or `protocols/v5` promotion
+- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
+  - records targeted recheck by `minimum-agent-runner`, `conversation-ux`,
+    `operating-viability`, and `invariant-math`
+  - accepts the ask-before-precedence blocker as resolved
+  - accepts the repaired proposal as stable experimental low-context runnable
+    guidance under the parent scoping ceiling
+  - recommends assembling an experiment-level protocol packet before any
+    `protocols/v5` promotion
 
 ## Active Refinement
 
@@ -313,8 +333,8 @@ The current best interpretation is:
   - contains the first runnable pocket guide proposal
   - has targeted mixed-positive guide validation
   - has repaired-guide replay acceptance as a stable minimum-guide prototype
-  - next move is a first usable protocol-pocket proposal in the experiment
-    area, not promotion
+  - parent first usable protocol-pocket proposal, repair, and targeted recheck
+    now exist; next move is experiment packet assembly, not promotion
 
 Current guided-usability handoff:
 
@@ -343,6 +363,7 @@ Current parent updates and guide prototype:
 - `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
+- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
@@ -352,9 +373,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Can the loop-order repair remove the last ask-before-precedence failure
-   mode without making the pocket heavier?
-2. Can the no-question branch stay conversational rather than becoming another
-   intake condition?
-3. Which tiny examples are enough for repair without turning the proposal into
-   a template library?
+1. What exact experiment-level protocol packet should be assembled from the
+   accepted pieces?
+2. Which parts of that packet are stable enough for later promotion review,
+   and which must remain marked experimental?
+3. Should optional enum-coverage replay for `continue_light`, `handoff_only`,
+   and `closed` happen before or after packet assembly?
