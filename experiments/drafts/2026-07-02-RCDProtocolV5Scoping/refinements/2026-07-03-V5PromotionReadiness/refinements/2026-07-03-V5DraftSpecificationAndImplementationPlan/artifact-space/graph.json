@@ -1,0 +1,52 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5DraftSpecificationAndImplementationPlan",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-draft-specification-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-draft-specification-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-draft-implementation-plan-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Draft Specification And Implementation Plan",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T10:25:31Z",
+    "last_cli_write_epoch": 1783074331.134925,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

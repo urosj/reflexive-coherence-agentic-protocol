@@ -257,6 +257,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -531,6 +539,12 @@
       "source": "interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex",
       "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -540,8 +554,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T10:11:07Z",
-    "last_cli_write_epoch": 1783073467.70249,
+    "last_cli_write": "2026-07-03T10:24:52Z",
+    "last_cli_write_epoch": 1783074292.6437974,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

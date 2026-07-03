@@ -1,0 +1,65 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Draft Specification And Implementation Plan"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-v5-draft-specification-codex.md",
+    "artifact-space/proposal-v5-draft-implementation-plan-codex.md"
+  ],
+  "purpose": "Re-entry surface for the experiment-local v5 draft specification and implementation plan before any protocols/v5 promotion.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 4,
+  "counts": {
+    "iterations": 4,
+    "proposals": 2,
+    "implementations": 0,
+    "validations": 0,
+    "interpretations": 0
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex"
+  ],
+  "resolved_concerns": [
+    "A draft v5 specification now states protocol identity, Arc/RCD relation, v3/v4 non-replacement, route/action enums, record floor, runtime loop, boundary rules, guided-human behavior, and invariants.",
+    "A draft implementation plan now states future file inventory, selector/guide diff plan, validation sequence, replay sequence, promotion gates, implementation steps, and stop conditions.",
+    "The basin keeps protocols/v5 uncreated and treats the draft as validation input only."
+  ],
+  "active_tension_basins": [
+    "draft-specification-vs-protocol-promotion",
+    "lightweight-runner-vs-specification-weight",
+    "implementation-plan-vs-implementation-authorization",
+    "selector-wording-vs-non-replacement-claim",
+    "live-session-evidence-vs-independent-review"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Unvalidated draft specification and implementation plan have been composed as an experiment-local consolidation surface.",
+    "stopping_reason": "Draft surfaces are ready for seven-role validation; no protocols/v5 files, selector diffs, or public protocol claims were created.",
+    "next_move_if_reopened": "Run seven-role validation over the draft specification and implementation plan, then synthesize whether the basin is accepted as draft basis, needs small repair, or is not ready for replay."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "open; draft specification and implementation plan composed but not validated"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

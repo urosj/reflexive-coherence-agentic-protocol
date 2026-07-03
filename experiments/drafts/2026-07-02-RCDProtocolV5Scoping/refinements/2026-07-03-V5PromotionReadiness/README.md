@@ -126,24 +126,36 @@ and what gate must pass before creating protocol files.
     over-cautious escalation
   - it is review evidence, not live validation, maintainer approval, or
     promotion authorization
+- `refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/`
+  - consolidates the current candidate surfaces into a draft v5 specification
+    and implementation plan
+  - states v5 as a lightweight placement, routing, and cultivation pocket
+  - preserves Arc/RCD attention axes and v3/v4 non-replacement
+  - incorporates live-session repairs: source conversation preservation and
+    explicit action-owner labels
+  - defines future file inventory, selector/guide diff plan, validation,
+    replay, promotion gates, implementation steps, and stop conditions
+  - remains experiment-local and does not create `protocols/v5`
 
 ## Open Questions
 
-1. Who should perform human or maintainer review of the candidate surfaces and
+1. Does the draft specification and implementation plan pass seven-role
+   validation, or does it need small repair first?
+2. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
-2. Who can independently observe or review the next live guided-human session?
-3. Should the user-supplied review be separately declared as maintainer review,
+3. Who can independently observe or review the next live guided-human session?
+4. Should the user-supplied review be separately declared as maintainer review,
    or remain bounded textual review evidence?
-4. Should selector/public wording review incorporate the explicit handoff-label
+5. Should selector/public wording review incorporate the explicit handoff-label
    repair before any protocol promotion?
-5. Should ecological/domain review be sought for the pasture patch-role
+6. Should ecological/domain review be sought for the pasture patch-role
    artifact?
-6. Should selector/public wording review and exact diff planning come before
+7. Should selector/public wording review and exact diff planning come before
    or after human review?
 
 ## Next Recorded Move
 
-Choose the next stronger evidence type: independent observation of live
-guided-human use, explicit human/maintainer review, selector/public wording
-review, or ecological/domain review of the pasture artifact. Current evidence
-does not create `protocols/v5`.
+Run seven-role validation over the draft specification and implementation plan
+refinement, then synthesize whether it is accepted as a draft basis, needs
+small repair, or is not ready for replay. Current evidence still does not
+create `protocols/v5`.

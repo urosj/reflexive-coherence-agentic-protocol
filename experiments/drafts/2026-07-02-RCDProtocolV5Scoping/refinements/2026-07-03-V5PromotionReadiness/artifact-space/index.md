@@ -13,15 +13,16 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 32
-- graph edges: 54
+- graph nodes: 33
+- graph edges: 55
 - artifact nodes: 29
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 2
+- refinement basin nodes: 3
 
 ## Structural nodes
 
+- `basin:2026-07-03-V5DraftSpecificationAndImplementationPlan` -> `refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/`
 - `basin:2026-07-03-V5ExperimentLocalCandidateDraft` -> `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/`
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
@@ -59,7 +60,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-12.md`
+- `../iteration-13.md`
 - `graph.json`
 
 ## Open next steps

@@ -681,6 +681,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1458,6 +1466,11 @@
       "source": "interpretation:interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex",
       "target": "basin:2026-07-03-V5PromotionReadiness",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1467,7 +1480,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T10:12:23Z",
-    "last_cli_write_epoch": 1783073543.759702
+    "last_cli_write": "2026-07-03T10:34:23Z",
+    "last_cli_write_epoch": 1783074863.618808
   }
 }

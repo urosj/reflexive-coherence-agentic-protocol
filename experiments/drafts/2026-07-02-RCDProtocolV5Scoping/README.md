@@ -199,6 +199,15 @@ The current best interpretation is:
   next-action labels, strengthening the candidate runner guidance while
   keeping independent observation, maintainer approval, selector review, and
   ecological/domain validation open;
+- `V5PromotionReadiness` now surfaces draft v5 specification and
+  implementation-plan content: v5 is stated as a lightweight placement,
+  routing, and cultivation pocket; Arc/RCD remain attention axes; `v3` and
+  `v4-elegant` remain execution surfaces; future file inventory, selector/guide
+  diff planning, validation, replay, promotion gates, implementation steps, and
+  stop conditions are now explicit;
+- the surfaced draft spec/plan content is not yet validated and does not create
+  `protocols/v5`; the next move is seven-role validation of that content inside
+  `V5PromotionReadiness`;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -508,13 +517,17 @@ The current best interpretation is:
     evidence with no inexpressible essential guide gap
   - has experiment-local candidate protocol surfaces in
     `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/candidate-protocol-v5/`
+  - now surfaces draft v5 specification and implementation-plan content for
+    validation, including protocol identity, route/action invariants, record
+    floor, guided-session behavior, future file inventory, selector/guide diff
+    planning, replay sequence, promotion gates, and stop conditions
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
     self-review accepted as bounded evidence input; RCD guide fit accepted as
     comparative design-fit evidence; candidate draft exists; candidate-surface
-    validation/replay is positive; promotion evidence still absent
-  - next move is human/maintainer review, externally observed or live
-    guided-human evidence, or selector/public wording review, not protocol
-    creation
+    validation/replay is positive; draft spec/plan content is composed but
+    unvalidated; promotion evidence still absent
+  - next move is seven-role validation of the surfaced draft specification and
+    implementation-plan content, not protocol creation
 
 Current guided-usability handoff:
 
@@ -558,6 +571,7 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
 - `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
+- `artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -569,9 +583,12 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Who should perform human or maintainer review of the candidate surfaces and
+1. Does the draft specification and implementation-plan content surfaced by
+   `V5PromotionReadiness` pass seven-role validation, or does it need small
+   repair before replay?
+2. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
-2. Should the next evidence move be externally observed or live guided-human
+3. Should the next evidence move be externally observed or live guided-human
    use of the candidate runner card?
-3. Should selector/public wording review and exact diff planning come before
+4. Should selector/public wording review and exact diff planning come before
    or after human review?
