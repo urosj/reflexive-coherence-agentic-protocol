@@ -53,13 +53,30 @@ and what gate must pass before creating protocol files.
   - does not accept them as a final promotion decision instrument
   - records the current state as `draftable_but_not_promotable` at most
   - keeps `protocols/v5` creation blocked
+- repaired readiness-gates proposal:
+  - adds pass/fail thresholds
+  - adds first-action and learnability criteria
+  - adds transition and record-floor invariant criteria
+  - adds public-evidence and institutional-claim ceilings
+  - adds repository rollout and selector-entry criteria
+  - keeps promotion as a separate implementation decision
+- `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
+  - records positive targeted rechecks from invariant-math,
+    conversation-ux, learning-facilitator, field-sociologist, and
+    operating-viability
+  - accepts the repaired gates as readiness criteria
+  - says promotion evidence is still absent
+  - keeps `protocols/v5` creation blocked
 
 ## Open Questions
 
-1. What is the smallest repair that makes the readiness gates executable?
-2. Which subset of roles should recheck the repaired gates?
-3. What evidence must exist before any separate promotion implementation move?
+1. What should an experiment-local promotion plan or promotion-candidate draft
+   contain when scoped against the accepted gates?
+2. Which evidence items can be replayed in the experiment area before any
+   protocol creation?
+3. What human or maintainer review would be required before promotion?
 
 ## Next Recorded Move
 
-Repair the readiness gates in this basin. Do not create `protocols/v5` yet.
+Create an experiment-local promotion plan or promotion-candidate draft against
+the accepted readiness gates. Do not create `protocols/v5` yet.

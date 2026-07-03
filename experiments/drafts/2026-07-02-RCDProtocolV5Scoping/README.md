@@ -137,10 +137,11 @@ The current best interpretation is:
 - the `V5PromotionReadiness` refinement has completed seven-role validation
   of the readiness-gates proposal: the gates are accepted as the right review
   surface to repair, but not as a final promotion decision instrument;
-- the current readiness state is `draftable_but_not_promotable` at most:
-  repair pass/fail thresholds, live or externally observed guided-human
-  evidence, transition invariants, public-evidence ceilings, and repository
-  rollout criteria before any promotion decision;
+- the readiness-gates proposal has now been repaired and accepted by targeted
+  recheck as an adequate gate set for deciding what a later promotion move
+  would require;
+- the current readiness state remains below promotion: gates are accepted, but
+  promotion evidence is still absent;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -327,12 +328,19 @@ The current best interpretation is:
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
   - opens the promotion-readiness question as its own refinement
   - proposes readiness gates before any `protocols/v5` creation
-  - frames the current packet as promotion-candidate, not promotion-ready
-  - has now received seven-role validation inside the refinement basin
+  - has been repaired with pass/fail thresholds, first-action criteria,
+    invariants, public-evidence ceilings, rollout criteria, and evidence
+    separation
+  - is accepted as readiness criteria, not promotion evidence
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
   - accepts the readiness gates as the right review surface to repair
   - blocks `protocols/v5` promotion
   - records the next move as repairing the gates, not creating protocol files
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
+  - records positive targeted recheck of the repaired gates
+  - accepts the repaired gates as promotion-readiness criteria
+  - records that promotion evidence is still absent and `protocols/v5` remains
+    uncreated
 
 ## Active Refinement
 
@@ -399,8 +407,10 @@ The current best interpretation is:
     `protocols/v5`
   - starts with `proposal-v5-promotion-readiness-gates-codex.md`
   - has seven-role validation and evaluation of the readiness gates
-  - current claim: `draftable_but_not_promotable` at most
-  - next move is repairing readiness gates, not protocol creation
+  - has repaired readiness gates accepted by targeted recheck
+  - current claim: readiness gates accepted; promotion evidence absent
+  - next move is an experiment-local promotion plan or promotion-candidate
+    draft, not protocol creation
 
 Current guided-usability handoff:
 
@@ -434,6 +444,7 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -445,9 +456,8 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. What is the smallest readiness-gate repair that makes pass/fail thresholds,
-   first-action entry, transition invariants, public-evidence ceilings, and
-   rollout criteria executable?
-2. Which targeted role subset should recheck the repaired gates?
-3. What separate promotion decision would still be required before any
-   `protocols/v5` files are created?
+1. What should an experiment-local promotion plan or promotion-candidate draft
+   contain when scoped against the accepted gates?
+2. Which evidence items can be replayed in the experiment area before any
+   protocol creation?
+3. What human or maintainer review would be required before promotion?

@@ -13,15 +13,16 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 10
-- graph edges: 15
-- artifact nodes: 9
+- graph nodes: 16
+- graph edges: 32
+- artifact nodes: 15
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
+- `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
 - `proposal:proposal-v5-promotion-readiness-gates-codex` -> `artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
 - `validation:validation-v5-promotion-readiness-gates-basin-engineer` -> `artifact-space/validation-v5-promotion-readiness-gates-basin-engineer.md`
@@ -31,15 +32,19 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-promotion-readiness-gates-learning-facilitator` -> `artifact-space/validation-v5-promotion-readiness-gates-learning-facilitator.md`
 - `validation:validation-v5-promotion-readiness-gates-minimum-agent-runner` -> `artifact-space/validation-v5-promotion-readiness-gates-minimum-agent-runner.md`
 - `validation:validation-v5-promotion-readiness-gates-operating-viability` -> `artifact-space/validation-v5-promotion-readiness-gates-operating-viability.md`
+- `validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux` -> `artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux.md`
+- `validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist` -> `artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist.md`
+- `validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math` -> `artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-invariant-math.md`
+- `validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator` -> `artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator.md`
+- `validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability` -> `artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-operating-viability.md`
 
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-3.md`
+- `../iteration-4.md`
 - `graph.json`
 
 ## Open next steps
 
 - after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
-- record the latest structural move in a new iteration note

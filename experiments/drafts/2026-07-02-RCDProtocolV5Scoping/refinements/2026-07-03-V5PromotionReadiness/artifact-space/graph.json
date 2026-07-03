@@ -81,6 +81,54 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux.md",
+      "status": "recorded",
+      "agent": "conversation-ux",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-readiness-gates-repair-recheck-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -158,6 +206,91 @@
       "source": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
       "target": "validation:validation-v5-promotion-readiness-gates-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-promotion-readiness-gates-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-conversation-ux",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward",
+      "target": "validation:validation-v5-promotion-readiness-gates-repair-recheck-operating-viability",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -167,8 +300,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T07:09:27Z",
-    "last_cli_write_epoch": 1783062567.2107875,
+    "last_cli_write": "2026-07-03T07:23:29Z",
+    "last_cli_write_epoch": 1783063409.5006108,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",
