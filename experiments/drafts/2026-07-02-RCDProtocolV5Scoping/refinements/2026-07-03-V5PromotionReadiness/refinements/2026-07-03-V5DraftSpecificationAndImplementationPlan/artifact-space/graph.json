@@ -137,6 +137,22 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-draft-user-supplied-consolidated-review-user-supplied-review.md",
+      "status": "recorded",
+      "agent": "user-supplied-review",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -344,6 +360,46 @@
       "source": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
       "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "proposal:proposal-v5-draft-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "proposal:proposal-v5-draft-implementation-plan-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "implementation:implementation-v5-draft-specification-plan-small-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-draft-human-maintainer-review-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward",
+      "target": "interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -353,8 +409,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T10:52:54Z",
-    "last_cli_write_epoch": 1783075974.4657812,
+    "last_cli_write": "2026-07-03T11:31:47Z",
+    "last_cli_write_epoch": 1783078307.56951,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

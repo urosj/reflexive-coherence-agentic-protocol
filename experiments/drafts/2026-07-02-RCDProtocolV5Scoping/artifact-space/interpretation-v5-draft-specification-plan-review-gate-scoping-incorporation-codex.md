@@ -13,6 +13,15 @@ Record, at the main scoping level, that `V5PromotionReadiness` now surfaces a
 repaired and replay-positive draft v5 specification/implementation-plan packet,
 while keeping the human/maintainer review gate open.
 
+## Supersession Note
+
+This incorporation records the root state before user-supplied consolidated
+review. It is superseded for current root status by
+`interpretation-v5-draft-user-supplied-review-scoping-incorporation-codex.md`:
+human/maintainer review is now satisfied for promotion planning, while public
+wording approval, selector-entry approval, maintenance/drift ownership, and
+independent observation remain open.
+
 ## Interpretation
 
 ### 1. What changed

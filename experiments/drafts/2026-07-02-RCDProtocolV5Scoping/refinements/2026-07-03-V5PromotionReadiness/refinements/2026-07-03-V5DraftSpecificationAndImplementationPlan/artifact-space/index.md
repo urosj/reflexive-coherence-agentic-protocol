@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 17
-- graph edges: 41
-- artifact nodes: 16
+- graph nodes: 19
+- graph edges: 49
+- artifact nodes: 18
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -25,6 +25,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `implementation:implementation-v5-draft-specification-plan-small-repair-codex` -> `artifact-space/implementation-v5-draft-specification-plan-small-repair-codex.md`
 - `interpretation:interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward.md`
 - `proposal:proposal-v5-draft-implementation-plan-codex` -> `artifact-space/proposal-v5-draft-implementation-plan-codex.md`
 - `proposal:proposal-v5-draft-specification-codex` -> `artifact-space/proposal-v5-draft-specification-codex.md`
 - `validation:validation-v5-draft-human-maintainer-review-gate-codex` -> `artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md`
@@ -38,12 +39,13 @@ Map the current basin structure from the graph-authoritative registry.
 - `validation:validation-v5-draft-specification-plan-learning-facilitator` -> `artifact-space/validation-v5-draft-specification-plan-learning-facilitator.md`
 - `validation:validation-v5-draft-specification-plan-minimum-agent-runner` -> `artifact-space/validation-v5-draft-specification-plan-minimum-agent-runner.md`
 - `validation:validation-v5-draft-specification-plan-operating-viability` -> `artifact-space/validation-v5-draft-specification-plan-operating-viability.md`
+- `validation:validation-v5-draft-user-supplied-consolidated-review-user-supplied-review` -> `artifact-space/validation-v5-draft-user-supplied-consolidated-review-user-supplied-review.md`
 
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-7.md`
+- `../iteration-8.md`
 - `graph.json`
 
 ## Open next steps

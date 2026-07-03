@@ -12,6 +12,15 @@
 Record what the draft specification and implementation-plan refinement changes
 for `V5PromotionReadiness`.
 
+## Supersession Note
+
+This incorporation records the readiness state before user-supplied
+consolidated review. It is superseded for current readiness status by
+`interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md`:
+human/maintainer review is now satisfied for promotion planning, while public
+wording approval, selector-entry approval, maintenance/drift ownership, and
+independent observation remain open.
+
 ## Interpretation
 
 ### 1. What changed

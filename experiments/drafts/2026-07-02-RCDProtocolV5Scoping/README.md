@@ -206,10 +206,14 @@ The current best interpretation is:
   diff planning, validation, replay, promotion gates, implementation steps, and
   stop conditions are now explicit;
 - the surfaced draft spec/plan content has now passed seven-role validation
-  after small repair and positive experiment-local replay, but explicit
-  human/maintainer review remains unsatisfied;
-- the next move is human/maintainer review of the repaired draft spec/plan
-  content surfaced by `V5PromotionReadiness`;
+  after small repair and positive experiment-local replay;
+- user-supplied consolidated review resolves the human/maintainer review gate
+  and accepts the repaired draft for promotion planning;
+- remaining promotion blockers are public wording approval, selector-entry
+  approval, maintenance/drift ownership, and independent observation or an
+  explicit waiver policy;
+- the next move is an implementation-authorization packet inside
+  `V5PromotionReadiness`, not protocol creation;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -525,13 +529,16 @@ The current best interpretation is:
     planning, replay sequence, promotion gates, and stop conditions
   - the draft spec/plan content has seven-role validation, accepted small
     repair, applied repair, and positive experiment-local replay
-  - the human/maintainer review gate remains explicitly unsatisfied
+  - user-supplied consolidated review resolves the human/maintainer review gate
+    and accepts the draft for promotion planning
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
     self-review accepted as bounded evidence input; RCD guide fit accepted as
     comparative design-fit evidence; candidate draft exists; candidate-surface
     validation/replay is positive; repaired draft spec/plan replay is positive;
-    promotion evidence still lacks explicit human/maintainer review
-  - next move is explicit human/maintainer review, not protocol creation
+    human/maintainer review is satisfied; public wording approval,
+    selector-entry approval, maintenance/drift ownership, and independent
+    observation remain open
+  - next move is an implementation-authorization packet, not protocol creation
 
 Current guided-usability handoff:
 
@@ -588,12 +595,11 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Who should perform explicit human/maintainer review of the repaired draft
-   specification and implementation-plan content surfaced by
-   `V5PromotionReadiness`?
-2. Who should perform human or maintainer review of the candidate surfaces and
-   public claim ceiling?
+1. Who should approve the public wording and selector-entry surface?
+2. Who owns maintenance/drift checks after any promotion?
 3. Should the next evidence move be externally observed or live guided-human
-   use of the candidate runner card?
-4. Should selector/public wording review and exact diff planning come before
-   or after human review?
+   use of the candidate runner card, or should an explicit waiver policy be
+   accepted?
+4. What exact decision artifact is required to move from
+   `accepted_for_promotion_planning` to
+   `ready_for_protocols_v5_implementation`?

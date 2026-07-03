@@ -12,6 +12,14 @@
 Record whether the explicit human/maintainer review gate is satisfied. This
 gate cannot be satisfied by Codex self-review.
 
+## Supersession Note
+
+This artifact records the pre-review gate state. It has been superseded for
+current basin status by
+`validation-v5-draft-user-supplied-consolidated-review-user-supplied-review.md`,
+which resolves the human/maintainer review gate for promotion planning while
+leaving other promotion blockers open.
+
 ## VALIDATION
 
 ### What was checked

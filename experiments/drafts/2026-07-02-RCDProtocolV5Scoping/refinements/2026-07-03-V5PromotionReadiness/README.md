@@ -142,27 +142,31 @@ and what gate must pass before creating protocol files.
   - has positive repaired replay for selector entry, first session, boundary
     behavior, pressure behavior, transition coverage, and invalid enum
     rejection
-  - records the human/maintainer review gate as not satisfied
+  - now has user-supplied consolidated review resolving the human/maintainer
+    review gate and accepting the repaired draft for promotion planning
+  - still leaves public wording approval, selector-entry approval,
+    maintenance/drift ownership, and independent observation open before
+    implementation authorization
   - remains experiment-local and does not create `protocols/v5`
 
 ## Open Questions
 
-1. Who will provide explicit human/maintainer review of the repaired draft
-   specification and implementation plan?
-2. Who should perform human or maintainer review of the candidate surfaces and
-   public claim ceiling?
-3. Who can independently observe or review the next live guided-human session?
-4. Should the user-supplied review be separately declared as maintainer review,
-   or remain bounded textual review evidence?
-5. Should selector/public wording review incorporate the explicit handoff-label
+1. Who should approve the public wording and selector-entry surface?
+2. Who owns maintenance/drift checks after any promotion?
+3. Who can independently observe or review the next live guided-human session,
+   or what waiver policy is acceptable?
+4. Should selector/public wording review incorporate the explicit handoff-label
    repair before any protocol promotion?
-6. Should ecological/domain review be sought for the pasture patch-role
+5. Should ecological/domain review be sought for the pasture patch-role
    artifact?
-7. Should selector/public wording review and exact diff planning come before
-   or after human review?
+6. What exact decision artifact is required to move from
+   `accepted_for_promotion_planning` to
+   `ready_for_protocols_v5_implementation`?
 
 ## Next Recorded Move
 
-Seek explicit human/maintainer review of the repaired draft specification and
-implementation plan. Current evidence is replay-positive but still does not
-create `protocols/v5`.
+Prepare an experiment-local implementation-authorization review packet focused
+on the remaining blockers: public wording, selector-entry approval,
+maintenance/drift ownership, independent observation requirement or waiver
+policy, and final promotion decision vocabulary. Current evidence is accepted
+for promotion planning but still does not create `protocols/v5`.

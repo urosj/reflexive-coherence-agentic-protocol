@@ -13,6 +13,15 @@ Consolidate the post-repair replay results and decide whether the repaired
 draft specification and implementation plan can be promoted to
 `protocols/v5`.
 
+## Supersession Note
+
+This interpretation records the state before user-supplied consolidated review.
+It is superseded for current basin status by
+`interpretation-v5-draft-user-supplied-review-synthesis-consensus-steward.md`:
+human/maintainer review is now satisfied for promotion planning, while public
+wording approval, selector-entry approval, maintenance/drift ownership, and
+independent observation remain open.
+
 ## Interpretation
 
 ### 1. What changed

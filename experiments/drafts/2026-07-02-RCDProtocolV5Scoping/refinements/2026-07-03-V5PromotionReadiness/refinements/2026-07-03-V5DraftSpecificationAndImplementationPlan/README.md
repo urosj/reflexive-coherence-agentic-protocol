@@ -82,11 +82,15 @@ evidence gathering to specification review while keeping promotion blocked.
 - the small repair pass has been applied and recorded
 - repaired replay is positive for selector entry, first session, boundary
   behavior, pressure behavior, transition coverage, and invalid enum rejection
-- the human/maintainer review gate is explicitly not satisfied
+- user-supplied consolidated review resolves the human/maintainer review gate
+  and accepts the repaired draft for promotion planning
+- public wording approval, selector-entry approval, maintenance/drift ownership,
+  and independent observation remain open before implementation authorization
 
 ## Next Recorded Move
 
-Seek explicit human/maintainer review of the repaired draft specification and
-implementation plan, especially public claim ceiling, selector wording,
-non-replacement of Arc/RCD/`v3`/`v4-elegant`, pressure boundaries, and
-maintenance ownership. Do not create `protocols/v5`.
+Prepare an experiment-local implementation-authorization review packet for the
+remaining blockers: public claim ceiling placement, selector/public wording
+approval, maintenance and drift ownership, independent observation requirement
+or waiver policy, and final `ready_for_protocols_v5_implementation` decision
+vocabulary. Do not create `protocols/v5`.
