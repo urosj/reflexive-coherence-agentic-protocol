@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 13,
+  "iterations_run": 14,
   "counts": {
-    "iterations": 13,
+    "iterations": 14,
     "proposals": 2,
     "implementations": 0,
     "validations": 18,
-    "interpretations": 9
+    "interpretations": 10
   },
   "active_identities": [
     "Qingxu",
@@ -48,7 +48,10 @@
     "Candidate guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair.",
     "User-supplied review supports self-limiting v5 architecture and public claim ceilings as premature-closure prevention, while adding practical promotion tensions.",
     "Live guided-human farm session trace produced a pasture patch-role artifact and repaired a handoff ambiguity through explicit action-owner labels.",
-    "A draft specification and implementation plan refinement now consolidates candidate semantics, future file inventory, selector/guide diff planning, validation, replay, promotion gates, and stop conditions without creating protocols/v5."
+    "A draft specification and implementation plan refinement now consolidates candidate semantics, future file inventory, selector/guide diff planning, validation, replay, promotion gates, and stop conditions without creating protocols/v5.",
+    "The draft specification and implementation plan passed seven-role validation after a small repair bundle.",
+    "The small repair was applied and repaired replay passed under the experiment-local ceiling.",
+    "The explicit human/maintainer review gate is recorded as not satisfied."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -67,12 +70,13 @@
     "handoff-label-repair-vs-guide-surface-update",
     "pasture-artifact-usefulness-vs-domain-validation",
     "draft-specification-vs-protocol-promotion",
-    "implementation-plan-vs-implementation-authorization"
+    "implementation-plan-vs-implementation-authorization",
+    "replay-positive-draft-vs-human-maintainer-review"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: replay, guided simulation, user review, live guided-human trace, and draft spec/plan composition support candidate consolidation, but validation of the draft spec/plan, independent observation, declared maintainer approval, public wording review, domain validation, and rollout evidence remain absent.",
-    "stopping_reason": "Draft specification and implementation plan are composed in a child refinement for validation; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
-    "next_move_if_reopened": "Run seven-role validation over the draft specification and implementation plan refinement, then synthesize whether it is accepted as draft basis, needs small repair, or is not ready for replay."
+    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: the repaired draft specification and implementation plan passed targeted experiment-local replay, but explicit human/maintainer review remains absent.",
+    "stopping_reason": "Seven-role validation, repair, repaired replay, and review-gate recording are incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
+    "next_move_if_reopened": "Seek explicit human/maintainer review of the repaired draft specification and implementation plan before any protocols/v5 promotion decision."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -85,10 +89,14 @@
       "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md",
       "artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md",
       "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md",
-      "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/basin-fingerprint.json"
+      "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/basin-fingerprint.json",
+      "artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md"
+    ],
+    "mixed_validation_links": [
+      "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; draft specification and implementation plan composed but not validated; promotion evidence still incomplete and protocols/v5 uncreated"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; repaired draft specification and implementation plan replay-positive; human/maintainer review gate not satisfied; promotion evidence still incomplete and protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

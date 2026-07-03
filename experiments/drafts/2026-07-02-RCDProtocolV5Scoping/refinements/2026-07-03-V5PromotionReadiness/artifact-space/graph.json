@@ -265,6 +265,14 @@
       "status": "in-use",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -545,6 +553,11 @@
       "target": "basin:2026-07-03-V5PromotionReadiness",
       "type": "refines",
       "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5DraftSpecificationAndImplementationPlan",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -554,8 +567,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T10:24:52Z",
-    "last_cli_write_epoch": 1783074292.6437974,
+    "last_cli_write": "2026-07-03T10:54:47Z",
+    "last_cli_write_epoch": 1783076087.506814,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

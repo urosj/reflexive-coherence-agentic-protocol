@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 86
-- graph edges: 155
-- artifact nodes: 80
+- graph nodes: 87
+- graph edges: 156
+- artifact nodes: 81
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -36,6 +36,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md`
+- `interpretation:interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
@@ -113,7 +114,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-44.md`
+- `../iteration-45.md`
 - `graph.json`
 
 ## Open next steps

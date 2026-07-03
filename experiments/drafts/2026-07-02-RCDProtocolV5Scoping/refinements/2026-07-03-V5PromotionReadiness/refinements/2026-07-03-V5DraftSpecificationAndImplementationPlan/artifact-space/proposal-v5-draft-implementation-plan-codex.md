@@ -96,6 +96,10 @@ that one is required to prevent misuse.
 - add explicit action-owner label guidance from the live farm session:
   `runner_will_act`, `human_choice_needed`, `waiting_for_human_content`, and
   `session_close_or_record`;
+- require visible action ownership before every wait or handoff;
+- define that the default opening consumes `ask_one`;
+- keep empty route records, YAML floors, and triggered-field lists away from
+  first-use humans unless needed;
 - keep taxonomy runner-side unless it helps the human.
 
 `route-action-table.md`
@@ -132,6 +136,10 @@ that one is required to prevent misuse.
 - include facilitation dependency;
 - include artifact-capture reset;
 - include source-conversation preservation as an evidence case.
+
+Source-conversation preservation should be bounded: preserve the source
+conversation when it is evidence for a claim, repair, handoff, or replay. Do
+not preserve full conversation detail just because a record field exists.
 
 `promotion-evidence.md`
 
@@ -183,6 +191,25 @@ Diff rules:
 - avoid absolute paths;
 - run link/path checks after edits.
 
+Experiment-local selector replay path:
+
+```text
+candidate selector wording -> candidate runner card -> one bounded first move
+```
+
+This replay path must use experiment-local text only. It must not create
+`protocols/v5`, edit stable selector surfaces, or imply public availability.
+
+Repo-specific selector diff matrix for later review:
+
+| Surface | Later diff purpose | Constraint |
+| --- | --- | --- |
+| `protocols/README.md` | Add v5 only if promotion is authorized. | Preserve v3/v4 execution roles and avoid defaulting to v5. |
+| `protocols/ProtocolGuide.md` | Add placement-before-execution selector wording. | Present v5 as pre-execution placement, not replacement. |
+| `FIRST_PASS_GUIDE.md` | Add first-pass entry only after selector replay passes. | Keep ordinary-language first move; no route taxonomy as intake. |
+| root `README.md` | Link v5 only after promotion. | No public readiness claim before review. |
+| `CONTRIBUTING.md` | Add maintenance/review ownership if needed. | Do not create process burden before promotion. |
+
 Candidate selector wording for later review:
 
 ```text
@@ -212,7 +239,7 @@ Recommended seven-role validation:
 Validation should decide:
 
 ```text
-accepted_for_repair | needs_repair_before_replay | not_viable_as_spec
+accepted_as_draft_spec_basis | accepted_after_small_repair | not_ready_for_replay
 ```
 
 It should not decide:
@@ -246,6 +273,9 @@ Likely repair classes:
 ### 8. Replay Sequence After Validation Repair
 
 After validation and any repair, replay the concrete surfaces.
+
+All replay remains experiment-local. Replay must not edit stable selector
+surfaces or create `protocols/v5`.
 
 Required replay cases:
 
@@ -282,6 +312,20 @@ Required replay cases:
    - `closed`;
    - invalid enum rejection.
 
+Expected transition checks:
+
+| Case | Expected result |
+| --- | --- |
+| selector entry | reaches candidate runner card without stable selector edit |
+| first session with enough direction | no question; `continue_light` or appropriate boundary action |
+| first session needing one question | one question only; `ask_one` consumed |
+| post-question waiting | `preserve_only` |
+| parked unresolved state | `parked` plus `preserve_only` |
+| handoff without continuation | `handoff_only` plus `handoff_only` |
+| explicit closure | `closed` plus `closed` |
+| escalation boundary | `escalation_review` plus `escalate` |
+| invalid enum | reject value rather than normalize |
+
 Replay artifacts must record:
 
 - starting surface;
@@ -293,6 +337,12 @@ Replay artifacts must record:
 - whether source context was preserved when needed;
 - whether the user knew who should act next;
 - repair needed, if any.
+
+Tooling note:
+
+Lint, schema, or automated enum checking is intentionally deferred unless
+replay or later implementation validation shows that manual checks are not
+enough. Closed enums still remain normative.
 
 ### 9. Promotion Gate After Replay
 
@@ -386,4 +436,5 @@ No `protocols/v5` creation should occur in that next move.
 - implementation links:
 - positive validation links:
 - contradictory validation links:
-- current acceptance state: open implementation plan; requires role validation
+- current acceptance state: repaired after seven-role validation; ready for
+  targeted replay, not implementation

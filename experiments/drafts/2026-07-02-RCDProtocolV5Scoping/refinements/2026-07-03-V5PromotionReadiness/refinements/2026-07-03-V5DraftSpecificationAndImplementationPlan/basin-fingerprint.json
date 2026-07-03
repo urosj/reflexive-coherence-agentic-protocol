@@ -22,40 +22,65 @@
       "core-structure"
     ]
   },
-  "iterations_run": 4,
+  "iterations_run": 7,
   "counts": {
-    "iterations": 4,
+    "iterations": 7,
     "proposals": 2,
-    "implementations": 0,
-    "validations": 0,
-    "interpretations": 0
+    "implementations": 1,
+    "validations": 11,
+    "interpretations": 2
   },
   "active_identities": [
     "Qingxu",
-    "codex"
+    "codex",
+    "minimum-agent-runner",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "basin-engineer",
+    "consensus-steward",
+    "low-context-runner"
   ],
   "resolved_concerns": [
     "A draft v5 specification now states protocol identity, Arc/RCD relation, v3/v4 non-replacement, route/action enums, record floor, runtime loop, boundary rules, guided-human behavior, and invariants.",
     "A draft implementation plan now states future file inventory, selector/guide diff plan, validation sequence, replay sequence, promotion gates, implementation steps, and stop conditions.",
-    "The basin keeps protocols/v5 uncreated and treats the draft as validation input only."
+    "Seven-role validation accepted the draft only after a small repair bundle.",
+    "The small repair pass clarified first-use behavior, route recording, action-owner labels, transition semantics, authority/affected-party ceilings, selector replay path, and validation outcome vocabulary.",
+    "Repaired selector-entry, first-session, boundary, pressure, transition, and invalid-enum replay passed under the experiment-local ceiling.",
+    "The human/maintainer review gate is explicitly recorded as not satisfied.",
+    "The basin keeps protocols/v5 uncreated and treats the repaired draft as review input only."
   ],
   "active_tension_basins": [
     "draft-specification-vs-protocol-promotion",
     "lightweight-runner-vs-specification-weight",
     "implementation-plan-vs-implementation-authorization",
     "selector-wording-vs-non-replacement-claim",
-    "live-session-evidence-vs-independent-review"
+    "live-session-evidence-vs-independent-review",
+    "replay-positive-draft-vs-human-maintainer-review",
+    "draftable-but-not-promotable"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Unvalidated draft specification and implementation plan have been composed as an experiment-local consolidation surface.",
-    "stopping_reason": "Draft surfaces are ready for seven-role validation; no protocols/v5 files, selector diffs, or public protocol claims were created.",
-    "next_move_if_reopened": "Run seven-role validation over the draft specification and implementation plan, then synthesize whether the basin is accepted as draft basis, needs small repair, or is not ready for replay."
+    "most_recent_validated_direction": "The repaired draft specification and implementation plan passed targeted experiment-local replay, but explicit human/maintainer review is not satisfied.",
+    "stopping_reason": "Seven-role validation, small repair, repaired replay, and review-gate recording are complete; no protocols/v5 files, selector diffs, or public protocol claims were created.",
+    "next_move_if_reopened": "Seek explicit human/maintainer review of the repaired draft specification and implementation plan; do not create protocols/v5 before that review and a separate promotion decision."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
-    "positive_validation_links": [],
+    "positive_validation_links": [
+      "artifact-space/interpretation-v5-draft-specification-plan-seven-role-synthesis-consensus-steward.md",
+      "artifact-space/implementation-v5-draft-specification-plan-small-repair-codex.md",
+      "artifact-space/validation-v5-draft-repaired-selector-entry-replay-low-context-runner.md",
+      "artifact-space/validation-v5-draft-repaired-first-session-replay-low-context-runner.md",
+      "artifact-space/validation-v5-draft-repaired-boundary-pressure-transition-replay-low-context-runner.md",
+      "artifact-space/interpretation-v5-draft-replay-review-promotion-readiness-synthesis-consensus-steward.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
+    ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "open; draft specification and implementation plan composed but not validated"
+    "current_acceptance_state": "accepted_as_draft_spec_basis_after_repair_and_replay; human_maintainer_review_gate_not_satisfied; draftable_but_not_promotable; protocols/v5_uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

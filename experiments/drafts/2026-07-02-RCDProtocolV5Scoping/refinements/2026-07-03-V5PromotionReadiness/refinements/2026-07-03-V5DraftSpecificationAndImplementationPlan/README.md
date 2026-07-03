@@ -28,6 +28,14 @@ evidence gathering to specification review while keeping promotion blocked.
 
 - `Qingxu`
 - `codex`
+- `minimum-agent-runner`
+- `conversation-ux`
+- `invariant-math`
+- `field-sociologist`
+- `operating-viability`
+- `learning-facilitator`
+- `basin-engineer`
+- `consensus-steward`
 
 ## Initial completion checklist
 
@@ -59,15 +67,26 @@ evidence gathering to specification review while keeping promotion blocked.
   - defines relation to Arc, RCD, `v3`, and `v4-elegant`
   - defines route/action enums, record floor, runtime loop, boundary rules, and
     invariants
+  - has been repaired after seven-role validation for first-use clarity, route
+    recording, transition rules, action-owner labels, and pressure ceilings
   - keeps the status as experiment-local draft, not promoted protocol
 - `artifact-space/proposal-v5-draft-implementation-plan-codex.md`
   - defines future candidate `protocols/v5` file inventory and file purposes
   - defines selector/guide diff plan without applying it
   - defines validation, repair, replay, promotion, and stop conditions
+  - has been repaired with an experiment-local selector replay path, selector
+    diff matrix, expected transition checks, and aligned validation outcome
+    vocabulary
   - keeps `protocols/v5` uncreated
+- seven role validations all returned `accepted_after_small_repair`
+- the small repair pass has been applied and recorded
+- repaired replay is positive for selector entry, first session, boundary
+  behavior, pressure behavior, transition coverage, and invalid enum rejection
+- the human/maintainer review gate is explicitly not satisfied
 
 ## Next Recorded Move
 
-Run seven-role validation over the draft specification and implementation plan,
-then synthesize whether the basin is accepted as a draft basis, needs small
-repair, or is not ready for replay.
+Seek explicit human/maintainer review of the repaired draft specification and
+implementation plan, especially public claim ceiling, selector wording,
+non-replacement of Arc/RCD/`v3`/`v4-elegant`, pressure boundaries, and
+maintenance ownership. Do not create `protocols/v5`.

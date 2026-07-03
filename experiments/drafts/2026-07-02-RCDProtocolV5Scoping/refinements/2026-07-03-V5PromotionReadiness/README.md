@@ -135,12 +135,20 @@ and what gate must pass before creating protocol files.
     explicit action-owner labels
   - defines future file inventory, selector/guide diff plan, validation,
     replay, promotion gates, implementation steps, and stop conditions
+  - has seven-role validation with consensus `accepted_after_small_repair`
+  - has the small repair applied for first-use clarity, route recording,
+    transition rules, action-owner labels, pressure ceilings, selector replay
+    path, and validation outcome vocabulary
+  - has positive repaired replay for selector entry, first session, boundary
+    behavior, pressure behavior, transition coverage, and invalid enum
+    rejection
+  - records the human/maintainer review gate as not satisfied
   - remains experiment-local and does not create `protocols/v5`
 
 ## Open Questions
 
-1. Does the draft specification and implementation plan pass seven-role
-   validation, or does it need small repair first?
+1. Who will provide explicit human/maintainer review of the repaired draft
+   specification and implementation plan?
 2. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
 3. Who can independently observe or review the next live guided-human session?
@@ -155,7 +163,6 @@ and what gate must pass before creating protocol files.
 
 ## Next Recorded Move
 
-Run seven-role validation over the draft specification and implementation plan
-refinement, then synthesize whether it is accepted as a draft basis, needs
-small repair, or is not ready for replay. Current evidence still does not
+Seek explicit human/maintainer review of the repaired draft specification and
+implementation plan. Current evidence is replay-positive but still does not
 create `protocols/v5`.

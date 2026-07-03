@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 33
-- graph edges: 55
-- artifact nodes: 29
+- graph nodes: 34
+- graph edges: 56
+- artifact nodes: 30
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 3
@@ -29,6 +29,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
+- `interpretation:interpretation-v5-draft-specification-plan-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-draft-specification-plan-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md`
@@ -60,7 +61,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-13.md`
+- `../iteration-14.md`
 - `graph.json`
 
 ## Open next steps

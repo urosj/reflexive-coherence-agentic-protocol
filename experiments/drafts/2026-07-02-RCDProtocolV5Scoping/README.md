@@ -205,9 +205,11 @@ The current best interpretation is:
   `v4-elegant` remain execution surfaces; future file inventory, selector/guide
   diff planning, validation, replay, promotion gates, implementation steps, and
   stop conditions are now explicit;
-- the surfaced draft spec/plan content is not yet validated and does not create
-  `protocols/v5`; the next move is seven-role validation of that content inside
-  `V5PromotionReadiness`;
+- the surfaced draft spec/plan content has now passed seven-role validation
+  after small repair and positive experiment-local replay, but explicit
+  human/maintainer review remains unsatisfied;
+- the next move is human/maintainer review of the repaired draft spec/plan
+  content surfaced by `V5PromotionReadiness`;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -521,13 +523,15 @@ The current best interpretation is:
     validation, including protocol identity, route/action invariants, record
     floor, guided-session behavior, future file inventory, selector/guide diff
     planning, replay sequence, promotion gates, and stop conditions
+  - the draft spec/plan content has seven-role validation, accepted small
+    repair, applied repair, and positive experiment-local replay
+  - the human/maintainer review gate remains explicitly unsatisfied
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
     self-review accepted as bounded evidence input; RCD guide fit accepted as
     comparative design-fit evidence; candidate draft exists; candidate-surface
-    validation/replay is positive; draft spec/plan content is composed but
-    unvalidated; promotion evidence still absent
-  - next move is seven-role validation of the surfaced draft specification and
-    implementation-plan content, not protocol creation
+    validation/replay is positive; repaired draft spec/plan replay is positive;
+    promotion evidence still lacks explicit human/maintainer review
+  - next move is explicit human/maintainer review, not protocol creation
 
 Current guided-usability handoff:
 
@@ -572,6 +576,7 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
 - `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md`
+- `artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -583,9 +588,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Does the draft specification and implementation-plan content surfaced by
-   `V5PromotionReadiness` pass seven-role validation, or does it need small
-   repair before replay?
+1. Who should perform explicit human/maintainer review of the repaired draft
+   specification and implementation-plan content surfaced by
+   `V5PromotionReadiness`?
 2. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
 3. Should the next evidence move be externally observed or live guided-human

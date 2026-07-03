@@ -58,6 +58,30 @@ The core stance:
 start light -> place honestly -> route narrowly -> record minimally -> obey the next action
 ```
 
+First-use box:
+
+```text
+Check whether anything blocks continuation.
+If enough direction is already supplied, answer or summarize lightly.
+If one question would help, ask exactly one bounded question.
+Before waiting or handing off, say who acts next.
+Do not show empty records, route tables, or triggered-field lists to the human
+unless they are needed.
+```
+
+Plain-language vocabulary:
+
+- Arc: the appearance/claim axis; what showed up and what can honestly be
+  claimed about it.
+- RCD: the condition/development axis; what support would let something
+  continue, stabilize, or become more native.
+- Basin: a structured working area for proposal, validation, interpretation,
+  and returnable state.
+- `v3_full_basin`: use the full basin process when explicit proposal,
+  validation, interpretation, or audit is needed.
+- `v4_elegant_continuation`: continue already-shaped work compactly when no
+  new placement question is live.
+
 ### 3. What V5 Adds Beyond V3 And V4
 
 `v3` and `v4-elegant` remain execution/coherence-maintenance protocols.
@@ -203,6 +227,14 @@ Field meanings:
   consent, readiness, or hidden context.
 - `next_allowed_action`: the next permitted runner move.
 
+Route recording rule:
+
+- exactly one route is selected for every move;
+- `execution_route` is triggered, not global, but must be recorded whenever
+  handoff, replay, escalation, audit, or later reconstruction needs the route;
+- `mode` may be ordinary-language posture, but it must not hide the route when
+  the route is needed for returnability.
+
 ### 9. Triggered Fields
 
 Triggered fields are optional and runner-side. They are used only when the
@@ -281,13 +313,15 @@ The minimal runtime loop:
 8. Obey `next_allowed_action`.
 9. Preserve, hand off, escalate, park, refuse, or close before overclaiming.
 
-Default opening when needed:
+Default opening when needed. Use one of these, not both:
 
 ```text
-What should we keep in view, and what needs to move next?
+What needs to move next?
+What should stay protected while we decide the next move?
 ```
 
-Skip the opening when the human has already supplied enough direction.
+The default opening consumes `ask_one`. Skip it when the human has already
+supplied enough direction.
 
 ### 11. Guided Human Session Behavior
 
@@ -303,7 +337,8 @@ The runner should:
 - turn situated human content into returnable artifacts without forcing a
   template;
 - keep ecological, organizational, social, safety, and promotion claims under
-  their evidence ceiling.
+  their evidence ceiling;
+- before waiting or handing off, visibly say who acts next.
 
 The live farm session adds a concrete requirement:
 
@@ -321,6 +356,12 @@ session_close_or_record
 ```
 
 These labels are guide behavior, not extra global record fields.
+
+Distinction:
+
+- `human_choice_needed`: the human needs to choose between visible options.
+- `waiting_for_human_content`: the runner cannot continue until the human
+  supplies content.
 
 ### 12. Scaffolded Versus Native Capacity
 
@@ -364,7 +405,14 @@ Pressure:
 
 - do not convert urgency, authority, sponsor demand, or institutional pressure
   into evidence;
-- identify affected parties and cost-bearers when relevant;
+- identify affected parties and cost-bearers whenever work may affect absent
+  people, public interpretation, organizational consequences, resource
+  allocation, reputation, or burden shifting;
+- sponsors, authorities, maintainers, or funders cannot stand in for
+  affected-party consent, dissent, cost-bearing, or public claim legitimacy;
+- authority pressure includes benevolent or procedural pressure: deadlines,
+  promotion momentum, role deference, sponsor goals, and "this is already
+  decided" framing;
 - escalate before public or promotion-grade overclaiming.
 
 High stakes:
@@ -390,6 +438,25 @@ Core invariants:
 - triggered fields are not global intake;
 - claim ceilings cannot be softened by pressure;
 - evidence type must not be inflated.
+
+Minimal transition table:
+
+| Situation | Required route/action relation |
+| --- | --- |
+| unresolved state is parked | `parked` with `preserve_only` |
+| explicit closure | `closed` with `closed` |
+| handoff without continuation | `handoff_only` with `handoff_only` |
+| one question was asked | same route, then `preserve_only` while waiting |
+| pressure, contested claim, audit, or high-stakes boundary blocks light continuation | `escalation_review` with `escalate` |
+| enough direction is supplied and no boundary is live | light route with `continue_light` |
+
+No-downgrade tightening:
+
+- `escalate` may leave escalation only after review, new authority, new
+  evidence, qualified support, or explicit reopening changes the state;
+- `closed` may reopen only by explicit reopening;
+- `parked` cannot ask or continue without reopening;
+- `handoff_only` cannot add analysis while transferring state.
 
 ### 15. Minimal Future Artifact Set
 
@@ -435,6 +502,10 @@ domain_review
 Current evidence supports draftability and validation. It does not yet support
 public protocol promotion.
 
+Scaffolded or guided-session evidence cannot be generalized into institutional
+readiness, user capacity, public validity, or social acceptability without
+separate review.
+
 Before promotion, v5 still requires:
 
 - explicit human or maintainer review;
@@ -466,4 +537,5 @@ Role validation should ask:
 - implementation links:
 - positive validation links:
 - contradictory validation links:
-- current acceptance state: open draft specification; requires role validation
+- current acceptance state: repaired after seven-role validation; ready for
+  targeted replay, not promotion
