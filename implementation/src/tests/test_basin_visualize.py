@@ -151,6 +151,13 @@ class BasinVisualizeTests(unittest.TestCase):
         self.assertEqual(data["metadata"]["visual_status_counts"]["promotion-ready"], 1)
         self.assertEqual(data["metadata"]["visual_status_counts"]["repaired"], 1)
 
+    def test_content_state_match_accepts_case_variation(self) -> None:
+        text = "# Review\n\nCurrent Readiness State:\n\n```text\nREADY_FOR_PROTOCOLS_V5_IMPLEMENTATION\n```\n"
+
+        matched = self.visualize.content_state_match(text, "ready_for_protocols_v5_implementation")
+
+        self.assertTrue(matched)
+
     def test_iteration_output_fallback_is_recorded_in_event_metadata(self) -> None:
         basin = self.root / "basin"
         _write(

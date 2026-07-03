@@ -96,6 +96,7 @@ def content_state_match(text: str, state: str) -> bool:
             rf"(?:current readiness state|current state|promotion state|authorization state|final verdict)\s*:"
             rf"[\s`a-z-]*{state_pattern}\b",
             text,
+            flags=re.IGNORECASE,
         )
     )
 
