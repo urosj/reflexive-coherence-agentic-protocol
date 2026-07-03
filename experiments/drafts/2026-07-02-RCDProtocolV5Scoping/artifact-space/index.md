@@ -13,24 +13,26 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 75
-- graph edges: 143
-- artifact nodes: 71
+- graph nodes: 77
+- graph edges: 145
+- artifact nodes: 72
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 3
+- refinement basin nodes: 4
 
 ## Structural nodes
 
 - `basin:2026-07-02-RCDProtocolV5Scoping` -> `.`
 - `basin:2026-07-02-V5CompactRuntimeContractPrototype` -> `refinements/2026-07-02-V5CompactRuntimeContractPrototype/`
 - `basin:2026-07-02-V5GuidedUsabilityPrototype` -> `refinements/2026-07-02-V5GuidedUsabilityPrototype/`
+- `basin:2026-07-03-V5ExperimentProtocolPacket` -> `refinements/2026-07-03-V5ExperimentProtocolPacket/`
 - `basin:2026-07-03-V5MinimalProtocolPocketPrototype` -> `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/`
 - `implementation:implementation-v5-compact-runtime-contract-findings-codex` -> `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `implementation:implementation-v5-record-floor-replay-findings-codex` -> `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
@@ -102,64 +104,26 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-28.md`
+- `../iteration-31.md`
 - `graph.json`
 
 ## Open next steps
 
-- assemble an experiment-level protocol packet before any `protocols/v5`
-  promotion:
-  - status and claim ceiling
-  - runner guide card
-  - route precedence
-  - record floor
-  - timing rule
-  - minimal examples
-  - explicit non-promotion boundary
-- likely next artifact:
-  `artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
-- optional hardening remains available for enum coverage:
-  `continue_light`, `handoff_only`, and `closed`
+- decide between bounded optional packet hardening and a separate
+  promotion-readiness discussion
+- optional hardening candidates: refusal/redirect/hidden-context examples,
+  one-page runner card, enum-coverage replay for `continue_light`,
+  `handoff_only`, and `closed`, and a live or simulated guided human-content
+  session
+- keep `protocols/v5` promotion separate from the accepted experiment-local
+  packet and parent incorporation
 
 ## Latest response surface
 
-- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
+- `interpretation-v5-experiment-packet-parent-incorporation-codex.md`
 
-## Cross-basin handoff surfaces
+## Active packet refinement
 
-- `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
-- `artifact-space/proposal-v5-next-allowed-action-enum-codex.md`
-- `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
-- `artifact-space/proposal-v5-minimal-record-floor-spec-codex.md`
-- `artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`
-- `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
-- `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
-- `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
-- `artifact-space/validation-v5-low-context-guide-replay-low-context-runner.md`
-- `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
-- `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
-- `artifact-space/proposal-v5-minimal-protocol-pocket-codex.md`
-- `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
-- `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
-- `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
-- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-minimum-agent-runner.md`
-- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-conversation-ux.md`
-- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-operating-viability.md`
-- `artifact-space/validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math.md`
-- `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-first-runnable-v5-pocket-guide-codex.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
-- `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/proposal-compact-runtime-contract-prototype-codex.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-normal-iteration-execution-seven-role-synthesis-codex.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-redirect-execution-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-hard-stop-refusal-execution-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-pressure-escalation-execution-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-handoff-reentry-execution-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-compact-runtime-prototype-essential-findings-for-v5-codex.md`
-- `refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md`
-- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md`
-- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/README.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`

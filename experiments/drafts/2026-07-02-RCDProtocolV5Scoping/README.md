@@ -124,6 +124,12 @@ The current best interpretation is:
 - targeted recheck accepts the repaired proposal as stable experimental
   low-context runnable guidance under the parent scoping ceiling after the
   compact guide card was aligned with the repaired loop;
+- the `V5ExperimentProtocolPacket` refinement has seven-role validation and
+  accepts the packet as the current experiment-local `v5` packet surface after
+  a small guided-learning repair;
+- the accepted packet remains inside the experiment ceiling: it is not
+  `protocols/v5`, selector guidance, final schema, UI, template, or
+  public-evidence machinery;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -284,6 +290,22 @@ The current best interpretation is:
     guidance under the parent scoping ceiling
   - recommends assembling an experiment-level protocol packet before any
     `protocols/v5` promotion
+- `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
+  - assembles the accepted guide card, first usable loop, Arc/RCD axes, route
+    set, route precedence, record floor, triggered fields, timing rule,
+    minimal examples, status, claim ceiling, and non-promotion boundary
+  - keeps the packet inside the experiment refinement
+  - has received the guided-learning repair requested by validation
+  - is accepted as the current experiment-local packet surface, not promotion
+- `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
+  - records seven-role packet validation
+  - accepts the packet after guided-learning repair
+  - keeps optional hardening separate from any future promotion-readiness
+    discussion
+- `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
+  - records the parent-facing incorporation of the packet refinement result
+  - treats the packet as the current experiment-local `v5` packet surface
+  - confirms that `protocols/v5` is still not created
 
 ## Active Refinement
 
@@ -335,6 +357,16 @@ The current best interpretation is:
   - has repaired-guide replay acceptance as a stable minimum-guide prototype
   - parent first usable protocol-pocket proposal, repair, and targeted recheck
     now exist; next move is experiment packet assembly, not promotion
+- [2026-07-03-V5ExperimentProtocolPacket](refinements/2026-07-03-V5ExperimentProtocolPacket/README.md)
+  - opened to assemble the accepted first usable `v5` pocket pieces as one
+    experiment-local packet
+  - contains `proposal-v5-experiment-protocol-packet-codex.md`
+  - has seven-role validation and synthesis accepting the packet after a
+    guided-learning repair
+  - keeps the claim below final `v5`, `protocols/v5`, selector guidance,
+    schema, UI, template, and public-evidence claims
+  - next move is deciding optional hardening versus a separate
+    promotion-readiness discussion
 
 Current guided-usability handoff:
 
@@ -364,6 +396,9 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
+- `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
+- `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-repaired-minimal-protocol-pocket-prototype-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-targeted-low-context-replay-synthesis-consensus-steward.md`
@@ -373,9 +408,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. What exact experiment-level protocol packet should be assembled from the
-   accepted pieces?
-2. Which parts of that packet are stable enough for later promotion review,
-   and which must remain marked experimental?
-3. Should optional enum-coverage replay for `continue_light`, `handoff_only`,
-   and `closed` happen before or after packet assembly?
+1. Which optional packet hardening, if any, is essential before a
+   promotion-readiness discussion?
+2. Should a live or simulated guided human-content session happen before
+   promotion-readiness is evaluated?
+3. What evidence threshold would justify creating a future `protocols/v5`
+   draft rather than continuing experiment-local refinement?

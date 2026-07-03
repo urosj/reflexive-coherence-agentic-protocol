@@ -601,6 +601,22 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ExperimentProtocolPacket/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1321,6 +1337,17 @@
       "source": "interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward",
       "target": "validation:validation-v5-first-usable-protocol-pocket-targeted-recheck-invariant-math",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1330,7 +1357,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T00:08:18Z",
-    "last_cli_write_epoch": 1783037298.9958906
+    "last_cli_write": "2026-07-03T00:44:01Z",
+    "last_cli_write_epoch": 1783039441.918163
   }
 }

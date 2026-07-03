@@ -1,0 +1,93 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Experiment Protocol Packet"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-v5-experiment-protocol-packet-codex.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-basin-engineer.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-conversation-ux.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-invariant-math.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-field-sociologist.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-operating-viability.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md",
+    "artifact-space/validation-v5-experiment-protocol-packet-minimum-agent-runner.md",
+    "artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md",
+    "../../artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md",
+    "../../artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md"
+  ],
+  "purpose": "Re-entry surface for the experiment-local v5 protocol packet before any protocols/v5 promotion.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "basin-engineer",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "minimum-agent-runner",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [
+    "The packet refinement basin exists as a shallow child of parent v5 scoping, keeping protocol-packet assembly separate from protocols/v5 promotion.",
+    "The first packet proposal assembles the accepted guide card, loop, route set, route precedence, record floor, triggered fields, timing rule, examples, status, claim ceiling, and non-promotion boundary into one experiment-local artifact.",
+    "Seven-role validation accepts the packet as the current experiment-local v5 packet surface after a small guided-learning repair."
+  ],
+  "active_tension_basins": [
+    "experiment-packet-vs-protocol-promotion",
+    "packet-readability-vs-protocol-weight",
+    "single-packet-validation-vs-scattered-parent-artifacts",
+    "optional-hardening-vs-promotion-readiness"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Seven-role validation accepts the experiment-local v5 packet as the current packet surface after guided-learning repair.",
+    "stopping_reason": "Packet is accepted inside the experiment, but no protocols/v5 folder, selector change, schema, UI, template, or public-evidence claim follows.",
+    "next_move_if_reopened": "Bring the packet acceptance back to the parent scoping basin; keep optional hardening separate from promotion."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-experiment-protocol-packet-basin-engineer.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-conversation-ux.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-invariant-math.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-field-sociologist.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-operating-viability.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md",
+      "artifact-space/validation-v5-experiment-protocol-packet-minimum-agent-runner.md",
+      "artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md"
+    ],
+    "mixed_validation_links": [
+      "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted as experiment-local v5 packet after seven-role validation and guided-learning repair; not protocol promotion"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}
