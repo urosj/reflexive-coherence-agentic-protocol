@@ -174,6 +174,14 @@ The current best interpretation is:
   first session, boundary behavior, pressure behavior, transition coverage, and
   invalid enum rejection pass under the experiment ceiling, with no blocker
   repair;
+- candidate guided-human session simulation is now incorporated through
+  promotion readiness into parent scoping: under the ceiling
+  `externally_observed_simulated_guided_human_session`, the runner card
+  preserved redirect, sponsor/deadline pressure, scaffolded-vs-native concern,
+  claim ceiling, and closure/refusal boundaries under guided stress;
+- this guided-session evidence is stronger than replay but still does not
+  prove live human validation, maintainer approval, public selector readiness,
+  independent/native pressure detection, or promotion readiness;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 

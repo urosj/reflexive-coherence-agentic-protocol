@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 9,
+  "iterations_run": 10,
   "counts": {
-    "iterations": 9,
+    "iterations": 10,
     "proposals": 2,
     "implementations": 0,
     "validations": 17,
-    "interpretations": 6
+    "interpretations": 7
   },
   "active_identities": [
     "Qingxu",
@@ -43,7 +43,8 @@
     "The experiment-local promotion plan was accepted as a planning surface, not promotion evidence.",
     "The RCD Agentic Guide fit review found no inexpressible essential guide gap and added candidate-draft requirements.",
     "An experiment-local candidate draft now exists with the exact future v5 file inventory inside the experiment area.",
-    "Candidate-surface validation and replay are positive under the experiment ceiling, with no blocker repair."
+    "Candidate-surface validation and replay are positive under the experiment ceiling, with no blocker repair.",
+    "Candidate guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -52,12 +53,14 @@
     "simulated-guided-session-vs-live-use-evidence",
     "protocol-clarity-vs-usability-weight",
     "candidate-file-surface-vs-promotion-evidence",
-    "validation-replay-vs-protocol-creation"
+    "validation-replay-vs-protocol-creation",
+    "guided-simulation-evidence-vs-live-human-evidence",
+    "scaffolded-support-vs-native-discrimination"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: candidate surfaces are validation/replay positive under the experiment ceiling, but human review, live/external evidence, and public wording review remain absent.",
-    "stopping_reason": "Candidate validation/replay is incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
-    "next_move_if_reopened": "Choose the next evidence type: human/maintainer review, externally observed or live guided-human session, or selector/public wording review and exact diff plan."
+    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: candidate surfaces are replay-positive and guided-session-simulation positive under experiment ceilings, but live human evidence, maintainer review, public wording review, and native-discrimination evidence remain absent.",
+    "stopping_reason": "Candidate replay and guided-session evidence are incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
+    "next_move_if_reopened": "Choose the next stronger evidence type: live guided-human validation, less-scaffolded native-discrimination simulation, human/maintainer review, or selector/public wording review and exact diff plan."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -66,10 +69,11 @@
       "artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md",
       "artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md",
       "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
-      "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md"
+      "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; promotion evidence still incomplete and protocols/v5 uncreated"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; promotion evidence still incomplete and protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

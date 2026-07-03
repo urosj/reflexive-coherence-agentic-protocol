@@ -98,18 +98,27 @@ and what gate must pass before creating protocol files.
   - replay covers selector entry, first session, boundary behavior, pressure
     behavior, transition coverage, and invalid enum rejection
   - no blocker repair was required
+  - now has guided-human session simulation evidence under the ceiling
+    `externally_observed_simulated_guided_human_session`
+  - the guided simulation is positive after transcript-local invariant repair:
+    the candidate runner card preserved redirect, sponsor/deadline pressure,
+    scaffolded-vs-native concern, claim ceiling, and closure/refusal
+    boundaries under guided stress
+  - this is stronger than replay, but still weaker than live human validation,
+    maintainer approval, or independent/native pressure discrimination
 
 ## Open Questions
 
 1. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
-2. Should the next evidence move be externally observed or live guided-human
-   use of the candidate runner card?
+2. Should the next evidence move be live guided-human use of the candidate
+   runner card or a less-scaffolded simulation of native pressure/support-debt
+   detection?
 3. Should selector/public wording review and exact diff planning come before
    or after human review?
 
 ## Next Recorded Move
 
-Choose the next evidence type: human/maintainer review, externally observed or
-live guided-human session, or selector/public wording review. Do not create
-`protocols/v5` yet.
+Choose the next stronger evidence type: live guided-human validation,
+less-scaffolded native-discrimination simulation, human/maintainer review, or
+selector/public wording review. Do not create `protocols/v5` yet.

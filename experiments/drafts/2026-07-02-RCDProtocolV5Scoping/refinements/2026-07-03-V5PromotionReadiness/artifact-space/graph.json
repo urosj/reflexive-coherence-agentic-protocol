@@ -225,6 +225,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -479,6 +487,11 @@
       "source": "interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex",
       "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -488,8 +501,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T08:46:35Z",
-    "last_cli_write_epoch": 1783068395.172556,
+    "last_cli_write": "2026-07-03T09:08:48Z",
+    "last_cli_write_epoch": 1783069728.8518312,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

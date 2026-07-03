@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 40,
+  "iterations_run": 41,
   "counts": {
-    "iterations": 40,
+    "iterations": 41,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 16
+    "interpretations": 17
   },
   "active_identities": [
     "Qingxu",
@@ -227,9 +227,9 @@
     "candidate-surface-validation-vs-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive experiment-local candidate v5 surfaces: selector entry, first session, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection pass under the experiment ceiling.",
-    "stopping_reason": "Candidate validation/replay is recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Choose the next evidence type before any promotion: human/maintainer review, externally observed or live guided-human session, or selector/public wording review and exact diff plan."
+    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces plus externally observed simulated guided-human evidence that the runner card can preserve redirect, pressure, scaffolded-vs-native, claim-ceiling, and closure boundaries under guided stress.",
+    "stopping_reason": "Candidate replay and guided-session evidence are recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Choose the next stronger evidence type before any promotion: live guided-human validation, less-scaffolded native-discrimination simulation, human/maintainer review, or selector/public wording review and exact diff plan."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -371,6 +371,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, and candidate-surface validation/replay positive; promotion evidence remains incomplete and protocols/v5 is not created"
+    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, and guided-human session simulation positive under simulation ceiling; promotion evidence remains incomplete and protocols/v5 is not created"
   }
 }

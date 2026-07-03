@@ -52,11 +52,21 @@ candidate files rather than retesting the earlier packet/prototype prose.
 - replay is positive for selector entry, first session, boundary behavior,
   pressure behavior, transition coverage, and invalid enum rejection
 - no blocker repair was required
+- guided-human session simulation now exists in
+  `refinements/2026-07-03-V5CandidateGuidedHumanSessionSimulation/`
+- that simulation is positive under the evidence ceiling
+  `externally_observed_simulated_guided_human_session`
+- the guided simulation shows that the candidate runner card can preserve
+  redirect, pressure, scaffolded-vs-native, claim-ceiling, and closure
+  boundaries under guided stress
+- the invariant-math concern was repaired locally by adding minimal records for
+  two claim-ceiling turns in the transcript
 - current ceiling remains: `candidate_surfaces_replay_positive;
-  no_blocker_repair; not_promotable`
+  guided_session_simulation_positive_after_transcript_repair;
+  not_promotable`
 
 ## Next Recorded Move
 
-Push the replay-positive result upward, then pursue human/maintainer review,
-externally observed or live guided-human evidence, or selector/public wording
-review. Do not create `protocols/v5`.
+Pursue stronger evidence: live guided-human validation, less-scaffolded
+native-discrimination simulation, human/maintainer review, or selector/public
+wording review. Do not create `protocols/v5`.
