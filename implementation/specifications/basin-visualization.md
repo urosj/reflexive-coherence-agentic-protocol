@@ -2,6 +2,8 @@
 
 **Current version:** `v0.1`
 
+**Implementation status:** `v0.1 implemented locally, pending visual review`
+
 ## Purpose
 
 This specification defines the first bounded visualization utility for basin
@@ -42,6 +44,70 @@ The motivating visualization need is the Artifact Lineage Graph:
 - edges are existing graph relations
 - nested refinement basins remain visible as part of the same lineage
 - visual weight shows influence or dependency, not truth or merit
+
+## Current v0.1 implementation state
+
+The current `v0.1` implementation exists under:
+
+- `implementation/src/utils/basin_visualize.py`
+- `implementation/src/utils/install_visualization_assets.py`
+- `implementation/src/tests/test_basin_visualize.py`
+
+Implemented behavior:
+
+- graph extraction from `artifact-space/graph.json`
+- recursive refinement graph discovery through `refinements/`
+- graph version support for `0.1`, `0.2`, and `0.3`
+- graph-local id namespacing
+- derived `expands-to` edges from parent basin nodes to child graph roots
+- node in-degree, out-degree, and total degree metrics
+- deterministic event stream with sequencing fallback metadata
+- JSON dump mode through `--dump-json`
+- animated HTML output through `--output`
+- local D3 reference through `--d3-path`
+- explicit URL reference through `--d3-url`
+- self-contained mode through `--self-contained`
+- D3 asset installer with pinned version and checksum verification
+- no `npm`, no `node_modules`, and no committed D3 bundle
+- Context and Growth replay modes
+- history slider and play, pause, back, and step controls
+- pan, zoom, drag, hover/click details, and legend
+- active-event focus pulse
+- temporal ghosting
+- time-aware node radius based on visible incident edges
+
+Current local smoke output:
+
+- `outputs/v5-lineage.html`
+
+`outputs/` is ignored by git. The smoke output is for local review only and is
+not a repository artifact.
+
+Current smoke target:
+
+- `experiments/drafts/2026-07-02-RCDProtocolV5Scoping`
+
+Current smoke result:
+
+- 15 graph registries
+- 397 nodes
+- 719 edges
+- 1116 events
+- no warnings
+- no absolute local paths in generated HTML
+
+Current validation coverage:
+
+- unit tests cover extraction, recursive loading, namespace collision handling,
+  degree metrics, event ordering fallback, asset-installer safety, JSON output,
+  and generated HTML markers
+- live smoke generation verifies that a real basin family can emit browser
+  output
+
+Current validation limit:
+
+- browser rendering behavior is inspected manually in the generated HTML
+- automated browser/canvas testing is intentionally not part of `v0.1`
 
 ## Visualization program
 
@@ -545,10 +611,17 @@ Possible usage-driven releases:
   - Artifact Lineage Graph
   - animated lineage inspection, not only a static graph
   - event stream derived from current graph and iteration evidence
-  - history scroller with play, pause, step, and jump controls
-  - basic node and edge birth animation
-  - basic focus pulse for the active event
-  - basic temporal ghosting so current work is more visible than older context
+- history scroller with play, pause, step, and jump controls
+- replay mode toggle:
+  - Context mode
+  - Growth mode
+- basic node and edge birth animation
+- time-aware node radius:
+  - nodes start small when they appear
+  - nodes grow as their incident edges appear
+  - final radius still reflects structural degree/citation centrality
+- basic focus pulse for the active event
+- basic temporal ghosting so current work is more visible than older context
   - Python stdlib extractor
   - generated HTML
   - local D3 dependency only
@@ -602,11 +675,13 @@ The goal is:
 - D3 force layout with pre-settled initial positions
 - pan, zoom, and drag
 - node size by structural degree or citation centrality
+- node size changes during replay as visible incident edges accumulate
 - node color by kind or status
 - edge color by relation type
 - hover or click details
 - embedded event stream
 - history scroller or timeline control
+- replay mode toggle for Context vs Growth
 - play, pause, step forward, and step backward controls
 - active-event focus pulse
 - basic node and edge birth animation
@@ -802,6 +877,11 @@ Nodes:
 
 - shape or color encodes node kind
 - radius encodes local citation centrality or degree
+- during replay, radius should be time-aware:
+  - before a node appears, Growth mode hides it and Context mode shows it small
+    and faint
+  - when a node appears, it starts from a small readable radius
+  - as related edges appear, it grows toward its final structural radius
 - opacity encodes temporal recency when dates are available
 - border or halo may encode validation/acceptance state when the source graph
   provides enough evidence
@@ -845,9 +925,26 @@ The browser side should use D3 transitions for:
 - new nodes scaling in
 - new edges drawing in
 - node color changes
-- radius changes
+- radius changes as a node's visible degree changes
 - temporal ghosting through opacity
 - focused pulse on the active event
+
+Replay should support two first-class modes:
+
+- Context mode
+  - shows the settled final graph from the beginning
+  - events change emphasis, opacity, and focus over the complete structure
+  - best for seeing clusters, density, and where work concentrated
+  - answers: what did this basin become?
+- Growth mode
+  - starts with nodes and edges hidden
+  - events reveal nodes and edges as the basin history advances
+  - best for seeing emergence, expansion, branching, and nested refinement
+  - answers: how did this basin grow?
+
+Context mode should be the default because it gives immediate orientation.
+Growth mode should be available through the generated page controls, not as a
+separate output file.
 
 The first implementation should include replay controls once the static lineage
 view is reliable enough to display. It should not stop at a static graph unless
@@ -1063,10 +1160,12 @@ Add browser-side replay behavior inside the generated HTML template.
 Required interaction behavior:
 
 - history scroller or event slider
+- replay mode toggle for Context and Growth
 - play and pause
 - step forward and step backward
 - jump to event through the scroller
 - basic node birth animation
+- node radius grows as incident relationships become visible
 - basic edge birth animation
 - active-event focus pulse
 - temporal ghosting for older context
@@ -1075,6 +1174,9 @@ Required interaction behavior:
 Acceptance checks:
 
 - replay starts from a settled graph
+- Context mode starts from the visible final graph
+- Growth mode starts from no visible nodes or edges and reveals them through
+  events
 - stepping changes the visible active event
 - older nodes and edges remain inspectable
 - animation can be paused
@@ -1118,37 +1220,47 @@ The smoke result should confirm:
 
 ## Implementation checklist
 
-Use this checklist for the `v0.1` implementation pass.
+Current `v0.1` checklist state:
 
-- [ ] `implementation/src/utils/` exists and is documented
-- [ ] `.gitignore` excludes `implementation/vendor/`
-- [ ] no third-party JavaScript bundle is committed
-- [ ] `install_visualization_assets.py` fetches pinned D3 without `npm`
-- [ ] D3 checksum verification is explicit
-- [ ] `basin_visualize.py` reads one graph registry
-- [ ] `basin_visualize.py` supports recursive refinement graph discovery
-- [ ] graph-local ids are namespaced
-- [ ] node degree metrics are computed
-- [ ] event stream is derived
-- [ ] event ordering metadata is embedded
-- [ ] generated HTML embeds normalized graph data
-- [ ] generated HTML embeds event data
-- [ ] generated HTML references local D3 portably
-- [ ] generated HTML contains no absolute repository paths
-- [ ] generated HTML renders a force-directed lineage graph
-- [ ] graph layout is pre-settled before replay
-- [ ] pan, zoom, and drag work in the generated page
-- [ ] hover or click details work in the generated page
-- [ ] history scroller or event slider is present
-- [ ] play, pause, step forward, and step backward controls are present
-- [ ] node and edge birth animations are present
-- [ ] active-event focus pulse is present
-- [ ] basic temporal ghosting is present
-- [ ] unit tests cover extraction, recursion, namespacing, metrics, events, and
+- [x] `implementation/src/utils/` exists and is documented
+- [x] `.gitignore` excludes `implementation/vendor/`
+- [x] `.gitignore` excludes local generated `outputs/`
+- [x] no third-party JavaScript bundle is committed
+- [x] `install_visualization_assets.py` fetches pinned D3 without `npm`
+- [x] D3 checksum verification is explicit
+- [x] `basin_visualize.py` reads one graph registry
+- [x] `basin_visualize.py` supports recursive refinement graph discovery
+- [x] graph-local ids are namespaced
+- [x] derived `expands-to` edges link parent basin nodes to child graph roots
+- [x] node degree metrics are computed
+- [x] event stream is derived
+- [x] event ordering metadata is embedded
+- [x] generated HTML embeds normalized graph data
+- [x] generated HTML embeds event data
+- [x] generated HTML references local D3 portably
+- [x] generated HTML can also reference an explicit D3 URL for smoke review
+- [x] generated HTML contains no absolute repository paths
+- [x] generated HTML renders a force-directed lineage graph
+- [x] graph layout is pre-settled before replay
+- [x] pan, zoom, and drag are implemented in the generated page
+- [x] hover or click details are implemented in the generated page
+- [x] history scroller or event slider is present
+- [x] Context/Growth replay mode toggle is present
+- [x] play, pause, step forward, and step backward controls are present
+- [x] node and edge birth animations are present
+- [x] node radius changes over replay as visible incident edges accumulate
+- [x] active-event focus pulse is present
+- [x] basic temporal ghosting is present
+- [x] unit tests cover extraction, recursion, namespacing, metrics, events, and
   HTML emission
-- [ ] live smoke render runs against the V5 scoping basin family
-- [ ] failure mode for missing D3 is clear
-- [ ] input basin files are not mutated
+- [x] live smoke render runs against the V5 scoping basin family
+- [x] failure mode for missing D3 is clear
+- [x] input basin files are not mutated
+
+Remaining `v0.1` review item:
+
+- [ ] human visual review of `outputs/v5-lineage.html` for usefulness,
+  legibility, and whether Context/Growth replay communicates narrative change
 
 ## Validation boundary
 
