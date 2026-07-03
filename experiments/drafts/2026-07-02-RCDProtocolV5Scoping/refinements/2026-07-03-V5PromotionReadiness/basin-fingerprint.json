@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 4,
+  "iterations_run": 6,
   "counts": {
-    "iterations": 4,
-    "proposals": 1,
+    "iterations": 6,
+    "proposals": 2,
     "implementations": 0,
-    "validations": 12,
-    "interpretations": 2
+    "validations": 17,
+    "interpretations": 3
   },
   "active_identities": [
     "Qingxu",

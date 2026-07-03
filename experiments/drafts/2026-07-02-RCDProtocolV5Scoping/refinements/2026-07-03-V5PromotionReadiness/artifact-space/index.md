@@ -13,18 +13,25 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 16
-- graph edges: 32
-- artifact nodes: 15
+- graph nodes: 23
+- graph edges: 45
+- artifact nodes: 22
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
+- `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
+- `proposal:proposal-v5-experiment-local-promotion-plan-codex` -> `artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
 - `proposal:proposal-v5-promotion-readiness-gates-codex` -> `artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
+- `validation:validation-v5-experiment-local-promotion-plan-conversation-ux` -> `artifact-space/validation-v5-experiment-local-promotion-plan-conversation-ux.md`
+- `validation:validation-v5-experiment-local-promotion-plan-field-sociologist` -> `artifact-space/validation-v5-experiment-local-promotion-plan-field-sociologist.md`
+- `validation:validation-v5-experiment-local-promotion-plan-invariant-math` -> `artifact-space/validation-v5-experiment-local-promotion-plan-invariant-math.md`
+- `validation:validation-v5-experiment-local-promotion-plan-learning-facilitator` -> `artifact-space/validation-v5-experiment-local-promotion-plan-learning-facilitator.md`
+- `validation:validation-v5-experiment-local-promotion-plan-operating-viability` -> `artifact-space/validation-v5-experiment-local-promotion-plan-operating-viability.md`
 - `validation:validation-v5-promotion-readiness-gates-basin-engineer` -> `artifact-space/validation-v5-promotion-readiness-gates-basin-engineer.md`
 - `validation:validation-v5-promotion-readiness-gates-conversation-ux` -> `artifact-space/validation-v5-promotion-readiness-gates-conversation-ux.md`
 - `validation:validation-v5-promotion-readiness-gates-field-sociologist` -> `artifact-space/validation-v5-promotion-readiness-gates-field-sociologist.md`
@@ -42,7 +49,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-4.md`
+- `../iteration-6.md`
 - `graph.json`
 
 ## Open next steps

@@ -489,6 +489,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-02"
+    },
+    {
+      "id": "basin:2026-07-03-V5ScaffoldBootstrappingSelfReview",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1131,6 +1139,12 @@
       "source": "interpretation:interpretation-guided-usability-essential-findings-for-v5-codex",
       "target": "interpretation:interpretation-low-context-reentry-hard-stop-refusal-seven-role-synthesis-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ScaffoldBootstrappingSelfReview",
+      "target": "basin:2026-07-02-RunnableGuidanceScaffold",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -1140,8 +1154,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-02T18:39:56Z",
-    "last_cli_write_epoch": 1783017596.7455456,
+    "last_cli_write": "2026-07-03T07:45:32Z",
+    "last_cli_write_epoch": 1783064732.5778716,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

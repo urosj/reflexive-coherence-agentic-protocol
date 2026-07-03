@@ -67,16 +67,30 @@ and what gate must pass before creating protocol files.
   - accepts the repaired gates as readiness criteria
   - says promotion evidence is still absent
   - keeps `protocols/v5` creation blocked
+- `artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
+  - translates accepted gates into an experiment-local promotion plan
+  - names candidate `protocols/v5` file inventory and file purposes
+  - names selector and guide-surface diff plan
+  - records evidence map, replay plan, and human/maintainer review requirement
+  - explicitly says `protocols/v5` is still not created
+  - recommends bootstrapping self-review as a separate later sub-basin under
+    the runnable guidance scaffold line
+- scaffold bootstrapping self-review now exists under the runnable guidance
+  scaffold line and accepts the scaffold history map as bounded evidence input:
+  - scaffold history supports replay design for redirect, refusal, hard stop,
+    re-entry, bare-metadata failure, and `next_allowed_action`
+  - scaffold history does not prove v5 readiness, live usability, pressure
+    robustness, public-evidence readiness, or `protocols/v5` creation
 
 ## Open Questions
 
-1. What should an experiment-local promotion plan or promotion-candidate draft
-   contain when scoped against the accepted gates?
-2. Which evidence items can be replayed in the experiment area before any
-   protocol creation?
-3. What human or maintainer review would be required before promotion?
+1. How should the promotion-plan synthesis and scaffold self-review be pushed
+   back into parent scoping?
+2. Should the next move be an experiment-local candidate draft or a replay
+   evidence pass?
+3. Which scaffold findings should become explicit replay requirements?
 
 ## Next Recorded Move
 
-Create an experiment-local promotion plan or promotion-candidate draft against
-the accepted readiness gates. Do not create `protocols/v5` yet.
+Push promotion-plan validation and scaffold self-review results into parent
+scoping as evidence-context. Do not create `protocols/v5` yet.

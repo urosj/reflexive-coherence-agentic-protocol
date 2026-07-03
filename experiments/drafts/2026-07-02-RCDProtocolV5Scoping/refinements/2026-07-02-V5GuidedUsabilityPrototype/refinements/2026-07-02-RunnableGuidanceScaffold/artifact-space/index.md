@@ -1,7 +1,7 @@
 # Local Index: Runnable Guidance Scaffold
 
 **Agent:** Qingxu
-**Date:** 2026-07-02
+**Date:** 2026-07-03
 **Status:** Recorded
 **Aspect:** Mixed
 **Scope:** Local structural map rebuilt from graph registry
@@ -13,15 +13,17 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 61
-- graph edges: 128
+- graph nodes: 62
+- graph edges: 129
 - artifact nodes: 60
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
 - `basin:2026-07-02-RunnableGuidanceScaffold` -> `.`
+- `basin:2026-07-03-V5ScaffoldBootstrappingSelfReview` -> `refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/`
 - `interpretation:interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-bare-metadata-reentry-hard-stop-refusal-focused-synthesis-codex.md`
 - `interpretation:interpretation-execution-cases-mixed-results-review-codex` -> `artifact-space/interpretation-execution-cases-mixed-results-review-codex.md`
 - `interpretation:interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex` -> `artifact-space/interpretation-externalized-reentry-guidance-hard-stop-refusal-focused-synthesis-codex.md`
@@ -87,9 +89,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-12.md`
+- `../iteration-13.md`
 - `graph.json`
 
 ## Open next steps
 
-- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
+- no open structural next steps inferred from the current graph state

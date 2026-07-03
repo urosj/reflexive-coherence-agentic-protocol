@@ -1,0 +1,162 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-07-03-V5ScaffoldBootstrappingSelfReview",
+  "nodes": [
+    {
+      "id": "basin:2026-07-03-V5ScaffoldBootstrappingSelfReview",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-scaffold-bootstrapping-self-review-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "implementation:implementation-v5-scaffold-history-map-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-scaffold-history-map-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-scaffold-history-map-learning-facilitator",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-scaffold-history-map-learning-facilitator.md",
+      "status": "recorded",
+      "agent": "learning-facilitator",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-scaffold-history-map-invariant-math",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-scaffold-history-map-invariant-math.md",
+      "status": "recorded",
+      "agent": "invariant-math",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-scaffold-history-map-field-sociologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-scaffold-history-map-field-sociologist.md",
+      "status": "recorded",
+      "agent": "field-sociologist",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "validation:validation-v5-scaffold-history-map-operating-viability",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-scaffold-history-map-operating-viability.md",
+      "status": "recorded",
+      "agent": "operating-viability",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md",
+      "status": "recorded",
+      "agent": "consensus-steward",
+      "date": "2026-07-03"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-scaffold-history-map-codex",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-learning-facilitator",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-learning-facilitator",
+      "target": "implementation:implementation-v5-scaffold-history-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-invariant-math",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-invariant-math",
+      "target": "implementation:implementation-v5-scaffold-history-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-field-sociologist",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-field-sociologist",
+      "target": "implementation:implementation-v5-scaffold-history-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-operating-viability",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-scaffold-history-map-operating-viability",
+      "target": "implementation:implementation-v5-scaffold-history-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "proposal:proposal-v5-scaffold-bootstrapping-self-review-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "implementation:implementation-v5-scaffold-history-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-scaffold-history-map-learning-facilitator",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-scaffold-history-map-invariant-math",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-scaffold-history-map-field-sociologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward",
+      "target": "validation:validation-v5-scaffold-history-map-operating-viability",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Scaffold Bootstrapping Self Review",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-07-03T07:51:51Z",
+    "last_cli_write_epoch": 1783065111.7997334,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

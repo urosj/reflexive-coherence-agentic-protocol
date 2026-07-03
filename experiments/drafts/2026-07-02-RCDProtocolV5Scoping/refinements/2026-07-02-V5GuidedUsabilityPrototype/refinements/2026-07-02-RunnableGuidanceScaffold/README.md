@@ -147,12 +147,16 @@ cases are run under time, handoff, hierarchy, template, and weak-agent pressure.
     records or templates are specified
   - marks split minimal-repair comparison as optional hardening, not the next
     required move
+- `refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
+  - reviews the scaffold history using accepted v5 readiness gates
+  - accepts the history map as bounded evidence input for promotion planning
+  - confirms that scaffold history supports replay design but does not prove
+    v5 readiness or justify `protocols/v5`
 
 Next scoping move:
 
-- carry the runner-contract constraint back into parent `v5` scoping: refusal,
-  redirect, re-entry, and escalation behavior must be explicit before record or
-  template details are treated as stable
+- carry the self-review result back into promotion readiness and parent `v5`
+  scoping as evidence-context, not promotion
 
 Optional local hardening:
 

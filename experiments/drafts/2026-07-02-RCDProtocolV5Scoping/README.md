@@ -142,6 +142,18 @@ The current best interpretation is:
   would require;
 - the current readiness state remains below promotion: gates are accepted, but
   promotion evidence is still absent;
+- an experiment-local promotion plan now translates the accepted gates into
+  candidate file inventory, selector/guide diff plan, evidence map, replay
+  plan, and human/maintainer review requirement;
+- the experiment-local promotion plan has targeted validation and is accepted
+  as planning surface, not promotion evidence;
+- bootstrapping self-review of the scaffold history now exists as a separate
+  sub-basin and accepts the scaffold history map as bounded evidence input for
+  promotion planning;
+- scaffold history supports replay design for redirect, refusal, hard stop,
+  re-entry, bare-metadata failure, and `next_allowed_action`, but does not prove
+  v5 readiness, pressure robustness, live usability, or public-evidence
+  readiness;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -341,6 +353,17 @@ The current best interpretation is:
   - accepts the repaired gates as promotion-readiness criteria
   - records that promotion evidence is still absent and `protocols/v5` remains
     uncreated
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
+  - records an experiment-local plan against the accepted readiness gates
+  - names candidate file inventory, selector/guide diff plan, evidence map,
+    replay plan, and human/maintainer review requirement
+  - recommends scaffold bootstrapping self-review as a separate later basin
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
+  - accepts the promotion plan as experiment-local planning surface
+  - records that it is not promotion evidence and does not create `protocols/v5`
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
+  - accepts the scaffold history map as bounded evidence input
+  - says scaffold history can guide replay design but cannot replace replay
 
 ## Active Refinement
 
@@ -408,9 +431,13 @@ The current best interpretation is:
   - starts with `proposal-v5-promotion-readiness-gates-codex.md`
   - has seven-role validation and evaluation of the readiness gates
   - has repaired readiness gates accepted by targeted recheck
-  - current claim: readiness gates accepted; promotion evidence absent
-  - next move is an experiment-local promotion plan or promotion-candidate
-    draft, not protocol creation
+  - has a validated experiment-local promotion plan
+  - has cross-reference to scaffold bootstrapping self-review
+  - current claim: readiness gates accepted; promotion plan accepted; scaffold
+    self-review accepted as bounded evidence input; promotion evidence still
+    absent
+  - next move is parent scoping incorporation or an experiment-local replay
+    evidence pass, not protocol creation
 
 Current guided-usability handoff:
 
@@ -445,6 +472,9 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
 - `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
+- `refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -456,8 +486,8 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. What should an experiment-local promotion plan or promotion-candidate draft
-   contain when scoped against the accepted gates?
-2. Which evidence items can be replayed in the experiment area before any
-   protocol creation?
-3. What human or maintainer review would be required before promotion?
+1. Should the promotion-plan and scaffold self-review results be incorporated
+   into a parent-facing interpretation next?
+2. Should the next executable move be a replay evidence pass before any
+   candidate draft?
+3. Which scaffold findings should become explicit replay requirements?
