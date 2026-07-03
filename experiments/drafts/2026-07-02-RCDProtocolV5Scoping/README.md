@@ -190,6 +190,15 @@ The current best interpretation is:
 - that review also adds root-level tensions: external witness requirements can
   cause permanent limbo, scaffolding may be a developmental bridge rather than
   only debt, and pressure routing must avoid over-cautious escalation;
+- live guided-human farm session evidence is now incorporated through
+  promotion readiness into parent scoping: under the ceiling
+  `live_guided_human_session_with_trace`, the runner converted real
+  human-steward pasture-maintenance content into a patch-role artifact and
+  concrete orchard-garden intervention hypothesis;
+- the live trace exposed and repaired a handoff ambiguity through explicit
+  next-action labels, strengthening the candidate runner guidance while
+  keeping independent observation, maintainer approval, selector review, and
+  ecological/domain validation open;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 

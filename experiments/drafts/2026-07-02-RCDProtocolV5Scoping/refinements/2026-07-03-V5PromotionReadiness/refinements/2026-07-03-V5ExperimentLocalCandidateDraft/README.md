@@ -61,12 +61,21 @@ candidate files rather than retesting the earlier packet/prototype prose.
   boundaries under guided stress
 - the invariant-math concern was repaired locally by adding minimal records for
   two claim-ceiling turns in the transcript
+- live guided-human farm session now exists in
+  `refinements/2026-07-03-V5CandidateLiveGuidedHumanFarmSession/`
+- that live trace produced a pasture patch-role artifact and concrete
+  orchard-garden intervention hypothesis
+- a handoff ambiguity was found and repaired by explicit next-action labels:
+  `runner_will_act`, `human_choice_needed`, `waiting_for_human_content`, and
+  `session_close_or_record`
 - current ceiling remains: `candidate_surfaces_replay_positive;
   guided_session_simulation_positive_after_transcript_repair;
+  live_guided_human_session_with_trace;
+  handoff_ambiguity_repaired_by_explicit_action_label;
   not_promotable`
 
 ## Next Recorded Move
 
-Pursue stronger evidence: live guided-human validation, less-scaffolded
-native-discrimination simulation, human/maintainer review, or selector/public
-wording review. Do not create `protocols/v5`.
+Pursue stronger evidence: independent observation of a live session,
+human/maintainer review, selector/public wording review, or ecological/domain
+review of the pasture artifact. Do not create `protocols/v5`.

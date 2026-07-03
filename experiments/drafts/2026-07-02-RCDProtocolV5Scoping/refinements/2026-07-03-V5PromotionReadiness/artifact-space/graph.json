@@ -249,6 +249,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -518,6 +526,11 @@
       "source": "interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex",
       "target": "validation:validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -527,8 +540,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T09:22:59Z",
-    "last_cli_write_epoch": 1783070579.186648,
+    "last_cli_write": "2026-07-03T10:11:07Z",
+    "last_cli_write_epoch": 1783073467.70249,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

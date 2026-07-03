@@ -137,6 +137,22 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5CandidateLiveGuidedHumanFarmSession",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5CandidateLiveGuidedHumanFarmSession/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -265,6 +281,17 @@
       "source": "interpretation:interpretation-v5-candidate-guided-human-session-incorporation-codex",
       "target": "basin:2026-07-03-V5CandidateGuidedHumanSessionSimulation",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5CandidateLiveGuidedHumanFarmSession",
+      "target": "basin:2026-07-03-V5ExperimentLocalCandidateDraft",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex",
+      "target": "basin:2026-07-03-V5CandidateLiveGuidedHumanFarmSession",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -274,8 +301,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T09:08:00Z",
-    "last_cli_write_epoch": 1783069680.9830801,
+    "last_cli_write": "2026-07-03T10:10:00Z",
+    "last_cli_write_epoch": 1783073400.5147064,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

@@ -20,13 +20,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 4,
+  "iterations_run": 5,
   "counts": {
-    "iterations": 4,
+    "iterations": 5,
     "proposals": 0,
     "implementations": 1,
     "validations": 11,
-    "interpretations": 3
+    "interpretations": 4
   },
   "active_identities": [
     "Qingxu"
@@ -37,19 +37,23 @@
     "The draft remains explicitly non-promotional and does not create protocols/v5.",
     "Targeted role validation is positive across minimum-runner, conversation UX, invariant, social, operating, and learning lenses.",
     "Replay is positive for selector entry, first session, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection.",
-    "A guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair."
+    "A guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair.",
+    "A live guided-human farm session produced a pasture patch-role artifact and accepted handoff-clarity repair under the live-trace ceiling."
   ],
   "active_tension_basins": [
     "candidate-draft-vs-protocol-promotion",
     "first-use-learnability-vs-complete-surface",
     "route-action-invariants-vs-human-readable-guidance",
     "replay-ready-evidence-vs-live-promotion-evidence",
-    "scaffolded-guided-session-vs-native-discrimination"
+    "scaffolded-guided-session-vs-native-discrimination",
+    "live-human-trace-vs-independent-observation",
+    "pasture-artifact-usefulness-vs-ecological-validation",
+    "handoff-clarity-repair-vs-guide-surface-update"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Candidate surfaces are replay-positive and now have externally observed simulated guided-human stress evidence showing guided preservation of redirect, pressure, scaffolded-vs-native, claim-ceiling, and closure boundaries.",
-    "stopping_reason": "Candidate replay and guided-session evidence are recorded; no protocols/v5 files, selector changes, live-human claims, or promotion claims were created.",
-    "next_move_if_reopened": "Pursue live guided-human validation, less-scaffolded native-discrimination simulation, human/maintainer review, or selector/public wording review."
+    "most_recent_validated_direction": "Candidate surfaces are replay-positive, simulated guided-session positive, and now have live guided-human trace evidence with a useful pasture artifact and repaired handoff ambiguity.",
+    "stopping_reason": "Candidate replay, simulated session, and live trace evidence are recorded; no protocols/v5 files, selector changes, independent-observer claims, maintainer claims, or promotion claims were created.",
+    "next_move_if_reopened": "Pursue independent observation, explicit human/maintainer review, selector/public wording review, or ecological/domain review of the pasture artifact."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -66,10 +70,11 @@
       "artifact-space/validation-v5-candidate-pressure-behavior-replay-field-sociologist.md",
       "artifact-space/validation-v5-candidate-transition-coverage-replay-invariant-math.md",
       "artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md",
-      "artifact-space/interpretation-v5-candidate-guided-human-session-incorporation-codex.md"
+      "artifact-space/interpretation-v5-candidate-guided-human-session-incorporation-codex.md",
+      "artifact-space/interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "candidate_surfaces_replay_positive; guided_session_simulation_positive_after_transcript_repair; not_promotable"
+    "current_acceptance_state": "candidate_surfaces_replay_positive; guided_session_simulation_positive_after_transcript_repair; live_guided_human_session_with_trace_positive_after_handoff_repair; not_promotable"
   },
   "regime_trace": {
     "parent_regime": "0.1",

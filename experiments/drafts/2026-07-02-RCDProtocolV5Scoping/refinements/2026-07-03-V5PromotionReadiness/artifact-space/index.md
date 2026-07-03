@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 31
-- graph edges: 53
-- artifact nodes: 28
+- graph nodes: 32
+- graph edges: 54
+- artifact nodes: 29
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 2
@@ -30,6 +30,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
 - `interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex` -> `artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md`
@@ -58,7 +59,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-11.md`
+- `../iteration-12.md`
 - `graph.json`
 
 ## Open next steps

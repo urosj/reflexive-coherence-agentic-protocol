@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 11,
+  "iterations_run": 12,
   "counts": {
-    "iterations": 11,
+    "iterations": 12,
     "proposals": 2,
     "implementations": 0,
     "validations": 18,
-    "interpretations": 8
+    "interpretations": 9
   },
   "active_identities": [
     "Qingxu",
@@ -46,7 +46,8 @@
     "An experiment-local candidate draft now exists with the exact future v5 file inventory inside the experiment area.",
     "Candidate-surface validation and replay are positive under the experiment ceiling, with no blocker repair.",
     "Candidate guided-human session simulation is positive under the externally observed simulated evidence ceiling after transcript-local invariant repair.",
-    "User-supplied review supports self-limiting v5 architecture and public claim ceilings as premature-closure prevention, while adding practical promotion tensions."
+    "User-supplied review supports self-limiting v5 architecture and public claim ceilings as premature-closure prevention, while adding practical promotion tensions.",
+    "Live guided-human farm session trace produced a pasture patch-role artifact and repaired a handoff ambiguity through explicit action-owner labels."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -60,12 +61,15 @@
     "scaffolded-support-vs-native-discrimination",
     "external-witness-requirement-vs-permanent-limbo",
     "scaffold-as-debt-vs-scaffold-as-developmental-bridge",
-    "pressure-escalation-vs-smallest-adequate-route"
+    "pressure-escalation-vs-smallest-adequate-route",
+    "live-human-trace-vs-independent-observation",
+    "handoff-label-repair-vs-guide-surface-update",
+    "pasture-artifact-usefulness-vs-domain-validation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: replay, guided simulation, and user-supplied review support the candidate as self-limiting uncertainty architecture, but live human evidence, declared maintainer approval, public wording review, and native-discrimination evidence remain absent.",
-    "stopping_reason": "Candidate replay, guided-session evidence, and user-supplied textual review are incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
-    "next_move_if_reopened": "Choose the next stronger evidence type: live guided-human validation, less-scaffolded native-discrimination simulation, explicit human/maintainer review, or selector/public wording review and exact diff plan."
+    "most_recent_validated_direction": "Promotion readiness remains draftable-but-not-promotable: replay, guided simulation, user review, and live guided-human trace support candidate usability, but independent observation, declared maintainer approval, public wording review, domain validation, and rollout evidence remain absent.",
+    "stopping_reason": "Candidate replay, guided-session evidence, user-supplied review, and live farm trace are incorporated; no protocols/v5 text, selector change, final schema, UI, template, or public-evidence claim is created.",
+    "next_move_if_reopened": "Choose the next stronger evidence type: independent live-session observation, explicit human/maintainer review, selector/public wording review, or domain review of the pasture artifact."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -76,10 +80,11 @@
       "artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md",
       "artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md",
       "artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md",
-      "artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md"
+      "artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md",
+      "artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; promotion evidence still incomplete and protocols/v5 uncreated"
+    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; promotion evidence still incomplete and protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

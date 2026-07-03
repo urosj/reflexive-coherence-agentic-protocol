@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 42,
+  "iterations_run": 43,
   "counts": {
-    "iterations": 42,
+    "iterations": 43,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 18
+    "interpretations": 19
   },
   "active_identities": [
     "Qingxu",
@@ -204,7 +204,8 @@
     "Root scoping now incorporates the candidate draft as replay-ready surface material, not promotion evidence.",
     "Candidate-surface validation and replay are positive under the experiment ceiling with no blocker repair.",
     "Candidate guided-human session simulation is incorporated as positive simulated stress evidence under its evidence ceiling.",
-    "User-supplied review is incorporated as bounded design-fit evidence for self-limiting v5 architecture and public claim ceilings."
+    "User-supplied review is incorporated as bounded design-fit evidence for self-limiting v5 architecture and public claim ceilings.",
+    "Live guided-human farm session trace is incorporated as live-use evidence with a pasture patch-role artifact and repaired handoff ambiguity."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -229,12 +230,15 @@
     "candidate-surface-validation-vs-protocol-creation",
     "external-witness-requirement-vs-permanent-limbo",
     "scaffold-as-debt-vs-developmental-bridge",
-    "pressure-calibration-vs-over-escalation"
+    "pressure-calibration-vs-over-escalation",
+    "live-human-trace-vs-independent-observation",
+    "handoff-label-repair-vs-public-guide-surface",
+    "pasture-artifact-usefulness-vs-domain-validation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces, positive guided-session simulation, and user-supplied review framing v5 as self-limiting uncertainty architecture that prevents premature closure.",
-    "stopping_reason": "Candidate replay, guided-session evidence, and user-supplied textual review are recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Choose the next stronger evidence type before any promotion: live guided-human validation, less-scaffolded native-discrimination simulation, explicit human/maintainer review, or selector/public wording review and exact diff plan."
+    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces, positive guided-session simulation, user-supplied review, and live guided-human farm trace with repaired handoff ambiguity.",
+    "stopping_reason": "Candidate replay, guided-session evidence, user-supplied review, and live farm trace are recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Choose the next stronger evidence type before any promotion: independent live-session observation, explicit human/maintainer review, selector/public wording review, or domain review of the pasture artifact."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -302,7 +306,8 @@
       "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/refinements/2026-07-03-V5ScaffoldBootstrappingSelfReview/artifact-space/interpretation-v5-scaffold-bootstrapping-self-review-synthesis-consensus-steward.md",
       "refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5RcdAgenticGuideFitReview/artifact-space/interpretation-v5-rcd-agentic-guide-fit-self-evaluation-synthesis-consensus-steward.md",
       "artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md",
-      "artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md"
+      "artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md",
+      "artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
@@ -377,6 +382,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, guided-human session simulation positive under simulation ceiling, and user-supplied review positive as design-fit evidence; promotion evidence remains incomplete and protocols/v5 is not created"
+    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, guided-human session simulation positive under simulation ceiling, user-supplied review positive as design-fit evidence, and live guided-human farm trace positive after handoff repair; promotion evidence remains incomplete and protocols/v5 is not created"
   }
 }

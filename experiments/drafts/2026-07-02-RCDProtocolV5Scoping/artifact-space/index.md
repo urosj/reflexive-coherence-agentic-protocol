@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 84
-- graph edges: 153
-- artifact nodes: 78
+- graph nodes: 85
+- graph edges: 154
+- artifact nodes: 79
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -41,6 +41,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
 - `interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex` -> `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
+- `interpretation:interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md`
 - `interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-minimal-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`
@@ -111,7 +112,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-42.md`
+- `../iteration-43.md`
 - `graph.json`
 
 ## Open next steps

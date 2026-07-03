@@ -106,6 +106,15 @@ and what gate must pass before creating protocol files.
     boundaries under guided stress
   - this is stronger than replay, but still weaker than live human validation,
     maintainer approval, or independent/native pressure discrimination
+  - now has live guided-human farm session evidence under the ceiling
+    `live_guided_human_session_with_trace`
+  - the live trace produced a concrete pasture patch-role artifact and
+    orchard-garden intervention hypothesis
+  - the live trace exposed a handoff ambiguity that was repaired by explicit
+    action-owner labels
+  - this is stronger than simulated evidence, but still weaker than independent
+    observation, explicit maintainer approval, public selector review, or
+    ecological/domain validation
 - user-supplied review now evaluates candidate surfaces and public claim
   ceilings:
   - it supports the framing that `v5` is a protocol for uncertainty, not
@@ -122,17 +131,19 @@ and what gate must pass before creating protocol files.
 
 1. Who should perform human or maintainer review of the candidate surfaces and
    public claim ceiling?
-2. Should the next evidence move be live guided-human use of the candidate
-   runner card or a less-scaffolded simulation of native pressure/support-debt
-   detection?
+2. Who can independently observe or review the next live guided-human session?
 3. Should the user-supplied review be separately declared as maintainer review,
    or remain bounded textual review evidence?
-4. Should selector/public wording review and exact diff planning come before
+4. Should selector/public wording review incorporate the explicit handoff-label
+   repair before any protocol promotion?
+5. Should ecological/domain review be sought for the pasture patch-role
+   artifact?
+6. Should selector/public wording review and exact diff planning come before
    or after human review?
 
 ## Next Recorded Move
 
-Choose the next stronger evidence type: live guided-human validation,
-less-scaffolded native-discrimination simulation, human/maintainer review, or
-selector/public wording review. The user-supplied review can inform these moves
-but does not itself create `protocols/v5`.
+Choose the next stronger evidence type: independent observation of live
+guided-human use, explicit human/maintainer review, selector/public wording
+review, or ecological/domain review of the pasture artifact. Current evidence
+does not create `protocols/v5`.

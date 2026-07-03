@@ -13,19 +13,21 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 17
-- graph edges: 25
-- artifact nodes: 15
+- graph nodes: 19
+- graph edges: 27
+- artifact nodes: 16
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 1
+- refinement basin nodes: 2
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5CandidateGuidedHumanSessionSimulation` -> `refinements/2026-07-03-V5CandidateGuidedHumanSessionSimulation/`
+- `basin:2026-07-03-V5CandidateLiveGuidedHumanFarmSession` -> `refinements/2026-07-03-V5CandidateLiveGuidedHumanFarmSession/`
 - `basin:2026-07-03-V5ExperimentLocalCandidateDraft` -> `.`
 - `implementation:implementation-v5-experiment-local-candidate-draft-codex` -> `artifact-space/implementation-v5-experiment-local-candidate-draft-codex.md`
 - `interpretation:interpretation-v5-candidate-guided-human-session-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-incorporation-codex.md`
+- `interpretation:interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-live-guided-human-farm-session-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-status-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md`
 - `validation:validation-v5-candidate-boundary-behavior-replay-field-sociologist` -> `artifact-space/validation-v5-candidate-boundary-behavior-replay-field-sociologist.md`
@@ -44,7 +46,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-4.md`
+- `../iteration-5.md`
 - `graph.json`
 
 ## Open next steps
