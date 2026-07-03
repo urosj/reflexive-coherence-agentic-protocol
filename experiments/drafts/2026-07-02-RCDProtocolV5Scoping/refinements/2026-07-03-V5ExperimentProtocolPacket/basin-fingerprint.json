@@ -21,6 +21,11 @@
     "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md",
     "artifact-space/validation-v5-experiment-protocol-packet-minimum-agent-runner.md",
     "artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md",
+    "refinements/2026-07-03-V5PacketBoundedHardening/basin-fingerprint.json",
+    "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md",
+    "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md",
+    "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md",
+    "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md",
     "../../artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md",
     "../../artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md"
   ],
@@ -31,9 +36,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 3,
+  "iterations_run": 4,
   "counts": {
-    "iterations": 3,
+    "iterations": 4,
     "proposals": 1,
     "implementations": 0,
     "validations": 7,
@@ -54,18 +59,20 @@
   "resolved_concerns": [
     "The packet refinement basin exists as a shallow child of parent v5 scoping, keeping protocol-packet assembly separate from protocols/v5 promotion.",
     "The first packet proposal assembles the accepted guide card, loop, route set, route precedence, record floor, triggered fields, timing rule, examples, status, claim ceiling, and non-promotion boundary into one experiment-local artifact.",
-    "Seven-role validation accepts the packet as the current experiment-local v5 packet surface after a small guided-learning repair."
+    "Seven-role validation accepts the packet as the current experiment-local v5 packet surface after a small guided-learning repair.",
+    "Bounded hardening has run four accepted lines: boundary examples, one-page runner card, enum coverage, and simulated guided human-content session."
   ],
   "active_tension_basins": [
     "experiment-packet-vs-protocol-promotion",
     "packet-readability-vs-protocol-weight",
     "single-packet-validation-vs-scattered-parent-artifacts",
-    "optional-hardening-vs-promotion-readiness"
+    "optional-hardening-vs-promotion-readiness",
+    "simulated-guided-session-vs-live-use-readiness"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Seven-role validation accepts the experiment-local v5 packet as the current packet surface after guided-learning repair.",
-    "stopping_reason": "Packet is accepted inside the experiment, but no protocols/v5 folder, selector change, schema, UI, template, or public-evidence claim follows.",
-    "next_move_if_reopened": "Bring the packet acceptance back to the parent scoping basin; keep optional hardening separate from promotion."
+    "most_recent_validated_direction": "The experiment-local packet remains accepted, and bounded hardening adds four interpreted aids without promotion.",
+    "stopping_reason": "Hardening stop rule reached after four interpretations; no protocols/v5 folder, selector change, schema, UI, template, or public-evidence claim follows.",
+    "next_move_if_reopened": "Treat any parent incorporation or promotion-readiness review as a separate move."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -77,13 +84,18 @@
       "artifact-space/validation-v5-experiment-protocol-packet-operating-viability.md",
       "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md",
       "artifact-space/validation-v5-experiment-protocol-packet-minimum-agent-runner.md",
-      "artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md",
+      "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md",
+      "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md",
+      "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md",
+      "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md"
     ],
     "mixed_validation_links": [
-      "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md"
+      "artifact-space/validation-v5-experiment-protocol-packet-learning-facilitator.md",
+      "refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted as experiment-local v5 packet after seven-role validation and guided-learning repair; not protocol promotion"
+    "current_acceptance_state": "accepted as experiment-local v5 packet after seven-role validation and guided-learning repair; bounded hardening accepted under experiment ceiling; not protocol promotion"
   },
   "regime_trace": {
     "parent_regime": "0.1",

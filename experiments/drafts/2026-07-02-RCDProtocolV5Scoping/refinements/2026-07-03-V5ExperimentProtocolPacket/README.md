@@ -65,16 +65,22 @@ parent artifacts.
   - accepts the packet as the current experiment-local `v5` packet surface
   - keeps the claim below final `v5`, `protocols/v5`, selector guidance,
     schema, UI, template, and public-evidence machinery
+- `refinements/2026-07-03-V5PacketBoundedHardening/`
+  - runs the four optional hardening candidates as a child basin
+  - has four synthesis interpretations:
+    boundary examples, one-page runner card, enum-coverage replay, and
+    simulated guided human-content session
+  - stops after the fourth interpretation and does not promote `v5`
 
 ## Open Questions
 
-1. Should optional packet hardening add refusal, redirect, and hidden-context
-   examples before any promotion discussion?
-2. Should a one-page runner card be extracted for live use?
-3. Should packet replay cover `continue_light`, `handoff_only`, and `closed`
-   before parent promotion-readiness discussion?
+1. If reopened, should these hardening results be incorporated into parent
+   scoping as a separate move?
+2. Should promotion-readiness require live guided-session evidence rather than
+   simulated evidence?
+3. Which hardening items, if any, should later be folded into packet text?
 
 ## Next Recorded Move
 
-Bring this accepted packet result back to the parent scoping basin. Do not
-promote `v5` yet.
+Stop semantic hardening after the four interpretations. Do not promote `v5`
+yet.

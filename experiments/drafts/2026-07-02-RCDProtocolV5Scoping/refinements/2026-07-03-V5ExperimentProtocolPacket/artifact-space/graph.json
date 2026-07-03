@@ -81,6 +81,14 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5PacketBoundedHardening",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5PacketBoundedHardening/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -158,6 +166,12 @@
       "source": "interpretation:interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-v5-experiment-protocol-packet-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5PacketBoundedHardening",
+      "target": "basin:2026-07-03-V5ExperimentProtocolPacket",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -167,8 +181,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T00:33:42Z",
-    "last_cli_write_epoch": 1783038822.6873474,
+    "last_cli_write": "2026-07-03T00:54:13Z",
+    "last_cli_write_epoch": 1783040053.64534,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

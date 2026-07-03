@@ -13,15 +13,17 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 10
-- graph edges: 15
+- graph nodes: 11
+- graph edges: 16
 - artifact nodes: 9
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5ExperimentProtocolPacket` -> `.`
+- `basin:2026-07-03-V5PacketBoundedHardening` -> `refinements/2026-07-03-V5PacketBoundedHardening/`
 - `interpretation:interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `proposal:proposal-v5-experiment-protocol-packet-codex` -> `artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `validation:validation-v5-experiment-protocol-packet-basin-engineer` -> `artifact-space/validation-v5-experiment-protocol-packet-basin-engineer.md`
@@ -36,21 +38,18 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-3.md`
+- `../iteration-4.md`
 - `graph.json`
 
 ## Open next steps
 
-- bring the accepted packet result back to the parent scoping basin
-- keep optional hardening separate from promotion:
-  refusal/redirect/hidden-context examples, one-page runner card, enum-coverage
-  replay, and live guided session testing
+- no further semantic hardening in the packet basin for this run
+- keep parent incorporation or promotion-readiness as separate future moves
 
-## Latest response surface
+## Active hardening refinement
 
-- `artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
-
-## Accepted packet surfaces
-
-- `artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
-- `artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
+- `../refinements/2026-07-03-V5PacketBoundedHardening/README.md`
+- `../refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md`
+- `../refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md`
+- `../refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md`
+- `../refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md`
