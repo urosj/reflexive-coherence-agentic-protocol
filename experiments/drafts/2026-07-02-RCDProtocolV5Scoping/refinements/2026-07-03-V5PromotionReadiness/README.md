@@ -106,6 +106,17 @@ and what gate must pass before creating protocol files.
     boundaries under guided stress
   - this is stronger than replay, but still weaker than live human validation,
     maintainer approval, or independent/native pressure discrimination
+- user-supplied review now evaluates candidate surfaces and public claim
+  ceilings:
+  - it supports the framing that `v5` is a protocol for uncertainty, not
+    certainty
+  - it treats self-limiting behavior as core architecture for preventing
+    premature closure
+  - it adds active risks around permanent limbo, weak-agent trigger detection,
+    route working-memory burden, scaffolding as developmental bridge, and
+    over-cautious escalation
+  - it is review evidence, not live validation, maintainer approval, or
+    promotion authorization
 
 ## Open Questions
 
@@ -114,11 +125,14 @@ and what gate must pass before creating protocol files.
 2. Should the next evidence move be live guided-human use of the candidate
    runner card or a less-scaffolded simulation of native pressure/support-debt
    detection?
-3. Should selector/public wording review and exact diff planning come before
+3. Should the user-supplied review be separately declared as maintainer review,
+   or remain bounded textual review evidence?
+4. Should selector/public wording review and exact diff planning come before
    or after human review?
 
 ## Next Recorded Move
 
 Choose the next stronger evidence type: live guided-human validation,
 less-scaffolded native-discrimination simulation, human/maintainer review, or
-selector/public wording review. Do not create `protocols/v5` yet.
+selector/public wording review. The user-supplied review can inform these moves
+but does not itself create `protocols/v5`.

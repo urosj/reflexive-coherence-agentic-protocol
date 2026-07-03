@@ -182,6 +182,14 @@ The current best interpretation is:
 - this guided-session evidence is stronger than replay but still does not
   prove live human validation, maintainer approval, public selector readiness,
   independent/native pressure detection, or promotion readiness;
+- user-supplied review of candidate surfaces and public claim ceilings now
+  sharpens the root architectural framing: `v5` is a protocol for uncertainty,
+  not certainty, and its self-limiting behaviors are the mechanism that
+  prevents premature closure, inflated readiness, faked safety, and
+  institutional overreach;
+- that review also adds root-level tensions: external witness requirements can
+  cause permanent limbo, scaffolding may be a developmental bridge rather than
+  only debt, and pressure routing must avoid over-cautious escalation;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 

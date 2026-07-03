@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 29
-- graph edges: 51
-- artifact nodes: 26
+- graph nodes: 31
+- graph edges: 53
+- artifact nodes: 28
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 2
@@ -26,6 +26,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
 - `interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md`
+- `interpretation:interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-surfaces-claim-ceilings-review-incorporation-codex.md`
 - `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
@@ -34,6 +35,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex` -> `artifact-space/interpretation-v5-rcd-agentic-guide-fit-review-incorporation-codex.md`
 - `proposal:proposal-v5-experiment-local-promotion-plan-codex` -> `artifact-space/proposal-v5-experiment-local-promotion-plan-codex.md`
 - `proposal:proposal-v5-promotion-readiness-gates-codex` -> `artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
+- `validation:validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review` -> `artifact-space/validation-v5-candidate-surfaces-claim-ceilings-user-review-user-supplied-review.md`
 - `validation:validation-v5-experiment-local-promotion-plan-conversation-ux` -> `artifact-space/validation-v5-experiment-local-promotion-plan-conversation-ux.md`
 - `validation:validation-v5-experiment-local-promotion-plan-field-sociologist` -> `artifact-space/validation-v5-experiment-local-promotion-plan-field-sociologist.md`
 - `validation:validation-v5-experiment-local-promotion-plan-invariant-math` -> `artifact-space/validation-v5-experiment-local-promotion-plan-invariant-math.md`
@@ -56,7 +58,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-10.md`
+- `../iteration-11.md`
 - `graph.json`
 
 ## Open next steps

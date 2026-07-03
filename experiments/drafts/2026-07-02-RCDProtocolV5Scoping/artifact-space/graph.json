@@ -665,6 +665,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-self-limiting-uncertainty-review-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1432,6 +1440,11 @@
       "source": "interpretation:interpretation-v5-candidate-guided-human-session-scoping-incorporation-codex",
       "target": "basin:2026-07-03-V5PromotionReadiness",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-self-limiting-uncertainty-review-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1441,7 +1454,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T09:09:18Z",
-    "last_cli_write_epoch": 1783069758.347894
+    "last_cli_write": "2026-07-03T09:24:13Z",
+    "last_cli_write_epoch": 1783070653.4749794
   }
 }
