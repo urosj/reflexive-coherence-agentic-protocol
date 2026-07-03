@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 77
-- graph edges: 145
-- artifact nodes: 72
+- graph nodes: 78
+- graph edges: 146
+- artifact nodes: 73
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 4
@@ -42,6 +42,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-minimal-record-floor-spec-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-original-questions-checkpoint-codex` -> `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
+- `interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex` -> `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
 - `proposal:proposal-rcd-protocol-v5-scope-codex` -> `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
 - `proposal:proposal-v5-adoption-friction-and-guidance-codex` -> `artifact-space/proposal-v5-adoption-friction-and-guidance-codex.md`
 - `proposal:proposal-v5-compact-runner-guide-prototype-codex` -> `artifact-space/proposal-v5-compact-runner-guide-prototype-codex.md`
@@ -104,26 +105,22 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-31.md`
+- `../iteration-32.md`
 - `graph.json`
 
 ## Open next steps
 
-- decide between bounded optional packet hardening and a separate
-  promotion-readiness discussion
-- optional hardening candidates: refusal/redirect/hidden-context examples,
-  one-page runner card, enum-coverage replay for `continue_light`,
-  `handoff_only`, and `closed`, and a live or simulated guided human-content
-  session
-- keep `protocols/v5` promotion separate from the accepted experiment-local
-  packet and parent incorporation
+- no further packet hardening in the current run
+- treat promotion-readiness as a separate future decision
+- keep `protocols/v5` uncreated from the current experiment-local evidence
 
 ## Latest response surface
 
-- `interpretation-v5-experiment-packet-parent-incorporation-codex.md`
+- `interpretation-v5-packet-hardening-parent-incorporation-codex.md`
 
-## Active packet refinement
+## Incorporated packet hardening
 
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/README.md`
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md`
+- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md`

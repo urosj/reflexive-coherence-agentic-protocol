@@ -130,6 +130,10 @@ The current best interpretation is:
 - the accepted packet remains inside the experiment ceiling: it is not
   `protocols/v5`, selector guidance, final schema, UI, template, or
   public-evidence machinery;
+- bounded packet hardening is now complete and incorporated into parent
+  scoping: three hardening lines are accepted positive, the guided
+  human-content session is accepted as mixed-positive simulated evidence, and
+  the evidence ceiling remains `single-identity-weak`;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -306,6 +310,13 @@ The current best interpretation is:
   - records the parent-facing incorporation of the packet refinement result
   - treats the packet as the current experiment-local `v5` packet surface
   - confirms that `protocols/v5` is still not created
+- `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
+  - records parent-facing incorporation of bounded packet hardening
+  - records boundary examples, runner card, and enum coverage as accepted
+    positive hardening
+  - records guided human-content simulation as mixed-positive simulated
+    evidence
+  - keeps `single-identity-weak` and no-`protocols/v5` boundaries visible
 
 ## Active Refinement
 
@@ -365,8 +376,8 @@ The current best interpretation is:
     guided-learning repair
   - keeps the claim below final `v5`, `protocols/v5`, selector guidance,
     schema, UI, template, and public-evidence claims
-  - next move is deciding optional hardening versus a separate
-    promotion-readiness discussion
+  - contains a bounded hardening child basin with four interpretations
+  - hardening is complete for this pass; next move is not more hardening
 
 Current guided-usability handoff:
 
@@ -397,6 +408,7 @@ Current parent updates and guide prototype:
 - `artifact-space/proposal-v5-first-usable-protocol-pocket-codex.md`
 - `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
+- `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -408,9 +420,10 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Which optional packet hardening, if any, is essential before a
-   promotion-readiness discussion?
-2. Should a live or simulated guided human-content session happen before
-   promotion-readiness is evaluated?
-3. What evidence threshold would justify creating a future `protocols/v5`
-   draft rather than continuing experiment-local refinement?
+1. Should a separate promotion-readiness review be opened, or should the
+   experiment pause at accepted packet plus bounded hardening?
+2. What evidence threshold would justify creating a future `protocols/v5`
+   draft, given the current hardening evidence is `single-identity-weak` and
+   the guided session is simulated?
+3. Which hardening aids, if any, should later be folded into packet text rather
+   than kept as optional runner references?
