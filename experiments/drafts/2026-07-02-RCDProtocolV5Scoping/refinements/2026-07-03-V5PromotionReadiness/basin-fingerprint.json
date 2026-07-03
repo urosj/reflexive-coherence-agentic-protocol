@@ -1,0 +1,66 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Promotion Readiness"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "artifact-space/proposal-v5-promotion-readiness-gates-codex.md",
+    "../../artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md",
+    "../../artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md",
+    "../2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md"
+  ],
+  "purpose": "Re-entry surface for deciding what evidence or repair is required before the experiment-local v5 packet can become protocols/v5.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex"
+  ],
+  "resolved_concerns": [
+    "Promotion readiness has been separated from packet acceptance and packet hardening.",
+    "The first gates proposal treats the current packet as promotion-candidate, not promotion-ready."
+  ],
+  "active_tension_basins": [
+    "promotion-candidate-vs-promotion-ready",
+    "experiment-evidence-vs-protocol-publication",
+    "single-identity-weak-evidence-vs-independent-validation",
+    "simulated-guided-session-vs-live-use-evidence",
+    "protocol-clarity-vs-usability-weight"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "A readiness-gates proposal has been drafted but not validated.",
+    "stopping_reason": "The basin starts readiness review; no protocols/v5 text or selector change is created.",
+    "next_move_if_reopened": "Validate the readiness-gates proposal with role lenses."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "proposal open for validation; current claim is promotion-candidate, not promotion-ready"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

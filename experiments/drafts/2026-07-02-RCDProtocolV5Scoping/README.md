@@ -134,6 +134,13 @@ The current best interpretation is:
   scoping: three hardening lines are accepted positive, the guided
   human-content session is accepted as mixed-positive simulated evidence, and
   the evidence ceiling remains `single-identity-weak`;
+- the `V5PromotionReadiness` refinement has completed seven-role validation
+  of the readiness-gates proposal: the gates are accepted as the right review
+  surface to repair, but not as a final promotion decision instrument;
+- the current readiness state is `draftable_but_not_promotable` at most:
+  repair pass/fail thresholds, live or externally observed guided-human
+  evidence, transition invariants, public-evidence ceilings, and repository
+  rollout criteria before any promotion decision;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -317,6 +324,15 @@ The current best interpretation is:
   - records guided human-content simulation as mixed-positive simulated
     evidence
   - keeps `single-identity-weak` and no-`protocols/v5` boundaries visible
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
+  - opens the promotion-readiness question as its own refinement
+  - proposes readiness gates before any `protocols/v5` creation
+  - frames the current packet as promotion-candidate, not promotion-ready
+  - has now received seven-role validation inside the refinement basin
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
+  - accepts the readiness gates as the right review surface to repair
+  - blocks `protocols/v5` promotion
+  - records the next move as repairing the gates, not creating protocol files
 
 ## Active Refinement
 
@@ -378,6 +394,13 @@ The current best interpretation is:
     schema, UI, template, and public-evidence claims
   - contains a bounded hardening child basin with four interpretations
   - hardening is complete for this pass; next move is not more hardening
+- [2026-07-03-V5PromotionReadiness](refinements/2026-07-03-V5PromotionReadiness/README.md)
+  - opened to decide what evidence or repair is required before creating
+    `protocols/v5`
+  - starts with `proposal-v5-promotion-readiness-gates-codex.md`
+  - has seven-role validation and evaluation of the readiness gates
+  - current claim: `draftable_but_not_promotable` at most
+  - next move is repairing readiness gates, not protocol creation
 
 Current guided-usability handoff:
 
@@ -409,6 +432,8 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
 - `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-promotion-readiness-gates-seven-role-evaluation-consensus-steward.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -420,10 +445,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Should a separate promotion-readiness review be opened, or should the
-   experiment pause at accepted packet plus bounded hardening?
-2. What evidence threshold would justify creating a future `protocols/v5`
-   draft, given the current hardening evidence is `single-identity-weak` and
-   the guided session is simulated?
-3. Which hardening aids, if any, should later be folded into packet text rather
-   than kept as optional runner references?
+1. What is the smallest readiness-gate repair that makes pass/fail thresholds,
+   first-action entry, transition invariants, public-evidence ceilings, and
+   rollout criteria executable?
+2. Which targeted role subset should recheck the repaired gates?
+3. What separate promotion decision would still be required before any
+   `protocols/v5` files are created?

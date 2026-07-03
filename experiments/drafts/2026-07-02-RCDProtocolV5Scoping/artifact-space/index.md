@@ -13,12 +13,12 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 78
-- graph edges: 146
+- graph nodes: 79
+- graph edges: 147
 - artifact nodes: 73
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 4
+- refinement basin nodes: 5
 
 ## Structural nodes
 
@@ -27,6 +27,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-07-02-V5GuidedUsabilityPrototype` -> `refinements/2026-07-02-V5GuidedUsabilityPrototype/`
 - `basin:2026-07-03-V5ExperimentProtocolPacket` -> `refinements/2026-07-03-V5ExperimentProtocolPacket/`
 - `basin:2026-07-03-V5MinimalProtocolPocketPrototype` -> `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/`
+- `basin:2026-07-03-V5PromotionReadiness` -> `refinements/2026-07-03-V5PromotionReadiness/`
 - `implementation:implementation-v5-compact-runtime-contract-findings-codex` -> `artifact-space/implementation-v5-compact-runtime-contract-findings-codex.md`
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `implementation:implementation-v5-record-floor-replay-findings-codex` -> `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
@@ -105,22 +106,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-32.md`
+- `../iteration-34.md`
 - `graph.json`
 
 ## Open next steps
 
-- no further packet hardening in the current run
-- treat promotion-readiness as a separate future decision
-- keep `protocols/v5` uncreated from the current experiment-local evidence
-
-## Latest response surface
-
-- `interpretation-v5-packet-hardening-parent-incorporation-codex.md`
-
-## Incorporated packet hardening
-
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-boundary-examples-synthesis-codex.md`
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-one-page-runner-card-synthesis-codex.md`
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md`
-- `../refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md`
+- no open structural next steps inferred from the current graph state

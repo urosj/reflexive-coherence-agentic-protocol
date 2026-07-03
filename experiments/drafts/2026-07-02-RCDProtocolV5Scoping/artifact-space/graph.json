@@ -625,6 +625,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5PromotionReadiness",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5PromotionReadiness/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1361,6 +1369,12 @@
       "source": "interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex",
       "target": "basin:2026-07-03-V5ExperimentProtocolPacket",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5PromotionReadiness",
+      "target": "basin:2026-07-02-RCDProtocolV5Scoping",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -1370,7 +1384,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T01:13:13Z",
-    "last_cli_write_epoch": 1783041193.870682
+    "last_cli_write": "2026-07-03T06:46:24Z",
+    "last_cli_write_epoch": 1783061184.5315404
   }
 }

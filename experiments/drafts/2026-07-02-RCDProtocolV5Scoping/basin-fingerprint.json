@@ -125,6 +125,8 @@
     "refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-enum-coverage-replay-synthesis-codex.md",
     "refinements/2026-07-03-V5ExperimentProtocolPacket/refinements/2026-07-03-V5PacketBoundedHardening/artifact-space/interpretation-v5-packet-guided-human-session-simulation-synthesis-codex.md",
     "artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md",
+    "refinements/2026-07-03-V5PromotionReadiness/basin-fingerprint.json",
+    "refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-runnable-guided-usability-scaffold-consensus-codex.md",
     "refinements/2026-07-02-V5GuidedUsabilityPrototype/refinements/2026-07-02-RunnableGuidanceScaffold/artifact-space/interpretation-guided-usability-essential-findings-for-v5-codex.md"
   ],
@@ -135,9 +137,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 32,
+  "iterations_run": 34,
   "counts": {
-    "iterations": 32,
+    "iterations": 34,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
@@ -191,7 +193,8 @@
     "The V5ExperimentProtocolPacket refinement is open and contains a first experiment-local packet proposal assembling the accepted guide card, route precedence, record floor, timing rule, examples, status, claim ceiling, and non-promotion boundary.",
     "Seven-role validation accepts the experiment-local packet as the current v5 packet surface after guided-learning repair; optional hardening remains separate from promotion-readiness.",
     "Parent scoping now has a parent-facing interpretation incorporating the accepted packet result without creating protocols/v5.",
-    "Parent scoping now incorporates bounded packet hardening: boundary examples, one-page runner card, and enum coverage accepted positive; guided human-content simulation accepted mixed-positive simulated evidence; evidence remains single-identity-weak."
+    "Parent scoping now incorporates bounded packet hardening: boundary examples, one-page runner card, and enum coverage accepted positive; guided human-content simulation accepted mixed-positive simulated evidence; evidence remains single-identity-weak.",
+    "The V5PromotionReadiness refinement is open with a gates proposal that treats the current packet as promotion-candidate, not promotion-ready."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -209,12 +212,13 @@
     "experiment-protocol-packet-vs-premature-promotion",
     "accepted-experiment-packet-vs-promotion-readiness",
     "single-identity-hardening-evidence-vs-promotion-readiness",
-    "simulated-guided-session-vs-live-use-evidence"
+    "simulated-guided-session-vs-live-use-evidence",
+    "promotion-readiness-gates-vs-premature-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping incorporates the accepted experiment-local v5 packet and its bounded hardening results.",
-    "stopping_reason": "Packet hardening incorporation is complete; evidence remains experiment-local and single-identity-weak, and no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Open promotion-readiness only as a separate decision, or pause at accepted packet plus bounded hardening."
+    "most_recent_validated_direction": "Parent scoping incorporates the accepted experiment-local v5 packet and its bounded hardening results; promotion-readiness gates are now proposed but unvalidated.",
+    "stopping_reason": "Promotion-readiness review has started, but no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Validate refinements/2026-07-03-V5PromotionReadiness/artifact-space/proposal-v5-promotion-readiness-gates-codex.md."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -351,6 +355,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling, first usable v5 protocol-pocket proposal drafted, seven-role validation accepting its direction, loop-order repair applied, targeted recheck accepting the repaired proposal as stable experimental low-context runnable guidance, seven-role validation accepting the experiment-local packet after guided-learning repair, parent incorporation of that packet result, and parent incorporation of bounded packet hardening; v5 not promoted"
+    "current_acceptance_state": "bounded mixed-positive scoping with root execution map, revised lightweight runner-contract candidate, compact runtime prototype proposal, all five compact runtime execution cases, compact-runtime mixed-results synthesis, parent compact-runtime findings update, next_allowed_action enum, minimal record-floor specification, record-floor replay, compact runner guide prototype, low-context replay for three actions, seven-role minimal protocol-pocket validation as a prototype target, seven-role conditional validation of the repaired pocket proposal, post-validation repair pass, targeted low-context replay/check, targeted guide validation, repaired-guide replay accepting the first runnable guide as stable minimum-guide prototype inside the experiment ceiling, first usable v5 protocol-pocket proposal drafted, seven-role validation accepting its direction, loop-order repair applied, targeted recheck accepting the repaired proposal as stable experimental low-context runnable guidance, seven-role validation accepting the experiment-local packet after guided-learning repair, parent incorporation of that packet result, parent incorporation of bounded packet hardening, and promotion-readiness gates proposal drafted; v5 not promoted"
   }
 }
