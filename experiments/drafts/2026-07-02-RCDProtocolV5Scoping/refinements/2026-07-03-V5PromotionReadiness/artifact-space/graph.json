@@ -313,6 +313,22 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "kind": "basin",
+      "path": "refinements/2026-07-03-V5ImplementationAuthorizationPacket/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -648,6 +664,22 @@
       "source": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
       "target": "interpretation:interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "refines",
+      "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "target": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex",
+      "target": "interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -657,8 +689,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T12:07:50Z",
-    "last_cli_write_epoch": 1783080470.2651865,
+    "last_cli_write": "2026-07-03T13:32:35Z",
+    "last_cli_write_epoch": 1783085555.0769575,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

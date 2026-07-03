@@ -1,0 +1,79 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-07-03",
+    "status": "in-use",
+    "scope": "V5 Implementation Authorization Packet"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Final experiment-local authorization packet for deciding whether a later implementation move may create protocols/v5 and apply bounded selector/guide diffs.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 3,
+  "counts": {
+    "iterations": 3,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 7,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Qingxu",
+    "codex",
+    "basin-engineer",
+    "conversation-ux",
+    "invariant-math",
+    "field-sociologist",
+    "operating-viability",
+    "learning-facilitator",
+    "minimum-agent-runner",
+    "consensus-steward"
+  ],
+  "resolved_concerns": [
+    "The basin has a first proposal packet that names exact future protocols/v5 files, source surfaces, selector/guide diffs, path checks, stop conditions, and decision vocabulary without creating stable protocol files.",
+    "Seven-role validation found repair needs around path anchoring, exact edits, fingerprint values, implementation checklist, invariant preservation, pressure-field preservation, and action-owner labels.",
+    "The proposal was repaired in place and targeted recheck from affected roles returned positive.",
+    "The consensus interpretation authorizes a later protocols/v5 implementation move under the exact packet envelope."
+  ],
+  "active_tension_basins": [
+    "implementation-authorization-vs-protocol-creation",
+    "stable-selector-installation-vs-default-protocol-risk",
+    "exact-diff-package-vs-hidden-broadening"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Seven-role validation, repair, targeted recheck, and synthesis accept the repaired packet as ready_for_protocols_v5_implementation.",
+    "stopping_reason": "The basin has authorized only a later implementation move; protocols/v5 is still not created in this basin.",
+    "next_move_if_reopened": "Create protocols/v5 using the exact repaired authorization packet, or stop and return here if any packet stop condition fires."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "validation:validation-v5-implementation-authorization-packet-basin-engineer",
+      "validation:validation-v5-implementation-authorization-packet-conversation-ux",
+      "validation:validation-v5-implementation-authorization-packet-invariant-math",
+      "validation:validation-v5-implementation-authorization-packet-field-sociologist",
+      "validation:validation-v5-implementation-authorization-packet-operating-viability",
+      "validation:validation-v5-implementation-authorization-packet-learning-facilitator",
+      "validation:validation-v5-implementation-authorization-packet-minimum-agent-runner",
+      "interpretation:interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "ready_for_protocols_v5_implementation; protocols/v5 not created; next move is exact implementation under packet envelope"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

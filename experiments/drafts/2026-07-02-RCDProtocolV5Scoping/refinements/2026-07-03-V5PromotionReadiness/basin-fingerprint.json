@@ -24,13 +24,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 18,
+  "iterations_run": 19,
   "counts": {
-    "iterations": 18,
+    "iterations": 19,
     "proposals": 2,
     "implementations": 0,
     "validations": 19,
-    "interpretations": 14
+    "interpretations": 15
   },
   "active_identities": [
     "Qingxu",
@@ -55,7 +55,8 @@
     "Candidate public wording review accepts the selector wording and README claim ceiling after small repair.",
     "Selector-entry approval accepts the experiment-local replay path from repaired selector wording to runner card to one bounded first move.",
     "Maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
-    "Stable selector installation approval and final implementation authorization remain open."
+    "The V5ImplementationAuthorizationPacket refinement validates, repairs, rechecks, and accepts the exact implementation packet.",
+    "V5PromotionReadiness now records ready_for_protocols_v5_implementation under a narrow packet envelope."
   ],
   "active_tension_basins": [
     "promotion-candidate-vs-promotion-ready",
@@ -78,12 +79,13 @@
     "review-positive-draft-vs-implementation-authorization",
     "public-wording-accepted-vs-stable-selector-installation",
     "selector-entry-approved-vs-stable-selector-installation",
-    "maintenance-observation-not-blocking-vs-future-refinement"
+    "maintenance-observation-not-blocking-vs-future-refinement",
+    "implementation-authorization-vs-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Promotion readiness is accepted for promotion planning but not implementation authorization: repaired draft replay, human/maintainer review, public wording review, selector-entry replay-path approval, and maintenance/live-session gating decision are satisfied under their experiment ceilings.",
-    "stopping_reason": "Seven-role validation, repair, repaired replay, human/maintainer review, public wording review, selector-entry approval, and maintenance/live-session gating decision are incorporated; no protocols/v5 text, stable selector installation, final schema, UI, template, or public-evidence claim is created.",
-    "next_move_if_reopened": "Prepare an experiment-local implementation-authorization review packet for stable selector installation approval and exact diffs, link/path checks for future promoted file locations, and final promotion decision vocabulary."
+    "most_recent_validated_direction": "Promotion readiness now has a repaired seven-role-validated implementation-authorization packet with verdict ready_for_protocols_v5_implementation.",
+    "stopping_reason": "Implementation authorization is accepted, but this basin still does not create protocols/v5; creation must happen as a separate implementation move under the packet envelope.",
+    "next_move_if_reopened": "Create protocols/v5 using the repaired implementation-authorization packet, or stop and return to the authorization basin if any packet stop condition fires."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -102,13 +104,15 @@
       "artifact-space/interpretation-v5-candidate-public-wording-readiness-incorporation-codex.md",
       "artifact-space/interpretation-v5-candidate-selector-entry-approval-readiness-incorporation-codex.md",
       "artifact-space/validation-v5-maintenance-observation-gating-decision-user-supplied-review.md",
-      "artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md"
+      "artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md",
+      "artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md",
+      "refinements/2026-07-03-V5ImplementationAuthorizationPacket/artifact-space/interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward.md"
     ],
     "mixed_validation_links": [
       "refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/artifact-space/validation-v5-draft-human-maintainer-review-gate-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted gates and promotion plan; comparative RCD guide fit evidence accepted; experiment-local candidate draft created; candidate-surface validation/replay positive; guided-session simulation positive; user-supplied textual review positive as design-fit evidence; live guided-human trace positive after handoff repair; repaired draft specification and implementation plan replay-positive; human/maintainer review gate satisfied; public wording review satisfied after small repair; selector-entry replay path approved experiment-local; maintenance and additional live session not blocking; stable selector installation approval and final implementation authorization still open; protocols/v5 uncreated"
+    "current_acceptance_state": "ready_for_protocols_v5_implementation; implementation authorization accepted under exact packet envelope; protocols/v5 uncreated"
   },
   "regime_trace": {
     "parent_regime": "0.1",

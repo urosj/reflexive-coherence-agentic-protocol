@@ -150,23 +150,30 @@ and what gate must pass before creating protocol files.
     repaired selector wording to runner card to one bounded first move
   - maintenance/drift ownership and another live session are no longer
     pre-implementation blockers by maintainer/steward decision
-  - still leaves stable selector installation approval and final implementation
-    authorization open
   - remains experiment-local and does not create `protocols/v5`
+- `refinements/2026-07-03-V5ImplementationAuthorizationPacket/`
+  - contains the final implementation-authorization packet
+  - names exact future `protocols/v5` file inventory, source paths,
+    selector/guide insertions, target fingerprint values, link/path checks,
+    implementation checklist, and stop conditions
+  - received seven-role validation
+  - found and repaired blockers around source-path anchoring, exact edits,
+    fingerprint values, implementation checklist, and action-owner labels
+  - targeted recheck from affected roles returned positive
+  - consensus synthesis returns `ready_for_protocols_v5_implementation`
+  - authorizes only a later implementation move under the exact packet
+    envelope
+  - still does not create `protocols/v5`
 
 ## Open Questions
 
-1. Who should approve stable selector installation and exact selector diffs?
-2. Should ecological/domain review be sought for the pasture patch-role
-   artifact?
-3. What exact decision artifact is required to move from
-   `accepted_for_promotion_planning` to
-   `ready_for_protocols_v5_implementation`?
+1. Did the later implementation preserve the exact packet envelope?
+2. Did link/path checks pass after `protocols/v5` creation?
+3. Did any implementation stop condition fire?
 
 ## Next Recorded Move
 
-Prepare an experiment-local implementation-authorization review packet focused
-on the remaining blockers: stable selector installation approval and exact
-diffs, link/path checks for future promoted file locations, and final promotion
-decision vocabulary. Current evidence is accepted for promotion planning but
-still does not create `protocols/v5`.
+Create `protocols/v5` using the repaired implementation-authorization packet,
+or stop and return to the authorization basin if any packet stop condition
+fires. Current readiness state is `ready_for_protocols_v5_implementation`, but
+`protocols/v5` is still not created.

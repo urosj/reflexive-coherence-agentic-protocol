@@ -215,13 +215,14 @@ The current best interpretation is:
   selector wording to runner card to one bounded first move;
 - maintenance/drift ownership and another live session are no longer
   pre-implementation blockers by maintainer/steward decision;
-- remaining promotion blockers are stable selector installation approval,
-  exact selector/protocol diffs, link/path checks for future promoted file
-  locations, and final implementation authorization;
-- the next move is an implementation-authorization packet inside
-  `V5PromotionReadiness`, not protocol creation;
-- no `protocols/v5` pocket, selector guidance, final schema, UI, or template
-  set should be created from this result alone.
+- `V5PromotionReadiness` now surfaces a repaired seven-role-validated
+  implementation-authorization packet with verdict
+  `ready_for_protocols_v5_implementation`;
+- the next move may create `protocols/v5`, but only under the exact packet
+  envelope: seven files, four selector/guide surfaces, conservative claim
+  ceiling, action-owner labels, route/action and record-floor invariants,
+  pressure safeguards, link/path checks, and stop conditions;
+- no `protocols/v5` pocket has been created yet.
 
 ## Root Implementation
 
@@ -544,9 +545,10 @@ The current best interpretation is:
     human/maintainer review is satisfied; public wording review is satisfied
     after small repair; selector-entry replay-path approval is satisfied under
     the experiment ceiling; maintenance/drift ownership and another live
-    session are not current blockers; stable selector installation approval and
-    final implementation authorization remain open
-  - next move is an implementation-authorization packet, not protocol creation
+    session are not current blockers; implementation authorization packet is
+    seven-role validated after repair with verdict
+    `ready_for_protocols_v5_implementation`
+  - next move is exact `protocols/v5` implementation under the packet envelope
 
 Current guided-usability handoff:
 
@@ -592,6 +594,10 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md`
 - `artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md`
+- `artifact-space/interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex.md`
+- `artifact-space/interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md`
+- `artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -603,7 +609,7 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Who should approve stable selector installation and exact selector diffs?
-2. What exact decision artifact is required to move from
-   `accepted_for_promotion_planning` to
-   `ready_for_protocols_v5_implementation`?
+1. Did the later `protocols/v5` implementation preserve the exact packet
+   envelope?
+2. Did link/path checks pass after implementation?
+3. Did any packet stop condition fire during implementation?

@@ -729,6 +729,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-07-03"
     }
   ],
   "edges": [
@@ -1556,6 +1564,16 @@
       "source": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
       "target": "interpretation:interpretation-v5-candidate-selector-entry-approval-scoping-incorporation-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "target": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1565,7 +1583,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T12:14:27Z",
-    "last_cli_write_epoch": 1783080867.1086252
+    "last_cli_write": "2026-07-03T13:34:01Z",
+    "last_cli_write_epoch": 1783085641.1276772
   }
 }

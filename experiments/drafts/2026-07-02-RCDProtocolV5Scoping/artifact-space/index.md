@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 91
-- graph edges: 164
-- artifact nodes: 85
+- graph nodes: 92
+- graph edges: 166
+- artifact nodes: 86
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -45,6 +45,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-first-usable-protocol-pocket-targeted-recheck-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-guided-usability-aspect-codex` -> `artifact-space/interpretation-v5-guided-usability-aspect-codex.md`
+- `interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md`
 - `interpretation:interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex` -> `artifact-space/interpretation-v5-lightweight-runner-contract-seven-role-synthesis-codex.md`
 - `interpretation:interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md`
 - `interpretation:interpretation-v5-low-context-guide-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-low-context-guide-replay-synthesis-consensus-steward.md`
@@ -118,7 +119,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-49.md`
+- `../iteration-50.md`
 - `graph.json`
 
 ## Open next steps

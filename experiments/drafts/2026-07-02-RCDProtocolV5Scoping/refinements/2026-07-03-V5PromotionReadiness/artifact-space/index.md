@@ -13,17 +13,18 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 39
-- graph edges: 66
-- artifact nodes: 35
+- graph nodes: 41
+- graph edges: 69
+- artifact nodes: 36
 - schema version: 0.1
 - capabilities: core-structure
-- refinement basin nodes: 3
+- refinement basin nodes: 4
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5DraftSpecificationAndImplementationPlan` -> `refinements/2026-07-03-V5DraftSpecificationAndImplementationPlan/`
 - `basin:2026-07-03-V5ExperimentLocalCandidateDraft` -> `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/`
+- `basin:2026-07-03-V5ImplementationAuthorizationPacket` -> `refinements/2026-07-03-V5ImplementationAuthorizationPacket/`
 - `basin:2026-07-03-V5PromotionReadiness` -> `.`
 - `basin:2026-07-03-V5RcdAgenticGuideFitReview` -> `refinements/2026-07-03-V5RcdAgenticGuideFitReview/`
 - `interpretation:interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-guided-human-session-readiness-incorporation-codex.md`
@@ -35,6 +36,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-draft-user-supplied-review-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-experiment-local-promotion-plan-targeted-synthesis-consensus-steward.md`
+- `interpretation:interpretation-v5-implementation-authorization-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-implementation-authorization-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex` -> `artifact-space/interpretation-v5-live-guided-human-farm-session-readiness-incorporation-codex.md`
 - `interpretation:interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-maintenance-observation-gating-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-promotion-readiness-gates-repair-recheck-synthesis-consensus-steward.md`
@@ -66,7 +68,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-18.md`
+- `../iteration-19.md`
 - `graph.json`
 
 ## Open next steps

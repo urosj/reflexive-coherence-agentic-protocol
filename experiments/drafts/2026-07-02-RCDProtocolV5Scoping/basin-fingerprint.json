@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 49,
+  "iterations_run": 50,
   "counts": {
-    "iterations": 49,
+    "iterations": 50,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 25
+    "interpretations": 26
   },
   "active_identities": [
     "Qingxu",
@@ -212,7 +212,7 @@
     "Root scoping records that public wording review accepts the candidate selector wording and README claim ceiling after small repair.",
     "Root scoping records that selector-entry approval accepts the experiment-local replay path from repaired selector wording to runner card to one bounded first move.",
     "Root scoping records that maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
-    "Root scoping keeps protocols/v5 promotion blocked on stable selector installation approval, exact diffs, link/path checks, and final implementation authorization."
+    "Root scoping records that V5PromotionReadiness now surfaces ready_for_protocols_v5_implementation after repaired seven-role validation of the implementation-authorization packet."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -247,12 +247,13 @@
     "planning-accepted-draft-vs-implementation-authorization",
     "public-wording-accepted-vs-stable-selector-installation",
     "selector-entry-approved-vs-stable-selector-installation",
-    "maintenance-observation-not-blocking-vs-future-refinement"
+    "maintenance-observation-not-blocking-vs-future-refinement",
+    "implementation-authorization-vs-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive candidate surfaces, guided-session evidence, live guided-human farm trace, repaired draft spec/implementation-plan content accepted for promotion planning, public wording review accepted after small repair, selector-entry replay path approved under the experiment ceiling, and maintenance/additional-live-session gates removed for current implementation authorization.",
-    "stopping_reason": "Seven-role validation, repair, repaired replay, human/maintainer review, public wording review, selector-entry approval, and maintenance/live-session gating decision are surfaced through the readiness child basin; stable selector installation approval and final implementation authorization remain open; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Prepare an implementation-authorization packet inside V5PromotionReadiness for stable selector installation approval and exact diffs, link/path checks for future promoted file locations, and final promotion decision vocabulary."
+    "most_recent_validated_direction": "Parent scoping now incorporates ready_for_protocols_v5_implementation surfaced by V5PromotionReadiness after repaired seven-role validation of the exact implementation-authorization packet.",
+    "stopping_reason": "Implementation authorization is accepted, but protocols/v5 has not yet been created; the next move must stay inside the exact packet envelope.",
+    "next_move_if_reopened": "Create protocols/v5 using the exact implementation-authorization packet, or stop and return to V5PromotionReadiness if any packet stop condition fires."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -323,7 +324,8 @@
       "artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md",
       "artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md",
       "artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md",
-      "artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md"
+      "artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md",
+      "artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
@@ -398,6 +400,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, candidate-surface validation/replay positive, guided-human session simulation positive under simulation ceiling, user-supplied review positive as design-fit evidence, live guided-human farm trace positive after handoff repair, repaired draft specification/implementation-plan content surfaced by V5PromotionReadiness as accepted for promotion planning with human/maintainer review satisfied, candidate public wording review satisfied after small repair, selector-entry replay path approved experiment-local, and maintenance/additional live session not blocking; stable selector installation approval and final implementation authorization remain open; protocols/v5 is not created"
+    "current_acceptance_state": "ready_for_protocols_v5_implementation surfaced through V5PromotionReadiness; protocols/v5 is not created; next move is exact implementation under the authorization packet envelope"
   }
 }
