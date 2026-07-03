@@ -643,17 +643,17 @@ basin history.
 
 - `basin_visualize.py`
 
-The utility should live under:
+Visualization utilities should live under:
 
-- `implementation/src/`
+- `implementation/src/utils/`
 
 The specification should live under:
 
 - `implementation/specifications/`
 
-Any future install helper should live under:
+The browser asset install helper should also live under:
 
-- `implementation/scripts/`
+- `implementation/src/utils/`
 
 The utility should be separate from `rc-basins-cli`.
 
@@ -662,6 +662,9 @@ Reason:
 - `rc-basins-cli` mutates and validates basin structure
 - `basin_visualize.py` reads basin structure and renders inspection artifacts
 - keeping them separate avoids making visualization a structural authority
+- keeping visualization files under `implementation/src/utils/` prevents the
+  top-level implementation source directory from turning into a loose script
+  bucket
 
 ## Tooling contract
 
@@ -702,7 +705,7 @@ Candidate local path:
 
 Candidate install helper:
 
-- `implementation/scripts/install-visualization-assets.sh`
+- `implementation/src/utils/install_visualization_assets.py`
 
 The helper should:
 
@@ -716,6 +719,7 @@ The helper should not:
 
 - run `npm`
 - create `node_modules/`
+- require shell-specific behavior beyond normal Python execution
 - modify basin content
 - modify generated visualization output
 - silently update the pinned D3 version
@@ -752,7 +756,7 @@ Default output should be a local file selected by the operator.
 
 Candidate command:
 
-- `python3 implementation/src/basin_visualize.py BASIN --recursive --output OUTPUT.html --d3-path implementation/vendor/d3/d3.v7.min.js`
+- `python3 implementation/src/utils/basin_visualize.py BASIN --recursive --output OUTPUT.html --d3-path implementation/vendor/d3/d3.v7.min.js`
 
 The generated HTML should contain:
 
@@ -919,54 +923,164 @@ when it improves basin navigation, review, synthesis, or returnability.
 - commit D3 or any third-party JavaScript bundle
 - require Graphviz, Cytoscape.js, or a browser automation stack
 
-## Implementation sequence
+## Implementation plan
 
-### Step 1. Add this specification
+This plan is for one coherent `v0.1` implementation release.
+
+It should be executed as a focused utility build, not as a long sequence of
+small visualization machinery increments.
+
+### Phase 0. Source layout and asset policy
+
+Create or update:
+
+- `implementation/src/utils/`
+- `implementation/src/utils/README.md`
+- `.gitignore`
+
+Layout decision:
+
+- visualization-specific utilities live under `implementation/src/utils/`
+- tests remain under `implementation/src/tests/`
+- downloaded browser assets live under `implementation/vendor/`
+- `implementation/vendor/` is ignored by git
+
+Acceptance checks:
+
+- `implementation/src/utils/` exists and explains its purpose
+- `.gitignore` prevents D3 bundles from being committed
+- no D3 or other third-party browser bundle is committed
+
+### Phase 1. Asset install helper
 
 Create:
 
-- `implementation/specifications/basin-visualization.md`
+- `implementation/src/utils/install_visualization_assets.py`
 
-No executable visualization behavior is required at this step.
+Required behavior:
 
-### Step 2. Add ignored local asset policy
+- fetch pinned D3 `d3@7.9.0`
+- write to `implementation/vendor/d3/d3.v7.min.js`
+- verify a recorded checksum before reporting success
+- print the installed path
+- fail clearly when network, filesystem, or checksum verification fails
+- avoid `npm`, `node_modules`, shell package managers, and bundlers
 
-Add an ignore rule for the local browser asset cache.
+Acceptance checks:
 
-Candidate rule:
+- helper can be reviewed without executing network access
+- helper has a dry-run or explicit output path mode if practical
+- helper refuses checksum mismatch
+- helper only writes into the configured ignored vendor path
 
-- `implementation/vendor/`
-
-This prevents fetched D3 files from entering the repository.
-
-### Step 3. Add install helper
-
-Create:
-
-- `implementation/scripts/install-visualization-assets.sh`
-
-The helper should fetch and verify the pinned D3 file without using `npm`.
-
-### Step 4. Add extractor and renderer
+### Phase 2. Graph extraction and normalization
 
 Create:
 
-- `implementation/src/basin_visualize.py`
+- `implementation/src/utils/basin_visualize.py`
 
-Minimum behavior:
+Required extraction behavior:
 
-- parse command arguments
-- load one graph registry
-- optionally recurse through descendant refinement registries
-- namespace graph-local ids
-- compute degree / citation centrality
-- derive a deterministic event stream
-- emit a local HTML file
-- refuse missing D3 path unless a URL or self-contained mode is explicitly used
-- render a history scroller and replay controls in the generated HTML
-- animate node and edge appearance during replay
+- parse CLI arguments
+- load one basin graph registry
+- support `--recursive` over descendant `refinements/`
+- support graph versions `0.1`, `0.2`, and `0.3`
+- namespace graph-local node ids to avoid collisions
+- preserve original basin id, graph version, source graph path, and basin-local
+  artifact path
+- compute node in-degree, out-degree, and total degree
+- compute graph count, node count, and edge count metadata
+- never write into the input basin
 
-### Step 5. Add tests
+Acceptance checks:
+
+- duplicate node ids in separate basin graphs do not collide
+- missing graph files fail with a clear message
+- malformed JSON fails with a clear message
+- output data uses portable relative paths, not absolute repository paths
+
+### Phase 3. Event-stream derivation
+
+Add event derivation to:
+
+- `implementation/src/utils/basin_visualize.py`
+
+Required event behavior:
+
+- derive `node_birth` events
+- derive `edge_birth` events
+- include enough event fields for browser-side replay
+- use the documented sequencing fallback:
+  - timestamp
+  - iteration index
+  - graph insertion order
+  - deterministic path/id ordering
+- embed ordering-strategy metadata in generated output
+- expose mixed sequencing when more than one fallback class is used
+
+Acceptance checks:
+
+- synthetic timestamped graph produces timestamp ordering
+- synthetic iteration-linked artifacts produce iteration ordering
+- graph-only fixture produces graph insertion ordering
+- fallback metadata is visible in embedded output
+
+### Phase 4. HTML and D3 rendering
+
+Add HTML generation to:
+
+- `implementation/src/utils/basin_visualize.py`
+
+Required render behavior:
+
+- emit one local HTML file
+- reference `--d3-path` by relative path when possible
+- optionally support `--d3-url`
+- optionally support `--self-contained`
+- refuse local render mode when the D3 file is missing
+- embed normalized graph data as JSON
+- embed event-stream data as JSON
+- include graph metadata visibly in the page
+- render a D3 force-directed Artifact Lineage Graph
+- pre-settle the graph before visible replay
+- support pan, zoom, and drag
+- show node details on hover or click
+- color nodes by kind or status
+- size nodes by degree or citation centrality
+- color edges by relation type
+
+Acceptance checks:
+
+- generated HTML contains graph data, event data, and metadata
+- generated HTML has no absolute repository paths
+- missing local D3 path fails before writing misleading output
+- the generated page can be opened as a local file
+
+### Phase 5. Animation and history controls
+
+Add browser-side replay behavior inside the generated HTML template.
+
+Required interaction behavior:
+
+- history scroller or event slider
+- play and pause
+- step forward and step backward
+- jump to event through the scroller
+- basic node birth animation
+- basic edge birth animation
+- active-event focus pulse
+- temporal ghosting for older context
+- visible current-event label or explanation
+
+Acceptance checks:
+
+- replay starts from a settled graph
+- stepping changes the visible active event
+- older nodes and edges remain inspectable
+- animation can be paused
+- replay does not depend on a server
+
+### Phase 6. Tests
 
 Create:
 
@@ -984,9 +1098,13 @@ Minimum tests:
 - emits history scroller and replay-control markup
 - does not write into basin roots
 
-### Step 6. Smoke render a live basin
+### Phase 7. Live smoke render
 
 Run the utility against one live basin family with nested refinements.
+
+Preferred smoke target:
+
+- `experiments/drafts/2026-07-02-RCDProtocolV5Scoping`
 
 The smoke result should confirm:
 
@@ -996,6 +1114,41 @@ The smoke result should confirm:
 - event count and ordering strategy are visible in embedded metadata
 - missing D3 produces a clear failure
 - installed D3 path produces a renderable local HTML file
+- the animated replay is informative enough to inspect lineage and change
+
+## Implementation checklist
+
+Use this checklist for the `v0.1` implementation pass.
+
+- [ ] `implementation/src/utils/` exists and is documented
+- [ ] `.gitignore` excludes `implementation/vendor/`
+- [ ] no third-party JavaScript bundle is committed
+- [ ] `install_visualization_assets.py` fetches pinned D3 without `npm`
+- [ ] D3 checksum verification is explicit
+- [ ] `basin_visualize.py` reads one graph registry
+- [ ] `basin_visualize.py` supports recursive refinement graph discovery
+- [ ] graph-local ids are namespaced
+- [ ] node degree metrics are computed
+- [ ] event stream is derived
+- [ ] event ordering metadata is embedded
+- [ ] generated HTML embeds normalized graph data
+- [ ] generated HTML embeds event data
+- [ ] generated HTML references local D3 portably
+- [ ] generated HTML contains no absolute repository paths
+- [ ] generated HTML renders a force-directed lineage graph
+- [ ] graph layout is pre-settled before replay
+- [ ] pan, zoom, and drag work in the generated page
+- [ ] hover or click details work in the generated page
+- [ ] history scroller or event slider is present
+- [ ] play, pause, step forward, and step backward controls are present
+- [ ] node and edge birth animations are present
+- [ ] active-event focus pulse is present
+- [ ] basic temporal ghosting is present
+- [ ] unit tests cover extraction, recursion, namespacing, metrics, events, and
+  HTML emission
+- [ ] live smoke render runs against the V5 scoping basin family
+- [ ] failure mode for missing D3 is clear
+- [ ] input basin files are not mutated
 
 ## Validation boundary
 
