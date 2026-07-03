@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 39,
+  "iterations_run": 40,
   "counts": {
-    "iterations": 39,
+    "iterations": 40,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 15
+    "interpretations": 16
   },
   "active_identities": [
     "Qingxu",
@@ -201,7 +201,8 @@
     "RCD Agentic Guide fit review is accepted as comparative design-fit evidence; no inexpressible essential guide gap was found.",
     "Parent scoping now incorporates scaffold self-review and RCD guide-fit review without creating protocols/v5.",
     "An experiment-local candidate draft now exists under promotion readiness with concrete candidate-protocol-v5 surfaces.",
-    "Root scoping now incorporates the candidate draft as replay-ready surface material, not promotion evidence."
+    "Root scoping now incorporates the candidate draft as replay-ready surface material, not promotion evidence.",
+    "Candidate-surface validation and replay are positive under the experiment ceiling with no blocker repair."
   ],
   "active_tension_basins": [
     "rcd-v3-vs-v5-fit",
@@ -226,9 +227,9 @@
     "candidate-surface-validation-vs-protocol-creation"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates the experiment-local candidate v5 draft. Concrete candidate files exist under V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/candidate-protocol-v5, but validation and replay are still pending.",
-    "stopping_reason": "Candidate draft surfaces are recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
-    "next_move_if_reopened": "Run targeted validation and replay against the candidate surfaces: selector entry, first session, route/action invariants, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection."
+    "most_recent_validated_direction": "Parent scoping now incorporates replay-positive experiment-local candidate v5 surfaces: selector entry, first session, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection pass under the experiment ceiling.",
+    "stopping_reason": "Candidate validation/replay is recorded and incorporated; no protocols/v5 folder, selector change, final schema, UI, template, or public-evidence claim follows yet.",
+    "next_move_if_reopened": "Choose the next evidence type before any promotion: human/maintainer review, externally observed or live guided-human session, or selector/public wording review and exact diff plan."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -370,6 +371,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, and experiment-local candidate draft created; validation/replay and promotion evidence remain absent and protocols/v5 is not created"
+    "current_acceptance_state": "bounded mixed-positive scoping with accepted experiment-local packet, completed bounded hardening, accepted promotion-readiness gates, accepted experiment-local promotion plan, scaffold self-review incorporated as bounded process evidence, RCD Agentic Guide fit incorporated as comparative design-fit evidence, experiment-local candidate draft created, and candidate-surface validation/replay positive; promotion evidence remains incomplete and protocols/v5 is not created"
   }
 }

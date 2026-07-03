@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 3
-- graph edges: 1
-- artifact nodes: 2
+- graph nodes: 15
+- graph edges: 23
+- artifact nodes: 14
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -23,16 +23,27 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `basin:2026-07-03-V5ExperimentLocalCandidateDraft` -> `.`
 - `implementation:implementation-v5-experiment-local-candidate-draft-codex` -> `artifact-space/implementation-v5-experiment-local-candidate-draft-codex.md`
+- `interpretation:interpretation-v5-candidate-validation-replay-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-status-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md`
+- `validation:validation-v5-candidate-boundary-behavior-replay-field-sociologist` -> `artifact-space/validation-v5-candidate-boundary-behavior-replay-field-sociologist.md`
+- `validation:validation-v5-candidate-first-session-replay-learning-facilitator` -> `artifact-space/validation-v5-candidate-first-session-replay-learning-facilitator.md`
+- `validation:validation-v5-candidate-pressure-behavior-replay-field-sociologist` -> `artifact-space/validation-v5-candidate-pressure-behavior-replay-field-sociologist.md`
+- `validation:validation-v5-candidate-selector-entry-replay-minimum-agent-runner` -> `artifact-space/validation-v5-candidate-selector-entry-replay-minimum-agent-runner.md`
+- `validation:validation-v5-candidate-surfaces-conversation-ux` -> `artifact-space/validation-v5-candidate-surfaces-conversation-ux.md`
+- `validation:validation-v5-candidate-surfaces-field-sociologist` -> `artifact-space/validation-v5-candidate-surfaces-field-sociologist.md`
+- `validation:validation-v5-candidate-surfaces-invariant-math` -> `artifact-space/validation-v5-candidate-surfaces-invariant-math.md`
+- `validation:validation-v5-candidate-surfaces-learning-facilitator` -> `artifact-space/validation-v5-candidate-surfaces-learning-facilitator.md`
+- `validation:validation-v5-candidate-surfaces-minimum-agent-runner` -> `artifact-space/validation-v5-candidate-surfaces-minimum-agent-runner.md`
+- `validation:validation-v5-candidate-surfaces-operating-viability` -> `artifact-space/validation-v5-candidate-surfaces-operating-viability.md`
+- `validation:validation-v5-candidate-transition-coverage-replay-invariant-math` -> `artifact-space/validation-v5-candidate-transition-coverage-replay-invariant-math.md`
 
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-2.md`
+- `../iteration-3.md`
 - `graph.json`
 
 ## Open next steps
 
-- after the implementation, add at least one validation artifact
 - after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state

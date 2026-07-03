@@ -13,9 +13,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 81
-- graph edges: 150
-- artifact nodes: 75
+- graph nodes: 82
+- graph edges: 151
+- artifact nodes: 76
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -32,6 +32,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `implementation:implementation-v5-placement-routing-execution-map-codex` -> `artifact-space/implementation-v5-placement-routing-execution-map-codex.md`
 - `implementation:implementation-v5-record-floor-replay-findings-codex` -> `artifact-space/implementation-v5-record-floor-replay-findings-codex.md`
 - `interpretation:interpretation-rcd-v5-scoping-decision-codex` -> `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
+- `interpretation:interpretation-v5-candidate-validation-replay-parent-incorporation-codex` -> `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-compact-runner-guide-prototype-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
 - `interpretation:interpretation-v5-experiment-packet-parent-incorporation-codex` -> `artifact-space/interpretation-v5-experiment-packet-parent-incorporation-codex.md`
@@ -108,7 +109,7 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-39.md`
+- `../iteration-40.md`
 - `graph.json`
 
 ## Open next steps

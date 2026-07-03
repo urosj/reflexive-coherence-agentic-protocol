@@ -44,3 +44,19 @@ candidate files rather than retesting the earlier packet/prototype prose.
 2. Do they preserve draftability without implying promotion readiness?
 3. Which wording should be repaired before any future `protocols/v5` creation
    is considered?
+
+## Current State
+
+- candidate surfaces exist in `candidate-protocol-v5/`
+- six targeted role validations are positive
+- replay is positive for selector entry, first session, boundary behavior,
+  pressure behavior, transition coverage, and invalid enum rejection
+- no blocker repair was required
+- current ceiling remains: `candidate_surfaces_replay_positive;
+  no_blocker_repair; not_promotable`
+
+## Next Recorded Move
+
+Push the replay-positive result upward, then pursue human/maintainer review,
+externally observed or live guided-human evidence, or selector/public wording
+review. Do not create `protocols/v5`.

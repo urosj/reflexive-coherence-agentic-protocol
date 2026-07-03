@@ -170,6 +170,10 @@ The current best interpretation is:
   `protocol-fingerprint.json`;
 - parent scoping now incorporates that candidate draft as replay-ready surface
   material, not promotion evidence;
+- candidate-surface validation and replay are now positive: selector entry,
+  first session, boundary behavior, pressure behavior, transition coverage, and
+  invalid enum rejection pass under the experiment ceiling, with no blocker
+  repair;
 - no `protocols/v5` pocket, selector guidance, final schema, UI, or template
   set should be created from this result alone.
 
@@ -398,6 +402,14 @@ The current best interpretation is:
 - `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
   - incorporates the candidate draft into root parent scoping
   - keeps the current ceiling at `draftable_but_not_promotable`
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
+  - accepts targeted validation and replay as positive experiment-local
+    candidate-surface evidence
+  - records no blocker repair
+  - keeps `protocols/v5` uncreated
+- `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
+  - incorporates candidate-surface validation/replay into root parent scoping
+  - records next evidence options rather than protocol creation
 
 ## Active Refinement
 
@@ -473,10 +485,11 @@ The current best interpretation is:
     `refinements/2026-07-03-V5ExperimentLocalCandidateDraft/candidate-protocol-v5/`
   - current claim: readiness gates accepted; promotion plan accepted; scaffold
     self-review accepted as bounded evidence input; RCD guide fit accepted as
-    comparative design-fit evidence; candidate draft exists; validation/replay
-    and promotion evidence still absent
-  - next move is targeted validation and replay against the candidate surfaces,
-    not protocol creation
+    comparative design-fit evidence; candidate draft exists; candidate-surface
+    validation/replay is positive; promotion evidence still absent
+  - next move is human/maintainer review, externally observed or live
+    guided-human evidence, or selector/public wording review, not protocol
+    creation
 
 Current guided-usability handoff:
 
@@ -518,6 +531,8 @@ Current parent updates and guide prototype:
 - `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-experiment-local-candidate-draft-status-codex.md`
 - `artifact-space/interpretation-v5-experiment-local-candidate-draft-parent-incorporation-codex.md`
+- `refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ExperimentLocalCandidateDraft/artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md`
+- `artifact-space/interpretation-v5-candidate-validation-replay-parent-incorporation-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/proposal-v5-experiment-protocol-packet-codex.md`
 - `refinements/2026-07-03-V5ExperimentProtocolPacket/artifact-space/interpretation-v5-experiment-protocol-packet-seven-role-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/proposal-repaired-minimal-protocol-pocket-prototype-codex.md`
@@ -529,9 +544,9 @@ Current parent updates and guide prototype:
 
 ## Open Questions
 
-1. Do the candidate surfaces pass targeted role validation?
-2. Does replay from the candidate surfaces preserve first-action learnability,
-   route/action invariants, boundary behavior, pressure behavior, and transition
-   coverage?
-3. What wording repairs are needed before any future `protocols/v5` draft can
-   be considered?
+1. Who should perform human or maintainer review of the candidate surfaces and
+   public claim ceiling?
+2. Should the next evidence move be externally observed or live guided-human
+   use of the candidate runner card?
+3. Should selector/public wording review and exact diff planning come before
+   or after human review?

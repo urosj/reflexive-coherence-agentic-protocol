@@ -13,20 +13,20 @@
     "artifact-space/index.md",
     "artifact-space/graph.json"
   ],
-  "purpose": "Re-entry surface for the experiment-local candidate v5 draft files that are ready for validation and replay but not protocols/v5 promotion.",
+  "purpose": "Re-entry surface for the experiment-local candidate v5 draft files and their targeted validation/replay evidence; not protocols/v5 promotion.",
   "structural_regime": {
     "schema_version": "0.1",
     "capabilities": [
       "core-structure"
     ]
   },
-  "iterations_run": 2,
+  "iterations_run": 3,
   "counts": {
-    "iterations": 2,
+    "iterations": 3,
     "proposals": 0,
     "implementations": 1,
-    "validations": 0,
-    "interpretations": 1
+    "validations": 11,
+    "interpretations": 2
   },
   "active_identities": [
     "Qingxu"
@@ -34,7 +34,9 @@
   "resolved_concerns": [
     "Exact future file surfaces now exist inside the experiment area.",
     "The candidate draft incorporates accepted packet, promotion-plan, scaffold self-review, and RCD guide-fit requirements.",
-    "The draft remains explicitly non-promotional and does not create protocols/v5."
+    "The draft remains explicitly non-promotional and does not create protocols/v5.",
+    "Targeted role validation is positive across minimum-runner, conversation UX, invariant, social, operating, and learning lenses.",
+    "Replay is positive for selector entry, first session, boundary behavior, pressure behavior, transition coverage, and invalid enum rejection."
   ],
   "active_tension_basins": [
     "candidate-draft-vs-protocol-promotion",
@@ -43,15 +45,28 @@
     "replay-ready-evidence-vs-live-promotion-evidence"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "Implementation recorded: candidate-protocol-v5 contains README.md, runner-card.md, route-action-table.md, record-floor.md, boundary-examples.md, promotion-evidence.md, and protocol-fingerprint.json. Validation and replay are pending.",
-    "stopping_reason": "Candidate draft surfaces and parent incorporation are recorded; no protocols/v5 files or selector changes were created.",
-    "next_move_if_reopened": "Run targeted validation and replay over selector entry, first session, boundary behavior, pressure behavior, and transition coverage."
+    "most_recent_validated_direction": "Candidate surfaces are replay-positive under the experiment ceiling: six targeted validations and five replay artifacts found no blockers and required no repair.",
+    "stopping_reason": "Validation/replay synthesis is recorded; no protocols/v5 files or selector changes were created.",
+    "next_move_if_reopened": "Push result upward if needed, then pursue human/maintainer review, externally observed or live guided-human evidence, or selector/public wording review."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
-    "positive_validation_links": [],
+    "positive_validation_links": [
+      "artifact-space/validation-v5-candidate-surfaces-minimum-agent-runner.md",
+      "artifact-space/validation-v5-candidate-surfaces-conversation-ux.md",
+      "artifact-space/validation-v5-candidate-surfaces-invariant-math.md",
+      "artifact-space/validation-v5-candidate-surfaces-field-sociologist.md",
+      "artifact-space/validation-v5-candidate-surfaces-operating-viability.md",
+      "artifact-space/validation-v5-candidate-surfaces-learning-facilitator.md",
+      "artifact-space/validation-v5-candidate-selector-entry-replay-minimum-agent-runner.md",
+      "artifact-space/validation-v5-candidate-first-session-replay-learning-facilitator.md",
+      "artifact-space/validation-v5-candidate-boundary-behavior-replay-field-sociologist.md",
+      "artifact-space/validation-v5-candidate-pressure-behavior-replay-field-sociologist.md",
+      "artifact-space/validation-v5-candidate-transition-coverage-replay-invariant-math.md",
+      "artifact-space/interpretation-v5-candidate-validation-replay-synthesis-consensus-steward.md"
+    ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "implementation recorded; validation and replay pending; not promotion evidence"
+    "current_acceptance_state": "candidate_surfaces_replay_positive; no_blocker_repair; not_promotable"
   },
   "regime_trace": {
     "parent_regime": "0.1",

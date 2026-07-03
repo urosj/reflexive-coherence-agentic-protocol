@@ -94,17 +94,22 @@ and what gate must pass before creating protocol files.
     `route-action-table.md`, `record-floor.md`, `boundary-examples.md`,
     `promotion-evidence.md`, and `protocol-fingerprint.json`
   - is experiment-local only and does not create `protocols/v5`
-  - is ready for validation and replay
+  - has positive targeted validation and replay
+  - replay covers selector entry, first session, boundary behavior, pressure
+    behavior, transition coverage, and invalid enum rejection
+  - no blocker repair was required
 
 ## Open Questions
 
-1. Do the candidate surfaces pass targeted validation?
-2. Does replay from the candidate surfaces preserve first-action learnability,
-   route/action invariants, boundary behavior, and pressure handling?
-3. What wording repairs are needed before any future `protocols/v5` draft can
-   be considered?
+1. Who should perform human or maintainer review of the candidate surfaces and
+   public claim ceiling?
+2. Should the next evidence move be externally observed or live guided-human
+   use of the candidate runner card?
+3. Should selector/public wording review and exact diff planning come before
+   or after human review?
 
 ## Next Recorded Move
 
-Run targeted validation and replay against the experiment-local candidate
-surfaces. Do not create `protocols/v5` yet.
+Choose the next evidence type: human/maintainer review, externally observed or
+live guided-human session, or selector/public wording review. Do not create
+`protocols/v5` yet.
