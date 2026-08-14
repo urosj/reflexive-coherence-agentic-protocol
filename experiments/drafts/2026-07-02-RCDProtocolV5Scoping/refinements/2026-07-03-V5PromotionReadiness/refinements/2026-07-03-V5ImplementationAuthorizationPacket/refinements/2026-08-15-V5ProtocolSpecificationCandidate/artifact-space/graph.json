@@ -1,0 +1,404 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-15-V5ProtocolSpecificationCandidate",
+  "nodes": [
+    {
+      "id": "basin:2026-08-15-V5ProtocolSpecificationCandidate",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-promotion-ready-protocol-specification-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-promotion-ready-protocol-specification-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-promotion-ready-protocol-specification-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-protocol-specification-candidate-status-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-protocol-specification-candidate-status-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-management-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-management-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-engineering-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-engineering-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-research-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-research-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-product-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-product-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-protocol-specification-bounded-repair.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v2-targeted-management-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v2-targeted-management-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v2-targeted-product-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v2-targeted-product-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v2-targeted-research-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v2-targeted-research-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-protocol-specification-v3-closure-repair.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-specification-v3-focused-research-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-specification-v3-focused-research-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-v5-promotion-ready-protocol-specification-local-gate-codex",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-candidate-status-codex",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-candidate-status-codex",
+      "target": "validation:validation-v5-promotion-ready-protocol-specification-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-management-management-steward",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-engineering-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-research-research-methodologist",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-product-participation-product-steward",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-management-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-engineering-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-research-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-product-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "target": "interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "target": "artifact:artifact-v5-promotion-ready-protocol-specification-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-management-management-steward",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-management-management-steward",
+      "target": "validation:validation-v5-protocol-specification-management-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-product-participation-product-steward",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-product-participation-product-steward",
+      "target": "validation:validation-v5-protocol-specification-product-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-research-research-methodologist",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-research-research-methodologist",
+      "target": "validation:validation-v5-protocol-specification-research-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer",
+      "target": "validation:validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer",
+      "target": "validation:validation-v5-protocol-specification-engineering-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-management-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-product-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-research-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "target": "interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "target": "artifact:artifact-v5-protocol-specification-bounded-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-research-research-methodologist",
+      "target": "artifact:artifact-v5-protocol-specification-v3-closure-repair",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-specification-v3-focused-research-research-methodologist",
+      "target": "validation:validation-v5-protocol-specification-v2-targeted-research-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex",
+      "target": "validation:validation-v5-protocol-specification-v3-focused-research-research-methodologist",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Protocol Specification Candidate",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-14T23:41:18Z",
+    "last_cli_write_epoch": 1786750878.5076163,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

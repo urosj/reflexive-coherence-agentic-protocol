@@ -1,0 +1,106 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "codex",
+    "date": "2026-08-15",
+    "status": "in-use",
+    "scope": "V5 Protocol Specification Candidate"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Stage and verify the exact seven-file promotion-ready V5 protocol specification without creating executable software or installing it on stable repository surfaces.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 8,
+  "counts": {
+    "iterations": 8,
+    "proposals": 0,
+    "implementations": 0,
+    "validations": 14,
+    "interpretations": 4
+  },
+  "active_identities": [
+    "codex",
+    "management-steward",
+    "entry-and-returnability-designer",
+    "protocol-systems-engineer",
+    "research-methodologist",
+    "participation-product-steward"
+  ],
+  "resolved_concerns": [
+    "seven-file protocol specification inventory staged exactly",
+    "promoted experimental claim ceiling applied",
+    "action-owner repair applied",
+    "route, action, record-floor, timing, and boundary invariants preserved",
+    "absolute-path and prospective-link checks passed",
+    "stable protocol and onboarding surfaces left unchanged",
+    "specification explicitly separated from executable software implementation",
+    "five-lens repair requirements interpreted into one bounded repair contract",
+    "V3 and V4 execution exits made explicit through enter_execution",
+    "action ownership persisted and handoff authority conditioned on receiver acceptance",
+    "core record rejection, reopening, escalation release, and lifecycle postconditions specified",
+    "candidate state separated from target installation state",
+    "all recorded evidence pointers are repository-relative and resolve",
+    "V2 targeted verdicts interpreted without conceptual reopening",
+    "V3 artifact-capture question and waiting records aligned",
+    "V3 triggered-field values and constraint-invalid rejection specified",
+    "V3 continue_light consumption and preserve_only release specified",
+    "V3 evidence counts, fixture pointer, and V1 provenance wording corrected",
+    "focused V3 Entry and Returnability closure accepted",
+    "focused V3 Engineering closure accepted",
+    "focused V3 Research closure accepted",
+    "V3 accepted as the seven-file V5 protocol specification"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "focused V3 Entry and Returnability, Engineering, and Research rechecks unanimously accepted; the full five-lens chain closes at V3",
+    "stopping_reason": "V3 is accepted as the seven-file V5 specification; promotion, public wording, and executable implementation remain separate decisions",
+    "next_move_if_reopened": "prepare and validate a fresh atomic promotion proposal from accepted V3 against all current status-owning surfaces"
+  },
+  "simple_reasoning_entries": [
+    "specification correctness, executable implementation, and public selector freshness are separate decisions",
+    "stable-form content can be staged basin-locally without claiming stable installation",
+    "unchanged invariant-heavy files retain their accepted source hashes",
+    "all five independent lenses support the V5 architecture while blocking acceptance of the frozen v1 specification",
+    "v1 remains immutable and v2 makes every reopened invariant and changed hash explicit",
+    "public promotion remains a separate atomic status-surface decision",
+    "targeted revalidation supports a small successor repair rather than a broader V5 redesign",
+    "V2 remains immutable while V3 carries only the interpreted residual repairs",
+    "specification acceptance does not imply installation, public wording approval, or executable conformance"
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-promotion-ready-protocol-specification-local-gate-codex.md",
+      "artifact-space/validation-v5-protocol-specification-v2-targeted-management-management-steward.md",
+      "artifact-space/validation-v5-protocol-specification-v2-targeted-product-participation-product-steward.md",
+      "artifact-space/validation-v5-protocol-specification-v3-focused-entry-returnability-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-protocol-specification-v3-focused-engineering-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-protocol-specification-v3-focused-research-research-methodologist.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-v5-protocol-specification-management-management-steward.md",
+      "artifact-space/validation-v5-protocol-specification-entry-returnability-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-protocol-specification-engineering-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-protocol-specification-research-research-methodologist.md",
+      "artifact-space/validation-v5-protocol-specification-product-participation-product-steward.md",
+      "artifact-space/validation-v5-protocol-specification-v2-targeted-entry-returnability-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-protocol-specification-v2-targeted-engineering-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-protocol-specification-v2-targeted-research-research-methodologist.md"
+    ],
+    "current_acceptance_state": "accepted V3 specification; stable promotion, public wording, and executable implementation remain separate"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

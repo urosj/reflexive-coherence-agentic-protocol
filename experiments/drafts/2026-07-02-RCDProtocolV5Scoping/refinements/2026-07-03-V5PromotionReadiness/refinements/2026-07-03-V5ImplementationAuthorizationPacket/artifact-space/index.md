@@ -1,7 +1,7 @@
 # Local Index: V5 Implementation Authorization Packet
 
 **Agent:** Qingxu
-**Date:** 2026-07-03
+**Date:** 2026-08-15
 **Status:** Recorded
 **Aspect:** Mixed
 **Scope:** Local structural map rebuilt from graph registry
@@ -13,15 +13,17 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 10
-- graph edges: 15
+- graph nodes: 11
+- graph edges: 16
 - artifact nodes: 9
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
 - `basin:2026-07-03-V5ImplementationAuthorizationPacket` -> `.`
+- `basin:2026-08-15-V5ProtocolSpecificationCandidate` -> `refinements/2026-08-15-V5ProtocolSpecificationCandidate/`
 - `interpretation:interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward.md`
 - `proposal:proposal-v5-implementation-authorization-packet-codex` -> `artifact-space/proposal-v5-implementation-authorization-packet-codex.md`
 - `validation:validation-v5-implementation-authorization-packet-basin-engineer` -> `artifact-space/validation-v5-implementation-authorization-packet-basin-engineer.md`
@@ -36,9 +38,9 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-3.md`
+- `../iteration-4.md`
 - `graph.json`
 
 ## Open next steps
 
-- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
+- no open structural next steps inferred from the current graph state

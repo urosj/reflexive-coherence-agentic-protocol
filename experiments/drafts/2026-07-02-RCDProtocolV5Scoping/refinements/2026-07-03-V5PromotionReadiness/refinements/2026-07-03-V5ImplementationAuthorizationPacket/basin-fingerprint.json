@@ -13,16 +13,16 @@
     "artifact-space/index.md",
     "artifact-space/graph.json"
   ],
-  "purpose": "Final experiment-local authorization packet for deciding whether a later implementation move may create protocols/v5 and apply bounded selector/guide diffs.",
+  "purpose": "Final experiment-local authorization packet for deciding whether a later protocol-document installation move may create protocols/v5 and apply bounded selector/guide diffs; it does not authorize executable software implementation.",
   "structural_regime": {
     "schema_version": "0.1",
     "capabilities": [
       "core-structure"
     ]
   },
-  "iterations_run": 3,
+  "iterations_run": 4,
   "counts": {
-    "iterations": 3,
+    "iterations": 4,
     "proposals": 1,
     "implementations": 0,
     "validations": 7,
@@ -44,7 +44,8 @@
     "The basin has a first proposal packet that names exact future protocols/v5 files, source surfaces, selector/guide diffs, path checks, stop conditions, and decision vocabulary without creating stable protocol files.",
     "Seven-role validation found repair needs around path anchoring, exact edits, fingerprint values, implementation checklist, invariant preservation, pressure-field preservation, and action-owner labels.",
     "The proposal was repaired in place and targeted recheck from affected roles returned positive.",
-    "The consensus interpretation authorizes a later protocols/v5 implementation move under the exact packet envelope."
+    "The consensus interpretation authorizes a later protocols/v5 protocol-document installation move under the exact packet envelope.",
+    "A 2026-08-15 terminology clarification distinguishes the seven-file protocol specification from any future executable software implementation."
   ],
   "active_tension_basins": [
     "implementation-authorization-vs-protocol-creation",
@@ -54,7 +55,7 @@
   "directional_summary": {
     "most_recent_validated_direction": "Seven-role validation, repair, targeted recheck, and synthesis accept the repaired packet as ready_for_protocols_v5_implementation.",
     "stopping_reason": "The basin has authorized only a later implementation move; protocols/v5 is still not created in this basin.",
-    "next_move_if_reopened": "Create protocols/v5 using the exact repaired authorization packet, or stop and return here if any packet stop condition fires."
+    "next_move_if_reopened": "Independently validate the staged protocol specification, then install protocols/v5 using a current-surface promotion bundle; executable software requires separate authorization."
   },
   "simple_reasoning_entries": [],
   "validation_state": {

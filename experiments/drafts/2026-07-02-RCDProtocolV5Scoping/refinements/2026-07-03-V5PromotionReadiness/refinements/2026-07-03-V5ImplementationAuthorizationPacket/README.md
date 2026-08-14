@@ -43,6 +43,15 @@ decision vocabulary.
 
 ## Current State
 
+### Terminology clarification (2026-08-15)
+
+In this July packet, `implementation` means installation of the protocol's
+Markdown/JSON surfaces at `protocols/v5` plus bounded selector edits. It does
+not mean executable software implementation. The staged seven-file result is
+therefore a protocol specification candidate. Any router, record validator,
+transition engine, CLI/API integration, or executable tests require a separate
+software-implementation proposal and basin.
+
 The proposal packet is validated, repaired, rechecked, and interpreted.
 
 It makes concrete:

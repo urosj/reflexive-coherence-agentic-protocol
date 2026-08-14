@@ -81,6 +81,14 @@
       "status": "recorded",
       "agent": "consensus-steward",
       "date": "2026-07-03"
+    },
+    {
+      "id": "basin:2026-08-15-V5ProtocolSpecificationCandidate",
+      "kind": "basin",
+      "path": "refinements/2026-08-15-V5ProtocolSpecificationCandidate/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
     }
   ],
   "edges": [
@@ -158,6 +166,12 @@
       "source": "interpretation:interpretation-v5-implementation-authorization-packet-seven-role-synthesis-consensus-steward",
       "target": "validation:validation-v5-implementation-authorization-packet-minimum-agent-runner",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-08-15-V5ProtocolSpecificationCandidate",
+      "target": "basin:2026-07-03-V5ImplementationAuthorizationPacket",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -167,8 +181,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T13:30:15Z",
-    "last_cli_write_epoch": 1783085415.1651912,
+    "last_cli_write": "2026-08-14T22:03:55Z",
+    "last_cli_write_epoch": 1786745035.6565664,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",
