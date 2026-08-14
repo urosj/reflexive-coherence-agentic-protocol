@@ -124,4 +124,6 @@ that tension rather than silently changing the candidate.
 - contradictory validation links:
 - interpretation link:
   - `interpretation-research-participation-surface-candidate-v3-codex.md`
-- current acceptance state: tier-1-root-promotion-complete
+- entry-surface synchronization link:
+  - `implementation-research-participation-entry-surface-sync-codex.md`
+- current acceptance state: tier-1-root-promotion-complete-entry-surfaces-synchronized

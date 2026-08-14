@@ -19,7 +19,12 @@ what was tried, what changed, what held, and what still needs pressure.
 
 ## Read First
 
-For a minimal first pass, read these in order:
+If you came here to contribute, start with
+[CONTRIBUTING.md](CONTRIBUTING.md) and choose the smallest route that fits.
+An ordinary correction does not require completing the protocol reading path
+or opening a basin.
+
+If you came here to learn or run the protocol, read these in order:
 
 1. [README.md](README.md)
 2. [protocols/README.md](protocols/README.md)

@@ -77,6 +77,12 @@ and how the current tooling is supported.
 - [2026-05-12-SidecarProtocolEnhancementValidation](2026-05-12-SidecarProtocolEnhancementValidation/README.md)
   Bounded validation of sidecar replay as a possible protocol enhancement.
 
+- [2026-08-14-ResearchParticipationSurface](drafts/2026-08-14-ResearchParticipationSurface/README.md)
+  Completed design, five-role validation, interpretation, and Tier 1 promotion
+  lineage for the repository's participation routes and local admission
+  boundary. It remains under `drafts/` as provenance, not because its bounded
+  documentation outcome is incomplete.
+
 ## Evidence Archive
 
 These basins support major claims, but they are large or domain-heavy. Treat
@@ -121,34 +127,3 @@ without additional framing.
   has not yet been created. The draft was bootstrapped by the existing
   `v3`/`v4-elegant` protocol practice and the Arc/RCD background papers
   themselves, not by an external method.
-- [2026-08-14-ResearchParticipationSurface](drafts/2026-08-14-ResearchParticipationSurface/README.md)
-  `v3 + PH-3` design basin for the repository's local participation and
-  admission boundary. Five role validations required a bounded repair; a second
-  proposal now specifies that repair. Qingxu confirmed repair readiness, and
-  the same five management, UX, engineering, research, and product identities
-  then positively validated the frozen successor across all PH-3 axes. The
-  basin now supports opening a Tier 1 documentation candidate, with selective
-  PH-2 and candidate-level routing, command, maintenance, and static v5
-  design-fit checks then returned two positive and three mixed role reports.
-  The candidate direction survives, but bounded authority, handoff, workflow
-  order, internal-link, mixed-case, and README-placement repairs are required
-  before replay. A later Qingxu usage-world evaluation reinforces the repair
-  state and adds plain entry terminology, earlier mixed-intent guidance,
-  external-result translation, no-thread question handling, and maintainer
-  routing. A separately frozen v2 candidate now implements those repairs and is
-  validated by the same five identities; four reports are positive and the
-  product report is mixed on first-surface scan burden. A separate positive
-  Qingxu usage-world report finds all eleven gaps
-  closed while treating the remaining entry-width and no-thread limitations as
-  non-blocking; it does not supersede Product's mixed result. The interpretation
-  authorizes a presentation-only v3 candidate with a first-position small-fix
-  exit, vertical routes, and progressive no-thread orientation. V1 and v2
-  remain unchanged. Product's blocker-first v3 validation is positive and
-  releases all three former presentation blockers; Management, UX, Engineering,
-  and Research also return positive against the same frozen hashes. The
-  interpretation treats this as orthogonal evidence rather than a vote, finds
-  no remaining strongest-axis blocker, and authorizes the exact Tier 1 root
-  promotion as a separate move. That promotion is now complete: root
-  `CONTRIBUTING.md` matches the frozen v3 candidate and the authorized README
-  `Start Here` rendering is installed. Cross-world use stays experimental; v5
-  is implementation-authorized but not installed.

@@ -67,6 +67,7 @@ changed, tested, and potentially promoted.
     management, UX, engineering, research, and product reports
 30. `artifact-space/interpretation-research-participation-surface-candidate-v3-codex.md`
 31. `artifact-space/implementation-research-participation-surface-root-promotion-codex.md`
+32. `artifact-space/implementation-research-participation-entry-surface-sync-codex.md`
 
 ## Identity model
 
@@ -157,5 +158,8 @@ vote, finds no remaining strongest-axis blocker, and authorizes one exact Tier
 1 root-promotion move. That separate move is now recorded: root
 `CONTRIBUTING.md` exactly matches the frozen candidate, and only the authorized
 README `Start Here` rendering changed. The basin is
-`tier-1-root-promotion-complete`. The validated terminal blank line in the
+`tier-1-root-promotion-complete-entry-surfaces-synchronized`: Quick Start and
+First Pass now expose the smallest contribution route, the root derivation map
+names this basin, and the experiments index treats the completed lineage as
+featured rather than incomplete. The validated terminal blank line in the
 contribution candidate is preserved and disclosed as a Git whitespace warning.

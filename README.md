@@ -363,6 +363,11 @@ Later basins that changed the current repository shape materially are:
   multi-stakeholder negotiation. It is also the strongest live evidence that
   `show-budget` improves investigation and returnability in practice.
 
+- [2026-08-14-ResearchParticipationSurface](experiments/drafts/2026-08-14-ResearchParticipationSurface/README.md)
+  The design and validation basin that reframed contribution as wider research
+  participation while preserving local admission authority, then promoted the
+  current contribution guide and README entry route.
+
 ## Current Protocol Layer
 
 The current reusable protocol layer has three parts.
@@ -527,8 +532,8 @@ further live use, especially:
 
 ## Contributing, Conduct, And Citation
 
-- [CONTRIBUTING.md](CONTRIBUTING.md) describes contribution expectations and
-  basin workflow.
+- [CONTRIBUTING.md](CONTRIBUTING.md) describes the smallest participation
+  routes, the local admission boundary, and the basin workflow.
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) describes participation standards.
 - [CITATION.cff](CITATION.cff) provides citation metadata.
 

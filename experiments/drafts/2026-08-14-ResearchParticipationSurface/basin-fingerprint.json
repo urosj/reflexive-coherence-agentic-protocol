@@ -49,11 +49,11 @@
       "grounding": "One reversible public-guidance target with high summary capacity and high cost of premature promotion."
     }
   },
-  "iterations_run": 20,
+  "iterations_run": 21,
   "counts": {
-    "iterations": 20,
+    "iterations": 21,
     "proposals": 2,
-    "implementations": 4,
+    "implementations": 5,
     "validations": 28,
     "interpretations": 5
   },
@@ -79,7 +79,8 @@
     "v3 Product release of all three former presentation blockers",
     "v3 five-role validation closure at the frozen candidate hashes",
     "v3 interpretation authorizing an exact Tier 1 root-promotion move",
-    "Tier 1 stable promotion of the frozen v3 contribution guide and README rendering"
+    "Tier 1 stable promotion of the frozen v3 contribution guide and README rendering",
+    "public entry-surface and experiment-index synchronization after promotion"
   ],
   "active_tension_basins": [
     "participation-vs-local-admission",
@@ -89,9 +90,9 @@
     "returnability-under-refusal-and-divergence"
   ],
   "directional_summary": {
-    "most_recent_validated_direction": "The exact validated candidate-revision-3 contribution guide and README `Start Here` rendering are now promoted into stable root guidance. The public surface preserves local admission authority, direct contribution paths, independent and external participation, refusal and no-response boundaries, Tier 1 evidence limits, and v5's authorized-but-uninstalled status.",
-    "stopping_reason": "The bounded documentation objective is complete: proposal, repair, candidate replay, interpretation, and explicit stable promotion are all recoverable. No further repair or widening is supported by the current evidence.",
-    "next_move_if_reopened": "Reopen only on a named maintenance trigger, such as changed selector or v5 status, moved source guidance, broken links or commands, observed contributor-routing failure, ownership change, or evidence that a stated boundary is no longer true."
+    "most_recent_validated_direction": "The validated contribution guide and README route are promoted, and the adjacent public entry surfaces are synchronized: Quick Start and First Pass expose the smallest contribution route, the root derivation map names the supporting basin, and the experiment selector features the completed lineage without misclassifying it as unfinished.",
+    "stopping_reason": "The bounded documentation objective and its public discovery synchronization are complete. No protocol, tooling, support-channel, issue-surface, or pull-request-template widening is supported by this maintenance move.",
+    "next_move_if_reopened": "Reopen on a named maintenance trigger. If a pull-request template is proposed to operationalize intake fields, treat it as a separate machinery change with its own bounded design and validation."
   },
   "simple_reasoning_entries": [
     "Participation in the wider research ecology is not identical to admission into this repository.",
@@ -116,7 +117,8 @@
     "Product's v3 replay releases all three former blockers and supports Tier 1 promotion on its lens; this clears the reason for the revision without speaking for the other roles.",
     "Management, UX, Engineering, and Research independently return positive on candidate revision 3 at the same frozen hashes, completing a five-positive artifact pattern.",
     "The v3 interpretation authorizes Tier 1 root promotion because every strongest-axis gate closes without contradiction; the authorization is exact, status-sensitive, and separate from the root write itself.",
-    "The stable promotion now installs the exact v3 contribution guide and README entry rendering while preserving the basin as provenance and keeping wider cross-world capability claims experimental."
+    "The stable promotion now installs the exact v3 contribution guide and README entry rendering while preserving the basin as provenance and keeping wider cross-world capability claims experimental.",
+    "Public discovery now stays consistent with that promotion without changing its semantics: contribution-first readers may exit early, protocol learners retain their existing path, and the completed basin is featured as evidence."
   ],
   "validation_state": {
     "positive_validation_links": [
@@ -150,6 +152,6 @@
       "artifact-space/validation-research-participation-surface-research-methodologist.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "tier-1-root-promotion-complete"
+    "current_acceptance_state": "tier-1-root-promotion-complete-entry-surfaces-synchronized"
   }
 }

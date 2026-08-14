@@ -133,5 +133,6 @@ If you are research-oriented, follow one experiment basin from proposal through
 validation and interpretation, then check whether the promoted README summary is
 as strong as the evidence permits.
 
-If you want to contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md) and
-keep claim limits visible.
+If you want to contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md), choose
+the smallest route that fits, and keep claim limits visible. Ordinary
+corrections do not require a basin.

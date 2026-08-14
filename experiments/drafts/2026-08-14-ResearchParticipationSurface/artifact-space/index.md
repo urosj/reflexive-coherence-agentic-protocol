@@ -13,15 +13,16 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 40
-- graph edges: 105
-- artifact nodes: 39
+- graph nodes: 41
+- graph edges: 107
+- artifact nodes: 40
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-08-14-ResearchParticipationSurface` -> `.`
+- `implementation:implementation-research-participation-entry-surface-sync-codex` -> `artifact-space/implementation-research-participation-entry-surface-sync-codex.md`
 - `implementation:implementation-research-participation-surface-candidate-repair-codex` -> `artifact-space/implementation-research-participation-surface-candidate-repair-codex.md`
 - `implementation:implementation-research-participation-surface-candidate-v3-codex` -> `artifact-space/implementation-research-participation-surface-candidate-v3-codex.md`
 - `implementation:implementation-research-participation-surface-repair-codex` -> `artifact-space/implementation-research-participation-surface-repair-codex.md`
@@ -66,10 +67,10 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-20.md`
+- `../iteration-21.md`
 - `graph.json`
 
 ## Open next steps
 
-- no immediate continuation is required; the bounded Tier 1 documentation promotion is complete
-- reopen only if a recorded maintenance trigger fires or new usage evidence exposes a concrete routing or boundary failure
+- no immediate continuation is required; promotion and public entry-surface synchronization are complete
+- treat any future pull-request template as a separate machinery proposal rather than inferring it from this documentation outcome

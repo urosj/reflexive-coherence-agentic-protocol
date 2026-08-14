@@ -135,4 +135,6 @@ Tier 1 root promotion complete at the frozen candidate boundary
   - `interpretation-research-participation-surface-candidate-v3-codex.md`
 - promotion implementation link:
   - `implementation-research-participation-surface-root-promotion-codex.md`
-- current acceptance state: tier-1-root-promotion-complete
+- entry-surface synchronization link:
+  - `implementation-research-participation-entry-surface-sync-codex.md`
+- current acceptance state: tier-1-root-promotion-complete-entry-surfaces-synchronized

@@ -321,6 +321,14 @@
       "status": "recorded",
       "agent": "Codex",
       "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-research-participation-entry-surface-sync-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-participation-entry-surface-sync-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
     }
   ],
   "edges": [
@@ -876,6 +884,16 @@
       "source": "implementation:implementation-research-participation-surface-root-promotion-codex",
       "target": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
       "type": "responds-to"
+    },
+    {
+      "source": "implementation:implementation-research-participation-entry-surface-sync-codex",
+      "target": "implementation:implementation-research-participation-surface-root-promotion-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-entry-surface-sync-codex",
+      "target": "implementation:implementation-research-participation-surface-root-promotion-codex",
+      "type": "responds-to"
     }
   ],
   "metadata": {
@@ -885,7 +903,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-08-14T19:53:24Z",
-    "last_cli_write_epoch": 1786737204.4409168
+    "last_cli_write": "2026-08-14T20:08:07Z",
+    "last_cli_write_epoch": 1786738087.2262769
   }
 }
