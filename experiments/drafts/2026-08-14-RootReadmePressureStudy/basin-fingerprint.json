@@ -1,0 +1,104 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Codex",
+    "date": "2026-08-14",
+    "status": "in-use",
+    "scope": "Root README Pressure Study"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the pressure derivation, validation, coordinated promotion, and post-write verification of the repository's root entry bundle.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 9,
+  "counts": {
+    "iterations": 9,
+    "proposals": 1,
+    "implementations": 3,
+    "validations": 6,
+    "interpretations": 3
+  },
+  "active_identities": [
+    "Qingxu",
+    "Codex"
+  ],
+  "resolved_concerns": [
+    "repository-local pressure map recorded before composition",
+    "twelve discriminating reader cases replayed",
+    "structure derived before sibling comparison",
+    "shared participation invariants separated from repository-local form",
+    "protocol, CLI, and linter version domains distinguished",
+    "supported operation separated from native autonomous capacity",
+    "complete candidate composed without root write",
+    "future-work opening prominence repaired during withdrawal pass",
+    "root-relative internal candidate links resolved",
+    "author-side withdrawal replay positive",
+    "v3-v4 onboarding conflict classified as semantic staleness rather than a documented special case",
+    "protocol selector confirmed as installed-selection authority",
+    "Quick Start and First Pass bounded repair contract identified",
+    "basin-local Quick Start and First Pass repair candidates created",
+    "uncertainty-to-v3 and already-narrow-to-v4 entry cases replayed positively",
+    "Quick Start tooling route aligned with implementation-owned regime selection"
+  ],
+  "active_tension_basins": [
+    "single-tour-vs-intent-routes",
+    "summary-vs-authority-duplication",
+    "installed-vs-authorized-vs-speculative",
+    "stable-guidance-vs-live-evidence",
+    "local-admission-vs-independent-continuation",
+    "supported-use-vs-native-capacity",
+    "protocol-version-vs-tool-version-namespace",
+    "onboarding-route-vs-selector-authority"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The root README, Quick Start, and First Pass candidates were promoted together and post-write verification found exact byte identity, zero missing local targets, zero structural errors, and zero warnings.",
+    "stopping_reason": "The coordinated promotion and its validation/interpretation chain are complete. No refinement is required by the observed result.",
+    "next_move_if_reopened": "Reopen only for a concrete owner-surface change, ordinary wording correction, or new pressure on the public entry system; synchronize selector-dependent onboarding guidance whenever selector policy changes."
+  },
+  "simple_reasoning_entries": [
+    "The root README is an orientation and authority-routing surface, not a duplicate protocol, implementation, experiment, or contribution index.",
+    "Reader intention should determine the first route; repository layer should determine authority after routing.",
+    "Installed, implemented, experimental, implementation-authorized, and speculative are distinct states.",
+    "Protocol pocket, CLI regime, and linter generation versions require qualified domains.",
+    "Guided or scaffolded success is supported operation, not proof of native autonomous coherence.",
+    "Participation beyond local admission does not imply automatic discovery, intake, or response.",
+    "Delegating derivation and tooling detail preserves returnability because maintained owning indexes already exist.",
+    "V5 belongs in one bounded current-state location rather than the opening identity surface.",
+    "The candidate is complete locally but remains unpromoted and independently unvalidated.",
+    "The selector, Protocol Guide, transition guide, and experiment comparison agree on v3 under uncertainty and v4 only after sufficient narrowing.",
+    "Quick Start and First Pass do not currently state a special condition that justifies their direct v4 route.",
+    "A public README router must be validated with the downstream routes it exposes, not only as isolated prose.",
+    "The onboarding repair preserves direct v4 entry when the issue is already narrow and structural upkeep is reliable.",
+    "A CLI smoke test demonstrates mechanics but does not itself select the optional v0.3 structural regime.",
+    "The earlier root withdrawal validation covers SHA-256 095754cdb77ed41a8c27bf327c4c339a1b5e7845f08e423337d986ddcbf0f5ac, not the concurrently edited current root candidate.",
+    "Independent review confirms that the combined candidates close the v3-v4 authority conflict without weakening version, V5, evidence, or capability boundaries.",
+    "Independent link-count differences are explained by whether onboarding backlinks to root README are included; every checked target resolves.",
+    "Read-only reconstruction proves the current root candidate differs from the prior validated hash only in the accepted opening actor phrase.",
+    "All twelve withdrawal cases pass on current root candidate SHA-256 ec2c366efd4bcf901c0e9e4662a48cde20fd19adba893f6a46b7dcc4ead564a2.",
+    "Root README, Quick Start, and First Pass promoted together without a mixed-authority stable interval.",
+    "All three stable files are byte-identical to their independently reviewed candidate sources.",
+    "Post-write local links, formatting, JSON syntax, and basin structure pass."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-root-readme-withdrawal-replay-codex.md",
+      "artifact-space/validation-root-readme-onboarding-authority-repair-replay-codex.md",
+      "artifact-space/validation-root-readme-combined-entry-bundle-independent-qingxu.md",
+      "artifact-space/validation-root-readme-current-hash-withdrawal-replay-codex.md",
+      "artifact-space/validation-root-readme-combined-entry-bundle-promotion-codex.md"
+    ],
+    "contradictory_validation_links": [
+      "artifact-space/validation-root-readme-entry-authority-consistency-codex.md"
+    ],
+    "current_acceptance_state": "coordinated-entry-bundle-promoted-post-write-verified-basin-locally-complete"
+  }
+}

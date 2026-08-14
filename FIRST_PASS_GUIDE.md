@@ -27,19 +27,26 @@ Track these terms:
 
 Read [protocols/README.md](protocols/README.md).
 
-That file is the current selector layer. It explains when to use the compact
-`v4-elegant` path, when to use the heavier explicit `v3` path, and how the
-hardening frontier relates to both.
+That file is the current selector and installed-status authority. It explains
+when to use the heavier explicit `v3` path, when the compact `v4-elegant` path
+is justified, and how the hardening frontier relates to both.
 
-For most new bounded protocol runs, continue to:
+For a first run—or whenever the problem is unfamiliar, contested, still being
+shaped, or difficult to classify—continue to:
+
+- [protocols/v3/README.md](protocols/v3/README.md)
+- [protocols/v3/experiment-start-guide.md](protocols/v3/experiment-start-guide.md)
+
+Start directly in `v4-elegant` only when the issue field is already narrow
+enough to remain coherent while compact and the participants can keep the
+support surfaces synchronized:
 
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
 - [protocols/v4-elegant/experiment-start-guide.md](protocols/v4-elegant/experiment-start-guide.md)
 
-Use the `v3` materials when the basin needs more explicit machinery:
-
-- [protocols/v3/README.md](protocols/v3/README.md)
-- [protocols/v3/experiment-start-guide.md](protocols/v3/experiment-start-guide.md)
+If you are unsure whether those conditions hold, stay with v3. When v3 has
+bounded the issue enough for compact continuation, use the
+[V3-to-V4 transition guide](protocols/V3-to-V4-Transition.md).
 
 There is also a current `v5` extension draft:
 
@@ -55,8 +62,8 @@ the Arc/RCD background papers that it incorporates.
 
 Read the relevant artifact templates under:
 
-- [protocols/v4-elegant/templates/](protocols/v4-elegant/templates/)
 - [protocols/v3/templates/](protocols/v3/templates/)
+- [protocols/v4-elegant/templates/](protocols/v4-elegant/templates/)
 
 The main loop is:
 

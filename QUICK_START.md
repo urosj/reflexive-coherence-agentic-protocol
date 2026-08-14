@@ -24,16 +24,26 @@ If you came here to contribute, start with
 An ordinary correction does not require completing the protocol reading path
 or opening a basin.
 
-If you came here to learn or run the protocol, read these in order:
+If you came here to learn or run the protocol:
 
-1. [README.md](README.md)
-2. [protocols/README.md](protocols/README.md)
-3. [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
-4. [protocols/v4-elegant/experiment-start-guide.md](protocols/v4-elegant/experiment-start-guide.md)
-5. [implementation/specifications/rc-basins-cli-v0.3.md](implementation/specifications/rc-basins-cli-v0.3.md)
+1. Read [README.md](README.md) for repository orientation.
+2. Read [protocols/README.md](protocols/README.md), the current protocol
+   selector and installed-status authority.
+3. Follow the selector into the pocket that fits:
+   - start with [v3](protocols/v3/README.md) and its
+     [experiment start guide](protocols/v3/experiment-start-guide.md) when you
+     are new to the protocol, the problem is still being shaped, the work is
+     contested or unfamiliar, or you are unsure;
+   - use [v4-elegant](protocols/v4-elegant/README.md) and its
+     [experiment start guide](protocols/v4-elegant/experiment-start-guide.md)
+     directly only when the issue field is already narrow enough to stay
+     coherent while compact and structural upkeep will remain reliable.
+4. Read [implementation/README.md](implementation/README.md) if the basin needs
+   CLI, linter, schema, or visualization support.
 
-This path gives the repository map, the protocol selector, the current compact
-protocol, the startup path, and the current bounded geometry tooling.
+If you only want to inspect the compact communication regime, reading
+v4-elegant is a valid short demonstration path. It is not the default execution
+choice for an uncertain first run.
 
 ## Try The CLI
 
@@ -47,15 +57,21 @@ python implementation/src/rc_basins_cli.py validate-structure /tmp/rc-demo-basin
 ```
 
 That creates a basin root, a first proposal artifact, a graph registry, a
-fingerprint, an artifact index, and validation output.
+fingerprint, an artifact index, and validation output. The
+[implementation overview](implementation/README.md) owns the choice between
+CLI structural regimes; the smoke test does not select a dynamic-geometry
+regime by itself.
 
 ## Then Choose A Path
 
 For the current reusable protocol:
 
-- [protocols/README.md](protocols/README.md)
-- [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
-- [protocols/v3/README.md](protocols/v3/README.md)
+- [protocols/README.md](protocols/README.md) for the authoritative selector;
+- [protocols/v3/README.md](protocols/v3/README.md) for explicit shaping and the
+  default under uncertainty;
+- [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md) for an
+  already-bounded compact continuation or direct compact entry when its
+  conditions are satisfied.
 
 For the current extension draft:
 
@@ -73,6 +89,7 @@ For protocol hardening:
 
 For implementation and validation support:
 
+- [implementation/README.md](implementation/README.md)
 - [implementation/specifications/rc-basins-cli-v0.1.md](implementation/specifications/rc-basins-cli-v0.1.md)
 - [implementation/specifications/rc-basins-cli-v0.2.md](implementation/specifications/rc-basins-cli-v0.2.md)
 - [implementation/specifications/rc-basins-cli-v0.3.md](implementation/specifications/rc-basins-cli-v0.3.md)

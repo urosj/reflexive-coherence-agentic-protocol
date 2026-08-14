@@ -1,0 +1,228 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-14-RootReadmePressureStudy",
+  "nodes": [
+    {
+      "id": "basin:2026-08-14-RootReadmePressureStudy",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "proposal:proposal-root-readme-pressure-findings-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-root-readme-pressure-findings-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "artifact:artifact-root-readme-structural-consequences",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-root-readme-structural-consequences.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-root-readme-pressure-derived-candidate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-withdrawal-replay-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-withdrawal-replay-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-root-readme-withdrawal-pass-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-root-readme-withdrawal-pass-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-entry-authority-consistency-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-entry-authority-consistency-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-root-readme-entry-authority-consistency-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-root-readme-entry-authority-consistency-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-root-readme-onboarding-authority-repair-candidate-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-root-readme-onboarding-authority-repair-candidate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-onboarding-authority-repair-replay-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-onboarding-authority-repair-replay-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-combined-entry-bundle-independent-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-combined-entry-bundle-independent-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-current-hash-withdrawal-replay-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-current-hash-withdrawal-replay-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-root-readme-combined-entry-bundle-promotion-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-root-readme-combined-entry-bundle-promotion-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-root-readme-combined-entry-bundle-promotion-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-root-readme-combined-entry-bundle-promotion-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-root-readme-combined-entry-bundle-promotion-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-root-readme-combined-entry-bundle-promotion-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "artifact:artifact-root-readme-structural-consequences",
+      "target": "proposal:proposal-root-readme-pressure-findings-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "target": "proposal:proposal-root-readme-pressure-findings-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "target": "artifact:artifact-root-readme-structural-consequences",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-withdrawal-replay-codex",
+      "target": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-root-readme-withdrawal-pass-codex",
+      "target": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-root-readme-withdrawal-pass-codex",
+      "target": "validation:validation-root-readme-withdrawal-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-entry-authority-consistency-codex",
+      "target": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-root-readme-entry-authority-consistency-codex",
+      "target": "validation:validation-root-readme-entry-authority-consistency-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-root-readme-onboarding-authority-repair-candidate-codex",
+      "target": "interpretation:interpretation-root-readme-entry-authority-consistency-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-onboarding-authority-repair-replay-codex",
+      "target": "implementation:implementation-root-readme-onboarding-authority-repair-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-combined-entry-bundle-independent-qingxu",
+      "target": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-combined-entry-bundle-independent-qingxu",
+      "target": "implementation:implementation-root-readme-onboarding-authority-repair-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-current-hash-withdrawal-replay-codex",
+      "target": "implementation:implementation-root-readme-pressure-derived-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-current-hash-withdrawal-replay-codex",
+      "target": "validation:validation-root-readme-combined-entry-bundle-independent-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-root-readme-combined-entry-bundle-promotion-codex",
+      "target": "validation:validation-root-readme-current-hash-withdrawal-replay-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-root-readme-combined-entry-bundle-promotion-codex",
+      "target": "validation:validation-root-readme-combined-entry-bundle-independent-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-root-readme-combined-entry-bundle-promotion-codex",
+      "target": "implementation:implementation-root-readme-combined-entry-bundle-promotion-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-root-readme-combined-entry-bundle-promotion-codex",
+      "target": "validation:validation-root-readme-combined-entry-bundle-promotion-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "Root README Pressure Study",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-14T21:40:32Z",
+    "last_cli_write_epoch": 1786743632.1182778
+  }
+}

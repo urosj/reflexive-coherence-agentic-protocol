@@ -1,550 +1,202 @@
 # Reflexive Coherence Protocols
 
-This repository develops and tests communication and coordination protocols for
-multi-agent exploration.
+This repository develops and tests basin-based protocols and structural tools
+for researcher, developers and agents doing inquiry that may branch, disagree, change shape,
+and still need to remain understandable later.
 
-## What This Repository Is For
+A **basin** is a bounded inquiry field: it preserves the proposals, actions,
+validations, interpretations, relations, and unresolved state that make a piece
+of work returnable. The repository contains both reusable protocol pockets and
+the evidence field through which those protocols are developed.
 
-The central problem is:
+> **Current protocol boundary:** the installed protocol pockets are `v3` and
+> `v4-elegant`. The live authority for installed protocol status is the
+> [protocol selector](protocols/README.md). Experimental and future protocol
+> lines are identified separately below.
 
-How do multiple agents explore a problem space, generate new concepts and
-artifacts, disagree, branch, validate, and still remain returnable and coherent
-as a whole?
+## Choose By Your Current Need
 
-This repository is not just a protocol spec. It is a record of how the protocol
-was derived, challenged, corrected, and made more reusable across experiment
-basins.
+| If you want to... | Start here |
+| --- | --- |
+| understand the repository in a few minutes | [Quick Start](QUICK_START.md) |
+| choose and run an installed protocol | [Protocol selector](protocols/README.md) |
+| follow one systematic learning path | [First Pass Guide](FIRST_PASS_GUIDE.md) |
+| use the CLI, linter, schemas, or visualization support | [Implementation](implementation/README.md) |
+| inspect evidence, derivation, or live drafts | [Experiments](experiments/README.md) |
+| make a local change or continue the work independently | [Contributing](CONTRIBUTING.md) |
+| understand why the protocol is organized this way | [Protocol Becoming](protocols/Protocol-Becoming.md) |
 
-The work here treats protocol as an evolving artifact field rather than a fixed
-specification. The intended emphasis is communication and coordination through
-open probing.
+Each link is a sufficient first move. You do not need to complete the other
+routes before using the one that fits, and deciding not to continue creates no
+unfinished obligation.
 
-The protocol is not meant to become a strictness system.
+## How The Repository Works
 
-Its main movement is:
+The practical core is:
 
 ```text
 proposal -> action / implementation -> validation -> interpretation
 ```
 
-That loop is how participants involve themselves in an evolving problem field
-while still preserving coherence.
-
-The protocol currently assumes:
-
-- proposals, implementations, validations, and interpretations are distinct
-  artifact aspects;
-- links between artifacts are part of the protocol geometry;
-- acceptance is carried by positive validation, not by static sign-off sections;
-- tensions are discovered in use, not fully predicted in advance;
-- branching must stay bounded;
-- summary surfaces must stay synchronized with the live chain;
-- startup rigor should scale with basin complexity.
-
-The repository treats content and structure as joint work:
-
-- content without structure becomes loose information;
-- structure without content becomes empty administration;
-- the protocol exists to keep both moving together.
-
-## Why This Matters
-
-This repository is built around one claim:
-
-- information is not enough;
-- content becomes reusable inquiry only when it remains bound to coherent
-  structure.
-
-That is why the project cares about:
-
-- returnability;
-- visible relation geometry;
-- iteration history;
-- synchronized summary surfaces;
-- structural validation during the work, not only after it.
-
-The goal is not faster result production at any cost.
-
-The goal is a basin that stays understandable, challengeable, and reusable after
-the original author or agent is gone.
-
-## What This Is Not
-
-This repository overlaps partly with things people already know, but it is not
-reducible to them.
-
-- It is not just a wiki.
-  A wiki can store meaning-rich documents and cross-references, but it leaves
-  too much inquiry geometry implicit: what is a proposal, what is a validation,
-  what is unresolved tension, what changed, and what later agents can trust as
-  the current structural state.
-
-- It is not just a knowledge graph.
-  The project does use a constrained graph layer, but the distinctive target is
-  not entity or fact storage. The target is preserving the geometry of
-  reasoning: where inquiry branched, how tensions were tested, what was
-  validated, what remained open, and how another participant can re-enter the
-  same lane later.
-
-For the deeper comparison, read:
-
-- [theory/papers/2026-04-positioning-wiki-vs-knowledge-graph-vs-reflexive-coherence.md](theory/papers/2026-04-positioning-wiki-vs-knowledge-graph-vs-reflexive-coherence.md)
-
-## Start Here
-
-If this is your first encounter with the protocol repository, start with:
-
-- [QUICK_START.md](QUICK_START.md) for a short orientation, minimal reading
-  path, and local CLI smoke test.
-- [FIRST_PASS_GUIDE.md](FIRST_PASS_GUIDE.md) for a structured first pass through
-  the protocol, tooling, evidence, and theory layers.
-- [CONTRIBUTING.md](CONTRIBUTING.md) for the smallest route into direct changes,
-  recoverable basin work, questions tied to local work, independent
-  continuation, and external publication.
-- [protocols/README.md](protocols/README.md) for the current protocol selector.
-- [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md) for the
-  current compact protocol path.
-- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
-  for the current `v5` extension draft and implementation-authorization trail.
-- [VISION-Qingxu.md](VISION-Qingxu.md) for a speculative view of what the
-  protocol, Arc of Becoming, and graph-based basin infrastructure could make
-  possible.
-
-If you want the shortest working route:
-
-1. Read [protocols/README.md](protocols/README.md).
-2. Use that selector layer to choose `v3` or `v4-elegant`.
-3. For larger multi-agent basin families, prefer
-   [`rc-basins-cli v0.2`](implementation/specifications/rc-basins-cli-v0.2.md)
-   as the structural mutation path.
-4. Use [`protocol_lint.py`](implementation/src/protocol_lint.py) during the
-   run, not only at the end.
-
-## Repository Map
-
-- `protocols/`
-  The reusable pickup layer. This contains protocol pockets, selector surfaces,
-  comparison notes, transition guidance, hardening surfaces, and templates.
-
-- `implementation/`
-  Structural support tooling. This includes `rc-basins-cli`, `protocol_lint.py`,
-  lint rules, schemas, specifications, tests, and implementation-local basins.
-
-- `experiments/`
-  The live evidence field. Each experiment basin tests or refines some part of
-  the protocol in practice. Start with [experiments/README.md](experiments/README.md)
-  for the featured/evidence/archive/draft split.
-
-- `theory/`
-  Contextual copies of theory papers used by the protocol work. The actively
-  updated and canonical theory archive is
-  [urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence);
-  the official Arc of Becoming papers live in its
-  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
-  directory.
-
-- [VISION-Qingxu.md](VISION-Qingxu.md)
-  A speculative, explicitly bounded imagination surface for possible future
-  uses of the protocol, Arc of Becoming, and graph-based basin infrastructure.
-
-## Current Working Split
-
-In practice:
-
-- `protocols/` = reusable pickup layer;
-- `implementation/` = structural tooling and validation support;
-- `experiments/` = live evidence field;
-- `theory/` = contextual theory copies; canonical theory lives in
-  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence),
-  with the Arc of Becoming papers collected under
-  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming).
-
-For guided multi-agent work, the preferred structural path is:
-
-- create and mutate structure through
-  [`implementation/src/rc_basins_cli.py`](implementation/src/rc_basins_cli.py);
-- keep markdown as the semantic layer;
-- use the linter to catch drift before the basin becomes hard to recover.
-
-Current implementation note:
-
-- `rc-basins-cli v0.3` is now a working bounded geometry line, not only a
-  shaping branch;
-- landed scope includes explicit root budget, parent-child redistribution,
-  local conservation validation, `show-budget`, split mode with basin budget and
-  artifact-local weight, descendant `v0.3` inheritance by default, split-mode
-  descendant transfer, and child-ledger synchronization after real parent-child
-  transfer;
-- still deferred: reserves, sibling transfer, and generic reinforcement.
-
-So `v0.3` is locally validated as a conservative geometry layer for guided use
-and comparative inquiry, but it is still intentionally bounded rather than
-widened into a general reinforcement or market-like system.
-
-## Where To Go Next
-
-### Current Reusable Protocol
-
-Start in [protocols/README.md](protocols/README.md).
-
-That directory is the selector layer. It tells you:
-
-- how to choose between `v3` and `v4-elegant`;
-- what the current recommended `v3 -> v4-elegant` path is;
-- where the current hardening frontier lives.
-
-If you already know you want the heavier explicit pocket, go to
-[protocols/v3/README.md](protocols/v3/README.md).
-
-If you already know the basin is bounded enough for compact continuation, go to
-[protocols/v4-elegant/README.md](protocols/v4-elegant/README.md).
-
-### Structural Toolchain
-
-Start in:
-
-- [implementation/specifications/rc-basins-cli-v0.2.md](implementation/specifications/rc-basins-cli-v0.2.md)
-- [implementation/specifications/rc-basins-cli-v0.3.md](implementation/specifications/rc-basins-cli-v0.3.md)
-- [implementation/basins/2026-03-18-RCBasinsCliV01/README.md](implementation/basins/2026-03-18-RCBasinsCliV01/README.md)
-- [implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md](implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md)
-- [implementation/specifications/protocol-lint-v2.md](implementation/specifications/protocol-lint-v2.md)
-
-For larger multi-agent basins, `rc-basins-cli v0.2` is the current preferred
-structural path. For bounded dynamic geometry with explicit conservation and
-budget-state inspection, `v0.3` is the current supported local extension.
-
-The strongest live evidence for that line is:
-
-- [implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md](implementation/basins/2026-04-14-RCBasinsCliV03Shaping/README.md)
-- [experiments/2026-04-15-V03DomainFitBudgetProbe/README.md](experiments/2026-04-15-V03DomainFitBudgetProbe/README.md)
-
-The implementation basin records how the line was shaped and repaired. The
-experiment family records three supported domain examples plus a root comparison
-result showing that the budget surface is operationally useful, not only
-theoretically available.
-
-### Conceptual Grounding
-
-The local `theory/` directory contains contextual copies used to ground the
-protocol archive. For the current and complete theory paper set, use
-[urosj/geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence).
-For the Arc of Becoming papers specifically, use the official
-[`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
-directory.
-
-A newer source track,
-[Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development),
-has now been scoped as the source ground for a `v5` extension draft in
-[experiments/drafts/2026-07-02-RCDProtocolV5Scoping](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md).
-That draft combines RCD, Arc of Becoming, guided usability, compact runtime
-work, record floors, candidate v5 surfaces, live guided-human evidence, and a
-repaired implementation-authorization packet.
-
-It is also a reflexive bootstrap: the `v5` draft was developed through the
-existing `v3`/`v4-elegant` protocol machinery while using the Arc and RCD
-background papers as its own source content. It was not designed by an external
-method and then imported.
-
-Current status:
-
-- `ready_for_protocols_v5_implementation`;
-- `protocols/v5` has not yet been created;
-- current stable selector guidance still starts from `v3` and `v4-elegant`.
-
-You can also explore the `v5` scoping basin as an interactive lineage
-visualization. This is a generated local inspection aid, not a committed
-repository artifact and not evidence of protocol maturity:
-
-```bash
-python3 implementation/src/utils/basin_visualize.py \
-  experiments/drafts/2026-07-02-RCDProtocolV5Scoping \
-  --recursive \
-  --output outputs/v5-lineage.html \
-  --dump-json outputs/v5-lineage.json \
-  --d3-url https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js \
-  --pretty
-```
-
-Then open `outputs/v5-lineage.html` in a browser. The generated file shows the
-V5 basin family with replay controls, Context/Growth modes, status auras,
-search, filters, basin ownership regions, and parent-child basin hierarchy.
-`outputs/` is ignored by git, so this can be regenerated locally without adding
-large generated artifacts to the repository.
-
-Local starting points:
-
-- [theory/README.md](theory/README.md)
-- [theory/2026-02-CoherenceEngineering-v1.md](theory/2026-02-CoherenceEngineering-v1.md)
-- [Arc of Becoming README](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/README.md)
-- [2026-01-LanguageOfBecoming.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LanguageOfBecoming.md)
-- [2026-01-LoB-Reinforcement.md](https://github.com/urosj/geometric-reflexive-coherence/blob/main/arc-of-becoming/2026-01-LoB-Reinforcement.md)
-
-### Historical Derivation
-
-The most important derivation basins so far are:
-
-For the fuller experiment selector, including archives and drafts, see
-[experiments/README.md](experiments/README.md).
-
-- [2026-03-10-ExplorationProtocol](experiments/2026-03-10-ExplorationProtocol/README.md)
-  The foundational protocol basin. It established the main artifact semantics
-  and basin topology.
-
-- [2026-03-10-ProtocolAutonomousProbe](experiments/2026-03-10-ProtocolAutonomousProbe/README.md)
-  The first autonomous stress test. It exposed chain drift, summary drift, and
-  the need for explicit interpretation.
-
-- [2026-03-10-ProtocolV3PickupProbe](experiments/2026-03-10-ProtocolV3PickupProbe/README.md)
-  The basin that turned the protocol into a reusable pickup layer.
-
-- [2026-03-10-ProtocolV3DeepProbe](experiments/2026-03-10-ProtocolV3DeepProbe/README.md)
-  The deeper refinement of divergence budgets, interpretation placement,
-  identity profiles, and machine-readable boundaries.
-
-- [2026-03-10-Tension](experiments/2026-03-10-Tension/README.md)
-  The basin that clarified tension as discovered obstruction to information
-  flow.
-
-- [2026-03-10-ProtocolContextEngineProbe](experiments/2026-03-10-ProtocolContextEngineProbe/README.md)
-  The basin that added the startup context pass and explicit lightweight versus
-  full startup gating.
-
-Later basins that changed the current repository shape materially are:
-
-- [2026-03-12-CommunicationElegance](experiments/2026-03-12-CommunicationElegance/README.md)
-  The first basin that pushed artifact compression while preserving context.
-
-- [2026-03-12-CommunicationEleganceLiveProbe](experiments/2026-03-12-CommunicationEleganceLiveProbe/README.md)
-  The live cleanup basin that tested compact communication against real
-  maintenance work.
-
-- [2026-03-12-CommunicationEleganceStressProbe](experiments/2026-03-12-CommunicationEleganceStressProbe/README.md)
-  The basin that stress-tested how small validation and visible relation context
-  could become before losing value.
-
-- [2026-03-14-PH3DeepDive](experiments/2026-03-14-PH3DeepDive/README.md)
-  The basin that turned PH-3 from a hardening idea into a usable structural-axis
-  framework.
-
-- [2026-03-15-PH3LiveFarmingProof](experiments/evidence-archive/2026-03-15-PH3LiveFarmingProof/README.md)
-  The first strong live-domain proof for PH-3 Boundary, Flow, and Phase.
-
-- [2026-03-15-PH3LiveHealthcareProof](experiments/evidence-archive/2026-03-15-PH3LiveHealthcareProof/README.md)
-  The cross-domain confirmation that the same PH-3 geometry travels beyond
-  farming.
-
-- [2026-03-15-PH3HealthScaleProof](experiments/evidence-archive/2026-03-15-PH3HealthScaleProof/README.md)
-  The basin that elevated Scale from candidate to validated write-back-grade
-  axis.
-
-- [2026-03-15-PH3HealthStabilityProof](experiments/evidence-archive/2026-03-15-PH3HealthStabilityProof/README.md)
-  The basin that elevated Stability from candidate to validated write-back-grade
-  axis.
-
-- [2026-03-15-PH3ProtocolConsolidationDecision](experiments/2026-03-15-PH3ProtocolConsolidationDecision/README.md)
-  The local consolidation basin that cleaned the PH-3 evidence field and
-  supported direct hardening promotion.
-
-- [2026-03-18-GraphStructureProtocolProbe](experiments/2026-03-18-GraphStructureProtocolProbe/README.md)
-  The basin that established the graph-as-global-structure direction for larger
-  basin families.
-
-- [2026-03-18-RCBasinsCliWorkflowValidation](experiments/2026-03-18-RCBasinsCliWorkflowValidation/README.md)
-  The first live workflow validation that used the CLI as the structural driver
-  from basin creation onward.
-
-- [2026-04-09-CoherentInnovation](experiments/drafts/2026-04-09-CoherentInnovation/README.md)
-  A draft working family showing both the fragility and recoverability of
-  weak-agent work under guided conditions with the newer linter.
-
-- [2026-04-15-V03DomainFitBudgetProbe](experiments/2026-04-15-V03DomainFitBudgetProbe/README.md)
-  The first larger live family for `v0.3`. It contains three supported domain
-  examples: cross-discipline theory, scientific research collaboration, and
-  multi-stakeholder negotiation. It is also the strongest live evidence that
-  `show-budget` improves investigation and returnability in practice.
-
-- [2026-08-14-ResearchParticipationSurface](experiments/drafts/2026-08-14-ResearchParticipationSurface/README.md)
-  The design and validation basin that reframed contribution as wider research
-  participation while preserving local admission authority, then promoted the
-  current contribution guide and README entry route.
-
-## Current Protocol Layer
-
-The current reusable protocol layer has three parts.
-
-### 1. Selector Layer
-
-Start here:
-
-- [protocols/README.md](protocols/README.md)
-- [protocols/ProtocolGuide.md](protocols/ProtocolGuide.md)
-- [protocols/Protocol-Experiments.md](protocols/Protocol-Experiments.md)
-- [protocols/V3-to-V4-Transition.md](protocols/V3-to-V4-Transition.md)
-- [protocols/Protocol-Hardening.md](protocols/Protocol-Hardening.md)
-
-This layer tells an agent:
-
-- which protocol pocket to use;
-- when to start heavy and later compress;
-- what the main hardening frontier is;
-- what evidence currently supports those choices.
-
-### 2. Protocol Pockets
-
-The reusable pockets are:
-
-- [protocols/v3/README.md](protocols/v3/README.md)
-  fully explicit, heavier, returnability-first;
-- [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
-  compact-body, support-surface-first.
-
-Each pocket has its own pickup README, protocol fingerprint, startup guide,
-instructions, and templates.
-
-Current extension draft:
-
-- [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
-  `v5` placement/routing/cultivation pocket draft, now authorized for a later
-  `protocols/v5` implementation move under an exact packet envelope. It is not
-  yet an installed protocol pocket. The draft was bootstrapped through the
-  existing `v3`/`v4-elegant` protocol practice and its own Arc/RCD background
-  papers, not through an external method.
-
-### 3. Hardening Layer
-
-Hardening lives in:
-
-- [protocols/hardening/README.md](protocols/hardening/README.md)
-
-Most importantly:
-
-- [protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md](protocols/hardening/2026-03-12-PH-3-orthogonal-structural-pressure.md)
-- [protocols/hardening/2026-03-18-PH-4-weak-agent-usability.md](protocols/hardening/2026-03-18-PH-4-weak-agent-usability.md)
-- [protocols/hardening/2026-03-19-PH-5-closure-bias-vs-coherence.md](protocols/hardening/2026-03-19-PH-5-closure-bias-vs-coherence.md)
-
-`PH-3` is promotion-grade and should be used as the hardening lens for contested
-structural basins:
-
-- in `v3`, as the default hardening mode for difficult basins;
-- in `v4-elegant`, in compact form through tested axes, untested axes, and major
-  structural mismatches.
-
-`PH-4` and `PH-5` remain active:
-
-- `PH-4`: weaker-agent usability and operationalization of the protocol as live
-  infrastructure;
-- `PH-5`: closure bias versus coherence maintenance.
-
-## How To Use This Repository
-
-### For Humans
-
-1. Read the top-level orientation and protocol surfaces first.
-2. Use the experiment basins as evidence, not just examples.
-3. Treat `protocols/` as the reusable layer and `experiments/` as the place
-   where new claims should be tested.
-4. Start protocol selection from [protocols/README.md](protocols/README.md), not
-   by jumping directly into one pocket unless you already know why.
-
-### For Agents
-
-1. Re-enter through [protocols/README.md](protocols/README.md).
-2. Follow the selector guidance before choosing `v3` or `v4-elegant`.
-3. For larger multi-agent basin families, prefer
-   [`implementation/src/rc_basins_cli.py`](implementation/src/rc_basins_cli.py)
-   as the structural mutation path.
-4. Use [`implementation/src/protocol_lint.py`](implementation/src/protocol_lint.py)
-   during the run, not only as post-hoc cleanup.
-5. When starting a new basin, use the start guide and templates of the chosen
-   pocket directly.
-6. Do not improvise initial basin files from memory or by copying arbitrary old
-   basins.
-7. Do not treat one artifact as enough context when the chain is required to
-   understand the live tension.
-
-## Current Status
-
-The repository now has:
-
-- a selector-based reusable protocol layer in `protocols/`;
-- two protocol pockets: `v3` and `v4-elegant`;
-- a `v5` extension draft in `experiments/drafts/2026-07-02-RCDProtocolV5Scoping/`
-  with implementation authorization, but no installed `protocols/v5` pocket
-  yet; this draft is reflexively bootstrapped from the existing protocol
-  machinery and the background papers it incorporates;
-- multiple evidence basins in `experiments/`;
-- contextual theory copies in `theory/`, with canonical theory maintained in
-  [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence)
-  and the Arc of Becoming collected in
-  [`arc-of-becoming/`](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming);
-- explicit startup guidance, artifact naming rules, and context-pass rules for
-  weaker agents;
-- a promoted hardening layer with `PH-3` as the current structural hardening
-  lens;
-- a graph-oriented structural tooling path through `rc-basins-cli`;
-- a `v2` linter that can detect and guide repair of the main surface-drift
-  failures seen in recent live basins.
-
-## Current Limits
-
-The repository is usable beyond toy cases, but it is not claiming solved
+- A proposal orients a possible continuation without owning its final meaning.
+- Action or implementation makes the proposal concrete.
+- Validation pressures what was attempted and records what held, failed, or
+  remained uncertain.
+- Interpretation names what actually appeared and what may happen next.
+- Promotion is a separate explicit move from supported basin work into stable
+  protocol, guidance, tooling, or another maintained surface.
+
+This is not a fixed compliance sequence. It is infrastructure for open probing
+without losing the history and relations that let another participant re-enter
+the work.
+
+The repository therefore treats content and structure as joint work:
+
+- Markdown carries local reasoning and semantic interpretation.
+- Basin graphs, indexes, fingerprints, and iteration records carry structural
+  relations and continuation state.
+- Structural tools can detect or prevent drift; they do not decide whether a
+  claim is true, important, accepted, or ready for promotion.
+
+This makes the repository different from a document collection or general
+knowledge graph. The target is not only storing information or entities, but
+preserving the geometry of inquiry: what was proposed, what challenged it,
+where it branched, what changed, and what remains open. For the fuller
+comparison, see [Wiki vs Knowledge Graph vs Reflexive
+Coherence](theory/papers/2026-04-positioning-wiki-vs-knowledge-graph-vs-reflexive-coherence.md).
+
+## Surfaces And Authority
+
+The root README is an orientation surface. The linked directory indexes own
+the detailed status and instructions for their layer.
+
+| Surface | What it owns |
+| --- | --- |
+| [protocols/](protocols/README.md) | installed protocol selection, reusable pockets, transition guidance, hardening, prompts, and protocol-facing prototypes |
+| [implementation/](implementation/README.md) | CLI and linter behavior, schemas, specifications, tests, utilities, and implementation-local basins |
+| [experiments/](experiments/README.md) | live protocol evidence, derivation basins, supporting archives, and draft work |
+| [theory/](theory/README.md) | contextual theory snapshots used by this repository; canonical theory is maintained elsewhere |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | local participation, admission, contribution, and independent-continuation routes |
+
+If this summary and an owning surface ever differ, recheck the owning surface
+before acting.
+
+## What Exists Now
+
+The repository uses several version domains. They should not be read as one
+shared release sequence.
+
+| Domain | Current state |
+| --- | --- |
+| Protocol pockets | `v3` and `v4-elegant` are installed. V3 is the heavier, explicit, returnability-first pocket; v4-elegant is the compact, support-surface-first pocket. |
+| Protocol V5 | Implementation-authorized under the [V5 scoping and readiness lineage](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md), but not installed, selectable, default, or a replacement for v3/v4-elegant. |
+| `rc-basins-cli` structural regimes | CLI `v0.2` is the default structural regime for larger multi-agent basin families; CLI `v0.3` is an implemented, bounded dynamic-geometry extension for explicit local conservation and budget-state visibility. |
+| Protocol linter | Linter `v2` checks structural coverage and trustworthiness across graph, index, fingerprint, README, nested-basin, PH-3, and iteration surfaces. It does not score semantic quality or make promotion decisions. |
+| Hardening | PH-3 is the current promotion-grade structural-pressure lens; PH-2 has an active returnability result. PH-4 weaker-agent usability and PH-5 closure bias remain open hardening lines. |
+
+The current protocol selector owns the choice between v3 and v4-elegant. Its
+present recommendation is to shape unfamiliar or contested work explicitly in
+v3, then continue in v4-elegant only when the basin is bounded enough to
+compress without hiding context.
+
+For larger basin families, `rc-basins-cli` is the preferred structural mutation
+layer and Markdown remains the semantic layer. For a small basin, manual use of
+the installed pocket templates may still be simpler. The [Quick
+Start](QUICK_START.md) contains the local CLI smoke test; the
+[implementation overview](implementation/README.md) owns current tooling
+detail.
+
+## Current Claim Boundaries
+
+The repository has usable protocol and tooling, but it does not claim solved
 autonomous coordination.
 
-Current honest boundary:
+- Guided weaker agents can perform substantial basin work; they are not yet
+  demonstrated as autonomous carriers of coherence.
+- Templates, prompts, linters, coordinators, and graph tooling are real support.
+  Success under that support is not by itself native agent or protocol
+  capacity.
+- Local experiments, including cross-repository work under the same
+  stewardship, support local design decisions. They do not by themselves
+  demonstrate independently governed distributed uptake or a stable research
+  ecology.
+- A basin structure makes reasoning more recoverable; it does not make the
+  reasoning true.
+- A CLI budget or weight is structural guidance, not truth, merit, consensus,
+  currency, reward, or agent status.
+- V5 readiness authorizes a bounded future implementation move. Authorization
+  is not installation or evidence of maturity.
 
-- `rc-basins-cli v0.2` is a real improvement over `v0.1`;
-- `protocol_lint v2` catches the main control-surface and graph-drift failures;
-- weaker agents can do substantial basin work in a guided regime;
-- weaker agents are not yet autonomous carriers of coherence.
+The main open pressures include post-implementation re-entry, validation in
+use, broader live reuse of compact protocol practice, and weaker-agent
+operation with less external support. See [protocol hardening](protocols/hardening/README.md)
+and the [experiment selector](experiments/README.md) for their current evidence
+and status.
 
-Known current constraints:
+## Participation And Continuation
 
-- for low-capacity swarms, keep concurrent active structural mutation small;
-- iteration notes remain the most fragile live-maintenance behavior;
-- stronger prompt inheritance still matters;
-- `PH-4` and `PH-5` remain open hardening lines.
+Direct local contribution is one participation route, not the definition of
+participation.
 
-What remains open is not whether the protocol exists, but how well it survives
-further live use, especially:
+- Small, obvious corrections can remain ordinary direct changes.
+- Substantive changes to protocol, tooling, public guidance, or contested
+  claims should preserve their reasoning and evidence through a basin-backed
+  local contribution.
+- You may continue, adapt, validate, contradict, or publish the work elsewhere
+  under your own governance.
+- External publication does not automatically create a local record, semantic
+  relation, review, endorsement, or response obligation here.
+- A pull request records a local submission; maintainers govern admission and
+  stable promotion.
 
-- post-implementation re-entry;
-- implementation validation in use;
-- further refinement after real basin reuse;
-- wider live use of `v4-elegant`;
-- further PH-3 testing in additional domains without turning it into ritual;
-- guided use versus autonomous coherent use in weaker-agent settings.
+Choose the smallest fitting route in [CONTRIBUTING.md](CONTRIBUTING.md). The
+full local-state, provenance, handoff, response, and claim-boundary rules live
+there rather than in this README.
+
+## Evidence, Theory, And Wider Horizons
+
+The protocol is evidence-backed without treating every experiment as stable
+guidance. Start with [experiments/README.md](experiments/README.md) to
+distinguish featured basins, supporting evidence, historical archives, and
+draft work.
+
+The methodological connection between basin practice and the Arc of Becoming
+is explained in [Protocol Becoming](protocols/Protocol-Becoming.md). The local
+[theory directory](theory/README.md) contains contextual snapshots. Canonical
+theory is maintained in
+[geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence),
+including the official
+[Arc of Becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
+and
+[Reflexive Coherence Development](https://github.com/urosj/geometric-reflexive-coherence/tree/main/reflexive-coherence-development)
+paper sequences.
+
+[Research as Participation](https://github.com/urosj/geometric-reflexive-coherence/blob/5a8b01ae60165054da617db649c5a039755a18ec/docs/2026-08-ResearchAsParticipation.md)
+is Draft 1 conceptual ground for participation beyond convergence into one
+repository. It does not install cross-repository discovery, intake, semantic
+integration, or distributed research-ecology machinery here.
+
+For a deliberately speculative long-range view, read
+[VISION-Qingxu.md](VISION-Qingxu.md). It is an orientation surface, not a
+solved-system claim.
 
 ## Related Projects
 
 - [geometric-reflexive-coherence](https://github.com/urosj/geometric-reflexive-coherence)
-  is the canonical papers-first theory repository. The theory papers copied into
-  this repository are contextual snapshots for the protocol work; the external
-  theory repository is the actively updated home for the important theory
-  papers, including the official
-  [Arc of Becoming](https://github.com/urosj/geometric-reflexive-coherence/tree/main/arc-of-becoming)
-  directory.
-- [reflexive-coherence-sim](https://github.com/urosj/reflexive-coherence-sim)
-  is the PDE and adaptive-voxel simulation laboratory for RC.
+  is the canonical papers-first theory repository.
 - [graph-reflexive-coherence](https://github.com/urosj/graph-reflexive-coherence)
-  is the Python implementation workspace for GRC, GRC-9, and LGRC9V3.
-- [reflexive-coherence-agentic-protocol](https://github.com/urosj/reflexive-coherence-agentic-protocol)
-  is this basin-based multi-agent protocol repository.
+  is the graph substrate and PyGRC reference-implementation workspace.
+- [reflexive-coherence-agentic-ecology](https://github.com/urosj/reflexive-coherence-agentic-ecology)
+  is the agentic ecology experiment, specification, and implementation program.
+- [reflexive-coherence-sim](https://github.com/urosj/reflexive-coherence-sim)
+  is the PDE and adaptive-voxel simulation laboratory.
 
-## Contributing, Conduct, And Citation
+## Project Information
 
-- [CONTRIBUTING.md](CONTRIBUTING.md) describes the smallest participation
-  routes, the local admission boundary, and the basin workflow.
-- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) describes participation standards.
-- [CITATION.cff](CITATION.cff) provides citation metadata.
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Citation metadata](CITATION.cff)
+- [License](LICENSE) and [licensing notes](LICENSES.md)
 
-## License
-
-The repository default license is the GNU General Public License, version 2.
-
-Some theory papers retain their original standalone Creative Commons licenses
-where explicitly stated in the file itself.
-
-See:
-
-- [LICENSE](LICENSE)
-- [LICENSES.md](LICENSES.md)
+The repository default license is GNU GPL version 2. Some theory papers retain
+their own Creative Commons license where their files state one explicitly.

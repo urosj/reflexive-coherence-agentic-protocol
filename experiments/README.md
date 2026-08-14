@@ -127,3 +127,14 @@ without additional framing.
   has not yet been created. The draft was bootstrapped by the existing
   `v3`/`v4-elegant` protocol practice and the Arc/RCD background papers
   themselves, not by an external method.
+
+- [2026-08-14-RootReadmePressureStudy](drafts/2026-08-14-RootReadmePressureStudy/README.md)
+  Pressure-derived root README study. It records repository-local tensions,
+  twelve discriminating reader cases, structural consequences, a complete
+  basin-local candidate, and one positive author-side withdrawal replay. A
+  later authority check confirmed conflicting v3/v4 advice in Quick Start and
+  First Pass; bounded candidate repairs now pass author-side entry replay.
+  Qingxu's independent combined-bundle validation is positive, and author-side
+  replay of the exact current root-candidate hash passes all twelve cases. The
+  root README, Quick Start, and First Pass were promoted together and are
+  byte-identical to their validated candidates; post-write checks pass.
