@@ -98,6 +98,9 @@ If this is your first encounter with the protocol repository, start with:
   path, and local CLI smoke test.
 - [FIRST_PASS_GUIDE.md](FIRST_PASS_GUIDE.md) for a structured first pass through
   the protocol, tooling, evidence, and theory layers.
+- [CONTRIBUTING.md](CONTRIBUTING.md) for the smallest route into direct changes,
+  recoverable basin work, questions tied to local work, independent
+  continuation, and external publication.
 - [protocols/README.md](protocols/README.md) for the current protocol selector.
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md) for the
   current compact protocol path.

@@ -1,0 +1,155 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Codex",
+    "date": "2026-08-14",
+    "status": "in-use",
+    "scope": "Research Participation Surface"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json",
+    "agent-one-identity.md",
+    "agent-two-identity.md"
+  ],
+  "purpose": "Primary re-entry surface for shaping and validating the Agentic Protocol repository participation boundary.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "protocol_context": {
+    "basin_type": "design",
+    "protocol": "v3",
+    "authorship_mode": "multi-identity-default",
+    "startup_framing_identity": {
+      "name": "Qingxu",
+      "artifact_authorship": "none"
+    },
+    "recording_and_synthesis_identity": "Codex",
+    "implementation_authorship_mode": "single-identity-weak",
+    "context_pass_mode_used": "full",
+    "hardening": {
+      "ph3": "active",
+      "ph2": "active-for-low-context-reentry-only"
+    },
+    "candidate_ph3_axes": [
+      "boundary",
+      "flow",
+      "phase",
+      "scale",
+      "stability"
+    ],
+    "divergence_budget": {
+      "max_open_proposals": 2,
+      "max_unresolved_counter_paths": 2,
+      "grounding": "One reversible public-guidance target with high summary capacity and high cost of premature promotion."
+    }
+  },
+  "iterations_run": 20,
+  "counts": {
+    "iterations": 20,
+    "proposals": 2,
+    "implementations": 4,
+    "validations": 28,
+    "interpretations": 5
+  },
+  "active_identities": [
+    "Codex",
+    "Qingxu",
+    "Management Steward",
+    "Entry and Returnability Designer",
+    "Protocol Systems Engineer",
+    "Research Methodologist",
+    "Participation Product Steward"
+  ],
+  "resolved_concerns": [
+    "repair-proposal encounter and local-authority contract",
+    "repair-proposal evidence scale and governance-independence contract",
+    "repair-proposal corrected provenance paths and executable-capability boundary",
+    "repair-proposal direct-workflow and action-first compatibility",
+    "repair-proposal exact v5 authorized-but-uninstalled status",
+    "repair-proposal permission to open a Tier 1 basin-local candidate",
+    "v2 candidate implementation of the bounded five-lens and Qingxu repair contract",
+    "v2 interpretation of Product's first-surface Stability obstruction",
+    "v3 presentation repair with vertical routes and progressive no-thread orientation",
+    "v3 Product release of all three former presentation blockers",
+    "v3 five-role validation closure at the frozen candidate hashes",
+    "v3 interpretation authorizing an exact Tier 1 root-promotion move",
+    "Tier 1 stable promotion of the frozen v3 contribution guide and README rendering"
+  ],
+  "active_tension_basins": [
+    "participation-vs-local-admission",
+    "local-machinery-vs-cross-world-overclaim",
+    "external-return-vs-relation-basin",
+    "direct-entry-clarity-vs-protocol-weight",
+    "returnability-under-refusal-and-divergence"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "The exact validated candidate-revision-3 contribution guide and README `Start Here` rendering are now promoted into stable root guidance. The public surface preserves local admission authority, direct contribution paths, independent and external participation, refusal and no-response boundaries, Tier 1 evidence limits, and v5's authorized-but-uninstalled status.",
+    "stopping_reason": "The bounded documentation objective is complete: proposal, repair, candidate replay, interpretation, and explicit stable promotion are all recoverable. No further repair or widening is supported by the current evidence.",
+    "next_move_if_reopened": "Reopen only on a named maintenance trigger, such as changed selector or v5 status, moved source guidance, broken links or commands, observed contributor-routing failure, ownership change, or evidence that a stated boundary is no longer true."
+  },
+  "simple_reasoning_entries": [
+    "Participation in the wider research ecology is not identical to admission into this repository.",
+    "The repository currently provides reusable inquiry machinery for locally bounded knowledge work; cross-world use remains experimental.",
+    "An external publication becomes a local protocol concern only through an optional locally authorized encounter.",
+    "The contribution guide itself is public protocol machinery and should therefore be shaped, validated, interpreted, and explicitly promoted.",
+    "External-only and unencountered work creates no local record, attention debt, or response obligation.",
+    "Research as Participation is Draft 1; same-steward repository coordination remains L1 evidence rather than proof of independently governed L2 uptake.",
+    "The first useful release is an action-first documentation surface using existing pull-request and basin machinery, not a new federation layer.",
+    "Qingxu began as the startup framing profile and later supplied explicit repair-readiness, v1 candidate, and v2 candidate validations; Codex remains the operating recorder and synthesizer, and all five five-role validation rounds come from separately declared identities.",
+    "The second proposal makes publication, notice, local record, authorized inquiry, local consequence, and stable promotion separate transitions.",
+    "Guidance-only promotion can rely on honestly bounded local evidence; any demonstrated L2 claim requires independently governed uptake and return.",
+    "The v5 candidate is implementation-authorized but not installed; its placement and boundary principles inform the contribution surface without becoming a contributor requirement.",
+    "All five focused validators support opening a Tier 1 basin-local candidate against the same frozen SHA-256; this is proposal-to-candidate support, not candidate acceptance or root promotion.",
+    "The first candidate passes 7/7 canonical route semantics and separates 3/3 mixed intentions, but root promotion is blocked until its authority crossings, handoff, workflow order, internal links, warning depth, and README placement are repaired and replayed.",
+    "Qingxu's formal-gate pass is qualified by a later usage-world correction: undefined entry terms, stranded no-thread questions, buried mixed-intent timing, missing external-request examples, and maintainer response asymmetry remain practical blockers.",
+    "An immutable v2 candidate now responds to the bounded repair contract; its hashes and author-side checks establish an implementation target, not root-promotion readiness.",
+    "The v2 five-role pattern is positive, positive, positive, positive, mixed across management, UX, engineering, research, and product; the mixed product edge remains authoritative even though the current fingerprint builder places every non-contradictory edge in positive_validation_links.",
+    "Qingxu independently rates v2 positive and all eleven repairs closed, while treating the same entry-width and no-thread limitations as non-blocking; this sharpens rather than resolves the interpretation question raised by Product.",
+    "The v2 interpretation withholds promotion and authorizes candidate revision 3 because repairing a cheap, reversible, measured strongest-axis obstruction is stronger than dismissing it by report count.",
+    "Candidate revision 3 changes only the opening presentation: small-fix exit first, vertical route entries, and a progressive QUICK_START-or-selector path with FIRST_PASS optional; the rest of CONTRIBUTING and the README rendering are preserved.",
+    "Product's v3 replay releases all three former blockers and supports Tier 1 promotion on its lens; this clears the reason for the revision without speaking for the other roles.",
+    "Management, UX, Engineering, and Research independently return positive on candidate revision 3 at the same frozen hashes, completing a five-positive artifact pattern.",
+    "The v3 interpretation authorizes Tier 1 root promotion because every strongest-axis gate closes without contradiction; the authorization is exact, status-sensitive, and separate from the root write itself.",
+    "The stable promotion now installs the exact v3 contribution guide and README entry rendering while preserving the basin as provenance and keeping wider cross-world capability claims experimental."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-research-participation-surface-candidate-entry-and-returnability-designer.md",
+      "artifact-space/validation-research-participation-surface-candidate-management-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-participation-product-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-protocol-systems-engineer.md",
+      "artifact-space/validation-research-participation-surface-candidate-qingxu.md",
+      "artifact-space/validation-research-participation-surface-candidate-research-methodologist.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-entry-and-returnability-designer.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-management-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-participation-product-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-protocol-systems-engineer.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-qingxu.md",
+      "artifact-space/validation-research-participation-surface-candidate-v2-research-methodologist.md",
+      "artifact-space/validation-research-participation-surface-candidate-v3-entry-and-returnability-designer.md",
+      "artifact-space/validation-research-participation-surface-candidate-v3-management-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-v3-participation-product-steward.md",
+      "artifact-space/validation-research-participation-surface-candidate-v3-protocol-systems-engineer.md",
+      "artifact-space/validation-research-participation-surface-candidate-v3-research-methodologist.md",
+      "artifact-space/validation-research-participation-surface-entry-and-returnability-designer.md",
+      "artifact-space/validation-research-participation-surface-management-steward.md",
+      "artifact-space/validation-research-participation-surface-participation-product-steward.md",
+      "artifact-space/validation-research-participation-surface-protocol-systems-engineer.md",
+      "artifact-space/validation-research-participation-surface-repair-entry-and-returnability-designer.md",
+      "artifact-space/validation-research-participation-surface-repair-management-steward.md",
+      "artifact-space/validation-research-participation-surface-repair-participation-product-steward.md",
+      "artifact-space/validation-research-participation-surface-repair-protocol-systems-engineer.md",
+      "artifact-space/validation-research-participation-surface-repair-qingxu.md",
+      "artifact-space/validation-research-participation-surface-repair-research-methodologist.md",
+      "artifact-space/validation-research-participation-surface-research-methodologist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "tier-1-root-promotion-complete"
+  }
+}

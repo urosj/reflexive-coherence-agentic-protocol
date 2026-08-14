@@ -1,0 +1,891 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-14-ResearchParticipationSurface",
+  "nodes": [
+    {
+      "id": "basin:2026-08-14-ResearchParticipationSurface",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "proposal:proposal-research-participation-surface-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-research-participation-surface-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-management-steward.md",
+      "status": "recorded",
+      "agent": "Management Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "Entry and Returnability Designer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Systems Engineer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-research-methodologist.md",
+      "status": "recorded",
+      "agent": "Research Methodologist",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "Participation Product Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-five-lens-validation-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "proposal:proposal-research-participation-surface-repair-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-research-participation-surface-repair-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-management-steward.md",
+      "status": "recorded",
+      "agent": "Management Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "Entry and Returnability Designer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Systems Engineer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-research-methodologist.md",
+      "status": "recorded",
+      "agent": "Research Methodologist",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-repair-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-repair-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "Participation Product Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-repair-validation-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-research-participation-surface-repair-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-participation-surface-repair-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-management-steward.md",
+      "status": "recorded",
+      "agent": "Management Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "Entry and Returnability Designer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Systems Engineer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-research-methodologist.md",
+      "status": "recorded",
+      "agent": "Research Methodologist",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "Participation Product Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-participation-surface-candidate-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-participation-surface-candidate-repair-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Systems Engineer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-research-methodologist.md",
+      "status": "recorded",
+      "agent": "Research Methodologist",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "Participation Product Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-management-steward.md",
+      "status": "recorded",
+      "agent": "Management Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "Entry and Returnability Designer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v2-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v2-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-participation-surface-candidate-v2-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-participation-surface-candidate-v3-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v3-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v3-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "Participation Product Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v3-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v3-management-steward.md",
+      "status": "recorded",
+      "agent": "Management Steward",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v3-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v3-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "Entry and Returnability Designer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v3-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v3-research-methodologist.md",
+      "status": "recorded",
+      "agent": "Research Methodologist",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "validation:validation-research-participation-surface-candidate-v3-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-research-participation-surface-candidate-v3-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "Protocol Systems Engineer",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-research-participation-surface-candidate-v3-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "implementation:implementation-research-participation-surface-root-promotion-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-research-participation-surface-root-promotion-codex.md",
+      "status": "recorded",
+      "agent": "Codex",
+      "date": "2026-08-14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "validation:validation-research-participation-surface-management-steward",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-management-steward",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-entry-and-returnability-designer",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-protocol-systems-engineer",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-protocol-systems-engineer",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-entry-and-returnability-designer",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-research-methodologist",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-research-methodologist",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-participation-product-steward",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-participation-product-steward",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-research-participation-surface-repair-codex",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-research-participation-surface-repair-codex",
+      "target": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "proposal:proposal-research-participation-surface-repair-codex",
+      "target": "interpretation:interpretation-five-lens-validation-synthesis-codex",
+      "type": "responds-to"
+    },
+    {
+      "source": "proposal:proposal-research-participation-surface-repair-codex",
+      "target": "proposal:proposal-research-participation-surface-codex",
+      "type": "responds-to"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-qingxu",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-qingxu",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-management-steward",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-management-steward",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-entry-and-returnability-designer",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-entry-and-returnability-designer",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-protocol-systems-engineer",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-protocol-systems-engineer",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-research-methodologist",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-research-methodologist",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-participation-product-steward",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-repair-participation-product-steward",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "target": "validation:validation-research-participation-surface-repair-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-repair-codex",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-repair-codex",
+      "target": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-repair-codex",
+      "target": "proposal:proposal-research-participation-surface-repair-codex",
+      "type": "implements"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-management-steward",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-management-steward",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "validation:validation-research-participation-surface-candidate-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "validation:validation-research-participation-surface-candidate-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "validation:validation-research-participation-surface-candidate-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "validation:validation-research-participation-surface-candidate-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "validation:validation-research-participation-surface-candidate-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "responds-to"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-qingxu",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-qingxu",
+      "target": "interpretation:interpretation-repair-validation-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-qingxu",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "validation:validation-research-participation-surface-candidate-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "implementation:implementation-research-participation-surface-repair-codex",
+      "type": "refines"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-codex",
+      "type": "responds-to"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "target": "validation:validation-research-participation-surface-candidate-qingxu",
+      "type": "responds-to"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-management-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-management-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-qingxu",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v2-qingxu",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v2-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "target": "implementation:implementation-research-participation-surface-candidate-repair-codex",
+      "type": "refines"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-v2-codex",
+      "type": "responds-to"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-participation-product-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-management-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-management-steward",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-entry-and-returnability-designer",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-research-methodologist",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-research-participation-surface-candidate-v3-protocol-systems-engineer",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v3-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v3-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v3-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v3-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "validation:validation-research-participation-surface-candidate-v3-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "target": "implementation:implementation-research-participation-surface-candidate-v3-codex",
+      "type": "interprets"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-root-promotion-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-research-participation-surface-root-promotion-codex",
+      "target": "interpretation:interpretation-research-participation-surface-candidate-v3-codex",
+      "type": "responds-to"
+    }
+  ],
+  "metadata": {
+    "title": "Research Participation Surface",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-14T19:53:24Z",
+    "last_cli_write_epoch": 1786737204.4409168
+  }
+}
