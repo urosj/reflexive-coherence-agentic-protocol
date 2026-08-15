@@ -13,11 +13,12 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 22
-- graph edges: 41
+- graph nodes: 23
+- graph edges: 42
 - artifact nodes: 21
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
@@ -25,6 +26,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `artifact:artifact-v5-protocol-specification-bounded-repair` -> `artifact-space/artifact-v5-protocol-specification-bounded-repair.md`
 - `artifact:artifact-v5-protocol-specification-v3-closure-repair` -> `artifact-space/artifact-v5-protocol-specification-v3-closure-repair.md`
 - `basin:2026-08-15-V5ProtocolSpecificationCandidate` -> `.`
+- `basin:2026-08-15-V5ProtocolStablePromotion` -> `refinements/2026-08-15-V5ProtocolStablePromotion/`
 - `interpretation:interpretation-v5-protocol-specification-candidate-status-codex` -> `artifact-space/interpretation-v5-protocol-specification-candidate-status-codex.md`
 - `interpretation:interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex` -> `artifact-space/interpretation-v5-protocol-specification-five-lens-repair-synthesis-codex.md`
 - `interpretation:interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex` -> `artifact-space/interpretation-v5-protocol-specification-v2-targeted-revalidation-synthesis-codex.md`
@@ -53,4 +55,4 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Open next steps
 
-- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
+- record the latest structural move in a new iteration note

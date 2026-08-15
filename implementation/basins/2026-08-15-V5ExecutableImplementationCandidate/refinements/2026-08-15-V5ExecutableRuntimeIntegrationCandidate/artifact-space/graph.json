@@ -17,9 +17,49 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-stable-installation-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-stable-installation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-stable-path-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-stable-path-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-integration-outcome-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-integration-outcome-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-executable-runtime-stable-installation-codex",
+      "target": "proposal:proposal-v5-executable-runtime-integration-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-stable-path-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-stable-installation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-integration-outcome-codex",
+      "target": "validation:validation-v5-executable-runtime-stable-path-gate-codex",
+      "type": "depends-on"
+    }
+  ],
   "metadata": {
     "title": "V5 Executable Runtime Integration Candidate",
     "schema_version": "0.1",
@@ -27,8 +67,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-08-15T04:48:01Z",
-    "last_cli_write_epoch": 1786769281.3220654,
+    "last_cli_write": "2026-08-15T04:56:47Z",
+    "last_cli_write_epoch": 1786769807.2589831,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

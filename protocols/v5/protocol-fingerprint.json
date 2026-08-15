@@ -1,0 +1,230 @@
+{
+  "artifact": {
+    "name": "v5-protocol-fingerprint",
+    "file": "protocol-fingerprint.json",
+    "date": "2026-08-15",
+    "status": "installed-experimental-selector-pending",
+    "scope": "protocols/v5"
+  },
+  "source_candidate": {
+    "scope": "experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/specification-candidate-v3/protocols/v5",
+    "status": "accepted-seven-file-v3-specification",
+    "fingerprint_sha256": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e"
+  },
+  "repository_install_state": "installed-experimental-selector-pending",
+  "installation": {
+    "status": "installed",
+    "scope": "protocols/v5",
+    "inventory_count": 7,
+    "destination_adaptations": [
+      "README installed and executable-support status",
+      "promotion-evidence current gate and installation status",
+      "protocol-fingerprint stable identity and runtime linkage"
+    ]
+  },
+  "repository_activation": {
+    "status": "pending-separate-synchronized-decision",
+    "unchanged_status_surfaces": [
+      "README.md",
+      "QUICK_START.md",
+      "FIRST_PASS_GUIDE.md",
+      "CONTRIBUTING.md",
+      "protocols/README.md",
+      "protocols/ProtocolGuide.md",
+      "experiments/README.md"
+    ]
+  },
+  "executable_implementation": {
+    "status": "installed-bounded-conformance-support",
+    "specification": "implementation/specifications/v5-executable-runtime.md",
+    "runtime": "implementation/src/v5_runtime.py",
+    "reviewed_contract": "implementation/src/v5_contract.json",
+    "tests": "implementation/src/tests/test_v5_runtime.py",
+    "contract_sha256": "c0635f09d650200e73cbfcdf39c07606f8058a8a38f28f314ea66026b696f68b",
+    "closed_interface_sha256": "d6418f100209aba6d04240fedf85bab4a6d75ee2dc6d91582f1feadebb22f7f1",
+    "not_included": [
+      "autonomous semantic router",
+      "event-truth verification",
+      "receiver authority authentication",
+      "persistent workflow engine",
+      "safety oracle"
+    ],
+    "judgment_boundary": "Closed values and declared compatibility rules are normative specification; open placement and evidence judgments remain human-or-agent interpretation."
+  },
+  "claim_ceiling": "installed experimental V5 protocol pocket with bounded executable support for uncertain pre-execution work; not selector-active, not default, not mature safety proof, and not replacement for v3 or v4-elegant",
+  "entry_order": [
+    "README.md",
+    "runner-card.md",
+    "route-action-table.md",
+    "record-floor.md",
+    "boundary-examples.md",
+    "promotion-evidence.md"
+  ],
+  "file_inventory": [
+    {
+      "file": "README.md",
+      "purpose": "Protocol entry, identity, claim ceiling, and entry order."
+    },
+    {
+      "file": "runner-card.md",
+      "purpose": "First-use surface for light entry, route choice, bounded question, record floor, and stop/escalate behavior."
+    },
+    {
+      "file": "route-action-table.md",
+      "purpose": "Closed route enum, closed next_allowed_action enum, route precedence, transitions, and no-downgrade rules."
+    },
+    {
+      "file": "record-floor.md",
+      "purpose": "Six global record fields, triggered fields, rejection behavior, timing rule, and examples."
+    },
+    {
+      "file": "boundary-examples.md",
+      "purpose": "Refusal, redirect, hidden context, handoff, closure, pressure, high-stakes, dependency, and artifact-capture examples."
+    },
+    {
+      "file": "promotion-evidence.md",
+      "purpose": "Calibrated evidence map, repository-relative source index, review checklist, and decision separation."
+    },
+    {
+      "file": "protocol-fingerprint.json",
+      "purpose": "Primary machine-readable pickup surface for the installed V5 experimental pocket."
+    }
+  ],
+  "closed_route_enum": [
+    "v5_quick_guidance",
+    "v5_arc_framing",
+    "v5_rcd_placement",
+    "v5_two_axis_calibration",
+    "v4_elegant_continuation",
+    "v3_full_basin",
+    "handoff_only",
+    "parked",
+    "escalation_review",
+    "closed"
+  ],
+  "closed_next_allowed_action_enum": [
+    "ask_one",
+    "continue_light",
+    "preserve_only",
+    "handoff_only",
+    "enter_execution",
+    "escalate",
+    "closed"
+  ],
+  "global_record_floor": [
+    "mode",
+    "claim_ceiling",
+    "state_summary",
+    "execution_route",
+    "next_allowed_action",
+    "action_owner"
+  ],
+  "global_field_contract": {
+    "mode": "non-empty open-vocabulary string",
+    "claim_ceiling": "non-empty string",
+    "state_summary": "non-empty string",
+    "execution_route": "closed_route_enum string",
+    "next_allowed_action": "closed_next_allowed_action_enum string",
+    "action_owner": "closed_action_owner_enum string"
+  },
+  "triggered_field_contract": {
+    "allowed_fields": [
+      "foreground_axis",
+      "route_reason",
+      "human_content",
+      "agent_scaffold",
+      "source_pointer",
+      "pressure_signal",
+      "authority_or_sponsor",
+      "participants_or_affected_parties",
+      "owner_or_steward",
+      "dissent_or_minority_position",
+      "deadline_or_timebox",
+      "cost_bearer",
+      "stop_or_redirect_rights",
+      "handoff_constraint",
+      "handoff_offered_to",
+      "handoff_accepted_by",
+      "source_authority",
+      "escalation_decision_source",
+      "redirected_from",
+      "redirected_to",
+      "refused_content",
+      "missing_content",
+      "closed_by",
+      "closure_boundary",
+      "field",
+      "user_position",
+      "condition_aim",
+      "current_support",
+      "missing_condition",
+      "support_debt",
+      "naturalization_debt",
+      "next_cultivation_move",
+      "renewed_attunement_question"
+    ],
+    "value_type": "string",
+    "non_empty": true,
+    "unknown_top_level_field": "rejected",
+    "constraint_invalid_value": "reject without coercion, default, or state advance"
+  },
+  "closed_action_owner_enum": [
+    "runner_will_act",
+    "waiting_for_human_content",
+    "human_choice_needed",
+    "session_close_or_record"
+  ],
+  "route_action_compatibility": {
+    "v5_quick_guidance": ["ask_one", "continue_light", "preserve_only"],
+    "v5_arc_framing": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_rcd_placement": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_two_axis_calibration": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v4_elegant_continuation": ["enter_execution", "handoff_only", "preserve_only"],
+    "v3_full_basin": ["enter_execution", "handoff_only", "preserve_only"],
+    "handoff_only": ["handoff_only", "preserve_only"],
+    "parked": ["preserve_only"],
+    "escalation_review": ["escalate", "preserve_only"],
+    "closed": ["closed"]
+  },
+  "action_owner_compatibility": {
+    "ask_one": ["runner_will_act"],
+    "continue_light": ["runner_will_act"],
+    "preserve_only": ["waiting_for_human_content", "human_choice_needed", "session_close_or_record"],
+    "handoff_only": ["runner_will_act"],
+    "enter_execution": ["runner_will_act"],
+    "escalate": ["runner_will_act"],
+    "closed": ["session_close_or_record"]
+  },
+  "incorporated_requirements": [
+    "accepted compact runtime contract",
+    "accepted promoted experimental packet identity",
+    "RCD placement mini-card",
+    "scaffolded-vs-native claim examples",
+    "support debt and naturalization debt as triggered fields",
+    "high-stakes reflective-only boundary",
+    "facilitation dependency warning",
+    "artifact-capture correction",
+    "ordinary-language entry",
+    "evidence separation",
+    "explicit V3/V4 execution exit",
+    "receiver acceptance before authority transfer",
+    "invalid-value rejection without state advance",
+    "non-empty string contract for every triggered field",
+    "explicit continue_light consumption and preserve_only release",
+    "calibrated boundary and pressure scenario counts"
+  ],
+  "not_promoted_claims": [
+    "not default recommendation",
+    "not mature safety proof",
+    "not autonomous semantic routing or event authentication",
+    "not persistent workflow or safety enforcement",
+    "not generalized learnability or safety evidence",
+    "not replacement for v3 or v4-elegant"
+  ],
+  "next_required_evidence": [
+    "synchronized selector and repository-facing activation review",
+    "additional live sessions across different work and runner contexts",
+    "maintenance ownership and drift checks",
+    "new review before any default, mature, replacement, autonomous-routing, or stronger safety claim"
+  ]
+}

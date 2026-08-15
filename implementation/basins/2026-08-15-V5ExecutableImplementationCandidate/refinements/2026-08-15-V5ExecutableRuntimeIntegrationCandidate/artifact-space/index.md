@@ -13,25 +13,27 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 2
-- graph edges: 0
-- artifact nodes: 1
+- graph nodes: 5
+- graph edges: 3
+- artifact nodes: 4
 - schema version: 0.1
 - capabilities: core-structure
 
 ## Structural nodes
 
 - `basin:2026-08-15-V5ExecutableRuntimeIntegrationCandidate` -> `.`
+- `implementation:implementation-v5-executable-runtime-stable-installation-codex` -> `artifact-space/implementation-v5-executable-runtime-stable-installation-codex.md`
+- `interpretation:interpretation-v5-executable-runtime-integration-outcome-codex` -> `artifact-space/interpretation-v5-executable-runtime-integration-outcome-codex.md`
 - `proposal:proposal-v5-executable-runtime-integration-map-codex` -> `artifact-space/proposal-v5-executable-runtime-integration-map-codex.md`
+- `validation:validation-v5-executable-runtime-stable-path-gate-codex` -> `artifact-space/validation-v5-executable-runtime-stable-path-gate-codex.md`
 
 ## Neighboring surfaces
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-1.md`
+- `../iteration-2.md`
 - `graph.json`
 
 ## Open next steps
 
-- after the proposal, add an implementation artifact or open at least one validation path
-- record the latest structural move in a new iteration note
+- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state

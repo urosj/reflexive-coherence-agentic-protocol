@@ -35,7 +35,17 @@ without collapsing the protocol into a rigid workflow engine.
 
 ## Current implementation state
 
-The implementation layer now has three practical lines:
+The implementation layer now has four practical lines:
+
+- V5 executable runtime support layer
+  - installs the independently accepted closed mechanical kernel under
+    `implementation/src/`
+  - validates records, event authorization, transition postconditions,
+    authority-preserving rejection, and reviewed-contract identity
+  - leaves route placement, event truth, receiver authority, and other open
+    judgments with the human or agent runner
+  - remains separate from deriving `protocols/v5/` and from announcing V5 on
+    repository-facing guidance surfaces
 
 - `rc-basins-cli v0.2`
   - the preferred structural mutation path for larger multi-agent basin families
@@ -89,6 +99,8 @@ and the utility entry point is documented in
 
 ## Recommended entry points
 
+- [specifications/v5-executable-runtime.md](specifications/v5-executable-runtime.md)
+- [src/v5_runtime.py](src/v5_runtime.py)
 - [specifications/rc-basins-cli-v0.2.md](specifications/rc-basins-cli-v0.2.md)
 - [specifications/rc-basins-cli-v0.3.md](specifications/rc-basins-cli-v0.3.md)
 - [specifications/protocol-lint-v2.md](specifications/protocol-lint-v2.md)

@@ -1,0 +1,84 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-15-V5ProtocolStablePromotion",
+  "nodes": [
+    {
+      "id": "basin:2026-08-15-V5ProtocolStablePromotion",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "proposal:proposal-v5-protocol-stable-promotion-map-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-protocol-stable-promotion-map-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-protocol-stable-installation-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-protocol-stable-installation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-protocol-stable-path-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-protocol-stable-path-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-protocol-stable-promotion-outcome-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-protocol-stable-promotion-outcome-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-protocol-stable-installation-codex",
+      "target": "proposal:proposal-v5-protocol-stable-promotion-map-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-stable-path-gate-codex",
+      "target": "implementation:implementation-v5-protocol-stable-installation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-protocol-stable-promotion-outcome-codex",
+      "target": "validation:validation-v5-protocol-stable-path-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-protocol-stable-path-gate-codex",
+      "target": "implementation:implementation-v5-protocol-stable-installation-codex",
+      "type": "validates",
+      "polarity": "positive"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Protocol Stable Promotion",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-15T05:17:37Z",
+    "last_cli_write_epoch": 1786771057.7617006,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

@@ -20,29 +20,37 @@
       "core-structure"
     ]
   },
-  "iterations_run": 1,
+  "iterations_run": 2,
   "counts": {
-    "iterations": 1,
+    "iterations": 2,
     "proposals": 1,
-    "implementations": 0,
-    "validations": 0,
-    "interpretations": 0
+    "implementations": 1,
+    "validations": 1,
+    "interpretations": 1
   },
   "active_identities": [
     "Qingxu"
   ],
-  "resolved_concerns": [],
+  "resolved_concerns": [
+    "Stable installation preserves accepted runtime, contract, and fixture identities.",
+    "Destination-only specification and test adaptations pass stable-path validation.",
+    "The implementation integration does not derive protocols/v5 or change repository-facing status."
+  ],
   "active_tension_basins": [],
   "directional_summary": {
-    "most_recent_validated_direction": "",
-    "stopping_reason": "",
-    "next_move_if_reopened": ""
+    "most_recent_validated_direction": "Install the independently accepted V5 executable bundle atomically under implementation/specifications and implementation/src while retaining its reviewed contract and keeping protocol derivation separate.",
+    "stopping_reason": "All five destinations are exact, 8/8 oracle and 170/170 stable implementation tests pass, stable import and CLI probes pass, and no integration-local residual remains.",
+    "next_move_if_reopened": "Derive and validate a separate protocols/v5 candidate from the complete V5 experiment and installed executable evidence."
   },
-  "simple_reasoning_entries": [],
+  "simple_reasoning_entries": [
+    "single-identity-weak mode: codex performed both the mechanical stable installation and its destination-path gate; evidence is therefore limited to reproducible hashes, tests, import, CLI, scope, and structure checks. Semantic acceptance belongs to the prior five independent candidate-V5 validations."
+  ],
   "validation_state": {
-    "positive_validation_links": [],
+    "positive_validation_links": [
+      "artifact-space/validation-v5-executable-runtime-stable-path-gate-codex.md"
+    ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "open"
+    "current_acceptance_state": "accepted-and-installed"
   },
   "regime_trace": {
     "parent_regime": "0.1",

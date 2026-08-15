@@ -177,6 +177,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-08-15"
+    },
+    {
+      "id": "basin:2026-08-15-V5ProtocolStablePromotion",
+      "kind": "basin",
+      "path": "refinements/2026-08-15-V5ProtocolStablePromotion/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
     }
   ],
   "edges": [
@@ -384,6 +392,12 @@
       "source": "interpretation:interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex",
       "target": "validation:validation-v5-protocol-specification-v3-focused-research-research-methodologist",
       "type": "depends-on"
+    },
+    {
+      "source": "basin:2026-08-15-V5ProtocolStablePromotion",
+      "target": "basin:2026-08-15-V5ProtocolSpecificationCandidate",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -393,8 +407,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-08-14T23:41:18Z",
-    "last_cli_write_epoch": 1786750878.5076163,
+    "last_cli_write": "2026-08-15T05:05:05Z",
+    "last_cli_write_epoch": 1786770305.7755039,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

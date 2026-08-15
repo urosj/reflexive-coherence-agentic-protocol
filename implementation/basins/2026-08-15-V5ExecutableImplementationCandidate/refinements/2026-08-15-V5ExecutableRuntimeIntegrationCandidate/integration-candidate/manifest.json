@@ -16,9 +16,9 @@
       "source": "../../../candidate-v5/implementation/specifications/v5-executable-runtime.md",
       "source_sha256": "38b160abe80da652c98dd65c2b5f0110272da924f48dd8d2e2953d786f74ceb8",
       "staged": "implementation/specifications/v5-executable-runtime.md",
-      "staged_sha256": "06591dbb6ea275232e7af5ab6807170dcb9de58ddb81e8a85b3e94c17749ed26",
+      "staged_sha256": "864036bc0f4972266c9ce0a3541f7227b0e8f6468c9c0c2f34b99ce599fe25ad",
       "destination": "implementation/specifications/v5-executable-runtime.md",
-      "adaptation": "installed status, inventory, stable CLI paths, and post-promotion wording only"
+      "adaptation": "installed status, inventory, stable CLI paths, and installed-successor wording only"
     },
     {
       "source": "../../../candidate-v5/implementation/src/v5_contract.json",

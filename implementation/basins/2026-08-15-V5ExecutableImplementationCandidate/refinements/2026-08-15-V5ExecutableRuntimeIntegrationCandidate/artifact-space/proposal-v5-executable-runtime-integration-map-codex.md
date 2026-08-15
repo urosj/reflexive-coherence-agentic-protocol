@@ -61,8 +61,9 @@ installation separate until the integration diff is validated.
 ## Validation state
 
 - implementation links:
-  - pending destination-shaped integration candidate;
+  - `implementation:implementation-v5-executable-runtime-stable-installation-codex`;
 - positive validation links:
+  - `validation:validation-v5-executable-runtime-stable-path-gate-codex`;
 - contradictory validation links:
-- current acceptance state: accepted source fixed; staged integration and local
-  destination gate required before stable promotion.
+- current acceptance state: accepted source fixed; atomic stable integration
+  installed and validated.

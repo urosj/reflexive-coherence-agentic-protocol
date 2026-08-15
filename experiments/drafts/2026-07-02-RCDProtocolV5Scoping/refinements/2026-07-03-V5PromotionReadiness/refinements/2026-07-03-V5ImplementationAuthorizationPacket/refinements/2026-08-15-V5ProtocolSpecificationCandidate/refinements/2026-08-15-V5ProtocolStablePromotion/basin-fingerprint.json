@@ -1,0 +1,65 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "codex",
+    "date": "2026-08-15",
+    "status": "in-use",
+    "scope": "V5 Protocol Stable Promotion"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for the accepted stable installation of the seven-file V5 experimental protocol pocket.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 1,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "codex"
+  ],
+  "resolved_concerns": [
+    "accepted V3 seven-file inventory installed at protocols/v5",
+    "four normative payload files preserved byte-for-byte",
+    "stable fingerprint aligned exactly with reviewed executable contract",
+    "bounded runtime support linked without widening the open judgment boundary",
+    "repository selector and onboarding activation kept as a separate decision",
+    "all stable and evidence paths resolve"
+  ],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "Use protocols/v5 as the installed experimental placement pocket while retaining V3 and V4-elegant as execution destinations and keeping selector activation pending.",
+    "stopping_reason": "All seven destinations are exact, four normative files retain accepted V3 hashes, protocol/runtime contracts align, 72/72 V5 and 170/170 implementation tests pass, and no stable-installation residual remains.",
+    "next_move_if_reopened": "Prepare and validate one synchronized repository-facing selector/onboarding activation candidate without changing the accepted V5 normative or executable kernels."
+  },
+  "simple_reasoning_entries": [
+    "single-identity-weak mode: codex performed both the mechanical stable installation and destination-path validation; semantic protocol and executable acceptance remain grounded in their prior independent five-lens chains.",
+    "Direct protocol installation and repository-wide recommendation are distinct states in the user-directed sequence.",
+    "V3 and V4-elegant guide stable pickup structure but do not replace V5's accepted compact seven-file identity."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-protocol-stable-path-gate-codex.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted-and-installed-selector-pending"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

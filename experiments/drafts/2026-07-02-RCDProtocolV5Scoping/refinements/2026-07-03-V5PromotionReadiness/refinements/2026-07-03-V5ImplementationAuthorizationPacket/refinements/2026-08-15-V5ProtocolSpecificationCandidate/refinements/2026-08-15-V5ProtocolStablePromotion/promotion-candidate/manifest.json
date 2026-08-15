@@ -1,0 +1,74 @@
+{
+  "manifest_id": "v5-protocol-stable-promotion-v1",
+  "date": "2026-08-15",
+  "source_acceptance": "../../../artifact-space/interpretation-v5-protocol-specification-v3-focused-closure-synthesis-codex.md",
+  "source_inventory_count": 7,
+  "promotion_mode": "direct-install-selector-pending",
+  "excluded_surfaces": [
+    "README.md",
+    "QUICK_START.md",
+    "FIRST_PASS_GUIDE.md",
+    "CONTRIBUTING.md",
+    "protocols/README.md",
+    "protocols/ProtocolGuide.md",
+    "experiments/README.md"
+  ],
+  "files": [
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/README.md",
+      "source_sha256": "d80400e8bd07d346f07583ca426ebc1e8a4a08f891fe14c1bdea5b6e6dd0b9a3",
+      "staged": "protocols/v5/README.md",
+      "staged_sha256": "f4d8b1bbf052816c9d9e2ffa76ecf6d0a0746418cee3adc2ca274d038ac72b4a",
+      "destination": "protocols/v5/README.md",
+      "adaptation": "installed experimental status, selector-pending boundary, and bounded runtime linkage"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/boundary-examples.md",
+      "source_sha256": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "staged": "protocols/v5/boundary-examples.md",
+      "staged_sha256": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "destination": "protocols/v5/boundary-examples.md",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/promotion-evidence.md",
+      "source_sha256": "471ac133eada068cc1fc66cd2eb1a564cc8259d16167a0d90e051a6098a0c26c",
+      "staged": "protocols/v5/promotion-evidence.md",
+      "staged_sha256": "3c028cbf9bf65c685c444e68aa893fdc23af0812b375b3a059b1471fdb709600",
+      "destination": "protocols/v5/promotion-evidence.md",
+      "adaptation": "accepted V3 closure, installed runtime evidence, direct installation, and selector-pending status"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/protocol-fingerprint.json",
+      "source_sha256": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e",
+      "staged": "protocols/v5/protocol-fingerprint.json",
+      "staged_sha256": "42436ef882c64e9ae14ff4b4d72a5a5c63b67e3b15aa5b974239a016c598484d",
+      "destination": "protocols/v5/protocol-fingerprint.json",
+      "adaptation": "stable identity, accepted source lineage, installation state, activation boundary, and reviewed runtime identity"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/record-floor.md",
+      "source_sha256": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "staged": "protocols/v5/record-floor.md",
+      "staged_sha256": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "destination": "protocols/v5/record-floor.md",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/route-action-table.md",
+      "source_sha256": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "staged": "protocols/v5/route-action-table.md",
+      "staged_sha256": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "destination": "protocols/v5/route-action-table.md",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../specification-candidate-v3/protocols/v5/runner-card.md",
+      "source_sha256": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557",
+      "staged": "protocols/v5/runner-card.md",
+      "staged_sha256": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557",
+      "destination": "protocols/v5/runner-card.md",
+      "adaptation": "none"
+    }
+  ]
+}

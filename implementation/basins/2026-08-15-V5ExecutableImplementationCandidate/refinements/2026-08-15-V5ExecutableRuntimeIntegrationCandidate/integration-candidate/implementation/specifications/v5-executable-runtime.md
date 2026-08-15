@@ -426,7 +426,7 @@ only when a reviewer supplies an exact omitted V3 source requirement. Reopen
 the protocol specification only for a reproducible contradiction in the frozen
 V3 source. Unmapped improvements remain non-blocking follow-on work.
 
-Only an independently accepted successor may propose copying artifacts to:
+The independently accepted executable bundle is installed at:
 
 ```text
 implementation/specifications/v5-executable-runtime.md
@@ -436,5 +436,7 @@ implementation/src/tests/test_v5_runtime.py
 implementation/src/tests/fixtures/v5_records.json
 ```
 
-That promotion remains separate from deriving and installing `protocols/v5/`
-and from changing repository-facing status surfaces.
+Any successor change to this installed bundle must again be proposed, frozen,
+validated, and promoted atomically. Installation here remains separate from
+deriving and installing `protocols/v5/` and from changing repository-facing
+status surfaces.
