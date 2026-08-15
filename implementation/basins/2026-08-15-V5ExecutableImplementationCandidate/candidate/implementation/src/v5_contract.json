@@ -1,0 +1,170 @@
+{
+  "contract_version": "0.1.0-candidate",
+  "source": {
+    "status": "accepted-v3-specification",
+    "commit": "39927d6",
+    "base_path": "experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/specification-candidate-v3/protocols/v5",
+    "sha256": {
+      "README.md": "d80400e8bd07d346f07583ca426ebc1e8a4a08f891fe14c1bdea5b6e6dd0b9a3",
+      "boundary-examples.md": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "promotion-evidence.md": "471ac133eada068cc1fc66cd2eb1a564cc8259d16167a0d90e051a6098a0c26c",
+      "protocol-fingerprint.json": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e",
+      "record-floor.md": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "route-action-table.md": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "runner-card.md": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557"
+    }
+  },
+  "required_fields": [
+    "mode",
+    "claim_ceiling",
+    "state_summary",
+    "execution_route",
+    "next_allowed_action",
+    "action_owner"
+  ],
+  "triggered_fields": [
+    "foreground_axis",
+    "route_reason",
+    "human_content",
+    "agent_scaffold",
+    "source_pointer",
+    "pressure_signal",
+    "authority_or_sponsor",
+    "participants_or_affected_parties",
+    "owner_or_steward",
+    "dissent_or_minority_position",
+    "deadline_or_timebox",
+    "cost_bearer",
+    "stop_or_redirect_rights",
+    "handoff_constraint",
+    "handoff_offered_to",
+    "handoff_accepted_by",
+    "source_authority",
+    "escalation_decision_source",
+    "redirected_from",
+    "redirected_to",
+    "refused_content",
+    "missing_content",
+    "closed_by",
+    "closure_boundary",
+    "field",
+    "user_position",
+    "condition_aim",
+    "current_support",
+    "missing_condition",
+    "support_debt",
+    "naturalization_debt",
+    "next_cultivation_move",
+    "renewed_attunement_question"
+  ],
+  "routes": [
+    "v5_quick_guidance",
+    "v5_arc_framing",
+    "v5_rcd_placement",
+    "v5_two_axis_calibration",
+    "v4_elegant_continuation",
+    "v3_full_basin",
+    "handoff_only",
+    "parked",
+    "escalation_review",
+    "closed"
+  ],
+  "actions": [
+    "ask_one",
+    "continue_light",
+    "preserve_only",
+    "handoff_only",
+    "enter_execution",
+    "escalate",
+    "closed"
+  ],
+  "owners": [
+    "runner_will_act",
+    "waiting_for_human_content",
+    "human_choice_needed",
+    "session_close_or_record"
+  ],
+  "foreground_axes": [
+    "quick_contact",
+    "becoming",
+    "development",
+    "two_axis",
+    "coherence_maintenance"
+  ],
+  "route_action_compatibility": {
+    "v5_quick_guidance": ["ask_one", "continue_light", "preserve_only"],
+    "v5_arc_framing": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_rcd_placement": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_two_axis_calibration": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v4_elegant_continuation": ["enter_execution", "handoff_only", "preserve_only"],
+    "v3_full_basin": ["enter_execution", "handoff_only", "preserve_only"],
+    "handoff_only": ["handoff_only", "preserve_only"],
+    "parked": ["preserve_only"],
+    "escalation_review": ["escalate", "preserve_only"],
+    "closed": ["closed"]
+  },
+  "action_owner_compatibility": {
+    "ask_one": ["runner_will_act"],
+    "continue_light": ["runner_will_act"],
+    "preserve_only": ["waiting_for_human_content", "human_choice_needed", "session_close_or_record"],
+    "handoff_only": ["runner_will_act"],
+    "enter_execution": ["runner_will_act"],
+    "escalate": ["runner_will_act"],
+    "closed": ["session_close_or_record"]
+  },
+  "events": [
+    "question_asked",
+    "human_response",
+    "light_step_completed",
+    "handoff_offered",
+    "receiver_accepted",
+    "receiver_refused_or_incomplete",
+    "execution_started",
+    "escalation_started",
+    "escalation_resolved",
+    "preserved_state_changed",
+    "explicit_reopen",
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "priority_events": [
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "action_events": {
+    "ask_one": ["question_asked"],
+    "continue_light": ["light_step_completed"],
+    "preserve_only": [
+      "human_response",
+      "receiver_accepted",
+      "receiver_refused_or_incomplete",
+      "escalation_resolved",
+      "preserved_state_changed"
+    ],
+    "handoff_only": ["handoff_offered"],
+    "enter_execution": ["execution_started"],
+    "escalate": ["escalation_started"],
+    "closed": ["explicit_reopen"]
+  },
+  "judgment_boundary": {
+    "mechanically_checked": [
+      "field presence, type, and non-empty constraints",
+      "closed enum membership",
+      "route/action and action/owner compatibility",
+      "declared action consumption and event postconditions",
+      "last-valid-record preservation on rejection"
+    ],
+    "runner_decides": [
+      "whether pressure is live",
+      "whether enough direction is supplied",
+      "whether work is already shaped",
+      "which route best fits open content",
+      "whether a preserved-state change is meaningful",
+      "whether evidence or authority is adequate"
+    ]
+  }
+}

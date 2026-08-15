@@ -1,0 +1,52 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Qingxu",
+    "date": "2026-08-15",
+    "status": "in-use",
+    "scope": "V5 Executable Runtime Integration Candidate"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-08-15-V5ExecutableRuntimeIntegrationCandidate.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 1,
+  "counts": {
+    "iterations": 1,
+    "proposals": 1,
+    "implementations": 0,
+    "validations": 0,
+    "interpretations": 0
+  },
+  "active_identities": [
+    "Qingxu"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "",
+    "stopping_reason": "",
+    "next_move_if_reopened": ""
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "open"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

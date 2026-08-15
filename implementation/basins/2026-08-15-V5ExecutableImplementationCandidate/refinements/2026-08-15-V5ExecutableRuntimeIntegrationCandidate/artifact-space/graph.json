@@ -1,0 +1,38 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-15-V5ExecutableRuntimeIntegrationCandidate",
+  "nodes": [
+    {
+      "id": "basin:2026-08-15-V5ExecutableRuntimeIntegrationCandidate",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Qingxu",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "proposal:proposal-v5-executable-runtime-integration-map-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-executable-runtime-integration-map-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    }
+  ],
+  "edges": [],
+  "metadata": {
+    "title": "V5 Executable Runtime Integration Candidate",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-15T04:48:01Z",
+    "last_cli_write_epoch": 1786769281.3220654,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

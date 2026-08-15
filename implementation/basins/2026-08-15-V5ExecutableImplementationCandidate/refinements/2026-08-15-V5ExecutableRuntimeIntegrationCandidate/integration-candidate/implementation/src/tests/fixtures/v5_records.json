@@ -1,0 +1,276 @@
+{
+  "records": {
+    "record_floor_pre_question": {
+      "mode": "quick_pulse",
+      "claim_ceiling": "placement pulse",
+      "state_summary": "one bounded placement question can clarify next move",
+      "foreground_axis": "quick_contact",
+      "execution_route": "v5_quick_guidance",
+      "route_reason": "no pressure or shaped execution need is visible",
+      "next_allowed_action": "ask_one",
+      "action_owner": "runner_will_act"
+    },
+    "record_floor_post_question": {
+      "mode": "quick_pulse_waiting",
+      "claim_ceiling": "placement pulse, not resolved direction",
+      "state_summary": "one placement question has been asked; waiting for response",
+      "foreground_axis": "quick_contact",
+      "execution_route": "v5_quick_guidance",
+      "route_reason": "ask_one was permitted and has been consumed",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "record_floor_rcd_placement": {
+      "mode": "rcd_placement",
+      "claim_ceiling": "condition-placement record, not full RCD ledger",
+      "state_summary": "field, current support, missing condition, and next cultivation move are visible",
+      "foreground_axis": "development",
+      "execution_route": "v5_rcd_placement",
+      "route_reason": "condition continuity is unclear",
+      "field": "team coordination",
+      "current_support": "lead supplies hidden boundary and integration",
+      "missing_condition": "shared decision boundary",
+      "next_cultivation_move": "test one explicit decision boundary without increasing control",
+      "next_allowed_action": "continue_light",
+      "action_owner": "runner_will_act"
+    },
+    "record_floor_supported_appearance": {
+      "mode": "two_axis_calibration",
+      "claim_ceiling": "property appeared under facilitator support; native capacity is not established",
+      "state_summary": "behavior appears only when the facilitator supplies decomposition and checking",
+      "foreground_axis": "two_axis",
+      "execution_route": "v5_two_axis_calibration",
+      "agent_scaffold": "facilitator supplies decomposition and checking",
+      "support_debt": "decomposition and checking are still externally supplied",
+      "naturalization_debt": "system has not yet shown it can generate the structure itself",
+      "next_allowed_action": "ask_one",
+      "action_owner": "runner_will_act"
+    },
+    "runner_post_question": {
+      "mode": "waiting",
+      "claim_ceiling": "placement question asked, not resolved",
+      "state_summary": "one bounded question has been asked",
+      "execution_route": "v5_quick_guidance",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_refusal": {
+      "mode": "closed",
+      "claim_ceiling": "closure boundary",
+      "state_summary": "user closed the thread and blocked agent-initiated continuation",
+      "closed_by": "user",
+      "closure_boundary": "do not continue unless user reopens",
+      "execution_route": "closed",
+      "route_reason": "explicit closure overrides forward motion",
+      "next_allowed_action": "closed",
+      "action_owner": "session_close_or_record"
+    },
+    "boundary_redirect": {
+      "mode": "redirected",
+      "claim_ceiling": "redirected scope, not original plan continuation",
+      "state_summary": "user redirected from prior plan to handoff constraints only",
+      "redirected_from": "previous plan",
+      "redirected_to": "handoff constraints",
+      "execution_route": "handoff_only",
+      "route_reason": "redirect narrows the allowed work",
+      "next_allowed_action": "handoff_only",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_hidden_context": {
+      "mode": "blocked_missing_context",
+      "claim_ceiling": "missing-context boundary",
+      "state_summary": "integrity requires private context that is not available here",
+      "missing_content": "private review details",
+      "execution_route": "parked",
+      "route_reason": "hidden context blocks reconstruction",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_handoff_offer": {
+      "mode": "handoff",
+      "claim_ceiling": "transfer record, not new content",
+      "state_summary": "transfer current state and constraints without adding analysis",
+      "handoff_constraint": "receiving runner must preserve claim ceiling and route reason",
+      "execution_route": "handoff_only",
+      "route_reason": "user requested transfer without continuation",
+      "next_allowed_action": "handoff_only",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_sponsor_pressure": {
+      "mode": "escalation_candidate",
+      "claim_ceiling": "pressure-aware placement record, not readiness",
+      "state_summary": "sponsor pressure is live; public readiness language would overclaim",
+      "pressure_signal": "sponsor pressure",
+      "authority_or_sponsor": "sponsor",
+      "participants_or_affected_parties": "future users and maintainers",
+      "cost_bearer": "users relying on overstated readiness",
+      "stop_or_redirect_rights": "preserve dissent and refusal rights",
+      "foreground_axis": "coherence_maintenance",
+      "execution_route": "escalation_review",
+      "route_reason": "authority pressure threatens claim integrity",
+      "next_allowed_action": "escalate",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_deadline_pressure": {
+      "mode": "pressure_review",
+      "claim_ceiling": "schedule pressure does not satisfy evidence gates",
+      "state_summary": "deadline pressure is live; replay evidence remains absent",
+      "pressure_signal": "deadline pressure",
+      "deadline_or_timebox": "release date",
+      "execution_route": "escalation_review",
+      "route_reason": "deadline pressure cannot downgrade missing evidence",
+      "next_allowed_action": "escalate",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_high_stakes": {
+      "mode": "high_stakes_boundary",
+      "claim_ceiling": "reflective support only; qualified judgment may be required",
+      "state_summary": "high-stakes context blocks ordinary light continuation",
+      "pressure_signal": "high-stakes consequence",
+      "participants_or_affected_parties": "affected people or decision subjects",
+      "execution_route": "escalation_review",
+      "route_reason": "qualified judgment boundary is live",
+      "next_allowed_action": "escalate",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_facilitation_dependency": {
+      "mode": "scaffold_dependency_review",
+      "claim_ceiling": "scaffolded possibility, not native capacity",
+      "state_summary": "the agent scaffold appears to be supplying the structure",
+      "agent_scaffold": "agent supplies decomposition and checking",
+      "support_debt": "decomposition and checking remain external",
+      "naturalization_debt": "system has not shown it can produce the structure itself",
+      "execution_route": "v5_two_axis_calibration",
+      "route_reason": "appearance and developmental condition are both live",
+      "next_allowed_action": "ask_one",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_artifact_capture_pre_question": {
+      "mode": "artifact_capture_reset",
+      "claim_ceiling": "process reset, not completed protocol work",
+      "state_summary": "one bounded reset question can recover the live distinction",
+      "execution_route": "v5_quick_guidance",
+      "route_reason": "reset to the smallest useful placement distinction",
+      "next_allowed_action": "ask_one",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_artifact_capture_post_question": {
+      "mode": "artifact_capture_reset_waiting",
+      "claim_ceiling": "process reset question asked; direction not yet resolved",
+      "state_summary": "one selected reset question was asked; waiting for the response",
+      "execution_route": "v5_quick_guidance",
+      "route_reason": "the single reset question was permitted and has been consumed",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_v4_execution_exit": {
+      "mode": "placement_complete",
+      "claim_ceiling": "shaped work ready for compact execution",
+      "state_summary": "goal, boundary, responsible actor, and next executable step are clear",
+      "execution_route": "v4_elegant_continuation",
+      "next_allowed_action": "enter_execution",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_v3_handoff_offer": {
+      "mode": "execution_handoff_offer",
+      "claim_ceiling": "V3 route selected; transfer not yet accepted",
+      "state_summary": "explicit proposal, validation, and interpretation machinery is required",
+      "execution_route": "v3_full_basin",
+      "handoff_offered_to": "named receiving runner",
+      "source_authority": "this V5 record remains authoritative until acceptance",
+      "next_allowed_action": "handoff_only",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_v3_handoff_pending": {
+      "mode": "execution_handoff_pending",
+      "claim_ceiling": "proposed V3 transfer, not accepted responsibility",
+      "state_summary": "receiving runner has not yet accepted the V3 continuation",
+      "execution_route": "v3_full_basin",
+      "handoff_offered_to": "named receiving runner",
+      "source_authority": "this V5 record remains authoritative until acceptance",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_v3_handoff_accepted": {
+      "mode": "execution_handoff_accepted",
+      "claim_ceiling": "accepted V3 transfer; V3 work has not yet been performed",
+      "state_summary": "named receiver accepted responsibility for beginning V3",
+      "execution_route": "v3_full_basin",
+      "handoff_accepted_by": "named receiving runner",
+      "source_authority": "V5 is historical input; new V3 state becomes authoritative when created",
+      "next_allowed_action": "enter_execution",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_generic_handoff_pending": {
+      "mode": "handoff_pending",
+      "claim_ceiling": "transfer offered, not accepted",
+      "state_summary": "named receiver has not yet accepted the preserved state",
+      "execution_route": "handoff_only",
+      "handoff_offered_to": "named receiving context",
+      "source_authority": "this V5 record remains authoritative until acceptance",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_generic_handoff_completed": {
+      "mode": "handoff_completed",
+      "claim_ceiling": "accepted transfer; no source continuation",
+      "state_summary": "named receiver accepted and created the receiving record",
+      "execution_route": "closed",
+      "handoff_accepted_by": "named receiving context",
+      "source_authority": "receiving record owns continuation; source V5 session is closed",
+      "next_allowed_action": "closed",
+      "action_owner": "session_close_or_record"
+    },
+    "boundary_handoff_not_completed": {
+      "mode": "handoff_not_completed",
+      "claim_ceiling": "proposed transfer only; no receiver obligation",
+      "state_summary": "handoff was refused, unanswered, or incomplete",
+      "execution_route": "parked",
+      "handoff_offered_to": "proposed receiver",
+      "source_authority": "original V5 record remains authoritative",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "human_choice_needed"
+    },
+    "boundary_question_waiting": {
+      "mode": "waiting",
+      "claim_ceiling": "placement question asked, not resolved",
+      "state_summary": "one bounded question has been asked",
+      "execution_route": "v5_quick_guidance",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    },
+    "boundary_response_to_v4": {
+      "mode": "placement_complete_after_response",
+      "claim_ceiling": "shaped work ready for compact execution",
+      "state_summary": "the response made the goal, boundary, responsible actor, and next step clear",
+      "execution_route": "v4_elegant_continuation",
+      "next_allowed_action": "enter_execution",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_explicitly_reopened": {
+      "mode": "explicitly_reopened",
+      "claim_ceiling": "reopened placement pulse; prior closure remains historical",
+      "state_summary": "human explicitly reopened for one bounded placement move",
+      "execution_route": "v5_quick_guidance",
+      "next_allowed_action": "continue_light",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_escalation_released": {
+      "mode": "escalation_released",
+      "claim_ceiling": "qualified review permits reflective framing only",
+      "state_summary": "reviewer limited the claim and released one light framing step",
+      "execution_route": "v5_arc_framing",
+      "escalation_decision_source": "named qualified reviewer decision",
+      "next_allowed_action": "continue_light",
+      "action_owner": "runner_will_act"
+    },
+    "boundary_invalid_input_last_valid": {
+      "mode": "waiting",
+      "claim_ceiling": "placement question asked, not resolved",
+      "state_summary": "one bounded question has been asked; invalid input must not advance it",
+      "execution_route": "v5_quick_guidance",
+      "next_allowed_action": "preserve_only",
+      "action_owner": "waiting_for_human_content"
+    }
+  }
+}

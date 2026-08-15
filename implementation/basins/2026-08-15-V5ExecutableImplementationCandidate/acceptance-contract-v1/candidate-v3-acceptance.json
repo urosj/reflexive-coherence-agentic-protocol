@@ -1,0 +1,474 @@
+{
+  "contract_id": "v5-executable-candidate-v3-acceptance-39927d6-v1",
+  "contract_version": "1.0.0-frozen-before-implementation",
+  "frozen_before_candidate_v3": true,
+  "purpose": "Close the blocking oracle before candidate-v3 implementation so validation cannot silently widen the implementation target.",
+  "normative_oracle": {
+    "identity": "accepted V5 protocol specification candidate V3",
+    "commit": "39927d6",
+    "base_path": "experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/specification-candidate-v3/protocols/v5",
+    "sha256": {
+      "README.md": "d80400e8bd07d346f07583ca426ebc1e8a4a08f891fe14c1bdea5b6e6dd0b9a3",
+      "boundary-examples.md": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "promotion-evidence.md": "471ac133eada068cc1fc66cd2eb1a564cc8259d16167a0d90e051a6098a0c26c",
+      "protocol-fingerprint.json": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e",
+      "record-floor.md": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "route-action-table.md": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "runner-card.md": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557"
+    }
+  },
+  "admission_rule": {
+    "blocking_finding_must_map_to_one_of": [
+      "a requirement id in this frozen acceptance contract",
+      "a reproducible contradiction inside the frozen normative oracle",
+      "a regression in the frozen repository implementation test suite"
+    ],
+    "non_blocking_findings": [
+      "unmapped preferences or stronger policy choices",
+      "new functionality outside the bounded record-and-transition kernel",
+      "authentication, persistence, routing judgment, deployment, or integration concerns",
+      "improvements that do not demonstrate a violation of a frozen requirement"
+    ],
+    "new_normative_requirement_rule": "A reviewer who finds a V3 requirement missing from this contract must classify it as closure_oracle_defect with an exact source anchor; it is not silently added to the candidate acceptance gate.",
+    "verdicts": [
+      "accept",
+      "accept_after_bounded_repair",
+      "closure_oracle_reopen_required",
+      "specification_reopen_required",
+      "reject"
+    ]
+  },
+  "events": [
+    "question_asked",
+    "human_response",
+    "light_step_completed",
+    "handoff_offered",
+    "receiver_accepted",
+    "receiver_refused_or_incomplete",
+    "execution_started",
+    "escalation_started",
+    "escalation_resolved",
+    "preserved_state_changed",
+    "explicit_reopen",
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "source_state_classes_in_precedence_order": [
+    {
+      "id": "closed",
+      "predicate": "execution_route == closed and next_allowed_action == closed",
+      "authorized_events": [
+        "explicit_reopen"
+      ]
+    },
+    {
+      "id": "pending_handoff",
+      "predicate": "next_allowed_action == preserve_only and execution_route in [v3_full_basin, v4_elegant_continuation, handoff_only] and handoff_offered_to is present and handoff_accepted_by is absent",
+      "authorized_events": [
+        "receiver_accepted",
+        "receiver_refused_or_incomplete",
+        "preserved_state_changed",
+        "redirected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "pending_escalation",
+      "predicate": "execution_route == escalation_review and next_allowed_action == preserve_only",
+      "authorized_events": [
+        "escalation_resolved",
+        "preserved_state_changed",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "ordinary_preserve",
+      "predicate": "next_allowed_action == preserve_only and no earlier class matches",
+      "authorized_events": [
+        "human_response",
+        "preserved_state_changed",
+        "explicit_reopen",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "ask_ready",
+      "predicate": "next_allowed_action == ask_one",
+      "authorized_events": [
+        "question_asked",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "light_ready",
+      "predicate": "next_allowed_action == continue_light",
+      "authorized_events": [
+        "light_step_completed",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "handoff_ready",
+      "predicate": "next_allowed_action == handoff_only",
+      "authorized_events": [
+        "handoff_offered",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "execution_ready",
+      "predicate": "next_allowed_action == enter_execution",
+      "authorized_events": [
+        "execution_started",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    },
+    {
+      "id": "escalation_ready",
+      "predicate": "next_allowed_action == escalate",
+      "authorized_events": [
+        "escalation_started",
+        "redirected",
+        "hidden_context_detected",
+        "pressure_detected",
+        "user_closed"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "A-RECORD-FLOOR",
+      "authority": "normative",
+      "sources": [
+        "record-floor.md#global-floor",
+        "record-floor.md#field-rules",
+        "record-floor.md#triggered-value-rule",
+        "route-action-table.md#route-and-action-compatibility",
+        "route-action-table.md#action-owner-compatibility"
+      ],
+      "rule": "Validate the exact six-field floor, declared triggered fields, literal non-empty strings, closed enums, and complete route/action and action/owner compatibility without coercion or unknown fields."
+    },
+    {
+      "id": "A-SOURCE-STATE-AUTHORIZATION",
+      "authority": "normative-derived-closed-matrix",
+      "sources": [
+        "record-floor.md#timing-rule",
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#no-downgrade-rules"
+      ],
+      "rule": "Classify the authoritative record by the ordered state classes and authorize exactly the listed events before dispatch. Every absent state/event pair rejects without state advance."
+    },
+    {
+      "id": "A-CANDIDATE-HANDOFF-INGRESS",
+      "authority": "normative-derived",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#no-downgrade-rules",
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance",
+        "boundary-examples.md#generic-handoff-completion"
+      ],
+      "rule": "A candidate may enter pending_handoff from a non-pending source only under handoff_offered consuming handoff_only. A candidate may remain pending only under preserved_state_changed or redirected from a pending handoff. Naming handoff_offered_to in a non-pending handoff_ready record is allowed and is not itself a completed offer."
+    },
+    {
+      "id": "A-CANDIDATE-ESCALATION-INGRESS",
+      "authority": "normative-derived",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#no-downgrade-rules",
+        "boundary-examples.md#escalation-release"
+      ],
+      "rule": "A candidate may enter pending_escalation from a non-pending source only under escalation_started consuming escalate. A candidate may remain pending escalation only under preserved_state_changed from pending escalation."
+    },
+    {
+      "id": "A-PENDING-OWNER-INVARIANT",
+      "authority": "normative-derived",
+      "sources": [
+        "route-action-table.md#action-owner-compatibility",
+        "route-action-table.md#event-and-postcondition-rules",
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance",
+        "boundary-examples.md#escalation-release"
+      ],
+      "rule": "Every candidate classified as pending_handoff or pending_escalation uses waiting_for_human_content or human_choice_needed; session_close_or_record cannot retain a protected pending state."
+    },
+    {
+      "id": "A-HANDOFF-PHASE-EVIDENCE",
+      "authority": "normative-derived",
+      "sources": [
+        "route-action-table.md#no-downgrade-rules",
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance",
+        "boundary-examples.md#generic-handoff-completion",
+        "boundary-examples.md#refused-or-incomplete-handoff"
+      ],
+      "rule": "Pending and refused handoff candidates cannot carry handoff_accepted_by. Only receiver_accepted from pending_handoff may introduce or change handoff_accepted_by. The accepted label equals the prior offered label; any retained handoff_offered_to also equals it. Refusal retains the exact offered label."
+    },
+    {
+      "id": "A-AUTHORITY-DISPOSITION",
+      "authority": "normative-derived",
+      "sources": [
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance",
+        "boundary-examples.md#generic-handoff-completion",
+        "boundary-examples.md#refused-or-incomplete-handoff"
+      ],
+      "rule": "Offer, pending, acceptance, and refusal records carry source_authority. Receiver acceptance changes source_authority from its pending value to record the new disposition; refusal may retain or restate continuing source authority. This checks changed asserted text, not real authority."
+    },
+    {
+      "id": "A-QUESTION-CONSUMPTION",
+      "authority": "normative",
+      "sources": [
+        "record-floor.md#timing-rule",
+        "route-action-table.md#event-and-postcondition-rules",
+        "boundary-examples.md#question-response-and-repeat-protection"
+      ],
+      "rule": "question_asked consumes ask_one into same-route preserve_only waiting_for_human_content. An unanswered question cannot repeat; human_response may authorize ask_one only with a changed state_summary reason."
+    },
+    {
+      "id": "A-LIGHT-STEP-CONSUMPTION",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules"
+      ],
+      "rule": "light_step_completed consumes exactly one continue_light action and requires a fresh changed conforming candidate after precedence re-evaluation."
+    },
+    {
+      "id": "A-HANDOFF-POSTCONDITIONS",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance",
+        "boundary-examples.md#generic-handoff-completion",
+        "boundary-examples.md#refused-or-incomplete-handoff"
+      ],
+      "rule": "handoff_offered consumes handoff_only to same-route pending preservation with offered label and source authority. Acceptance selects same V3/V4 enter_execution or closes a generic source. Refusal parks with preserve_only human_choice_needed and retains source authority and offered label."
+    },
+    {
+      "id": "A-ESCALATION-POSTCONDITIONS",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#no-downgrade-rules",
+        "boundary-examples.md#escalation-release"
+      ],
+      "rule": "escalation_started consumes escalate into pending escalation. escalation_resolved runs only from pending escalation, records escalation_decision_source, and leaves escalation_review."
+    },
+    {
+      "id": "A-PRESERVATION-CHANGE",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules"
+      ],
+      "rule": "preserved_state_changed retains route and preserve_only, requires a changed candidate, retains protected evidence, and preserves protected owner constraints."
+    },
+    {
+      "id": "A-CLOSURE-REOPEN-REDIRECT",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#no-downgrade-rules",
+        "boundary-examples.md#explicit-reopening",
+        "boundary-examples.md#redirect"
+      ],
+      "rule": "user_closed creates closed/closed/session_close_or_record from any non-closed state. explicit_reopen creates a changed non-closed record only from closed or ordinary preservation. redirected creates a changed conforming record with redirected_from and redirected_to and retains pending-handoff continuity when released from that state."
+    },
+    {
+      "id": "A-PRIORITY-POSTCONDITIONS",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#route-precedence",
+        "boundary-examples.md#hidden-context-block"
+      ],
+      "rule": "hidden_context_detected produces parked/preserve_only/waiting_for_human_content; pressure_detected produces escalation_review/escalate/runner_will_act; each requires a changed candidate and cannot bypass closed or protected pending authorization."
+    },
+    {
+      "id": "A-EXECUTION-TERMINAL",
+      "authority": "normative",
+      "sources": [
+        "record-floor.md#timing-rule",
+        "route-action-table.md#event-and-postcondition-rules",
+        "boundary-examples.md#v3-execution-exit-with-receiver-acceptance"
+      ],
+      "rule": "execution_started consumes enter_execution only on V3 or V4 routes, accepts no candidate V5 record, returns the source as historical, and terminates V5."
+    },
+    {
+      "id": "A-NO-IDEMPOTENT-ADVANCE",
+      "authority": "normative-derived-and-result-contract",
+      "sources": [
+        "route-action-table.md#event-and-postcondition-rules",
+        "route-action-table.md#rejection-behavior"
+      ],
+      "rule": "Every accepted non-terminal transition has candidate != previous and reports state_advanced true. No accepted idempotent no-op exists. Equality rejects with state_advanced false, retained raw candidate, and unchanged authority."
+    },
+    {
+      "id": "A-REJECTION-AUTHORITY",
+      "authority": "normative",
+      "sources": [
+        "route-action-table.md#rejection-behavior"
+      ],
+      "rule": "Every record or transition rejection distinguishes its failure, advances no state, retains raw rejected input, and keeps the last valid record authoritative without mutation."
+    },
+    {
+      "id": "A-STRICT-JSON",
+      "authority": "implementation-local-claim-ceiling",
+      "sources": [
+        "candidate-v2/implementation/specifications/v5-executable-runtime.md#cli"
+      ],
+      "rule": "CLI input and output use strict JSON and reject NaN, Infinity, and -Infinity with an input/contract error status."
+    },
+    {
+      "id": "A-RESULT-CLAIMS",
+      "authority": "implementation-local-claim-ceiling",
+      "sources": [
+        "candidate-v2/implementation/specifications/v5-executable-runtime.md#public-library-operations"
+      ],
+      "rule": "Results distinguish contract_accepted from event_assertion_verified false. Conformance verified is true only in reviewed conformance mode. Development mode always reports verified false; digest_matches_reviewed separately reports digest equality."
+    },
+    {
+      "id": "A-CONTRACT-SHAPE",
+      "authority": "implementation-local-frozen-interface",
+      "sources": [
+        "candidate-v2/implementation/specifications/v5-executable-runtime.md#source-lock"
+      ],
+      "rule": "Runtime initialization validates the complete declared top-level and nested contract shape, exact event and source-state totality, value types, unique identifiers, referenced events, and required result fields in both conformance and development modes."
+    },
+    {
+      "id": "A-REQUIREMENT-TRACE",
+      "authority": "implementation-local-evidence-claim",
+      "sources": [
+        "candidate-v2/implementation/specifications/v5-executable-runtime.md#source-lock"
+      ],
+      "rule": "Every requirement in this frozen contract maps to a resolvable normative or explicitly implementation-local source, one or more runtime rules, and concrete positive and negative tests. Tests verify source anchors, runtime symbols or named branches, and test names rather than key presence alone."
+    },
+    {
+      "id": "A-JUDGMENT-BOUNDARY",
+      "authority": "normative-and-implementation-local-claim-ceiling",
+      "sources": [
+        "record-floor.md#global-floor",
+        "candidate-v2/implementation/specifications/v5-executable-runtime.md#judgment-boundary-and-non-goals"
+      ],
+      "rule": "The runtime does not infer event truth, semantic route fit, meaningfulness, evidence adequacy, receiver identity or authority, timeouts, persistence, execution behavior, or deployment safety."
+    }
+  ],
+  "residual_disposition": [
+    {
+      "finding": "weaker event manufactures pending handoff or escalation",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-CANDIDATE-HANDOFF-INGRESS",
+        "A-CANDIDATE-ESCALATION-INGRESS"
+      ]
+    },
+    {
+      "finding": "pending owner changes to session_close_or_record",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-PENDING-OWNER-INVARIANT",
+        "A-PRESERVATION-CHANGE"
+      ]
+    },
+    {
+      "finding": "premature or contradictory handoff acceptance fields",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-HANDOFF-PHASE-EVIDENCE",
+        "A-HANDOFF-POSTCONDITIONS"
+      ]
+    },
+    {
+      "finding": "unchanged source_authority on accepted transfer",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-AUTHORITY-DISPOSITION"
+      ]
+    },
+    {
+      "finding": "exact-repeat priority event reports advancement",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-PRIORITY-POSTCONDITIONS",
+        "A-NO-IDEMPOTENT-ADVANCE"
+      ]
+    },
+    {
+      "finding": "development mode reports verified true for reviewed bytes",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-RESULT-CLAIMS"
+      ]
+    },
+    {
+      "finding": "incomplete nested contract-shape validation and trace claims",
+      "disposition": "blocking",
+      "requirement_ids": [
+        "A-CONTRACT-SHAPE",
+        "A-REQUIREMENT-TRACE"
+      ]
+    },
+    {
+      "finding": "handoff_offered_to may be introduced only by handoff_offered",
+      "disposition": "rejected-as-overreach",
+      "reason": "V3 permits a named target in a non-pending handoff_ready record before the offer is consumed; only protected pending-state ingress is event-exclusive.",
+      "source": "boundary-examples.md#v3-execution-exit-with-receiver-acceptance"
+    },
+    {
+      "finding": "runtime should authenticate receiver, authority, event truth, or semantic meaningfulness",
+      "disposition": "out-of-scope-non-blocking",
+      "requirement_ids": [
+        "A-JUDGMENT-BOUNDARY"
+      ]
+    }
+  ],
+  "required_test_families": [
+    "source and acceptance-contract hash locks",
+    "all accepted V3 example fixtures",
+    "every declared and absent route/action and action/owner pair",
+    "all field type, empty, enum, unknown, and strict JSON failures",
+    "complete ordered source-state by event authorization matrix",
+    "candidate-side pending-handoff and pending-escalation ingress across every event",
+    "protected owner retention across preservation and redirect where applicable",
+    "handoff phase-field presence, absence, equality, and contradiction cases",
+    "changed source-authority disposition on acceptance",
+    "all fifteen event positive postconditions",
+    "exact-repeat rejection for every non-terminal event that can structurally match its source",
+    "reviewed, canonical-development, and altered-development contract identity",
+    "complete nested contract-shape mutation matrix",
+    "requirement source-anchor, runtime-rule, and test-name resolution",
+    "universal rejection authority assertions",
+    "live direct-library and CLI success and rejection paths",
+    "all repository implementation regressions"
+  ],
+  "acceptance_gate": {
+    "candidate_must": [
+      "identify and hash this exact acceptance contract",
+      "leave candidate and candidate-v2 frozen",
+      "implement every requirement id without adding functionality outside scope",
+      "map every requirement id to source, runtime rule, and positive and negative tests",
+      "pass every required test family and repository implementation regression",
+      "freeze exact candidate-v3 hashes before independent revalidation"
+    ],
+    "reviewer_must": [
+      "verify the frozen source, acceptance, and candidate hashes before semantic review",
+      "name the violated requirement id for every candidate blocker",
+      "use closure_oracle_reopen_required rather than silently adding an unmapped requirement",
+      "record out-of-scope improvements as non-blocking follow-on observations",
+      "distinguish contract conformance from real event truth and deployment readiness"
+    ],
+    "candidate_is_accepted_when": "All frozen requirements and gates pass and no reviewer supplies a reproducible counterexample mapped to a frozen requirement or a normative contradiction.",
+    "candidate_is_not_reopened_for": "Unmapped preferences, stronger policies, new functionality, or deployment concerns outside the frozen bounded kernel."
+  }
+}

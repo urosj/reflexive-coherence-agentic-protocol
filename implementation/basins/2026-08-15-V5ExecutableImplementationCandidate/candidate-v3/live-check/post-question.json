@@ -1,0 +1,9 @@
+{
+  "mode": "artifact_capture_reset_waiting",
+  "claim_ceiling": "process reset question asked; direction not yet resolved",
+  "state_summary": "one selected reset question was asked; waiting for the response",
+  "execution_route": "v5_quick_guidance",
+  "route_reason": "the single reset question was permitted and has been consumed",
+  "next_allowed_action": "preserve_only",
+  "action_owner": "waiting_for_human_content"
+}

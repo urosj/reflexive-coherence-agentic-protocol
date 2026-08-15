@@ -1,0 +1,1233 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-15-V5ExecutableImplementationCandidate",
+  "nodes": [
+    {
+      "id": "basin:2026-08-15-V5ExecutableImplementationCandidate",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "proposal:proposal-v5-executable-runtime-contract-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-executable-runtime-contract-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-candidate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-local-readiness-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-local-readiness-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-candidate-freeze.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-five-lens-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-qingxu",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-qingxu.md",
+      "status": "recorded",
+      "agent": "Qingxu",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-qingxu-reconciliation-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-qingxu-reconciliation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-successor-v2-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-successor-v2-readiness-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-successor-v2-readiness-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-successor-v2-freeze.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-candidate-v3-acceptance-contract.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-candidate-v3-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v3-freeze-readiness-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v3-freeze-readiness-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-candidate-v3-freeze.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-candidate-v4-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v4-freeze-readiness-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v4-freeze-readiness-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-candidate-v4-freeze",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-candidate-v4-freeze.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-targeted-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v4-five-lens-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v4-five-lens-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-executable-runtime-candidate-v5-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-local-gate-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-local-gate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v5-freeze-readiness-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v5-freeze-readiness-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "artifact:artifact-v5-executable-runtime-candidate-v5-freeze",
+      "kind": "artifact",
+      "path": "artifact-space/artifact-v5-executable-runtime-candidate-v5-freeze.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-targeted-management-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-management-steward.md",
+      "status": "recorded",
+      "agent": "management-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-targeted-participation-product-steward",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-participation-product-steward.md",
+      "status": "recorded",
+      "agent": "participation-product-steward",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-targeted-entry-and-returnability-designer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-entry-and-returnability-designer.md",
+      "status": "recorded",
+      "agent": "entry-and-returnability-designer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-targeted-protocol-systems-engineer",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-protocol-systems-engineer.md",
+      "status": "recorded",
+      "agent": "protocol-systems-engineer",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-executable-runtime-candidate-v5-targeted-research-methodologist",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-research-methodologist.md",
+      "status": "recorded",
+      "agent": "research-methodologist",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-executable-runtime-candidate-v5-five-lens-synthesis-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-executable-runtime-candidate-v5-five-lens-synthesis-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "basin:2026-08-15-V5ExecutableRuntimeIntegrationCandidate",
+      "kind": "basin",
+      "path": "refinements/2026-08-15-V5ExecutableRuntimeIntegrationCandidate/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "target": "proposal:proposal-v5-executable-runtime-contract-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-local-readiness-codex",
+      "target": "validation:validation-v5-executable-runtime-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-management-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-participation-product-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-research-methodologist",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-qingxu",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-qingxu",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-qingxu",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-qingxu-reconciliation-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-qingxu",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-qingxu-reconciliation-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-five-lens-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-qingxu-reconciliation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-readiness-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "target": "interpretation:interpretation-v5-executable-runtime-successor-v2-readiness-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "target": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "target": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "target": "artifact:artifact-v5-executable-runtime-successor-v2-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "target": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "target": "implementation:implementation-v5-executable-runtime-successor-v2-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-successor-v2-targeted-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-freeze-readiness-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-freeze-readiness-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "target": "interpretation:interpretation-v5-executable-runtime-candidate-v3-freeze-readiness-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "validation:validation-v5-executable-runtime-successor-v2-targeted-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v3-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-candidate-v3-five-lens-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v4-freeze-readiness-codex",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-local-gate-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v4-freeze-readiness-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v4-freeze",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v4-freeze",
+      "target": "interpretation:interpretation-v5-executable-runtime-candidate-v4-freeze-readiness-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v4-freeze",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-management-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist",
+      "target": "validation:validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v4-five-lens-synthesis-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v4-codex",
+      "type": "validates",
+      "polarity": "mixed"
+    },
+    {
+      "source": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-local-gate-codex",
+      "target": "interpretation:interpretation-v5-executable-runtime-candidate-v4-five-lens-synthesis-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v5-freeze-readiness-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "artifact:artifact-v5-executable-runtime-candidate-v5-freeze",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v4-freeze",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-local-gate-codex",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-management-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-targeted-management-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-participation-product-steward",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-entry-and-returnability-designer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-protocol-systems-engineer",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-research-methodologist",
+      "target": "validation:validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-executable-runtime-candidate-v5-five-lens-synthesis-codex",
+      "target": "artifact:artifact-v5-executable-runtime-candidate-v3-acceptance-contract",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-management-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-participation-product-steward",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-entry-and-returnability-designer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-protocol-systems-engineer",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "validation:validation-v5-executable-runtime-candidate-v5-targeted-research-methodologist",
+      "target": "implementation:implementation-v5-executable-runtime-candidate-v5-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "basin:2026-08-15-V5ExecutableRuntimeIntegrationCandidate",
+      "target": "basin:2026-08-15-V5ExecutableImplementationCandidate",
+      "type": "refines",
+      "weight": 1.0
+    }
+  ],
+  "metadata": {
+    "title": "V5 Executable Implementation Candidate",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-15T04:47:45Z",
+    "last_cli_write_epoch": 1786769265.7941926
+  }
+}

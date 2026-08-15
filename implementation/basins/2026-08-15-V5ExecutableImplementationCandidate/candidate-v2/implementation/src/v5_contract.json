@@ -1,0 +1,325 @@
+{
+  "contract_id": "v5-executable-runtime-39927d6-v2",
+  "contract_version": "0.2.0-candidate",
+  "result_contract": {
+    "transition_acceptance_field": "contract_accepted",
+    "event_assertion_verified": false,
+    "conformance_mode_requires_reviewed_contract": true
+  },
+  "source": {
+    "status": "accepted-v3-specification",
+    "commit": "39927d6",
+    "base_path": "experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/specification-candidate-v3/protocols/v5",
+    "sha256": {
+      "README.md": "d80400e8bd07d346f07583ca426ebc1e8a4a08f891fe14c1bdea5b6e6dd0b9a3",
+      "boundary-examples.md": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "promotion-evidence.md": "471ac133eada068cc1fc66cd2eb1a564cc8259d16167a0d90e051a6098a0c26c",
+      "protocol-fingerprint.json": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e",
+      "record-floor.md": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "route-action-table.md": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "runner-card.md": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557"
+    }
+  },
+  "required_fields": [
+    "mode",
+    "claim_ceiling",
+    "state_summary",
+    "execution_route",
+    "next_allowed_action",
+    "action_owner"
+  ],
+  "triggered_fields": [
+    "foreground_axis",
+    "route_reason",
+    "human_content",
+    "agent_scaffold",
+    "source_pointer",
+    "pressure_signal",
+    "authority_or_sponsor",
+    "participants_or_affected_parties",
+    "owner_or_steward",
+    "dissent_or_minority_position",
+    "deadline_or_timebox",
+    "cost_bearer",
+    "stop_or_redirect_rights",
+    "handoff_constraint",
+    "handoff_offered_to",
+    "handoff_accepted_by",
+    "source_authority",
+    "escalation_decision_source",
+    "redirected_from",
+    "redirected_to",
+    "refused_content",
+    "missing_content",
+    "closed_by",
+    "closure_boundary",
+    "field",
+    "user_position",
+    "condition_aim",
+    "current_support",
+    "missing_condition",
+    "support_debt",
+    "naturalization_debt",
+    "next_cultivation_move",
+    "renewed_attunement_question"
+  ],
+  "routes": [
+    "v5_quick_guidance",
+    "v5_arc_framing",
+    "v5_rcd_placement",
+    "v5_two_axis_calibration",
+    "v4_elegant_continuation",
+    "v3_full_basin",
+    "handoff_only",
+    "parked",
+    "escalation_review",
+    "closed"
+  ],
+  "actions": [
+    "ask_one",
+    "continue_light",
+    "preserve_only",
+    "handoff_only",
+    "enter_execution",
+    "escalate",
+    "closed"
+  ],
+  "owners": [
+    "runner_will_act",
+    "waiting_for_human_content",
+    "human_choice_needed",
+    "session_close_or_record"
+  ],
+  "foreground_axes": [
+    "quick_contact",
+    "becoming",
+    "development",
+    "two_axis",
+    "coherence_maintenance"
+  ],
+  "route_action_compatibility": {
+    "v5_quick_guidance": ["ask_one", "continue_light", "preserve_only"],
+    "v5_arc_framing": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_rcd_placement": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_two_axis_calibration": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v4_elegant_continuation": ["enter_execution", "handoff_only", "preserve_only"],
+    "v3_full_basin": ["enter_execution", "handoff_only", "preserve_only"],
+    "handoff_only": ["handoff_only", "preserve_only"],
+    "parked": ["preserve_only"],
+    "escalation_review": ["escalate", "preserve_only"],
+    "closed": ["closed"]
+  },
+  "action_owner_compatibility": {
+    "ask_one": ["runner_will_act"],
+    "continue_light": ["runner_will_act"],
+    "preserve_only": ["waiting_for_human_content", "human_choice_needed", "session_close_or_record"],
+    "handoff_only": ["runner_will_act"],
+    "enter_execution": ["runner_will_act"],
+    "escalate": ["runner_will_act"],
+    "closed": ["session_close_or_record"]
+  },
+  "events": [
+    "question_asked",
+    "human_response",
+    "light_step_completed",
+    "handoff_offered",
+    "receiver_accepted",
+    "receiver_refused_or_incomplete",
+    "execution_started",
+    "escalation_started",
+    "escalation_resolved",
+    "preserved_state_changed",
+    "explicit_reopen",
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "priority_events": [
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "action_events": {
+    "ask_one": ["question_asked"],
+    "continue_light": ["light_step_completed"],
+    "preserve_only": [
+      "human_response",
+      "receiver_accepted",
+      "receiver_refused_or_incomplete",
+      "escalation_resolved",
+      "preserved_state_changed",
+      "explicit_reopen"
+    ],
+    "handoff_only": ["handoff_offered"],
+    "enter_execution": ["execution_started"],
+    "escalate": ["escalation_started"],
+    "closed": ["explicit_reopen"]
+  },
+  "protected_state_event_matrix": {
+    "closed": ["explicit_reopen"],
+    "ordinary_preserve": [
+      "human_response",
+      "preserved_state_changed",
+      "explicit_reopen"
+    ],
+    "pending_handoff": [
+      "receiver_accepted",
+      "receiver_refused_or_incomplete",
+      "preserved_state_changed",
+      "redirected",
+      "user_closed"
+    ],
+    "pending_escalation": [
+      "escalation_resolved",
+      "preserved_state_changed",
+      "user_closed"
+    ]
+  },
+  "transition_rules": {
+    "question_asked": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "ask_one",
+      "postcondition": "same route; preserve_only; waiting_for_human_content"
+    },
+    "human_response": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "preserve_only",
+      "postcondition": "fresh conforming record after precedence re-evaluation; renewed ask_one changes state_summary",
+      "excludes": "pending handoff and pending escalation, which require their specific release events"
+    },
+    "light_step_completed": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "continue_light",
+      "postcondition": "fresh conforming record after one bounded step"
+    },
+    "handoff_offered": {
+      "source": "runner-card.md#action-owner-before-waiting-or-handoff",
+      "previous_action": "handoff_only",
+      "postcondition": "same route; preserve_only; waiting_for_human_content or human_choice_needed; offered receiver and source authority retained"
+    },
+    "receiver_accepted": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_state": "pending_handoff",
+      "postcondition": "declared accepter label equals offered label; V3/V4 enters execution or generic source closes; source authority recorded"
+    },
+    "receiver_refused_or_incomplete": {
+      "source": "boundary-examples.md#refused-or-incomplete-handoff",
+      "previous_state": "pending_handoff",
+      "postcondition": "parked; preserve_only; human_choice_needed; offered receiver and source authority retained",
+      "assertion_boundary": "explicit caller assertion; silence or elapsed time alone does not fire this event"
+    },
+    "execution_started": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "enter_execution",
+      "postcondition": "terminal V5 result; no candidate V5 record; source becomes historical"
+    },
+    "escalation_started": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "escalate",
+      "postcondition": "escalation_review; preserve_only; human content or choice owner"
+    },
+    "escalation_resolved": {
+      "source": "route-action-table.md#no-downgrade-rules",
+      "previous_state": "pending_escalation",
+      "postcondition": "decision source recorded; resulting route leaves escalation_review"
+    },
+    "preserved_state_changed": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "preserve_only",
+      "postcondition": "same route and action; meaningful change asserted; protected-state evidence retained"
+    },
+    "explicit_reopen": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_state": "closed or ordinary preserve_only",
+      "postcondition": "fresh non-closed conforming record after precedence re-evaluation"
+    },
+    "redirected": {
+      "source": "boundary-examples.md#redirect",
+      "previous_state": "non-closed; pending escalation excluded",
+      "postcondition": "fresh conforming record with redirected_from and redirected_to; destination remains runner judgment"
+    },
+    "hidden_context_detected": {
+      "source": "boundary-examples.md#hidden-context-block",
+      "previous_state": "non-closed and not protected pending handoff/escalation",
+      "postcondition": "parked; preserve_only; waiting_for_human_content"
+    },
+    "pressure_detected": {
+      "source": "route-action-table.md#route-precedence",
+      "previous_state": "non-closed and not protected pending handoff/escalation",
+      "postcondition": "escalation_review; escalate; runner_will_act"
+    },
+    "user_closed": {
+      "source": "route-action-table.md#route-precedence",
+      "previous_state": "any non-closed V5 state",
+      "postcondition": "closed; closed; session_close_or_record"
+    }
+  },
+  "requirement_trace": [
+    {
+      "id": "R-RECORD-FLOOR",
+      "source": "record-floor.md#global-floor",
+      "runtime_rule": "validate_record",
+      "tests": ["test_every_declared_and_absent_compatibility_pair", "test_each_triggered_field_rejects_empty_string"]
+    },
+    {
+      "id": "R-CLOSED-AUTHORITY",
+      "source": "route-action-table.md#no-downgrade-rules",
+      "runtime_rule": "_authorized_events",
+      "tests": ["test_closed_state_rejects_every_non_reopen_event"]
+    },
+    {
+      "id": "R-PROTECTED-RELEASE",
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "runtime_rule": "_authorized_events",
+      "tests": ["test_pending_handoff_event_matrix", "test_pending_escalation_event_matrix"]
+    },
+    {
+      "id": "R-HANDOFF-CONTINUITY",
+      "source": "runner-card.md#execution-exit",
+      "runtime_rule": "_check_receiver_accepted and _check_receiver_refused",
+      "tests": ["test_receiver_label_continuity", "test_handoff_offer_accepts_both_waiting_owners"]
+    },
+    {
+      "id": "R-QUESTION-REASON",
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "runtime_rule": "human_response branch",
+      "tests": ["test_human_response_requires_new_reason_for_ask_one"]
+    },
+    {
+      "id": "R-STRICT-WIRE",
+      "source": "v5-executable-runtime.md#cli",
+      "runtime_rule": "_read_json and _emit_json",
+      "tests": ["test_cli_rejects_non_finite_json"]
+    },
+    {
+      "id": "R-CONTRACT-PROVENANCE",
+      "source": "v5-executable-runtime.md#reviewed-contract-identity",
+      "runtime_rule": "V5Runtime.__init__",
+      "tests": ["test_tampered_contract_requires_explicit_development_mode"]
+    }
+  ],
+  "judgment_boundary": {
+    "mechanically_checked": [
+      "field presence, type, and non-empty constraints",
+      "closed enum membership",
+      "route/action and action/owner compatibility",
+      "declared action consumption and event postconditions",
+      "last-valid-record preservation on rejection",
+      "declared receiver-label continuity across records",
+      "reviewed contract identity in conformance mode"
+    ],
+    "runner_decides": [
+      "whether pressure is live",
+      "whether enough direction is supplied",
+      "whether work is already shaped",
+      "which route best fits open content",
+      "whether a preserved-state change is meaningful",
+      "whether evidence or authority is adequate",
+      "whether a named event actually occurred",
+      "whether a redirect semantically narrows or otherwise correctly changes the task",
+      "whether a receiver label identifies a genuine authorized receiver"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mode": "artifact_capture_reset",
+  "claim_ceiling": "process reset, not completed protocol work",
+  "state_summary": "one bounded reset question can recover the live distinction",
+  "execution_route": "v5_quick_guidance",
+  "route_reason": "reset to the smallest useful placement distinction",
+  "next_allowed_action": "ask_one",
+  "action_owner": "runner_will_act"
+}

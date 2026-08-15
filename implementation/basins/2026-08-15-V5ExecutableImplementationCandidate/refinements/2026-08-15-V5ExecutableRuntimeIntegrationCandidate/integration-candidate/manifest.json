@@ -1,0 +1,66 @@
+{
+  "manifest_id": "v5-executable-runtime-integration-39927d6-v1",
+  "date": "2026-08-15",
+  "source_freeze": "../../../artifact-space/artifact-v5-executable-runtime-candidate-v5-freeze.md",
+  "source_verdict": "accept",
+  "promotion_mode": "atomic-new-files",
+  "excluded_surfaces": [
+    "protocols/v5",
+    "README.md",
+    "QUICK_START.md",
+    "FIRST_PASS_GUIDE.md",
+    "CONTRIBUTING.md"
+  ],
+  "files": [
+    {
+      "source": "../../../candidate-v5/implementation/specifications/v5-executable-runtime.md",
+      "source_sha256": "38b160abe80da652c98dd65c2b5f0110272da924f48dd8d2e2953d786f74ceb8",
+      "staged": "implementation/specifications/v5-executable-runtime.md",
+      "staged_sha256": "06591dbb6ea275232e7af5ab6807170dcb9de58ddb81e8a85b3e94c17749ed26",
+      "destination": "implementation/specifications/v5-executable-runtime.md",
+      "adaptation": "installed status, inventory, stable CLI paths, and post-promotion wording only"
+    },
+    {
+      "source": "../../../candidate-v5/implementation/src/v5_contract.json",
+      "source_sha256": "85418eb649cc2b1311ee5feea772920812d55fbc4b840d490ed9a9fb40698feb",
+      "staged": "implementation/src/v5_contract.json",
+      "staged_sha256": "85418eb649cc2b1311ee5feea772920812d55fbc4b840d490ed9a9fb40698feb",
+      "destination": "implementation/src/v5_contract.json",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../candidate-v5/implementation/src/v5_runtime.py",
+      "source_sha256": "a2d1911bcb2ae5271ba2ebde937f4acbbf10d72ccc7ee8c5cac8f4a34add3bed",
+      "staged": "implementation/src/v5_runtime.py",
+      "staged_sha256": "a2d1911bcb2ae5271ba2ebde937f4acbbf10d72ccc7ee8c5cac8f4a34add3bed",
+      "destination": "implementation/src/v5_runtime.py",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../candidate-v5/implementation/src/tests/fixtures/v5_records.json",
+      "source_sha256": "e82cf86b7a275da53bc74822d53eeda48689ae1d030b79426f2002fd14cc1edc",
+      "staged": "implementation/src/tests/fixtures/v5_records.json",
+      "staged_sha256": "e82cf86b7a275da53bc74822d53eeda48689ae1d030b79426f2002fd14cc1edc",
+      "destination": "implementation/src/tests/fixtures/v5_records.json",
+      "adaptation": "none"
+    },
+    {
+      "source": "../../../candidate-v5/implementation/src/tests/test_v5_runtime.py",
+      "source_sha256": "1bb6fde4e438499b37ee2421790dcc588786be93d1fda633b37150771322a6ee",
+      "staged": "implementation/src/tests/test_v5_runtime.py",
+      "staged_sha256": "f890fa6a086b8bb78f8a1c7cdf823125e82a5b06d727a06883ddb68ed005c954",
+      "destination": "implementation/src/tests/test_v5_runtime.py",
+      "adaptation": "resolve the frozen acceptance file through the reviewed contract repository-relative path"
+    }
+  ],
+  "required_gates": [
+    "source and staged hashes match this manifest",
+    "runtime imports from the destination-shaped source directory",
+    "reviewed contract and closed-interface digests remain exact",
+    "staged V5 test discovery passes 72 tests",
+    "repository implementation regressions pass 98 tests before promotion",
+    "stable discovery passes 170 tests after promotion",
+    "CLI validate and transition checks pass from the stable path",
+    "no protocol or repository-facing guidance surface changes"
+  ]
+}

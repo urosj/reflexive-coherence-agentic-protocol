@@ -1,0 +1,131 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "codex",
+    "date": "2026-08-15",
+    "status": "in-use",
+    "scope": "V5 Executable Implementation Candidate"
+  },
+  "depends_on": [
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Build and validate a basin-local executable V5 record validator and transition guard against the frozen accepted V3 specification.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 13,
+  "counts": {
+    "iterations": 13,
+    "proposals": 1,
+    "implementations": 5,
+    "validations": 31,
+    "interpretations": 11
+  },
+  "active_identities": [
+    "codex"
+  ],
+  "resolved_concerns": [
+    "accepted V3 closed values and compatibility maps are source-locked in machine-readable form",
+    "wrong-type enum inputs diagnose instead of raising or coercing",
+    "invalid transitions preserve raw input and the last valid authoritative record",
+    "ask_one consumption and unanswered-question repeat protection pass a live CLI check",
+    "the accepted V3 source is sufficient for the bounded kernel when receiver_refused_or_incomplete remains an explicit caller-asserted event and silence alone never releases preservation",
+    "five independent lenses reproduced bounded implementation gaps without finding a need to redesign the V5 protocol identity",
+    "Qingxu independently confirmed the structural core and renewed-question gap; full-contract reconciliation corrected its fixed redirect and closed-only reopening conclusions",
+    "successor V2 closes the consolidated predecessor repairs through state-aware dispatch, handoff and question continuity, reviewed-contract provenance, strict JSON, visible claim boundaries, traceability, and 50 passing tests",
+    "the frozen first candidate remains byte-identical while the successor is separately recoverable",
+    "five targeted successor V2 lenses agree that accepted V3 remains a sufficient oracle and no specification reopen is required",
+    "successor V2 closes all direct predecessor counterexamples but targeted adjacent probes bound the remaining work to lifecycle ingress, phase-consistent evidence, truthful state advancement, development claims, full contract shape, traceability, and negative coverage",
+    "the 22-requirement candidate V3 acceptance oracle was frozen before implementation and prevents a reviewer from silently widening the blocking target",
+    "candidate V3 passes 8 acceptance checks, 66 candidate tests, and 98 repository implementation regressions while preserving accepted V3 and both executable predecessors",
+    "all five independent candidate V3 lenses accept the protocol specification and closure oracle without reopen and reduce remaining implementation work to authority disposition, accepted-history egress, nested contract shape, and structural requirement trace",
+    "candidate V4 closes the four frozen repair clusters locally with static handoff authority, accepted-history exit continuity, exact nested contract validation, and structural trace resolution",
+    "candidate V4 passes 8 acceptance checks, 70 candidate tests, and 98 repository regressions while keeping fixtures, live checks, accepted V3, the oracle, and all executable predecessors unchanged",
+    "five independent candidate V4 lenses keep accepted V3 and the 22-requirement oracle closed; four admitted counterexample clusters remain candidate-local",
+    "candidate V4 residuals are bounded to receiver-label equality, later-handoff history retirement, exact development-interface values, and collected-test trace evidence",
+    "candidate V5 closes R5-R8 locally with same-record receiver equality, phase-safe later handoff, exact consumed-interface identity, and collected-test trace evidence",
+    "all five independent candidate V5 lenses accept the exact frozen executable object against accepted V3 and the unchanged 22-requirement oracle",
+    "candidate V5 passes 8 acceptance checks, 72 candidate tests, and 98 repository regressions plus independent exhaustive mutation and lifecycle probes"
+  ],
+  "active_tension_basins": [
+    "mechanical-enforcement-without-judgment-automation",
+    "rejection-without-state-advance",
+    "candidate-local-before-promotion",
+    "state-aware-release-and-authority-continuity",
+    "reviewed-contract-provenance-and-claim-language",
+    "protected-lifecycle-ingress-and-phase-evidence",
+    "truthful-state-advance-and-development-mode-claims",
+    "complete-contract-shape-and-requirement-trace"
+  ],
+  "directional_summary": {
+    "most_recent_validated_direction": "Five independent targeted lenses unanimously accept frozen candidate V5. R5-R8 close under exact predecessor, adjacent, route-variant, CLI, exhaustive mutation, authorization, and trace-evidence probes; accepted V3 and the oracle remain sufficient.",
+    "stopping_reason": "The basin-local executable candidate is independently accepted. Installation, public availability, protocol derivation, and deployment remain separate unauthorized moves.",
+    "next_move_if_reopened": "Prepare a separate atomic integration candidate for the accepted V5 executable object under implementation/specifications and implementation/src, validate destination imports and repository discovery, then reconsider repository-facing status; derive protocols/v5 separately from the full V5 experiment."
+  },
+  "simple_reasoning_entries": [
+    "Automate only closed fields, compatibility, action consumption, and event postconditions; leave open placement judgment to the runner.",
+    "Treat rejected input as evidence outside the conforming record and retain the prior authoritative record.",
+    "Keep candidate files under the implementation basin until independent acceptance and a separate promotion decision.",
+    "Treat receiver_refused_or_incomplete as a caller-asserted named event; never infer it from time or silence.",
+    "Enforce declared receiver-label continuity without claiming to authenticate the real receiver or its authority.",
+    "Do not infer a universal redirect destination from one boundary example or restrict explicit reopening to closed when V3 also names it as a preservation release.",
+    "Authorize events from the full authoritative state before dispatch; action compatibility alone cannot protect closure, handoff, or escalation.",
+    "Expose contract/postcondition acceptance and caller-asserted event truth as separate machine claims.",
+    "Protect both sides of a transition: prior-state authorization does not prevent a weaker event from manufacturing a stronger candidate lifecycle stage.",
+    "Treat reviewed conformance verification and digest equality as distinct facts, especially in explicit development mode.",
+    "Preserve candidate lineage: repair successor V2 into candidate-v3 without mutating either frozen predecessor.",
+    "Freeze the acceptance target before implementation so a later counterexample must cite an existing requirement, regression, or exact specification contradiction.",
+    "Treat one reproducible requirement-mapped counterexample as blocking even without majority agreement; five-lens validation is not a vote.",
+    "A further implementation-candidate revision of accepted protocol V3 is not a protocol specification V4.",
+    "Static record admission must preserve lifecycle invariants that transition producers establish, because persisted or caller-supplied records can re-enter directly.",
+    "Resolve requirement evidence through exact source anchors and structural code or contract relations, not coincidental token presence.",
+    "A positive role report does not overrule a reproducible counterexample admitted by a frozen requirement; reconcile differences by probe coverage rather than vote count.",
+    "Development mode may vary reviewed identity and experimental metadata, but it cannot redefine the closed interface consumed by the runtime.",
+    "A later named handoff may retire obsolete acceptance evidence only at the explicit handoff_offered boundary; weaker events preserve history.",
+    "Requirement-trace test evidence resolves to collected tests, not arbitrary helpers or lifecycle attributes.",
+    "Independent basin-local acceptance authorizes a separate integration decision; it does not silently install code or change public status."
+  ],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-executable-runtime-candidate-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-management-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-participation-product-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-qingxu.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-research-methodologist.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-local-gate-codex.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-management-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-participation-product-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v3-targeted-research-methodologist.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-local-gate-codex.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-management-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-participation-product-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v4-targeted-research-methodologist.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-local-gate-codex.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-management-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-participation-product-steward.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-executable-runtime-candidate-v5-targeted-research-methodologist.md",
+      "artifact-space/validation-v5-executable-runtime-local-gate-codex.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-local-gate-codex.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-entry-and-returnability-designer.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-management-steward.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-participation-product-steward.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-protocol-systems-engineer.md",
+      "artifact-space/validation-v5-executable-runtime-successor-v2-targeted-research-methodologist.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "candidate-v5-independently-accepted-basin-local-integration-decision-separate"
+  }
+}

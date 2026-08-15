@@ -1,0 +1,511 @@
+{
+  "contract_id": "v5-executable-runtime-39927d6-v3",
+  "contract_version": "0.3.0-candidate",
+  "result_contract": {
+    "transition_acceptance_field": "contract_accepted",
+    "event_assertion_verified": false,
+    "conformance_mode_requires_reviewed_contract": true,
+    "development_mode_verified": false,
+    "digest_match_field": "digest_matches_reviewed"
+  },
+  "source": {
+    "status": "accepted-v3-specification",
+    "commit": "39927d6",
+    "base_path": "experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/specification-candidate-v3/protocols/v5",
+    "sha256": {
+      "README.md": "d80400e8bd07d346f07583ca426ebc1e8a4a08f891fe14c1bdea5b6e6dd0b9a3",
+      "boundary-examples.md": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548",
+      "promotion-evidence.md": "471ac133eada068cc1fc66cd2eb1a564cc8259d16167a0d90e051a6098a0c26c",
+      "protocol-fingerprint.json": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e",
+      "record-floor.md": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250",
+      "route-action-table.md": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5",
+      "runner-card.md": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557"
+    }
+  },
+  "acceptance_source": {
+    "contract_id": "v5-executable-candidate-v3-acceptance-39927d6-v1",
+    "path": "implementation/basins/2026-08-15-V5ExecutableImplementationCandidate/acceptance-contract-v1/candidate-v3-acceptance.json",
+    "sha256": "35619c79680973560066c73e801c2b497eaf8bcb2d24a766e867dfe0c8990f74"
+  },
+  "required_fields": [
+    "mode",
+    "claim_ceiling",
+    "state_summary",
+    "execution_route",
+    "next_allowed_action",
+    "action_owner"
+  ],
+  "triggered_fields": [
+    "foreground_axis",
+    "route_reason",
+    "human_content",
+    "agent_scaffold",
+    "source_pointer",
+    "pressure_signal",
+    "authority_or_sponsor",
+    "participants_or_affected_parties",
+    "owner_or_steward",
+    "dissent_or_minority_position",
+    "deadline_or_timebox",
+    "cost_bearer",
+    "stop_or_redirect_rights",
+    "handoff_constraint",
+    "handoff_offered_to",
+    "handoff_accepted_by",
+    "source_authority",
+    "escalation_decision_source",
+    "redirected_from",
+    "redirected_to",
+    "refused_content",
+    "missing_content",
+    "closed_by",
+    "closure_boundary",
+    "field",
+    "user_position",
+    "condition_aim",
+    "current_support",
+    "missing_condition",
+    "support_debt",
+    "naturalization_debt",
+    "next_cultivation_move",
+    "renewed_attunement_question"
+  ],
+  "routes": [
+    "v5_quick_guidance",
+    "v5_arc_framing",
+    "v5_rcd_placement",
+    "v5_two_axis_calibration",
+    "v4_elegant_continuation",
+    "v3_full_basin",
+    "handoff_only",
+    "parked",
+    "escalation_review",
+    "closed"
+  ],
+  "actions": [
+    "ask_one",
+    "continue_light",
+    "preserve_only",
+    "handoff_only",
+    "enter_execution",
+    "escalate",
+    "closed"
+  ],
+  "owners": [
+    "runner_will_act",
+    "waiting_for_human_content",
+    "human_choice_needed",
+    "session_close_or_record"
+  ],
+  "foreground_axes": [
+    "quick_contact",
+    "becoming",
+    "development",
+    "two_axis",
+    "coherence_maintenance"
+  ],
+  "route_action_compatibility": {
+    "v5_quick_guidance": ["ask_one", "continue_light", "preserve_only"],
+    "v5_arc_framing": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_rcd_placement": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v5_two_axis_calibration": ["ask_one", "continue_light", "preserve_only", "escalate"],
+    "v4_elegant_continuation": ["enter_execution", "handoff_only", "preserve_only"],
+    "v3_full_basin": ["enter_execution", "handoff_only", "preserve_only"],
+    "handoff_only": ["handoff_only", "preserve_only"],
+    "parked": ["preserve_only"],
+    "escalation_review": ["escalate", "preserve_only"],
+    "closed": ["closed"]
+  },
+  "action_owner_compatibility": {
+    "ask_one": ["runner_will_act"],
+    "continue_light": ["runner_will_act"],
+    "preserve_only": ["waiting_for_human_content", "human_choice_needed", "session_close_or_record"],
+    "handoff_only": ["runner_will_act"],
+    "enter_execution": ["runner_will_act"],
+    "escalate": ["runner_will_act"],
+    "closed": ["session_close_or_record"]
+  },
+  "events": [
+    "question_asked",
+    "human_response",
+    "light_step_completed",
+    "handoff_offered",
+    "receiver_accepted",
+    "receiver_refused_or_incomplete",
+    "execution_started",
+    "escalation_started",
+    "escalation_resolved",
+    "preserved_state_changed",
+    "explicit_reopen",
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "priority_events": [
+    "redirected",
+    "hidden_context_detected",
+    "pressure_detected",
+    "user_closed"
+  ],
+  "action_events": {
+    "ask_one": ["question_asked"],
+    "continue_light": ["light_step_completed"],
+    "preserve_only": [
+      "human_response",
+      "receiver_accepted",
+      "receiver_refused_or_incomplete",
+      "escalation_resolved",
+      "preserved_state_changed",
+      "explicit_reopen"
+    ],
+    "handoff_only": ["handoff_offered"],
+    "enter_execution": ["execution_started"],
+    "escalate": ["escalation_started"],
+    "closed": ["explicit_reopen"]
+  },
+  "source_state_event_matrix": {
+    "closed": ["explicit_reopen"],
+    "ordinary_preserve": [
+      "human_response",
+      "preserved_state_changed",
+      "explicit_reopen",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ],
+    "pending_handoff": [
+      "receiver_accepted",
+      "receiver_refused_or_incomplete",
+      "preserved_state_changed",
+      "redirected",
+      "user_closed"
+    ],
+    "pending_escalation": [
+      "escalation_resolved",
+      "preserved_state_changed",
+      "user_closed"
+    ],
+    "ask_ready": [
+      "question_asked",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ],
+    "light_ready": [
+      "light_step_completed",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ],
+    "handoff_ready": [
+      "handoff_offered",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ],
+    "execution_ready": [
+      "execution_started",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ],
+    "escalation_ready": [
+      "escalation_started",
+      "redirected",
+      "hidden_context_detected",
+      "pressure_detected",
+      "user_closed"
+    ]
+  },
+  "transition_rules": {
+    "question_asked": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "ask_one",
+      "postcondition": "same route; preserve_only; waiting_for_human_content"
+    },
+    "human_response": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "preserve_only",
+      "postcondition": "fresh changed conforming record after precedence re-evaluation; renewed ask_one changes state_summary; candidate cannot manufacture protected pending or accepted lifecycle state",
+      "excludes": "pending handoff and pending escalation, which require their specific release events"
+    },
+    "light_step_completed": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "continue_light",
+      "postcondition": "fresh conforming record after one bounded step"
+    },
+    "handoff_offered": {
+      "source": "runner-card.md#action-owner-before-waiting-or-handoff",
+      "previous_action": "handoff_only",
+      "postcondition": "same route; preserve_only; waiting_for_human_content or human_choice_needed; offered receiver and source authority retained"
+    },
+    "receiver_accepted": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_state": "pending_handoff",
+      "postcondition": "declared accepter label and any retained offered label equal the pending offer; V3/V4 enters execution or generic source closes; source authority disposition changes; only this event may introduce acceptance evidence"
+    },
+    "receiver_refused_or_incomplete": {
+      "source": "boundary-examples.md#refused-or-incomplete-handoff",
+      "previous_state": "pending_handoff",
+      "postcondition": "parked; preserve_only; human_choice_needed; offered receiver and source authority retained; acceptance evidence absent",
+      "assertion_boundary": "explicit caller assertion; silence or elapsed time alone does not fire this event"
+    },
+    "execution_started": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "enter_execution",
+      "postcondition": "terminal V5 result; no candidate V5 record; source becomes historical"
+    },
+    "escalation_started": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "escalate",
+      "postcondition": "escalation_review; preserve_only; human content or choice owner"
+    },
+    "escalation_resolved": {
+      "source": "route-action-table.md#no-downgrade-rules",
+      "previous_state": "pending_escalation",
+      "postcondition": "decision source recorded; resulting route leaves escalation_review"
+    },
+    "preserved_state_changed": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_action": "preserve_only",
+      "postcondition": "same route and action; changed record; protected-state evidence and human waiting owner constraints retained; no protected lifecycle ingress from an ordinary source"
+    },
+    "explicit_reopen": {
+      "source": "route-action-table.md#event-and-postcondition-rules",
+      "previous_state": "closed or ordinary preserve_only",
+      "postcondition": "fresh non-closed conforming record after precedence re-evaluation"
+    },
+    "redirected": {
+      "source": "boundary-examples.md#redirect",
+      "previous_state": "non-closed; pending escalation excluded",
+      "postcondition": "fresh conforming record with redirected_from and redirected_to; destination remains runner judgment"
+    },
+    "hidden_context_detected": {
+      "source": "boundary-examples.md#hidden-context-block",
+      "previous_state": "non-closed and not protected pending handoff/escalation",
+      "postcondition": "changed record; parked; preserve_only; waiting_for_human_content"
+    },
+    "pressure_detected": {
+      "source": "route-action-table.md#route-precedence",
+      "previous_state": "non-closed and not protected pending handoff/escalation",
+      "postcondition": "changed record; escalation_review; escalate; runner_will_act"
+    },
+    "user_closed": {
+      "source": "route-action-table.md#route-precedence",
+      "previous_state": "any non-closed V5 state",
+      "postcondition": "closed; closed; session_close_or_record"
+    }
+  },
+  "requirement_trace": [
+    {
+      "id": "TRACE-A-RECORD-FLOOR",
+      "acceptance_requirement": "A-RECORD-FLOOR",
+      "sources": ["record-floor.md#global-floor", "route-action-table.md#route-and-action-compatibility", "route-action-table.md#action-owner-compatibility"],
+      "runtime_rules": ["validate_record", "_check_enum"],
+      "positive_tests": ["test_all_27_accepted_example_records_conform", "test_every_declared_route_action_pair_conforms"],
+      "negative_tests": ["test_every_declared_and_absent_compatibility_pair", "test_each_global_field_rejects_missing_empty_and_wrong_type"]
+    },
+    {
+      "id": "TRACE-A-SOURCE-STATE-AUTHORIZATION",
+      "acceptance_requirement": "A-SOURCE-STATE-AUTHORIZATION",
+      "sources": ["record-floor.md#timing-rule", "route-action-table.md#event-and-postcondition-rules", "route-action-table.md#no-downgrade-rules"],
+      "runtime_rules": ["_authorized_events", "source_state_event_matrix"],
+      "positive_tests": ["test_source_state_event_matrix_is_complete_and_exhaustive"],
+      "negative_tests": ["test_closed_state_rejects_every_non_reopen_event", "test_pending_handoff_event_matrix", "test_pending_escalation_event_matrix"]
+    },
+    {
+      "id": "TRACE-A-CANDIDATE-HANDOFF-INGRESS",
+      "acceptance_requirement": "A-CANDIDATE-HANDOFF-INGRESS",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "boundary-examples.md#v3-execution-exit-with-receiver-acceptance"],
+      "runtime_rules": ["_check_candidate_lifecycle_ingress", "_is_pending_handoff"],
+      "positive_tests": ["test_handoff_offer_waits_before_receiver_acceptance", "test_nonpending_handoff_ready_may_name_receiver"],
+      "negative_tests": ["test_candidate_side_pending_handoff_ingress_matrix"]
+    },
+    {
+      "id": "TRACE-A-CANDIDATE-ESCALATION-INGRESS",
+      "acceptance_requirement": "A-CANDIDATE-ESCALATION-INGRESS",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "boundary-examples.md#escalation-release"],
+      "runtime_rules": ["_check_candidate_lifecycle_ingress", "_is_pending_escalation"],
+      "positive_tests": ["test_escalation_is_consumed_and_requires_a_named_release_source"],
+      "negative_tests": ["test_candidate_side_pending_escalation_ingress_matrix"]
+    },
+    {
+      "id": "TRACE-A-PENDING-OWNER-INVARIANT",
+      "acceptance_requirement": "A-PENDING-OWNER-INVARIANT",
+      "sources": ["route-action-table.md#action-owner-compatibility", "boundary-examples.md#v3-execution-exit-with-receiver-acceptance", "boundary-examples.md#escalation-release"],
+      "runtime_rules": ["_check_record_lifecycle_shape", "_check_candidate_lifecycle_ingress"],
+      "positive_tests": ["test_handoff_offer_accepts_both_waiting_owners"],
+      "negative_tests": ["test_pending_state_owner_invariants"]
+    },
+    {
+      "id": "TRACE-A-HANDOFF-PHASE-EVIDENCE",
+      "acceptance_requirement": "A-HANDOFF-PHASE-EVIDENCE",
+      "sources": ["route-action-table.md#no-downgrade-rules", "boundary-examples.md#generic-handoff-completion", "boundary-examples.md#refused-or-incomplete-handoff"],
+      "runtime_rules": ["_check_record_lifecycle_shape", "_check_receiver_accepted", "_check_receiver_refused"],
+      "positive_tests": ["test_receiver_label_continuity"],
+      "negative_tests": ["test_handoff_phase_evidence_invariants"]
+    },
+    {
+      "id": "TRACE-A-AUTHORITY-DISPOSITION",
+      "acceptance_requirement": "A-AUTHORITY-DISPOSITION",
+      "sources": ["boundary-examples.md#v3-execution-exit-with-receiver-acceptance", "boundary-examples.md#generic-handoff-completion", "boundary-examples.md#refused-or-incomplete-handoff"],
+      "runtime_rules": ["_check_receiver_accepted", "_check_receiver_refused", "_require_handoff_continuity"],
+      "positive_tests": ["test_handoff_offer_waits_before_receiver_acceptance", "test_refused_handoff_parks_and_preserves_source_authority"],
+      "negative_tests": ["test_receiver_acceptance_requires_changed_authority_disposition"]
+    },
+    {
+      "id": "TRACE-A-QUESTION-CONSUMPTION",
+      "acceptance_requirement": "A-QUESTION-CONSUMPTION",
+      "sources": ["record-floor.md#timing-rule", "boundary-examples.md#question-response-and-repeat-protection"],
+      "runtime_rules": ["_check_action_event", "missing_new_question_reason"],
+      "positive_tests": ["test_question_is_consumed_into_waiting_state", "test_human_response_requires_new_reason_for_ask_one"],
+      "negative_tests": ["test_unanswered_question_cannot_repeat_and_authority_does_not_advance"]
+    },
+    {
+      "id": "TRACE-A-LIGHT-STEP-CONSUMPTION",
+      "acceptance_requirement": "A-LIGHT-STEP-CONSUMPTION",
+      "sources": ["route-action-table.md#event-and-postcondition-rules"],
+      "runtime_rules": ["_check_action_event", "light_step_completed"],
+      "positive_tests": ["test_continue_light_consumes_exactly_one_event"],
+      "negative_tests": ["test_every_accepted_nonterminal_transition_requires_changed_record"]
+    },
+    {
+      "id": "TRACE-A-HANDOFF-POSTCONDITIONS",
+      "acceptance_requirement": "A-HANDOFF-POSTCONDITIONS",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "boundary-examples.md#generic-handoff-completion", "boundary-examples.md#refused-or-incomplete-handoff"],
+      "runtime_rules": ["_check_action_event", "_check_receiver_accepted", "_check_receiver_refused"],
+      "positive_tests": ["test_generic_handoff_acceptance_closes_source", "test_refused_handoff_parks_and_preserves_source_authority"],
+      "negative_tests": ["test_handoff_phase_evidence_invariants", "test_handoff_lifecycle_requires_authority_evidence"]
+    },
+    {
+      "id": "TRACE-A-ESCALATION-POSTCONDITIONS",
+      "acceptance_requirement": "A-ESCALATION-POSTCONDITIONS",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "boundary-examples.md#escalation-release"],
+      "runtime_rules": ["_check_action_event", "escalation_started", "escalation_resolved"],
+      "positive_tests": ["test_escalation_is_consumed_and_requires_a_named_release_source"],
+      "negative_tests": ["test_escalation_resolved_from_non_escalation_state_is_rejected"]
+    },
+    {
+      "id": "TRACE-A-PRESERVATION-CHANGE",
+      "acceptance_requirement": "A-PRESERVATION-CHANGE",
+      "sources": ["route-action-table.md#event-and-postcondition-rules"],
+      "runtime_rules": ["_check_action_event", "_require_handoff_continuity"],
+      "positive_tests": ["test_preserve_only_rerecord_requires_a_changed_record"],
+      "negative_tests": ["test_pending_state_owner_invariants", "test_every_accepted_nonterminal_transition_requires_changed_record"]
+    },
+    {
+      "id": "TRACE-A-CLOSURE-REOPEN-REDIRECT",
+      "acceptance_requirement": "A-CLOSURE-REOPEN-REDIRECT",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "boundary-examples.md#explicit-reopening", "boundary-examples.md#redirect"],
+      "runtime_rules": ["_authorized_events", "_check_priority_event", "explicit_reopen"],
+      "positive_tests": ["test_explicit_reopen_releases_closed_and_ordinary_preserve_only", "test_redirect_requires_both_evidence_fields"],
+      "negative_tests": ["test_closed_state_rejects_every_non_reopen_event"]
+    },
+    {
+      "id": "TRACE-A-PRIORITY-POSTCONDITIONS",
+      "acceptance_requirement": "A-PRIORITY-POSTCONDITIONS",
+      "sources": ["route-action-table.md#route-precedence", "boundary-examples.md#hidden-context-block"],
+      "runtime_rules": ["_check_priority_event", "unchanged_transition_record"],
+      "positive_tests": ["test_priority_events_override_forward_action_with_exact_postconditions"],
+      "negative_tests": ["test_exact_repeat_priority_events_reject_without_advance", "test_invalid_priority_postcondition_preserves_last_valid_record"]
+    },
+    {
+      "id": "TRACE-A-EXECUTION-TERMINAL",
+      "acceptance_requirement": "A-EXECUTION-TERMINAL",
+      "sources": ["record-floor.md#timing-rule", "route-action-table.md#event-and-postcondition-rules"],
+      "runtime_rules": ["_execution_started"],
+      "positive_tests": ["test_enter_execution_is_terminal_and_rejects_more_v5_content"],
+      "negative_tests": ["test_execution_started_from_non_execution_route_is_rejected"]
+    },
+    {
+      "id": "TRACE-A-NO-IDEMPOTENT-ADVANCE",
+      "acceptance_requirement": "A-NO-IDEMPOTENT-ADVANCE",
+      "sources": ["route-action-table.md#event-and-postcondition-rules", "v5-executable-runtime.md#state-advance-contract"],
+      "runtime_rules": ["transition", "unchanged_transition_record"],
+      "positive_tests": ["test_transition_result_names_contract_acceptance_and_claim_boundary"],
+      "negative_tests": ["test_every_accepted_nonterminal_transition_requires_changed_record", "test_exact_repeat_priority_events_reject_without_advance"]
+    },
+    {
+      "id": "TRACE-A-REJECTION-AUTHORITY",
+      "acceptance_requirement": "A-REJECTION-AUTHORITY",
+      "sources": ["route-action-table.md#rejection-behavior"],
+      "runtime_rules": ["_reject_transition", "TransitionResult"],
+      "positive_tests": ["test_invalid_candidate_preserves_raw_input_and_authoritative_record"],
+      "negative_tests": ["test_universal_rejection_authority_matrix"]
+    },
+    {
+      "id": "TRACE-A-STRICT-JSON",
+      "acceptance_requirement": "A-STRICT-JSON",
+      "sources": ["v5-executable-runtime.md#cli"],
+      "runtime_rules": ["_strict_json_loads", "_emit_json"],
+      "positive_tests": ["test_cli_validate_and_transition_emit_machine_readable_results"],
+      "negative_tests": ["test_cli_rejects_non_finite_json"]
+    },
+    {
+      "id": "TRACE-A-RESULT-CLAIMS",
+      "acceptance_requirement": "A-RESULT-CLAIMS",
+      "sources": ["v5-executable-runtime.md#reviewed-contract-identity", "v5-executable-runtime.md#public-library-operations"],
+      "runtime_rules": ["ContractIdentity", "TransitionResult.to_dict", "V5Runtime.__init__"],
+      "positive_tests": ["test_transition_result_names_contract_acceptance_and_claim_boundary"],
+      "negative_tests": ["test_contract_identity_modes_separate_verification_and_digest_match"]
+    },
+    {
+      "id": "TRACE-A-CONTRACT-SHAPE",
+      "acceptance_requirement": "A-CONTRACT-SHAPE",
+      "sources": ["v5-executable-runtime.md#machine-contract-shape"],
+      "runtime_rules": ["_validate_contract_shape"],
+      "positive_tests": ["test_contract_shape_accepts_reviewed_contract"],
+      "negative_tests": ["test_contract_shape_mutation_matrix"]
+    },
+    {
+      "id": "TRACE-A-REQUIREMENT-TRACE",
+      "acceptance_requirement": "A-REQUIREMENT-TRACE",
+      "sources": ["v5-executable-runtime.md#requirement-trace"],
+      "runtime_rules": ["_validate_contract_shape", "requirement_trace"],
+      "positive_tests": ["test_requirement_trace_resolves_sources_runtime_rules_and_tests"],
+      "negative_tests": ["test_contract_shape_mutation_matrix"]
+    },
+    {
+      "id": "TRACE-A-JUDGMENT-BOUNDARY",
+      "acceptance_requirement": "A-JUDGMENT-BOUNDARY",
+      "sources": ["record-floor.md#global-floor", "v5-executable-runtime.md#judgment-boundary-and-non-goals"],
+      "runtime_rules": ["judgment_boundary", "event_assertion_verified"],
+      "positive_tests": ["test_judgment_boundary_is_explicit"],
+      "negative_tests": ["test_transition_result_names_contract_acceptance_and_claim_boundary"]
+    }
+  ],
+  "judgment_boundary": {
+    "mechanically_checked": [
+      "field presence, type, and non-empty constraints",
+      "closed enum membership",
+      "route/action and action/owner compatibility",
+      "declared action consumption and event postconditions",
+      "ordered source-state event authorization",
+      "candidate-side protected lifecycle ingress and phase evidence",
+      "protected pending owner continuity",
+      "changed asserted authority disposition on acceptance",
+      "truthful non-idempotent state advancement",
+      "last-valid-record preservation on rejection",
+      "declared receiver-label continuity across records",
+      "reviewed conformance versus digest-match identity",
+      "complete contract shape and requirement trace"
+    ],
+    "runner_decides": [
+      "whether pressure is live",
+      "whether enough direction is supplied",
+      "whether work is already shaped",
+      "which route best fits open content",
+      "whether a preserved-state change is meaningful",
+      "whether evidence or authority is adequate",
+      "whether a named event actually occurred",
+      "whether a redirect semantically narrows or otherwise correctly changes the task",
+      "whether a receiver label identifies a genuine authorized receiver"
+    ]
+  }
+}
