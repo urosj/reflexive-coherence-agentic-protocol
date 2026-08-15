@@ -4,8 +4,7 @@ This directory is the installed V5 experimental protocol pocket for placement,
 routing, and cultivation before execution. It is not the default protocol, not
 a mature safety proof, and not a replacement for V3 or V4-elegant.
 
-**Protocol status:** installed experimental pocket; repository selector
-activation pending
+**Protocol status:** installed and selectable experimental pocket; not default
 **Specification source:** accepted seven-file candidate V3 after the complete
 five-lens repair and closure chain
 **Claim ceiling:** lightweight placement/routing/cultivation guidance for
@@ -15,6 +14,16 @@ installed under `../../implementation/`; it is not an autonomous router,
 event authenticator, safety oracle, or semantic judgment engine
 **Not:** default recommendation, final safety proof, public-evidence machinery,
 or replacement for `v3` or `v4-elegant`
+
+## Status domains
+
+| Domain | Current state |
+| --- | --- |
+| Implemented | The optional bounded conformance runtime exists under `../../implementation/`. |
+| Installed | This authorized seven-file pocket exists at `protocols/v5/`. |
+| Selectable | The repository selector may route genuinely unresolved placement work here. |
+| Default | No. Clear execution work should go directly to V3 or V4-elegant. |
+| Mature | No. Mature safety, generalized usability, autonomous routing, and independent uptake remain unestablished. |
 
 ## What V5 Is
 
@@ -45,6 +54,11 @@ The bounded implementation at
 `../../implementation/specifications/v5-executable-runtime.md` assists with
 closed values and transitions. It does not settle those judgment predicates
 and is not required for human or agent use of this protocol pocket.
+
+`next_allowed_action` is a continuation guard: it preserves the smallest
+currently supported continuation state. It is not a permission engine and
+does not by itself authorize an external action, repository write, ownership
+transfer, or maintainer decision.
 
 ## Entry Order
 
@@ -85,6 +99,12 @@ What should we keep in view, and what needs to move next?
 
 If the human already supplied enough direction, do not ask the opening
 question. Summarize the visible state and route lightly.
+
+Ordinary pressure can remain compatible with light continuation. Use the named
+`pressure_detected` event only when pressure crosses the route-precedence
+boundary by threatening refusal or redirect rights, social safety, or claim
+integrity. The event records that judgment; the runtime does not authenticate
+it.
 
 ## Plain Options
 
@@ -175,6 +195,39 @@ It cannot support:
 - public-evidence readiness;
 - replacement claims over Arc, RCD, `v3`, or `v4-elegant`.
 
+## Scaffold and capacity provenance
+
+Scaffolded success may show real supported capacity. Record it as:
+
+```text
+real supported capacity
++ visible facilitation dependency
++ open naturalization question
+```
+
+Do not dismiss a capacity merely because support is present, and do not call it
+native merely because a supported run succeeds. Use `agent_scaffold`,
+`support_debt`, and `naturalization_debt` only when those distinctions are
+actually live.
+
+## Action authority
+
+V5 may recommend or preserve a next move without owning the consequential
+change:
+
+- the human or steward owns consent, refusal, redirect, and closure unless a
+  narrower local authority is explicitly recorded;
+- the runner may ask, summarize, prepare a handoff, or begin same-runner
+  execution only where the current action and owner fields support it;
+- a receiver owns a handoff only after explicit acceptance;
+- a repository maintainer retains stable-write and admission authority;
+- an external system acts only under its own authorization boundary;
+- escalation begins review but does not decide the outcome or automatically
+  enter V3.
+
+Rejection preserves the prior authority state. A protocol record cannot grant
+an actor authority the actor did not otherwise have.
+
 ## Executable Support Boundary
 
 The optional installed implementation provides:
@@ -192,7 +245,7 @@ or replace human/agent interpretation. See
 
 ## Selector Boundary
 
-Target stable selector wording:
+Stable selector wording:
 
 ```text
 Use v5 when the next task is not yet execution, but placement: start light,
@@ -213,3 +266,15 @@ Operational separation:
 
 Do not state that new work should normally start in V5. If the next execution
 path is already clear, skip V5 and choose V3 or V4-elegant directly.
+
+V5 may also conclude with `continue_light`, `preserve_only`, `handoff_only`, or
+`closed` without entering either execution pocket.
+
+## Temporary de-selection
+
+If post-install use exposes a blocker in identity, boundary behavior,
+authority, or claim calibration, the root selector may temporarily de-select
+V5. Keep this installed pocket and its evidence history intact, open a bounded
+repair basin, revalidate the affected gates, and re-list V5 only through a new
+synchronized selector decision. De-selection changes current selectability,
+not the historical fact of installation.

@@ -4,7 +4,7 @@
     "file": "basin-fingerprint.json",
     "agent": "Qingxu",
     "date": "2026-07-02",
-    "status": "in-use",
+    "status": "completed-validation",
     "scope": "RCD Protocol V5 Scoping"
   },
   "depends_on": [
@@ -137,13 +137,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 50,
+  "iterations_run": 51,
   "counts": {
-    "iterations": 50,
+    "iterations": 51,
     "proposals": 8,
     "implementations": 3,
     "validations": 49,
-    "interpretations": 26
+    "interpretations": 27
   },
   "active_identities": [
     "Qingxu",
@@ -212,48 +212,15 @@
     "Root scoping records that public wording review accepts the candidate selector wording and README claim ceiling after small repair.",
     "Root scoping records that selector-entry approval accepts the experiment-local replay path from repaired selector wording to runner card to one bounded first move.",
     "Root scoping records that maintenance/drift ownership and another live session are no longer pre-implementation blockers by maintainer/steward decision.",
-    "Root scoping records that V5PromotionReadiness now surfaces ready_for_protocols_v5_implementation after repaired seven-role validation of the implementation-authorization packet."
+    "Root scoping records that V5PromotionReadiness now surfaces ready_for_protocols_v5_implementation after repaired seven-role validation of the implementation-authorization packet.",
+    "The authorized continuation completed through accepted specification, five-lens executable implementation, stable protocol installation, and synchronized selectable-experimental repository activation.",
+    "The original V5 scoping objective is closed at completed-validation; post-install use, independent uptake, maturity evidence, and bounded repairs are separate future work."
   ],
-  "active_tension_basins": [
-    "rcd-v3-vs-v5-fit",
-    "condition-development-axis",
-    "avoid-premature-v5-promotion",
-    "v5-adoption-friction",
-    "guided-human-content-vs-agentic-basin-creation",
-    "conversational-guidance-vs-template-capture",
-    "placement-routing-vs-execution-replacement",
-    "lightweight-runner-contract-vs-protocol-weight",
-    "pressure-rights-vs-fast-completion",
-    "minimal-record-floor-vs-full-schema",
-    "compact-guide-usability-vs-runner-weight",
-    "minimal-protocol-pocket-vs-premature-v5-promotion",
-    "experiment-protocol-packet-vs-premature-promotion",
-    "accepted-experiment-packet-vs-promotion-readiness",
-    "single-identity-hardening-evidence-vs-promotion-readiness",
-    "simulated-guided-session-vs-live-use-evidence",
-    "promotion-readiness-gates-vs-premature-protocol-creation",
-    "comparative-design-fit-vs-promotion-evidence",
-    "candidate-draft-vs-replay-first",
-    "candidate-surface-validation-vs-protocol-creation",
-    "external-witness-requirement-vs-permanent-limbo",
-    "scaffold-as-debt-vs-developmental-bridge",
-    "pressure-calibration-vs-over-escalation",
-    "future-live-session-refinement-vs-preimplementation-blocker",
-    "handoff-label-repair-vs-public-guide-surface",
-    "pasture-artifact-usefulness-vs-domain-validation",
-    "draft-specification-vs-protocol-promotion",
-    "implementation-plan-vs-implementation-authorization",
-    "root-summary-vs-child-internal-topology",
-    "planning-accepted-draft-vs-implementation-authorization",
-    "public-wording-accepted-vs-stable-selector-installation",
-    "selector-entry-approved-vs-stable-selector-installation",
-    "maintenance-observation-not-blocking-vs-future-refinement",
-    "implementation-authorization-vs-protocol-creation"
-  ],
+  "active_tension_basins": [],
   "directional_summary": {
-    "most_recent_validated_direction": "Parent scoping now incorporates ready_for_protocols_v5_implementation surfaced by V5PromotionReadiness after repaired seven-role validation of the exact implementation-authorization packet.",
-    "stopping_reason": "Implementation authorization is accepted, but protocols/v5 has not yet been created; the next move must stay inside the exact packet envelope.",
-    "next_move_if_reopened": "Create protocols/v5 using the exact implementation-authorization packet, or stop and return to V5PromotionReadiness if any packet stop condition fires."
+    "most_recent_validated_direction": "V5 scoping completed through accepted specification, bounded executable support, stable protocols/v5 installation, and synchronized selectable-experimental repository activation.",
+    "stopping_reason": "The original scoping question and its authorized construction line are complete; V5 is installed and selectable, but remains optional, non-default, and not mature.",
+    "next_move_if_reopened": "Open a new post-install evidence or bounded repair basin; reopen this root only if the original V5 derivation or its placement-versus-execution role boundary must be reinterpreted."
   },
   "simple_reasoning_entries": [],
   "validation_state": {
@@ -325,7 +292,9 @@
       "artifact-space/interpretation-v5-live-guided-human-farm-session-scoping-incorporation-codex.md",
       "artifact-space/interpretation-v5-draft-specification-implementation-plan-scoping-incorporation-codex.md",
       "artifact-space/interpretation-v5-draft-specification-plan-review-gate-scoping-incorporation-codex.md",
-      "artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md"
+      "artifact-space/interpretation-v5-implementation-authorization-scoping-incorporation-codex.md",
+      "refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/refinements/2026-08-15-V5ProtocolStablePromotion/refinements/2026-08-15-V5RepositorySurfaceActivation/artifact-space/interpretation-v5-repository-surface-activation-outcome-codex.md",
+      "artifact-space/interpretation-v5-scoping-closure-codex.md"
     ],
     "mixed_validation_links": [
       "artifact-space/validation-v5-lightweight-runner-contract-invariant-math.md",
@@ -400,6 +369,6 @@
       "refinements/2026-07-02-V5CompactRuntimeContractPrototype/artifact-space/interpretation-record-floor-replay-seven-role-synthesis-consensus-steward.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "ready_for_protocols_v5_implementation surfaced through V5PromotionReadiness; protocols/v5 is not created; next move is exact implementation under the authorization packet envelope"
+    "current_acceptance_state": "completed-validation: V5 is implemented, installed, and selectable as an experimental placement layer around V3/V4 execution; post-install use, independent uptake, and maturity evidence remain separate"
   }
 }

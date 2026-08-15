@@ -29,21 +29,23 @@ If you came here to learn or run the protocol:
 1. Read [README.md](README.md) for repository orientation.
 2. Read [protocols/README.md](protocols/README.md), the current protocol
    selector and installed-status authority.
-3. Follow the selector into the pocket that fits:
-   - start with [v3](protocols/v3/README.md) and its
-     [experiment start guide](protocols/v3/experiment-start-guide.md) when you
-     are new to the protocol, the problem is still being shaped, the work is
-     contested or unfamiliar, or you are unsure;
-   - use [v4-elegant](protocols/v4-elegant/README.md) and its
-     [experiment start guide](protocols/v4-elegant/experiment-start-guide.md)
-     directly only when the issue field is already narrow enough to stay
-     coherent while compact and structural upkeep will remain reliable.
+3. Follow the selector's layered entry:
+   - use [v5](protocols/v5/README.md) when the live task is deciding what kind
+     of continuation belongs, how much pressure matters, or the smallest
+     adequate next move;
+   - use [v3](protocols/v3/README.md) and its [experiment start
+     guide](protocols/v3/experiment-start-guide.md) once execution is accepted
+     but needs explicit shaping, validation, auditability, or stronger visible
+     maintenance;
+   - use [v4-elegant](protocols/v4-elegant/README.md) and its [experiment start
+     guide](protocols/v4-elegant/experiment-start-guide.md) when execution is
+     already shaped and narrow enough to stay coherent while compact.
 4. Read [implementation/README.md](implementation/README.md) if the basin needs
    CLI, linter, schema, or visualization support.
 
-If you only want to inspect the compact communication regime, reading
-v4-elegant is a valid short demonstration path. It is not the default execution
-choice for an uncertain first run.
+If the execution route is already clear, skip V5. V5 is not a mandatory front
+door and may also end with light continuation, preservation, handoff, or
+closure rather than sending work into V3 or V4-elegant.
 
 ## Try The CLI
 
@@ -67,19 +69,20 @@ regime by itself.
 For the current reusable protocol:
 
 - [protocols/README.md](protocols/README.md) for the authoritative selector;
+- [protocols/v5/README.md](protocols/v5/README.md) for optional experimental
+  placement/routing/cultivation before execution;
 - [protocols/v3/README.md](protocols/v3/README.md) for explicit shaping and the
-  default under uncertainty;
+  safer execution regime when accepted work remains unfamiliar or contested;
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md) for an
   already-bounded compact continuation or direct compact entry when its
   conditions are satisfied.
 
-For the current extension draft:
+For V5 derivation and historical evidence:
 
 - [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
-  `v5` placement/routing/cultivation pocket draft. It is authorized for a later
-  `protocols/v5` implementation move, but `protocols/v5` is not installed yet.
-  It was bootstrapped through the existing `v3`/`v4-elegant` protocol practice
-  and the Arc/RCD background papers, not through an external method.
+  records the scoping, validation, implementation, and promotion lineage that
+  produced the installed pocket. Historical status statements there remain
+  accurate for their point in the process.
 
 For protocol hardening:
 

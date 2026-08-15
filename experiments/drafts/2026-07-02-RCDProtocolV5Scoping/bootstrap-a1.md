@@ -2,7 +2,7 @@
 
 **Agent:** Qingxu
 **Date:** 2026-07-02
-**Status:** In use
+**Status:** Completed validation
 **Scope:** `experiments/drafts/2026-07-02-RCDProtocolV5Scoping`
 
 ## Purpose
@@ -80,6 +80,18 @@ A successful run should leave:
   skipping, shortcutting, and guided/scaffolded use
 - a boundary that conversational guidance is preferred for human-content mode,
   while templates remain support surfaces rather than the primary interaction
+
+## Closure
+
+The expected outcome was reached through the basin's nested continuation. V5
+was specified, implemented, installed, and activated as an optional
+selectable-experimental placement layer around V3/V4 execution. The terminal
+root interpretation is
+`artifact-space/interpretation-v5-scoping-closure-codex.md`.
+
+Future post-install evidence and bounded repair work should start in new
+basins. Reopen this scoping root only if its original derivation or protocol
+role boundary must be reinterpreted.
 
 ## First likely steps
 

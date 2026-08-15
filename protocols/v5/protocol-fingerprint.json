@@ -3,7 +3,7 @@
     "name": "v5-protocol-fingerprint",
     "file": "protocol-fingerprint.json",
     "date": "2026-08-15",
-    "status": "installed-experimental-selector-pending",
+    "status": "installed-experimental-selectable",
     "scope": "protocols/v5"
   },
   "source_candidate": {
@@ -11,7 +11,7 @@
     "status": "accepted-seven-file-v3-specification",
     "fingerprint_sha256": "cab597af2d6efdaa40119a07deba4c4bab166ca68a62464fa678bc773044436e"
   },
-  "repository_install_state": "installed-experimental-selector-pending",
+  "repository_install_state": "installed-experimental",
   "installation": {
     "status": "installed",
     "scope": "protocols/v5",
@@ -23,16 +23,22 @@
     ]
   },
   "repository_activation": {
-    "status": "pending-separate-synchronized-decision",
-    "unchanged_status_surfaces": [
+    "status": "active-experimental-selectable",
+    "synchronized_status_surfaces": [
       "README.md",
       "QUICK_START.md",
       "FIRST_PASS_GUIDE.md",
       "CONTRIBUTING.md",
       "protocols/README.md",
       "protocols/ProtocolGuide.md",
-      "experiments/README.md"
-    ]
+      "experiments/README.md",
+      "implementation/README.md",
+      "protocols/v5/README.md",
+      "protocols/v5/promotion-evidence.md"
+    ],
+    "default": false,
+    "mature": false,
+    "rollback": "temporarily de-select in protocols/README.md and this fingerprint; preserve protocols/v5 and history; repair, revalidate, and re-list through a synchronized decision"
   },
   "executable_implementation": {
     "status": "installed-bounded-conformance-support",
@@ -51,7 +57,7 @@
     ],
     "judgment_boundary": "Closed values and declared compatibility rules are normative specification; open placement and evidence judgments remain human-or-agent interpretation."
   },
-  "claim_ceiling": "installed experimental V5 protocol pocket with bounded executable support for uncertain pre-execution work; not selector-active, not default, not mature safety proof, and not replacement for v3 or v4-elegant",
+  "claim_ceiling": "installed and selectable experimental V5 placement pocket with bounded executable support for uncertain pre-execution work; not default, not mature safety proof, not autonomous routing, and not replacement for v3 or v4-elegant",
   "entry_order": [
     "README.md",
     "runner-card.md",
@@ -222,7 +228,8 @@
     "not replacement for v3 or v4-elegant"
   ],
   "next_required_evidence": [
-    "synchronized selector and repository-facing activation review",
+    "post-install use evidence",
+    "independent-use evidence",
     "additional live sessions across different work and runner contexts",
     "maintenance ownership and drift checks",
     "new review before any default, mature, replacement, autonomous-routing, or stronger safety claim"

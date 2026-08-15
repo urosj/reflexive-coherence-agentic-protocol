@@ -8,45 +8,35 @@ If you want the core philosophy behind the protocol rather than pocket-selection
 
 ## Short answer
 
-The substantive answers can match across protocols.
+V5 is a placement layer; V3 and V4-elegant are execution regimes.
 
-The important difference is communication regime and safety margin:
+- choose `v5` when deciding the kind of continuation, pressure response,
+  cultivation condition, or smallest next move is itself the live task;
+- choose `v3` when accepted execution needs explicit shaping, validation,
+  auditability, or a larger safety margin;
+- choose `v4-elegant` when execution is already narrow enough to stay compact.
 
-- `v3` is the safer first pass for contested, unfamiliar, or higher-stakes work
-- `v4-elegant` can carry the same answer when the basin is narrow enough to stay compact
-
-Both pockets implement the same deeper movement: orient, observe, classify, probe, withdraw support, naturalize when possible, and integrate. The file shapes are the operational form of that becoming loop.
+V5 is optional, experimental, and not the default. It may end in light
+continuation, preservation, handoff, or closure without entering V3 or V4.
 
 ## Current recommendation
 
-Treat the current repository guidance as a staged path, not as two equal starting options:
+Treat the current guidance as layered rather than as three equal starting
+options:
 
-1. start in `v3`
-2. shape the issue until the basin is bounded enough
-3. move to `v4-elegant` only when compact continuation lowers noise without lowering returnability
-4. default to a nested refinement basin of the original `v3` basin
-5. only use a sibling continuation when the transition guide explicitly says the continuation is no longer best understood as a child of the original basin
+1. If placement is unresolved, use `v5` lightly.
+2. If the execution regime is already clear, skip V5.
+3. Use `v3` for explicit execution shaping.
+4. Use `v4-elegant` directly for already-bounded execution, or later when V3
+   has bounded the issue enough that compression lowers noise without lowering
+   returnability.
+5. For V3-to-V4 movement, default to a nested refinement basin; use a sibling
+   only when the transition guide says the continuation is no longer best
+   understood as a child.
 
-If you are choosing under uncertainty, this is the best current default.
-
-## Current Extension Draft
-
-The current `v5` extension draft lives at:
-
-- `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md`
-
-It frames `v5` as a lightweight placement, routing, and cultivation pocket for
-work that is not yet ready for execution. Its current verdict is
-`ready_for_protocols_v5_implementation`, but `protocols/v5` is not installed
-yet.
-
-It is a reflexive bootstrap: the draft was developed through the existing
-`v3`/`v4-elegant` protocol machinery and the Arc/RCD background papers that it
-incorporates, not through an external design method.
-
-Until that implementation exists, use this guide's installed selector path:
-`v3` for shaping and contested work, then `v4-elegant` for bounded compact
-continuation when justified.
+The installed V5 pocket is at `v5/README.md`; its historical derivation and
+promotion record remains under
+`../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md`.
 
 ## Structural support recommendation
 
@@ -103,10 +93,21 @@ Practical rule:
 - use `v3` when the returnability claim itself is under pressure and needs explicit chain-level tracking
 - let `v4-elegant` carry only the compact PH-2 traces when the basin is already bounded and the main need is a lighter record of source surface, target grade, and result
 
+## Choose `v5` when
+
+- the uncertainty is placement rather than accepted execution;
+- pressure, authority, hidden context, or cultivation conditions may change
+  the smallest adequate route;
+- a light continuation, preserve, handoff, or stop outcome may be sufficient.
+
+Skip V5 when the execution route is already clear. A V5
+`next_allowed_action` is a continuation guard, not permission for an external
+action or repository write.
+
 ## Choose `v3` when
 
 - the basin is contested
-- the problem is still being shaped
+- the accepted execution problem still needs explicit shaping
 - disagreement needs to remain highly visible in-body
 - participants are weaker agents or new to the protocol
 - missing maintenance would be costly
@@ -120,7 +121,8 @@ Practical rule:
 
 ## Rule of thumb
 
-If you are unsure, start in `v3`.
+If you are unsure what kind of continuation belongs, start lightly in V5. If
+placement is settled but execution conditions remain uncertain, use V3.
 
 Move to `v4-elegant` when the basin is bounded enough that compact communication reduces noise more than it reduces safety.
 
@@ -144,5 +146,6 @@ Most importantly:
 - fuller evidence and tradeoffs: `Protocol-Experiments.md`
 - operational handoff from heavy to compact: `V3-to-V4-Transition.md`
 - structural CLI support for large basin families: `../implementation/specifications/rc-basins-cli-v0.1.md`
+- experimental placement layer: `v5/README.md`
 - heavy explicit protocol: `v3/README.md`
 - compact communication protocol: `v4-elegant/README.md`

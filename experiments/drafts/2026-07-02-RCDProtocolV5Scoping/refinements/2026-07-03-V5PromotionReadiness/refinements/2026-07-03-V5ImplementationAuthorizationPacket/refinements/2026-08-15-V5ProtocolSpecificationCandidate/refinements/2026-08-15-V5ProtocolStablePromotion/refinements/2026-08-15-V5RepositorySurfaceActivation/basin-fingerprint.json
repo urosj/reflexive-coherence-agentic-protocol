@@ -1,0 +1,54 @@
+{
+  "artifact": {
+    "name": "basin-fingerprint",
+    "file": "basin-fingerprint.json",
+    "agent": "Codex",
+    "date": "2026-08-15",
+    "status": "in-use",
+    "scope": "V5 Repository Surface Activation"
+  },
+  "depends_on": [
+    "../../basin-fingerprint.json",
+    "bootstrap-a1.md",
+    "artifact-space/index.md",
+    "artifact-space/graph.json"
+  ],
+  "purpose": "Primary re-entry surface for 2026-08-15-V5RepositorySurfaceActivation.",
+  "structural_regime": {
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ]
+  },
+  "iterations_run": 2,
+  "counts": {
+    "iterations": 2,
+    "proposals": 1,
+    "implementations": 1,
+    "validations": 1,
+    "interpretations": 1
+  },
+  "active_identities": [
+    "Codex"
+  ],
+  "resolved_concerns": [],
+  "active_tension_basins": [],
+  "directional_summary": {
+    "most_recent_validated_direction": "V5 is installed and selectable as an optional experimental placement layer around V3/V4 execution; it is not default or mature.",
+    "stopping_reason": "All thirteen requirements and five pressure gates passed; the eleven-file candidate was promoted byte-for-byte and post-write checks remained green.",
+    "next_move_if_reopened": "Classify post-install use separately; temporarily de-select V5 and open a bounded repair basin if identity, boundary, authority, or claim-calibration evidence blocks continued selector entry."
+  },
+  "simple_reasoning_entries": [],
+  "validation_state": {
+    "positive_validation_links": [
+      "artifact-space/validation-v5-repository-surface-five-pressure-gates-codex.md"
+    ],
+    "contradictory_validation_links": [],
+    "current_acceptance_state": "accepted-and-promoted"
+  },
+  "regime_trace": {
+    "parent_regime": "0.1",
+    "child_regime": "0.1",
+    "selection_mode": "inherit"
+  }
+}

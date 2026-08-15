@@ -9,10 +9,11 @@ validations, interpretations, relations, and unresolved state that make a piece
 of work returnable. The repository contains both reusable protocol pockets and
 the evidence field through which those protocols are developed.
 
-> **Current protocol boundary:** the installed protocol pockets are `v3` and
-> `v4-elegant`. The live authority for installed protocol status is the
-> [protocol selector](protocols/README.md). Experimental and future protocol
-> lines are identified separately below.
+> **Current protocol boundary:** `v3` and `v4-elegant` are installed execution
+> pockets. `v5` is an installed and selectable experimental placement pocket
+> around execution; it is not the default or a third peer execution regime.
+> The live authority for status and entry is the [protocol
+> selector](protocols/README.md).
 
 ## Choose By Your Current Need
 
@@ -88,16 +89,18 @@ shared release sequence.
 
 | Domain | Current state |
 | --- | --- |
-| Protocol pockets | `v3` and `v4-elegant` are installed. V3 is the heavier, explicit, returnability-first pocket; v4-elegant is the compact, support-surface-first pocket. |
-| Protocol V5 | Implementation-authorized under the [V5 scoping and readiness lineage](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md), but not installed, selectable, default, or a replacement for v3/v4-elegant. |
+| Protocol V3/V4 execution | `v3` and `v4-elegant` are installed. V3 is the heavier, explicit, returnability-first execution pocket; v4-elegant is the compact, support-surface-first execution pocket. |
+| Protocol V5 placement | [V5](protocols/v5/README.md) is implemented, installed, and selectable as an experimental placement/routing/cultivation pocket. It is not default, mature, autonomous routing, or a replacement for v3/v4-elegant. Its [scoping lineage](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md) remains the historical derivation record. |
 | `rc-basins-cli` structural regimes | CLI `v0.2` is the default structural regime for larger multi-agent basin families; CLI `v0.3` is an implemented, bounded dynamic-geometry extension for explicit local conservation and budget-state visibility. |
 | Protocol linter | Linter `v2` checks structural coverage and trustworthiness across graph, index, fingerprint, README, nested-basin, PH-3, and iteration surfaces. It does not score semantic quality or make promotion decisions. |
 | Hardening | PH-3 is the current promotion-grade structural-pressure lens; PH-2 has an active returnability result. PH-4 weaker-agent usability and PH-5 closure bias remain open hardening lines. |
 
-The current protocol selector owns the choice between v3 and v4-elegant. Its
-present recommendation is to shape unfamiliar or contested work explicitly in
-v3, then continue in v4-elegant only when the basin is bounded enough to
-compress without hiding context.
+The current protocol selector owns a layered choice. Use V5 only when the live
+uncertainty is placement, pressure, cultivation, or the smallest adequate next
+move. Once execution is accepted, use V3 for explicit shaping or contested and
+audit-sensitive work; use V4-elegant for already-bounded compact continuation.
+If the execution route is already clear, skip V5. V5 may also end in light
+continuation, preservation, handoff, or closure without entering V3 or V4.
 
 For larger basin families, `rc-basins-cli` is the preferred structural mutation
 layer and Markdown remains the semantic layer. For a small basin, manual use of
@@ -124,8 +127,9 @@ autonomous coordination.
   reasoning true.
 - A CLI budget or weight is structural guidance, not truth, merit, consensus,
   currency, reward, or agent status.
-- V5 readiness authorizes a bounded future implementation move. Authorization
-  is not installation or evidence of maturity.
+- V5 implementation, installation, and selector entry are separate recorded
+  crossings. Its current selectable status is not default status, maturity,
+  independent uptake, or evidence of autonomous routing.
 
 The main open pressures include post-implementation re-entry, validation in
 use, broader live reuse of compact protocol practice, and weaker-agent

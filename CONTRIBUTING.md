@@ -172,14 +172,28 @@ experiment-local artifacts inside their owning basin.
 ### Starting a Basin
 
 Follow the [current protocol selector](protocols/README.md). The selector is a
-short decision layer: it routes shaping or contested work to v3 and compact,
-already-bounded continuation to v4-elegant.
+short layered decision surface:
 
+- use optional experimental [V5](protocols/v5/README.md) when the unresolved
+  task is placement, pressure, cultivation, or the smallest adequate next
+  move;
+- use V3 when accepted execution needs explicit shaping, validation, or
+  stronger visible maintenance;
+- use V4-elegant when execution is already bounded enough for compact
+  continuation.
+
+Entry surfaces:
+
+- [V5 runner card](protocols/v5/runner-card.md)
 - [v4-elegant experiment start guide](protocols/v4-elegant/experiment-start-guide.md)
 - [v3 experiment start guide](protocols/v3/experiment-start-guide.md)
 
-V3 and v4-elegant are the installed execution paths. Use the selector rather
-than assuming the heavier route is always better.
+V3 and V4-elegant are the installed execution paths. V5 is a selectable
+placement layer around them, not a third execution peer or a required
+contribution step. If the route is clear, skip it. A V5 continuation record
+does not authorize repository writes, external action, ownership transfer, or
+maintainer decisions; the actor who owns that surface must still act or
+accept.
 
 For larger basin families, prefer the structural CLI:
 
@@ -401,10 +415,10 @@ uptake, and stable protocol behavior are different claims.
 
 | Status | What may be claimed |
 | --- | --- |
-| Installed local L1 | V3/v4 basin formation, validation, interpretation, returnability, and promotion machinery are available locally |
+| Installed local L1 | V3/V4 basin execution machinery and the experimental V5 placement pocket are available locally |
 | Same-steward L1 | Sibling repositories and coordinated work provide local design evidence, not independent-world uptake |
 | Proposed L2 | Independently governed encounter, consequential continuation, and return remain experimental |
-| V5 implementation-authorized, not installed | A bounded future `protocols/v5` implementation is authorized; v5 is not currently selectable, default, or required |
+| V5 selectable experimental | V5 is implemented, installed, and selectable for placement/routing/cultivation; it is not required, default, mature, autonomous, or a replacement for V3/V4 |
 | Wider horizon | Repeated distributed co-formation and stable research ecology remain a research direction |
 
 [Research as Participation](https://github.com/urosj/geometric-reflexive-coherence/blob/5a8b01ae60165054da617db649c5a039755a18ec/docs/2026-08-ResearchAsParticipation.md)
@@ -418,10 +432,10 @@ currently provide cross-repository discovery, intake, remote placement, or
 semantic integration.
 
 The current installed-protocol authority is
-[protocols/README.md](protocols/README.md). V5 may inform action-first placement
-and smallest-route design, but contributors do not need its enums, record
-fields, or Arc/RCD taxonomy. Recheck installed status rather than copying this
-paragraph if the selector changes.
+[protocols/README.md](protocols/README.md). V5 is available when action-first
+placement or smallest-route guidance is genuinely useful, but contributors do
+not need its enums, record fields, or Arc/RCD taxonomy. Recheck current status
+rather than copying this paragraph if the selector changes.
 
 ## Ownership, Maintenance, and Conduct
 
@@ -442,4 +456,3 @@ for installed protocol status.
 The absence of a general contribution response-time promise does not alter the
 separate acknowledgement and assessment commitments for conduct reports. See
 the [Code of Conduct](CODE_OF_CONDUCT.md).
-

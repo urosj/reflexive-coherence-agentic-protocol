@@ -3,6 +3,12 @@
 Draft scoping basin for reading Reflexive Coherence Development as a possible
 next protocol direction.
 
+**Basin status:** `completed-validation`. The original scoping objective was
+carried through accepted specification, executable implementation, protocol
+installation, and synchronized selectable-experimental activation. Future
+post-install evidence or repair belongs in a new basin unless the original
+V5 derivation itself must be reinterpreted.
+
 ## Purpose
 
 This basin scopes whether the
@@ -30,6 +36,7 @@ Arc of Becoming.
 5. `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
 6. `artifact-space/validation-rcd-v3-vs-v5-fit-codex.md`
 7. `artifact-space/interpretation-rcd-v5-scoping-decision-codex.md`
+8. `artifact-space/interpretation-v5-scoping-closure-codex.md`
 
 ## Active identities
 
@@ -46,6 +53,9 @@ Arc of Becoming.
 - [RCD Agentic Guide](https://github.com/urosj/geometric-reflexive-coherence/blob/main/reflexive-coherence-development/2026-06-ReflexiveCoherenceDevelopment-AgenticGuide.md)
 
 ## Current Scoping Result
+
+This section preserves the chronological development record. The terminal
+family-level result is summarized in [Closure](#closure).
 
 RCD appears too large to treat as only a wording update to `v3`.
 
@@ -218,11 +228,46 @@ The current best interpretation is:
 - `V5PromotionReadiness` now surfaces a repaired seven-role-validated
   implementation-authorization packet with verdict
   `ready_for_protocols_v5_implementation`;
-- the next move may create `protocols/v5`, but only under the exact packet
-  envelope: seven files, four selector/guide surfaces, conservative claim
-  ceiling, action-owner labels, route/action and record-floor invariants,
-  pressure safeguards, link/path checks, and stop conditions;
-- no `protocols/v5` pocket has been created yet.
+- the authorized continuation completed through accepted V3 specification,
+  five-lens executable acceptance, stable runtime integration, installation of
+  the seven-file `protocols/v5` pocket, and synchronized repository-surface
+  activation;
+- V5 is now implemented, installed, and selectable as an experimental
+  placement layer; it remains optional, non-default, and not mature;
+- the original scoping objective is complete. Post-install use, independent
+  uptake, maturity evidence, and bounded repairs are separate future work.
+
+## Closure
+
+The V5 scoping family is `completed-validation`.
+
+The terminal nested interpretation is:
+
+`refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/refinements/2026-08-15-V5ProtocolStablePromotion/refinements/2026-08-15-V5RepositorySurfaceActivation/artifact-space/interpretation-v5-repository-surface-activation-outcome-codex.md`
+
+It records that the thirteen-step audit and five pressure gates passed, the
+accepted files were promoted, and repository status-owning surfaces agree on
+the same bounded state:
+
+```text
+implemented: yes
+installed: yes
+selectable: yes, experimentally
+default: no
+mature: no
+role: placement/routing/cultivation around V3/V4 execution
+```
+
+Descendant artifacts remain intact as provenance. Their historical local
+statuses and next moves are not rewritten; this closure owns the current
+family-level disposition where the completed V5 construction line is
+concerned.
+
+Any first-use observation should open a post-install evidence basin. Any
+identity, authority, boundary, or claim-calibration failure should open a
+bounded repair basin and may de-select V5 without deleting its pocket or
+history. Reopen this root only if the original derivation or role boundary
+requires reinterpretation.
 
 ## Root Implementation
 
@@ -548,7 +593,9 @@ The current best interpretation is:
     session are not current blockers; implementation authorization packet is
     seven-role validated after repair with verdict
     `ready_for_protocols_v5_implementation`
-  - next move is exact `protocols/v5` implementation under the packet envelope
+  - historical next move at that stage was exact `protocols/v5`
+    implementation under the packet envelope; that continuation is now
+    complete through stable installation and selector activation
 
 Current guided-usability handoff:
 
@@ -607,9 +654,11 @@ Current parent updates and guide prototype:
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-targeted-synthesis-consensus-steward.md`
 - `refinements/2026-07-03-V5MinimalProtocolPocketPrototype/artifact-space/interpretation-first-runnable-v5-pocket-guide-repair-replay-synthesis-consensus-steward.md`
 
-## Open Questions
+## Closure Checks
 
-1. Did the later `protocols/v5` implementation preserve the exact packet
-   envelope?
-2. Did link/path checks pass after implementation?
-3. Did any packet stop condition fire during implementation?
+1. The later `protocols/v5` installation preserved the accepted seven-file
+   packet and its frozen normative surfaces.
+2. Link, path, inventory, selector, executable, and regression checks passed in
+   the stable-promotion and repository-surface activation gates.
+3. No packet stop condition fired. V5 was activated only at the bounded
+   selectable-experimental claim ceiling.

@@ -73,59 +73,72 @@ The current live evidence for that recommendation is now stronger than before:
 - the root comparison in that family passed locally
 - external operator feedback there confirms that `show-budget` changes investigation behavior in practice rather than only decorating the graph
 
-## Choose a protocol
+## Choose a layer
 
-- `v3/`
-  - fully explicit, heavier, returnability-first
-  - better when the basin is contested, unfamiliar, or needs stronger visible maintenance
-- `v4-elegant/`
-  - compact-body, support-surface-first
-  - better when the basin wants lower artifact noise while still preserving local meaning
+V5 and V3/V4 do not occupy the same coordinate:
 
-Current extension draft:
+- `v5/` is an installed and selectable **experimental placement layer**;
+  - use it when the uncertainty is what kind of continuation belongs, how
+    pressure or cultivation affects placement, or the smallest adequate next
+    move;
+  - it may continue lightly, preserve, hand off, or close without entering an
+    execution pocket;
+- `v3/` and `v4-elegant/` are installed **execution regimes**;
+  - use `v3/` when accepted execution is contested, unfamiliar,
+    audit-sensitive, or needs stronger visible shaping and maintenance;
+  - use `v4-elegant/` when execution is already bounded enough to remain
+    coherent while compact.
 
-- `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/`
-  - emerging `v5` placement/routing/cultivation pocket
-  - implementation-authorized under an exact packet envelope
-  - bootstrapped through existing `v3`/`v4-elegant` protocol practice and the
-    Arc/RCD background papers themselves
-  - not yet installed as `protocols/v5`
-  - not current selector guidance and not a replacement for `v3/` or
-    `v4-elegant/`
+V5 is not a flat third peer beside V3 and V4-elegant. If the execution route is
+already clear, skip V5.
+
+## Current V5 status
+
+| Status domain | Current state |
+| --- | --- |
+| Implemented | Yes: the bounded conformance runtime is installed under `../implementation/`. |
+| Installed | Yes: the authorized seven-file pocket exists at `v5/`. |
+| Selectable | Yes: the experimental placement layer may be chosen under the selector below. |
+| Default | No: new work does not normally have to begin in V5. |
+| Mature | No: mature safety, generalized usability, autonomous routing, and independent uptake are not established. |
+
+The [V5 scoping lineage](../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
+remains the historical derivation and promotion record. Earlier status
+statements there remain accurate for their point in the process.
 
 ## Current recommended path
 
-If you do not yet have a strong reason to choose otherwise, use this pattern:
+Use this layered pattern:
 
-1. start in `v3/`
-2. shape the problem until the basin is bounded enough to compress honestly
-3. continue in `v4-elegant/` only if compact communication now reduces noise without hiding context
+1. If route, pressure, cultivation conditions, or the smallest next move are
+   genuinely unresolved, use `v5/` for placement.
+2. If execution is accepted and needs explicit shaping, validation, or
+   auditability, use `v3/`.
+3. If execution is already shaped and bounded, use `v4-elegant/` directly.
+4. If V3 later bounds the field enough to compress honestly, continue in
+   V4-elegant under `V3-to-V4-Transition.md`.
 
-So the current recommendation is not “pick either pocket equally.”
-
-The current recommendation is:
-
-- `v3/` first for shaping
-- `v4-elegant/` later for bounded continuation, if justified
-
-The `v5` extension draft should be read as the next protocol-development line:
-placement and routing before execution. Until `protocols/v5` exists, do not
-use it as the installed selector path. Its development is part of its evidence:
-it was shaped with the existing protocol and the papers it is meant to carry,
-not through an external design method.
+V5 may terminate at placement. Its `next_allowed_action` records the smallest
+supported continuation state; it does not grant operational permission,
+transfer ownership, or authorize repository or external action.
 
 ## Suggested selector
 
 1. Read this file.
-2. Read `Protocol-Becoming.md` if you want the core philosophy from which the protocol emerges.
-3. Read `ProtocolGuide.md` for the shortest practical protocol-choice guidance.
-4. Read `V3-to-V4-Transition.md` if you expect to start in `v3` and later compress into `v4-elegant`.
-5. Read `Protocol-Experiments.md` if you want experiment-backed protocol tradeoffs before choosing.
-6. Read `prototypes/README.md` if you want protocol-facing experiments that are valuable but not promoted as hardening or canonical behavior.
-7. Read `Protocol-Hardening.md` if you want the strongest current critique and the next hardening pressures.
-8. Read `prompts/README.md` if you want stored operator prompts for guided agent use.
-9. If you want maximum explicitness and mature evidence, enter `v3/README.md`.
-10. If you want compact communication with bounded externalized maintenance, enter `v4-elegant/README.md`.
+2. If placement is unresolved, read `v5/README.md`, then
+   `v5/runner-card.md` for one bounded first move.
+3. If execution is already the task, choose `v3/README.md` for explicit
+   shaping or `v4-elegant/README.md` for already-bounded continuation.
+4. Read `ProtocolGuide.md` for the shortest practical version of this choice.
+5. Read `V3-to-V4-Transition.md` when an explicit V3 field has become compact
+   enough to continue in V4-elegant.
+6. Read `Protocol-Becoming.md` for the core philosophy.
+7. Read `Protocol-Experiments.md` for experiment-backed V3/V4 tradeoffs.
+8. Read `Protocol-Hardening.md` for the strongest current critique and next
+   hardening pressures.
+9. Read `prototypes/README.md` for valuable experiments that are not canonical
+   protocol behavior.
+10. Read `prompts/README.md` for stored operator prompts.
 
 Important startup rule:
 
@@ -150,6 +163,10 @@ Preferred large-basin rule:
 - `ProtocolGuide.md`
   - compact protocol-choice guidance
   - use this when you want a quick answer on which pocket to choose
+- `v5/README.md`
+  - installed experimental placement/routing/cultivation pocket
+  - use this when choosing the kind of continuation is the task; do not treat
+    it as a third execution regime
 - `Protocol-Becoming.md`
   - core philosophical model: the protocol as cultivation of becoming in knowledge work
   - use this when you need to understand why the protocol has proposal, validation, implementation, interpretation, refinement, and retrospective surfaces
@@ -170,9 +187,9 @@ Preferred large-basin rule:
   - stored operator prompts for guided agent use
   - use this when agents need stronger behavioral framing than a bare start-guide reference provides
 - `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md`
-  - current `v5` extension draft and implementation-authorization trail
-  - use this to inspect the next protocol-development line, not as installed
-    selector guidance
+  - historical V5 scoping, evidence, specification, implementation, and
+    promotion lineage
+  - use this for provenance; use `v5/` and this selector for current behavior
 
 ## PH-3 hardening mode
 
@@ -228,6 +245,24 @@ Current stable PH-2 lower bound:
   - `../experiments/2026-03-12-CommunicationElegance/`
   - `../experiments/2026-03-12-CommunicationEleganceLiveProbe/`
   - `../experiments/2026-03-12-CommunicationEleganceStressProbe/`
+- `v5/` is the experimental placement pocket derived and pressure-tested under
+  `../experiments/drafts/2026-07-02-RCDProtocolV5Scoping/`; its installation and
+  selector entry add conformance and integration evidence, not maturity or
+  independent-use evidence.
+
+## Temporary de-selection and re-entry
+
+If post-install use exposes a blocker in V5 identity, boundary behavior,
+authority, or claim calibration:
+
+1. mark V5 temporarily de-selected on this selector and its fingerprint;
+2. keep `v5/` and the historical evidence lineage intact;
+3. open a bounded repair basin and state the blocking evidence;
+4. revalidate the repaired bytes under the affected gates;
+5. re-list V5 only through another synchronized selector decision.
+
+Temporary de-selection changes selectability, not the fact of historical
+installation. V3 and V4-elegant remain directly available throughout.
 
 ## Compatibility note
 

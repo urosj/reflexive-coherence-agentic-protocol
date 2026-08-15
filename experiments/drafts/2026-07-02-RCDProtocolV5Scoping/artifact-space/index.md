@@ -1,7 +1,7 @@
 # Local Index: RCD Protocol V5 Scoping
 
 **Agent:** Qingxu
-**Date:** 2026-07-03
+**Date:** 2026-08-15
 **Status:** Recorded
 **Aspect:** Mixed
 **Scope:** Local structural map rebuilt from graph registry
@@ -13,9 +13,10 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 92
-- graph edges: 166
-- artifact nodes: 86
+- graph nodes: 93
+- graph edges: 168
+- artifact nodes: 87
+- basin status: completed-validation
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 5
@@ -55,6 +56,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `interpretation:interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward` -> `artifact-space/interpretation-v5-next-allowed-action-enum-seven-role-synthesis-consensus-steward.md`
 - `interpretation:interpretation-v5-original-questions-checkpoint-codex` -> `artifact-space/interpretation-v5-original-questions-checkpoint-codex.md`
 - `interpretation:interpretation-v5-packet-hardening-parent-incorporation-codex` -> `artifact-space/interpretation-v5-packet-hardening-parent-incorporation-codex.md`
+- `interpretation:interpretation-v5-scoping-closure-codex` -> `artifact-space/interpretation-v5-scoping-closure-codex.md`
 - `interpretation:interpretation-v5-self-limiting-uncertainty-review-incorporation-codex` -> `artifact-space/interpretation-v5-self-limiting-uncertainty-review-incorporation-codex.md`
 - `interpretation:interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex` -> `artifact-space/interpretation-v5-self-review-and-rcd-guide-fit-parent-incorporation-codex.md`
 - `proposal:proposal-rcd-protocol-v5-scope-codex` -> `artifact-space/proposal-rcd-protocol-v5-scope-codex.md`
@@ -119,9 +121,13 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-50.md`
+- `../iteration-51.md`
 - `graph.json`
 
 ## Open next steps
 
-- no open structural next steps inferred from the current graph state
+- the root scoping objective is closed by
+  `interpretation-v5-scoping-closure-codex.md`
+- post-install evidence or bounded repair should start in a new basin
+- reopen this root only if its original derivation or protocol role boundary
+  must be reinterpreted

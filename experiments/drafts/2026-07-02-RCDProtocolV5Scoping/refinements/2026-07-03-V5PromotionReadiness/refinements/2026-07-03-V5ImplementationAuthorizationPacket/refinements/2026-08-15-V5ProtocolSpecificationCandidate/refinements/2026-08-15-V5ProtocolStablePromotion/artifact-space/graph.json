@@ -41,6 +41,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-08-15"
+    },
+    {
+      "id": "basin:2026-08-15-V5RepositorySurfaceActivation",
+      "kind": "basin",
+      "path": "refinements/2026-08-15-V5RepositorySurfaceActivation/",
+      "status": "in-use",
+      "agent": "codex",
+      "date": "2026-08-15"
     }
   ],
   "edges": [
@@ -64,6 +72,12 @@
       "target": "implementation:implementation-v5-protocol-stable-installation-codex",
       "type": "validates",
       "polarity": "positive"
+    },
+    {
+      "source": "basin:2026-08-15-V5RepositorySurfaceActivation",
+      "target": "basin:2026-08-15-V5ProtocolStablePromotion",
+      "type": "refines",
+      "weight": 1.0
     }
   ],
   "metadata": {
@@ -73,8 +87,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-08-15T05:17:37Z",
-    "last_cli_write_epoch": 1786771057.7617006,
+    "last_cli_write": "2026-08-15T05:36:18Z",
+    "last_cli_write_epoch": 1786772178.28145,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

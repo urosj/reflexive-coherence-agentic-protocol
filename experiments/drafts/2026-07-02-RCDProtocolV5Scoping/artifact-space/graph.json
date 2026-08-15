@@ -6,7 +6,7 @@
       "id": "basin:2026-07-02-RCDProtocolV5Scoping",
       "kind": "basin",
       "path": ".",
-      "status": "in-use",
+      "status": "completed-validation",
       "agent": "Qingxu",
       "date": "2026-07-02"
     },
@@ -737,6 +737,14 @@
       "status": "recorded",
       "agent": "codex",
       "date": "2026-07-03"
+    },
+    {
+      "id": "interpretation:interpretation-v5-scoping-closure-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-scoping-closure-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
     }
   ],
   "edges": [
@@ -1574,6 +1582,16 @@
       "source": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
       "target": "interpretation:interpretation-v5-maintenance-observation-gating-scoping-incorporation-codex",
       "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scoping-closure-codex",
+      "target": "interpretation:interpretation-v5-implementation-authorization-scoping-incorporation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-scoping-closure-codex",
+      "target": "basin:2026-07-03-V5PromotionReadiness",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -1583,7 +1601,7 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-07-03T13:34:01Z",
-    "last_cli_write_epoch": 1783085641.1276772
+    "last_cli_write": "2026-08-15T06:25:18Z",
+    "last_cli_write_epoch": 1786775118.2010674
   }
 }

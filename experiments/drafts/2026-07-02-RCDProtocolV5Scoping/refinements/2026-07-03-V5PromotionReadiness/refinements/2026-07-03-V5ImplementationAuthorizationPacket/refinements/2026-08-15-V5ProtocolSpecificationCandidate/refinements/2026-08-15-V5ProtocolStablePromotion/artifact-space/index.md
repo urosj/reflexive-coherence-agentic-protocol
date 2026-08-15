@@ -1,6 +1,6 @@
 # Local Index: V5 Protocol Stable Promotion
 
-**Agent:** codex
+**Agent:** Qingxu
 **Date:** 2026-08-15
 **Status:** Recorded
 **Aspect:** Mixed
@@ -13,15 +13,17 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 5
-- graph edges: 4
+- graph nodes: 6
+- graph edges: 5
 - artifact nodes: 4
 - schema version: 0.1
 - capabilities: core-structure
+- refinement basin nodes: 1
 
 ## Structural nodes
 
 - `basin:2026-08-15-V5ProtocolStablePromotion` -> `.`
+- `basin:2026-08-15-V5RepositorySurfaceActivation` -> `refinements/2026-08-15-V5RepositorySurfaceActivation/`
 - `implementation:implementation-v5-protocol-stable-installation-codex` -> `artifact-space/implementation-v5-protocol-stable-installation-codex.md`
 - `interpretation:interpretation-v5-protocol-stable-promotion-outcome-codex` -> `artifact-space/interpretation-v5-protocol-stable-promotion-outcome-codex.md`
 - `proposal:proposal-v5-protocol-stable-promotion-map-codex` -> `artifact-space/proposal-v5-protocol-stable-promotion-map-codex.md`
@@ -36,5 +38,4 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Open next steps
 
-- after the interpretation, decide whether a refinement basin is needed; if not, close locally on the current validation and interpretation state
 - record the latest structural move in a new iteration note

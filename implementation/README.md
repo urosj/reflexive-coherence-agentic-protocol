@@ -44,8 +44,9 @@ The implementation layer now has four practical lines:
     authority-preserving rejection, and reviewed-contract identity
   - leaves route placement, event truth, receiver authority, and other open
     judgments with the human or agent runner
-  - remains separate from deriving `protocols/v5/` and from announcing V5 on
-    repository-facing guidance surfaces
+  - supports the installed selectable experimental `protocols/v5/` pocket but
+    does not make V5 default, choose routes semantically, authenticate event
+    truth, or authorize repository/external action
 
 - `rc-basins-cli v0.2`
   - the preferred structural mutation path for larger multi-agent basin families

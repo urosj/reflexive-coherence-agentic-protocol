@@ -1,0 +1,79 @@
+{
+  "version": "0.1",
+  "basin_id": "2026-08-15-V5RepositorySurfaceActivation",
+  "nodes": [
+    {
+      "id": "basin:2026-08-15-V5RepositorySurfaceActivation",
+      "kind": "basin",
+      "path": ".",
+      "status": "in-use",
+      "agent": "Codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "proposal:proposal-v5-thirteen-pressure-surface-activation-codex",
+      "kind": "proposal",
+      "path": "artifact-space/proposal-v5-thirteen-pressure-surface-activation-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "implementation:implementation-v5-repository-surface-candidate-codex",
+      "kind": "implementation",
+      "path": "artifact-space/implementation-v5-repository-surface-candidate-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "validation:validation-v5-repository-surface-five-pressure-gates-codex",
+      "kind": "validation",
+      "path": "artifact-space/validation-v5-repository-surface-five-pressure-gates-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-repository-surface-activation-outcome-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-repository-surface-activation-outcome-codex.md",
+      "status": "recorded",
+      "agent": "codex",
+      "date": "2026-08-15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "implementation:implementation-v5-repository-surface-candidate-codex",
+      "target": "proposal:proposal-v5-thirteen-pressure-surface-activation-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "validation:validation-v5-repository-surface-five-pressure-gates-codex",
+      "target": "implementation:implementation-v5-repository-surface-candidate-codex",
+      "type": "validates",
+      "polarity": "positive"
+    },
+    {
+      "source": "interpretation:interpretation-v5-repository-surface-activation-outcome-codex",
+      "target": "validation:validation-v5-repository-surface-five-pressure-gates-codex",
+      "type": "depends-on"
+    }
+  ],
+  "metadata": {
+    "title": "V5 Repository Surface Activation",
+    "schema_version": "0.1",
+    "capabilities": [
+      "core-structure"
+    ],
+    "cli_version": "0.1.0",
+    "last_cli_write": "2026-08-15T05:54:32Z",
+    "last_cli_write_epoch": 1786773272.5206563,
+    "refinement_regime_trace": {
+      "parent_regime": "0.1",
+      "child_regime": "0.1",
+      "selection_mode": "inherit"
+    }
+  }
+}

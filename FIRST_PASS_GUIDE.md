@@ -27,12 +27,23 @@ Track these terms:
 
 Read [protocols/README.md](protocols/README.md).
 
-That file is the current selector and installed-status authority. It explains
-when to use the heavier explicit `v3` path, when the compact `v4-elegant` path
-is justified, and how the hardening frontier relates to both.
+That file is the current selector and installed-status authority. It separates
+the optional experimental `v5` placement layer from the `v3` and
+`v4-elegant` execution regimes and explains how the hardening frontier relates
+to them.
 
-For a first run—or whenever the problem is unfamiliar, contested, still being
-shaped, or difficult to classify—continue to:
+When the live uncertainty is what kind of continuation belongs, how pressure
+changes the route, or the smallest adequate next move, begin with:
+
+- [protocols/v5/README.md](protocols/v5/README.md)
+- [protocols/v5/runner-card.md](protocols/v5/runner-card.md)
+
+V5 is optional and not the default. It can preserve, hand off, close, or
+continue lightly without entering an execution pocket. If the execution route
+is already clear, skip it.
+
+Once execution is accepted but unfamiliar, contested, audit-sensitive, or
+still needs explicit shaping, continue to:
 
 - [protocols/v3/README.md](protocols/v3/README.md)
 - [protocols/v3/experiment-start-guide.md](protocols/v3/experiment-start-guide.md)
@@ -44,19 +55,17 @@ support surfaces synchronized:
 - [protocols/v4-elegant/README.md](protocols/v4-elegant/README.md)
 - [protocols/v4-elegant/experiment-start-guide.md](protocols/v4-elegant/experiment-start-guide.md)
 
-If you are unsure whether those conditions hold, stay with v3. When v3 has
-bounded the issue enough for compact continuation, use the
+If compact-execution conditions are uncertain after placement is settled, stay
+with v3. When v3 has bounded the issue enough for compact continuation, use the
 [V3-to-V4 transition guide](protocols/V3-to-V4-Transition.md).
 
-There is also a current `v5` extension draft:
+The V5 derivation and implementation history remains at:
 
 - [experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md](experiments/drafts/2026-07-02-RCDProtocolV5Scoping/README.md)
 
-Read it when you want the emerging placement/routing/cultivation pocket and
-implementation-authorization trail. Do not treat it as installed selector
-guidance until `protocols/v5` exists. The draft is reflexively bootstrapped:
-it was developed through the existing `v3`/`v4-elegant` protocol machinery and
-the Arc/RCD background papers that it incorporates.
+Read it when you need the scoping, implementation-authorization, specification,
+runtime, or promotion trail behind the installed pocket. Its earlier status
+statements are historical records, not the current selector authority.
 
 ## 3. Learn The Artifact Loop
 
@@ -130,8 +139,8 @@ be used in broader domains.
 
 ## 7. What To Do After The First Pass
 
-If you are protocol-oriented, compare `v3`, `v4-elegant`, and the hardening
-files.
+If you are protocol-oriented, compare V5's placement role with the `v3` and
+`v4-elegant` execution roles, then inspect the hardening files.
 
 If you are implementation-oriented, run the CLI on a temporary basin and inspect
 the graph, fingerprint, and generated artifact index.

@@ -1,0 +1,42 @@
+{
+  "artifact": "v5-repository-surface-activation-candidate",
+  "date": "2026-08-15",
+  "status_transition": {
+    "from": "installed-experimental-selector-pending",
+    "to": "installed-experimental-selectable",
+    "unchanged": [
+      "not-default",
+      "not-mature",
+      "not-autonomous-routing",
+      "not-v3-v4-replacement"
+    ]
+  },
+  "files": [
+    {"path": "README.md", "preimage_sha256": "ec2c366efd4bcf901c0e9e4662a48cde20fd19adba893f6a46b7dcc4ead564a2", "candidate_sha256": "0864a327f985ca1e81b3a0f26ce06845d9b3947adc8b78b0b7b0ba93a367aebd"},
+    {"path": "QUICK_START.md", "preimage_sha256": "11b733ffe32b7534f08cba2a9dd8933f7c286450a2382df3270f1351edecfbb5", "candidate_sha256": "02632d80565d5b8fab892a96be5d2dcd17a4d051499623095e1c7034b45f9bdc"},
+    {"path": "FIRST_PASS_GUIDE.md", "preimage_sha256": "268e124b7e5a4d67ecc4b131bde4e00e8650b1f38fe8f10e9342ba3f57f89824", "candidate_sha256": "3f1b2dbe08ea1525452bcb008dac33f950962701728dbcca7c0c02f1b0215c46"},
+    {"path": "CONTRIBUTING.md", "preimage_sha256": "de934ba5ec7791a58fa66bc4486902548b6cd9848c7fccba2194d48071456b6e", "candidate_sha256": "405b4a02e66542b30c301feda3099c441aa6142d99aad00397c0a855e0a483f6"},
+    {"path": "protocols/README.md", "preimage_sha256": "565981aa69ee55ae85cf47503c65271813b4faf5adfef5c2561d7f55c777bdae", "candidate_sha256": "e0825cd483e02c83161cd18fe0d431235bf4bf67fc333fe3b94dc7c555b90840"},
+    {"path": "protocols/ProtocolGuide.md", "preimage_sha256": "05b07cff86611c40742f59b580d60e2c3d6bfcf094c75308a39a7925adb1d2df", "candidate_sha256": "8b42afc083bd13a50a16ca2284c891082dbbe175edaa50b53a8acd8fa314d863"},
+    {"path": "experiments/README.md", "preimage_sha256": "e9f1394d1647d787278fd2452c7e0e6d6f8fe4f866bf77698fd010a5d5261dfd", "candidate_sha256": "fcbab1ff3427ce58cba3fdd7d779bbcab8443e25782d97e22e1a428af9a48ab0"},
+    {"path": "implementation/README.md", "preimage_sha256": "8f6325f1ebe92103155f9489d578121e2191eaf28b7fbbab0fb78a8dfba89169", "candidate_sha256": "fcf1dd16012d11c9ed41bf2ab7b6c621132a0c75877748dcdd4f2b41e94a56b4"},
+    {"path": "protocols/v5/README.md", "preimage_sha256": "f4d8b1bbf052816c9d9e2ffa76ecf6d0a0746418cee3adc2ca274d038ac72b4a", "candidate_sha256": "062923479a886f2d622c95bd98152bbe221e7dd818dfcb5c0313d7f2b718a4e4"},
+    {"path": "protocols/v5/promotion-evidence.md", "preimage_sha256": "3c028cbf9bf65c685c444e68aa893fdc23af0812b375b3a059b1471fdb709600", "candidate_sha256": "c9906769bb019f869424c30a976c12bd87f8a1b592ee70853b8f5a5a940f8803"},
+    {"path": "protocols/v5/protocol-fingerprint.json", "preimage_sha256": "42436ef882c64e9ae14ff4b4d72a5a5c63b67e3b15aa5b974239a016c598484d", "candidate_sha256": "7507af8b8dbc8bd72a98618963fcdaaea4cf629fc4eb220ac844eebb728a5e7e"}
+  ],
+  "protected_normative_files": [
+    {"path": "protocols/v5/runner-card.md", "accepted_v3_sha256": "a1013829bf08abc8867d26fb7e5fe79f400bc357de937dc51e1647a967de6557"},
+    {"path": "protocols/v5/route-action-table.md", "accepted_v3_sha256": "0b77aec92bdf2509b457643a95dedbd43c1310dc3420559786bbaf9b8b2aafd5"},
+    {"path": "protocols/v5/record-floor.md", "accepted_v3_sha256": "93e4a2f2619400a5bb937185cf179981d280ef823770b73c977eab981584a250"},
+    {"path": "protocols/v5/boundary-examples.md", "accepted_v3_sha256": "0125839e5b43dc7e27f4c1365452864922bb63ee9111c680e80e71d3c9c81548"}
+  ],
+  "authorized_v5_inventory": [
+    "README.md",
+    "boundary-examples.md",
+    "promotion-evidence.md",
+    "protocol-fingerprint.json",
+    "record-floor.md",
+    "route-action-table.md",
+    "runner-card.md"
+  ]
+}
