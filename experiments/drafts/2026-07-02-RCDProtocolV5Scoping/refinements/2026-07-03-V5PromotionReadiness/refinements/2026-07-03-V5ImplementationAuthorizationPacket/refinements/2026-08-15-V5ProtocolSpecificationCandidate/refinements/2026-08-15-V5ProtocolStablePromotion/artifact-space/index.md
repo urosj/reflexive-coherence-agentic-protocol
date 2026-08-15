@@ -13,9 +13,10 @@ Map the current basin structure from the graph-authoritative registry.
 
 ## Current state
 
-- graph nodes: 6
-- graph edges: 5
-- artifact nodes: 4
+- graph nodes: 7
+- graph edges: 7
+- artifact nodes: 5
+- basin status: completed-validation
 - schema version: 0.1
 - capabilities: core-structure
 - refinement basin nodes: 1
@@ -26,6 +27,7 @@ Map the current basin structure from the graph-authoritative registry.
 - `basin:2026-08-15-V5RepositorySurfaceActivation` -> `refinements/2026-08-15-V5RepositorySurfaceActivation/`
 - `implementation:implementation-v5-protocol-stable-installation-codex` -> `artifact-space/implementation-v5-protocol-stable-installation-codex.md`
 - `interpretation:interpretation-v5-protocol-stable-promotion-outcome-codex` -> `artifact-space/interpretation-v5-protocol-stable-promotion-outcome-codex.md`
+- `interpretation:interpretation-v5-repository-surface-activation-promotion-codex` -> `artifact-space/interpretation-v5-repository-surface-activation-promotion-codex.md`
 - `proposal:proposal-v5-protocol-stable-promotion-map-codex` -> `artifact-space/proposal-v5-protocol-stable-promotion-map-codex.md`
 - `validation:validation-v5-protocol-stable-path-gate-codex` -> `artifact-space/validation-v5-protocol-stable-path-gate-codex.md`
 
@@ -33,9 +35,10 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-2.md`
+- `../iteration-3.md`
 - `graph.json`
 
 ## Open next steps
 
-- record the latest structural move in a new iteration note
+- no stable-installation or selector-activation step remains open
+- classify post-install evidence or bounded repair in a new basin

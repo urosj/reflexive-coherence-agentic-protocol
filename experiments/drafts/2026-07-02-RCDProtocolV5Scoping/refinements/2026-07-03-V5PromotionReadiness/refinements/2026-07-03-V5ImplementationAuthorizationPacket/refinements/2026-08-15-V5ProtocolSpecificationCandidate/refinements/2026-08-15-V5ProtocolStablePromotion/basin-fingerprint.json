@@ -4,7 +4,7 @@
     "file": "basin-fingerprint.json",
     "agent": "codex",
     "date": "2026-08-15",
-    "status": "in-use",
+    "status": "completed-validation",
     "scope": "V5 Protocol Stable Promotion"
   },
   "depends_on": [
@@ -20,13 +20,13 @@
       "core-structure"
     ]
   },
-  "iterations_run": 2,
+  "iterations_run": 3,
   "counts": {
-    "iterations": 2,
+    "iterations": 3,
     "proposals": 1,
     "implementations": 1,
     "validations": 1,
-    "interpretations": 1
+    "interpretations": 2
   },
   "active_identities": [
     "codex"
@@ -41,9 +41,9 @@
   ],
   "active_tension_basins": [],
   "directional_summary": {
-    "most_recent_validated_direction": "Use protocols/v5 as the installed experimental placement pocket while retaining V3 and V4-elegant as execution destinations and keeping selector activation pending.",
-    "stopping_reason": "All seven destinations are exact, four normative files retain accepted V3 hashes, protocol/runtime contracts align, 72/72 V5 and 170/170 implementation tests pass, and no stable-installation residual remains.",
-    "next_move_if_reopened": "Prepare and validate one synchronized repository-facing selector/onboarding activation candidate without changing the accepted V5 normative or executable kernels."
+    "most_recent_validated_direction": "Use protocols/v5 as an installed, selector-active optional experimental placement pocket while retaining V3 and V4-elegant as execution destinations.",
+    "stopping_reason": "Stable installation and the separate synchronized repository-surface activation both passed their gates; no installation-to-selector promotion residual remains.",
+    "next_move_if_reopened": "Open post-install evidence or bounded repair separately; reopen this parent only if stable identity or the installation-to-selector promotion boundary must be reinterpreted."
   },
   "simple_reasoning_entries": [
     "single-identity-weak mode: codex performed both the mechanical stable installation and destination-path validation; semantic protocol and executable acceptance remain grounded in their prior independent five-lens chains.",
@@ -52,10 +52,12 @@
   ],
   "validation_state": {
     "positive_validation_links": [
-      "artifact-space/validation-v5-protocol-stable-path-gate-codex.md"
+      "artifact-space/validation-v5-protocol-stable-path-gate-codex.md",
+      "refinements/2026-08-15-V5RepositorySurfaceActivation/artifact-space/interpretation-v5-repository-surface-activation-outcome-codex.md",
+      "artifact-space/interpretation-v5-repository-surface-activation-promotion-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted-and-installed-selector-pending"
+    "current_acceptance_state": "completed-validation: accepted-installed-and-selector-active; V5 remains optional, experimental, non-default, and not mature"
   },
   "regime_trace": {
     "parent_regime": "0.1",

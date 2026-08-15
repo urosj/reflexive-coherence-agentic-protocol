@@ -6,7 +6,7 @@
       "id": "basin:2026-08-15-V5ProtocolStablePromotion",
       "kind": "basin",
       "path": ".",
-      "status": "in-use",
+      "status": "completed-validation",
       "agent": "codex",
       "date": "2026-08-15"
     },
@@ -46,7 +46,15 @@
       "id": "basin:2026-08-15-V5RepositorySurfaceActivation",
       "kind": "basin",
       "path": "refinements/2026-08-15-V5RepositorySurfaceActivation/",
-      "status": "in-use",
+      "status": "completed-validation",
+      "agent": "codex",
+      "date": "2026-08-15"
+    },
+    {
+      "id": "interpretation:interpretation-v5-repository-surface-activation-promotion-codex",
+      "kind": "interpretation",
+      "path": "artifact-space/interpretation-v5-repository-surface-activation-promotion-codex.md",
+      "status": "recorded",
       "agent": "codex",
       "date": "2026-08-15"
     }
@@ -78,6 +86,16 @@
       "target": "basin:2026-08-15-V5ProtocolStablePromotion",
       "type": "refines",
       "weight": 1.0
+    },
+    {
+      "source": "interpretation:interpretation-v5-repository-surface-activation-promotion-codex",
+      "target": "interpretation:interpretation-v5-protocol-stable-promotion-outcome-codex",
+      "type": "depends-on"
+    },
+    {
+      "source": "interpretation:interpretation-v5-repository-surface-activation-promotion-codex",
+      "target": "basin:2026-08-15-V5RepositorySurfaceActivation",
+      "type": "depends-on"
     }
   ],
   "metadata": {
@@ -87,8 +105,8 @@
       "core-structure"
     ],
     "cli_version": "0.1.0",
-    "last_cli_write": "2026-08-15T05:36:18Z",
-    "last_cli_write_epoch": 1786772178.28145,
+    "last_cli_write": "2026-08-15T07:02:12Z",
+    "last_cli_write_epoch": 1786777332.9740546,
     "refinement_regime_trace": {
       "parent_regime": "0.1",
       "child_regime": "0.1",

@@ -6,7 +6,7 @@
       "id": "basin:2026-08-15-V5RepositorySurfaceActivation",
       "kind": "basin",
       "path": ".",
-      "status": "in-use",
+      "status": "completed-validation",
       "agent": "Codex",
       "date": "2026-08-15"
     },

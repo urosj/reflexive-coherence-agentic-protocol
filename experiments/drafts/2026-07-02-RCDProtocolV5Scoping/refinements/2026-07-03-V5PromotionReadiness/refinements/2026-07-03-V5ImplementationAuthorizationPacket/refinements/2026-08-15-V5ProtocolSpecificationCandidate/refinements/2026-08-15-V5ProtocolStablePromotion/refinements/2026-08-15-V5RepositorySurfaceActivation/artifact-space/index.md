@@ -1,6 +1,6 @@
 # Local Index: V5 Repository Surface Activation
 
-**Agent:** Codex
+**Agent:** Qingxu
 **Date:** 2026-08-15
 **Status:** Recorded
 **Aspect:** Mixed
@@ -16,6 +16,7 @@ Map the current basin structure from the graph-authoritative registry.
 - graph nodes: 5
 - graph edges: 3
 - artifact nodes: 4
+- basin status: completed-validation
 - schema version: 0.1
 - capabilities: core-structure
 
@@ -31,12 +32,10 @@ Map the current basin structure from the graph-authoritative registry.
 
 - `../basin-fingerprint.json`
 - `../bootstrap-a1.md`
-- `../iteration-2.md`
+- `../iteration-3.md`
 - `graph.json`
 
 ## Open next steps
 
-- local decision: no refinement is implied; close on the accepted validation
-  and interpretation state;
-- reopen only for classified post-install evidence or a de-listing/repair
-  condition.
+- no local activation step remains open
+- classify post-install use or any bounded repair in a new basin

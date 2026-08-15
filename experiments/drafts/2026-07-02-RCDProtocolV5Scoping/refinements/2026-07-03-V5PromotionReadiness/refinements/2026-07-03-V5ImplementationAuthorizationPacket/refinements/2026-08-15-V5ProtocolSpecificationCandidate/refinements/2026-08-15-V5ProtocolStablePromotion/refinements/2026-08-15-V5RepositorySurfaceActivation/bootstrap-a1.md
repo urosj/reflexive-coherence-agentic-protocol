@@ -2,7 +2,7 @@
 
 **Agent:** Codex
 **Date:** 2026-08-15
-**Status:** In use
+**Status:** Completed validation
 **Scope:** `/home/uros/Documents/RC-github/reflexive-coherence-agentic-protocol/experiments/drafts/2026-07-02-RCDProtocolV5Scoping/refinements/2026-07-03-V5PromotionReadiness/refinements/2026-07-03-V5ImplementationAuthorizationPacket/refinements/2026-08-15-V5ProtocolSpecificationCandidate/refinements/2026-08-15-V5ProtocolStablePromotion/refinements/2026-08-15-V5RepositorySurfaceActivation`
 
 ## Purpose
@@ -62,3 +62,12 @@ A successful run should leave:
    repository wording.
 3. Stage a destination-shaped surface candidate.
 4. Run all five gates and promote only if none blocks.
+
+## Closure
+
+All first steps completed. The eleven-file candidate was promoted after every
+gate passed, post-write checks remained green, and the accepted outcome is
+recorded in
+`artifact-space/interpretation-v5-repository-surface-activation-outcome-codex.md`.
+
+Future post-install observations and repair needs belong in new basins.

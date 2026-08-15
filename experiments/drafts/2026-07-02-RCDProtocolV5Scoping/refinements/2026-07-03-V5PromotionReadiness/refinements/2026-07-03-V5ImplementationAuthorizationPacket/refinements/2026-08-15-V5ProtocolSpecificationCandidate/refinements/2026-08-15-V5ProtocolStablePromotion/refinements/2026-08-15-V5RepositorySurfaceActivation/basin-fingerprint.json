@@ -4,7 +4,7 @@
     "file": "basin-fingerprint.json",
     "agent": "Codex",
     "date": "2026-08-15",
-    "status": "in-use",
+    "status": "completed-validation",
     "scope": "V5 Repository Surface Activation"
   },
   "depends_on": [
@@ -20,9 +20,9 @@
       "core-structure"
     ]
   },
-  "iterations_run": 2,
+  "iterations_run": 3,
   "counts": {
-    "iterations": 2,
+    "iterations": 3,
     "proposals": 1,
     "implementations": 1,
     "validations": 1,
@@ -44,7 +44,7 @@
       "artifact-space/validation-v5-repository-surface-five-pressure-gates-codex.md"
     ],
     "contradictory_validation_links": [],
-    "current_acceptance_state": "accepted-and-promoted"
+    "current_acceptance_state": "completed-validation: accepted-and-promoted; V5 is installed and selectable as an optional experimental placement layer, not default or mature"
   },
   "regime_trace": {
     "parent_regime": "0.1",
